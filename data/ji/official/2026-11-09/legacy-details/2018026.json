@@ -1,0 +1,25 @@
+{
+  "hotelId": "2018026",
+  "success": true,
+  "hotel": {
+    "hotelId": "2018026",
+    "hotelName": "全季上海南翔古猗园酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "银翔路1065号(近德园南路)",
+    "lat": 31.284937,
+    "lon": 121.315407,
+    "phones": [
+      "021-59122368"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

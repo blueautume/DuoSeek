@@ -1,0 +1,99 @@
+{
+  "city": {
+    "cityId": "340800",
+    "cityName": "安庆",
+    "cityNameCn": "安庆",
+    "cityType": "cities",
+    "disPlayName": "安庆",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "安徽省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "3408",
+    "cityName": "安庆",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9009588",
+      "hotelName": "全季安庆潜山舒州大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9027358",
+      "hotelName": "全季安庆桐城六尺巷酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9028178",
+      "hotelName": "全季安庆吾悦广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9019277",
+      "hotelName": "全季安庆望江世纪华联酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9023677",
+      "hotelName": "全季安庆太湖文博园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9015971",
+      "hotelName": "全季安庆火车站中兴大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000276",
+      "hotelName": "全季安庆岳西温泉大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2460034",
+      "hotelName": "全季安庆人民路倒扒狮步行街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9025621",
+      "hotelName": "全季安庆宿松新发地酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 9,
+      "reportedPageTotal": 1,
+      "returnedRows": 9,
+      "searchCityId": "3408",
+      "searchCityName": "安庆",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 9,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    9
+  ],
+  "uniqueHotelCount": 9
+}

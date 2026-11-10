@@ -1,0 +1,59 @@
+{
+  "city": {
+    "cityId": "652926",
+    "cityName": "拜城县",
+    "cityNameCn": "拜城县",
+    "cityType": "cities",
+    "disPlayName": "拜城县(阿克苏地区)",
+    "domestic": true,
+    "parentCity": "阿克苏地区",
+    "provinceName": "新疆维吾尔自治区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": true,
+  "hotels": [
+    {
+      "hotelId": "9007099",
+      "hotelName": "全季拜城酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "652900",
+      "cityName": "阿克苏地区",
+      "province": "",
+      "hotelCityArea": "阿克苏地区",
+      "hotelAddress": "胜利路1幢(拜城县人民法院向东100米)",
+      "hotelAddressShort": "胜利路1幢",
+      "lat": 41.795137,
+      "lon": 81.856444,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 1, 2025 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1,
+      "newUniqueRows": 1,
+      "wrongBrandIds": [],
+      "tryToFind": false,
+      "tryDistance": 0
+    }
+  ],
+  "reportedTotal": 1,
+  "reportedTotals": [
+    1
+  ],
+  "uniqueHotelCount": 1,
+  "pageCount": 1,
+  "elapsedSeconds": 4.87
+}

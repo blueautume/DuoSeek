@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "150800",
+    "cityName": "巴彦淖尔",
+    "cityNameCn": "巴彦淖尔",
+    "cityType": "cities",
+    "disPlayName": "巴彦淖尔",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "内蒙古自治区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 10.23
+}

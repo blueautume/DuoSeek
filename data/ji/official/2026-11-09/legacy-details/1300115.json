@@ -1,0 +1,25 @@
+{
+  "hotelId": "1300115",
+  "success": true,
+  "hotel": {
+    "hotelId": "1300115",
+    "hotelName": "全季长春一汽西站酒店",
+    "hotelStyle": 2,
+    "cityId": "2201",
+    "cityName": "长春",
+    "hotelAddress": "吉林省长春市汽车开发区保利拉菲公馆S2幢108号(四联大街与红领巾路交汇。距离火车站12.8公里 ，距离长春西站4.7公里，距离长春龙嘉国际机场 51公里。)",
+    "lat": 43.8665,
+    "lon": 125.241,
+    "phones": [
+      "0431-85908882"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

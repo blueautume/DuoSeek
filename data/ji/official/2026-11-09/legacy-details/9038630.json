@@ -1,0 +1,23 @@
+{
+  "hotelId": "9038630",
+  "success": false,
+  "hotel": {
+    "hotelId": "9038630",
+    "hotelName": "全季阿拉善盟额济纳胡杨林酒店",
+    "hotelStyle": 2,
+    "cityId": "152900",
+    "cityName": "阿拉善盟",
+    "hotelAddress": "达来呼布镇额济纳旗一完小校区南胡杨街2号1栋103号1层局部、2-4层(内蒙古自治区阿拉善盟额济纳旗达来呼布镇胡杨街2号1栋103)",
+    "lat": 41.962947,
+    "lon": 101.069087,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "error": "This hotel's detail page requires login; no login or bypass attempted",
+  "requiresLogin": true,
+  "queryDatesAreSourceContextOnly": true
+}

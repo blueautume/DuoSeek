@@ -1,0 +1,258 @@
+{
+  "city": {
+    "cityId": "220100",
+    "cityName": "长春",
+    "cityNameCn": "长春",
+    "cityType": "cities",
+    "disPlayName": "长春",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "吉林省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "2201",
+    "cityName": "长春",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9023116",
+      "hotelName": "全季长春净月生态东街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9024342",
+      "hotelName": "全季长春吉大南校前进大街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9025836",
+      "hotelName": "全季长春汽车大路红旗繁荣工厂酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9034089",
+      "hotelName": "全季长春中东港砂之船酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9037520",
+      "hotelName": "全季长春火车站南广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9038024",
+      "hotelName": "全季长春皓月大路吾悦广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9039298",
+      "hotelName": "全季长春人民广场万象城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9016672",
+      "hotelName": "全季长春福祉大路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9018155",
+      "hotelName": "全季长春龙嘉国际机场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8000451",
+      "hotelName": "全季长春远达大街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "1300006",
+      "hotelName": "全季长春人民大街市政府酒店（原市政府酒店）",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000676",
+      "hotelName": "全季长春北湖吾悦广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "1300624",
+      "hotelName": "全季长春西安大路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "1300152",
+      "hotelName": "全季长春硅谷大街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001314",
+      "hotelName": "全季长春光谷大街欧亚卖场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "1300005",
+      "hotelName": "全季长春会展中心世纪广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "1300211",
+      "hotelName": "全季长春金融中心万象城酒店（原解放大路店）",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "1300623",
+      "hotelName": "全季长春一汽酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "1300311",
+      "hotelName": "全季长春国际会展中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9004313",
+      "hotelName": "全季长春桂林路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000813",
+      "hotelName": "全季长春北湖酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9005045",
+      "hotelName": "全季长春新天地长春大街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9013037",
+      "hotelName": "全季长春人民大街东北师范大学酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "1301174",
+      "hotelName": "全季长春净月新城大街建筑大学酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9010618",
+      "hotelName": "全季长春硅谷大街中商世界里酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000109",
+      "hotelName": "全季长春吉林大路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "1300115",
+      "hotelName": "全季长春一汽西站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "1300517",
+      "hotelName": "全季长春火车站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "1300336",
+      "hotelName": "全季长春光电信息园浦东路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9023814",
+      "hotelName": "全季长春西湖大路车城万达酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9028274",
+      "hotelName": "全季长春红旗街万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 31,
+      "reportedPageTotal": 4,
+      "returnedRows": 10,
+      "searchCityId": "2201",
+      "searchCityName": "长春",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 2,
+      "reportedTotal": 31,
+      "reportedPageTotal": 4,
+      "returnedRows": 10,
+      "searchCityId": "2201",
+      "searchCityName": "长春",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 3,
+      "reportedTotal": 31,
+      "reportedPageTotal": 4,
+      "returnedRows": 10,
+      "searchCityId": "2201",
+      "searchCityName": "长春",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 4,
+      "reportedTotal": 31,
+      "reportedPageTotal": 4,
+      "returnedRows": 1,
+      "searchCityId": "2201",
+      "searchCityName": "长春",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 31,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    31
+  ],
+  "uniqueHotelCount": 31
+}

@@ -1,0 +1,63 @@
+{
+  "city": {
+    "cityId": "340600",
+    "cityName": "淮北",
+    "cityNameCn": "淮北",
+    "cityType": "cities",
+    "disPlayName": "淮北",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "安徽省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "3406",
+    "cityName": "淮北",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9024378",
+      "hotelName": "全季淮北市政府酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9002953",
+      "hotelName": "全季淮北万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9011216",
+      "hotelName": "全季淮北濉溪县政府酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 3,
+      "reportedPageTotal": 1,
+      "returnedRows": 3,
+      "searchCityId": "3406",
+      "searchCityName": "淮北",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 3,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    3
+  ],
+  "uniqueHotelCount": 3
+}

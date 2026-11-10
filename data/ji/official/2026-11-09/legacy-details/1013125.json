@@ -1,0 +1,25 @@
+{
+  "hotelId": "1013125",
+  "success": true,
+  "hotel": {
+    "hotelId": "1013125",
+    "hotelName": "全季北京首都机场酒店",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "北京市顺义区天竺大街12号院2幢(麦当劳右侧200米)",
+    "lat": 40.060755,
+    "lon": 116.582618,
+    "phones": [
+      "010-84166556"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

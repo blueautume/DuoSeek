@@ -1,0 +1,23 @@
+{
+  "hotelId": "9037090",
+  "success": false,
+  "hotel": {
+    "hotelId": "9037090",
+    "hotelName": "全季北京五棵松五路居地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": null,
+    "cityName": "北京",
+    "hotelAddress": "北京市海淀区西四环北路125号(距五路居地铁站700米，距四季青桥地铁站600米)",
+    "lat": 39.938029,
+    "lon": 116.272984,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

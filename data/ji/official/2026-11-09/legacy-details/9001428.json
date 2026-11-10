@@ -1,0 +1,25 @@
+{
+  "hotelId": "9001428",
+  "success": true,
+  "hotel": {
+    "hotelId": "9001428",
+    "hotelName": "全季池州火车站酒店",
+    "hotelStyle": 2,
+    "cityId": "3417",
+    "cityName": "池州",
+    "hotelAddress": "安徽省池州市贵池区永明路豪丰国际家居装饰城25号楼(池州高铁站旁)",
+    "lat": 30.6196,
+    "lon": 117.518,
+    "phones": [
+      "0566-5190888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

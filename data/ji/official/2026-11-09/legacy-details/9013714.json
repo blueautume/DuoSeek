@@ -1,0 +1,25 @@
+{
+  "hotelId": "9013714",
+  "success": true,
+  "hotel": {
+    "hotelId": "9013714",
+    "hotelName": "全季南充西巷文化商业街酒店",
+    "hotelStyle": 2,
+    "cityId": "5113",
+    "cityName": "南充",
+    "hotelAddress": "桂花路一段47号1号楼(桂花路一段47号西巷文化商业街1号楼)",
+    "lat": 30.7833,
+    "lon": 106.075,
+    "phones": [
+      "0817-3178888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

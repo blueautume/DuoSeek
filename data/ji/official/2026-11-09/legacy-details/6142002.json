@@ -1,0 +1,25 @@
+{
+  "hotelId": "6142002",
+  "success": true,
+  "hotel": {
+    "hotelId": "6142002",
+    "hotelName": "全季峨眉山酒店",
+    "hotelStyle": 2,
+    "cityId": "511181",
+    "cityName": "峨眉山",
+    "hotelAddress": "名山东路356号(名山东路356号)",
+    "lat": 29.5955,
+    "lon": 103.499,
+    "phones": [
+      "0833-5339999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

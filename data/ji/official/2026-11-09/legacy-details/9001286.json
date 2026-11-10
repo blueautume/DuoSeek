@@ -1,0 +1,25 @@
+{
+  "hotelId": "9001286",
+  "success": true,
+  "hotel": {
+    "hotelId": "9001286",
+    "hotelName": "全季德州湖滨中大道酒店",
+    "hotelStyle": 2,
+    "cityId": "3714",
+    "cityName": "德州",
+    "hotelAddress": "湖滨中大道1186号(德州市德城区湖滨中大道1186号，市税务局北行200米)",
+    "lat": 37.464989,
+    "lon": 116.309475,
+    "phones": [
+      "0534-8018066"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

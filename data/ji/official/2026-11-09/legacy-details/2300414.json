@@ -1,0 +1,25 @@
+{
+  "hotelId": "2300414",
+  "success": true,
+  "hotel": {
+    "hotelId": "2300414",
+    "hotelName": "全季合肥蒙城路酒店",
+    "hotelStyle": 2,
+    "cityId": "3401",
+    "cityName": "合肥",
+    "hotelAddress": "蒙城北路166号(安徽省合肥市蒙城路166号国文大厦蒙城北路与茨河路交叉路口)",
+    "lat": 31.893282,
+    "lon": 117.277173,
+    "phones": [
+      "0551-69115777"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

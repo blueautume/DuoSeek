@@ -1,0 +1,25 @@
+{
+  "hotelId": "6501061",
+  "success": true,
+  "hotel": {
+    "hotelId": "6501061",
+    "hotelName": "全季昆明高新区酒店",
+    "hotelStyle": 2,
+    "cityId": "5301",
+    "cityName": "昆明",
+    "hotelAddress": "五华区科医路92号(云南烟草科学研究院正对面，酒店与昆明二环快速系统相邻，是安宁、大理、宝山、丽江到昆明必经之地，地理位置优越，交通出行十分便利。)",
+    "lat": 25.0555,
+    "lon": 102.666,
+    "phones": [
+      "0871-68169750"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

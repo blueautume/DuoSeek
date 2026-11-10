@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "510726",
+    "cityName": "北川羌族自治县",
+    "cityNameCn": "北川羌族自治县",
+    "cityType": "cities",
+    "disPlayName": "北川羌族自治县(绵阳)",
+    "domestic": true,
+    "parentCity": "绵阳",
+    "provinceName": "四川省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 10.09
+}

@@ -1,0 +1,23 @@
+{
+  "hotelId": "9021988",
+  "success": true,
+  "hotel": {
+    "hotelId": "9021988",
+    "hotelName": "全季-天津河东中山门轻轨站项目",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "津塘路138号1 号楼5-8层A区",
+    "lat": 39.100884,
+    "lon": 117.264325,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

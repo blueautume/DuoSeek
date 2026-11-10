@@ -1,0 +1,87 @@
+{
+  "city": {
+    "cityId": "341100",
+    "cityName": "滁州",
+    "cityNameCn": "滁州",
+    "cityType": "cities",
+    "disPlayName": "滁州",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "安徽省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "3411",
+    "cityName": "滁州",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9027117",
+      "hotelName": "全季天长吾悦广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9027452",
+      "hotelName": "全季天长高新区安泰广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9027678",
+      "hotelName": "全季天长南信大金牛湖校区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9023728",
+      "hotelName": "全季滁州定远新区体育中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9025307",
+      "hotelName": "全季滁州全椒火车站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9015428",
+      "hotelName": "全季滁州明光体育馆酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9019596",
+      "hotelName": "全季滁州万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 7,
+      "reportedPageTotal": 1,
+      "returnedRows": 7,
+      "searchCityId": "3411",
+      "searchCityName": "滁州",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 7,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    7
+  ],
+  "uniqueHotelCount": 7
+}

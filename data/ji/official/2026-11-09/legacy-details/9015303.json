@@ -1,0 +1,23 @@
+{
+  "hotelId": "9015303",
+  "success": true,
+  "hotel": {
+    "hotelId": "9015303",
+    "hotelName": "重庆南路项目",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "重庆南路283号",
+    "lat": 31.209436,
+    "lon": 121.473395,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,43 @@
+{
+  "city": {
+    "cityId": "532900",
+    "cityName": "大理白族自治州",
+    "cityNameCn": "大理白族自治州",
+    "cityType": "cities",
+    "disPlayName": "大理白族自治州",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "云南省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "5329",
+    "cityName": "大理州",
+    "method": "official_legacy_id"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 0,
+      "reportedPageTotal": 0,
+      "returnedRows": 0,
+      "searchCityId": "5329",
+      "searchCityName": "大理州",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 0,
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    0
+  ],
+  "uniqueHotelCount": 0
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "2016207",
+  "success": true,
+  "hotel": {
+    "hotelId": "2016207",
+    "hotelName": "全季上海松江大学城酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "新松江路1290号（东明广场内，轻轨电车2号线到江学路站下车步行1分钟到达）(近东明广场)",
+    "lat": 31.0392,
+    "lon": 121.211,
+    "phones": [
+      "021-67680389"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

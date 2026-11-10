@@ -1,0 +1,25 @@
+{
+  "hotelId": "9007098",
+  "success": true,
+  "hotel": {
+    "hotelId": "9007098",
+    "hotelName": "全季绵阳市政府酒店",
+    "hotelStyle": 2,
+    "cityId": "5107",
+    "cityName": "绵阳",
+    "hotelAddress": "普明南路东段91-3号(富临医院对面)",
+    "lat": 31.4694,
+    "lon": 104.682,
+    "phones": [
+      "0816-6922777"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

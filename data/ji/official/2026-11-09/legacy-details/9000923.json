@@ -1,0 +1,25 @@
+{
+  "hotelId": "9000923",
+  "success": true,
+  "hotel": {
+    "hotelId": "9000923",
+    "hotelName": "全季上海江湾镇地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "逸仙路661号（距离地铁3号线江湾镇站5号出口356米，步行7分钟）(近万安路)",
+    "lat": 31.302,
+    "lon": 121.487,
+    "phones": [
+      "021-58886188"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

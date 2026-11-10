@@ -1,0 +1,59 @@
+{
+  "city": {
+    "cityId": "360123",
+    "cityName": "安义县",
+    "cityNameCn": "安义县",
+    "cityType": "cities",
+    "disPlayName": "安义县(南昌)",
+    "domestic": true,
+    "parentCity": "南昌",
+    "provinceName": "江西省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": true,
+  "hotels": [
+    {
+      "hotelId": "9026286",
+      "hotelName": "全季南昌安义博览中心客运站酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "360100",
+      "cityName": "南昌",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "迎宾大道1号(江西省南昌市安义县迎宾大道1号)",
+      "hotelAddressShort": "迎宾大道1号",
+      "lat": 28.844467,
+      "lon": 115.601381,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Feb 1, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1,
+      "newUniqueRows": 1,
+      "wrongBrandIds": [],
+      "tryToFind": false,
+      "tryDistance": 0
+    }
+  ],
+  "reportedTotal": 1,
+  "reportedTotals": [
+    1
+  ],
+  "uniqueHotelCount": 1,
+  "pageCount": 1,
+  "elapsedSeconds": 4.98
+}

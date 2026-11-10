@@ -1,0 +1,23 @@
+{
+  "hotelId": "9021755",
+  "success": true,
+  "hotel": {
+    "hotelId": "9021755",
+    "hotelName": "全季威海世昌大道酒店",
+    "hotelStyle": 2,
+    "cityId": "3710",
+    "cityName": "威海",
+    "hotelAddress": "唐山路21-1号2-3层、8-10层",
+    "lat": 37.502137,
+    "lon": 122.028405,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

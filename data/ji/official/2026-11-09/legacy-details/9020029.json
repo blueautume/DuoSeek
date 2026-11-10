@@ -1,0 +1,25 @@
+{
+  "hotelId": "9020029",
+  "success": true,
+  "hotel": {
+    "hotelId": "9020029",
+    "hotelName": "全季芜湖步行街九华中路酒店",
+    "hotelStyle": 2,
+    "cityId": "3402",
+    "cityName": "芜湖",
+    "hotelAddress": "芜湖市镜湖区九华中路228号(酒店位于芜湖市镜湖区九华中路228号，市内可乘4路、6路、8路、9路、10路、17路、26路、30路、106路、111路公交车到广济寺站下车，轻轨1号线到环城北路站下车步行500米左右，轻轨2号线到文化路站下车步行300米左右。)",
+    "lat": 31.3359,
+    "lon": 118.379,
+    "phones": [
+      "0553-3820188"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

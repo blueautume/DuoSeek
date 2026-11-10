@@ -1,0 +1,43 @@
+{
+  "city": {
+    "cityId": "310100",
+    "cityName": "上海",
+    "cityNameCn": "上海",
+    "cityType": "cities",
+    "disPlayName": "上海",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "上海市",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "3101",
+    "cityName": "上海",
+    "method": "official_legacy_id"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 0,
+      "reportedPageTotal": 0,
+      "returnedRows": 0,
+      "searchCityId": "3101",
+      "searchCityName": "上海",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 0,
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    0
+  ],
+  "uniqueHotelCount": 0
+}

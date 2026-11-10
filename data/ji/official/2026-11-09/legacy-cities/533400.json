@@ -1,0 +1,44 @@
+{
+  "city": {
+    "cityId": "533400",
+    "cityName": "迪庆藏族自治州",
+    "cityNameCn": "迪庆藏族自治州",
+    "cityType": "cities",
+    "disPlayName": "迪庆藏族自治州",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "云南省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "5334",
+    "cityName": "迪庆州",
+    "method": "name_checked_official_legacy_id"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 0,
+      "reportedPageTotal": 0,
+      "returnedRows": 0,
+      "searchCityId": "5334",
+      "searchCityName": "迪庆州",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 0,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    0
+  ],
+  "uniqueHotelCount": 0
+}

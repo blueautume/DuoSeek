@@ -1,0 +1,23 @@
+{
+  "hotelId": "9039178",
+  "success": false,
+  "hotel": {
+    "hotelId": "9039178",
+    "hotelName": "全季衡水安平国际会展中心酒店",
+    "hotelStyle": 2,
+    "cityId": "131100",
+    "cityName": "衡水",
+    "hotelAddress": "安平县高新技术产业开发区东区经五路以东、正港路以北(正港路567号)(安平县高新技术产业开发区东区经五路以东、正港路以北(正港路567号))",
+    "lat": 38.234739,
+    "lon": 115.593442,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

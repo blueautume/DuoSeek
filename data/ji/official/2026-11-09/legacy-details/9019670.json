@@ -1,0 +1,23 @@
+{
+  "hotelId": "9019670",
+  "success": true,
+  "hotel": {
+    "hotelId": "9019670",
+    "hotelName": "全季-云南昆明官渡巫家坝项目",
+    "hotelStyle": 2,
+    "cityId": "5301",
+    "cityName": "昆明",
+    "hotelAddress": "春城路龙湖天璞5栋，29、30、31层",
+    "lat": 24.995783,
+    "lon": 102.742021,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "3000203",
+  "success": true,
+  "hotel": {
+    "hotelId": "3000203",
+    "hotelName": "全季天津滨江道吉利大厦酒店",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "天津市和平区南京路209号(吉利大厦与号外之间)",
+    "lat": 39.118581,
+    "lon": 117.195192,
+    "phones": [
+      "022-27306633"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

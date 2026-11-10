@@ -1,0 +1,25 @@
+{
+  "hotelId": "6117313",
+  "success": true,
+  "hotel": {
+    "hotelId": "6117313",
+    "hotelName": "全季成都高新电子科大酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "合作路89号龙湖时代天街8栋(临近华为、富士康、电子科大清水河校区)",
+    "lat": 30.7538,
+    "lon": 103.921,
+    "phones": [
+      "028-69008666"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

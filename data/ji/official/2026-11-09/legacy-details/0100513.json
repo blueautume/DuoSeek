@@ -1,0 +1,25 @@
+{
+  "hotelId": "0100513",
+  "success": true,
+  "hotel": {
+    "hotelId": "0100513",
+    "hotelName": "全季呼和浩特市政府酒店",
+    "hotelStyle": 2,
+    "cityId": "1501",
+    "cityName": "呼和浩特",
+    "hotelAddress": "海拉尔东街兴泰东河湾商业楼B座(海拉尔东街与腾飞北路交叉口西南角200米，瓜子二手车严选店旁)",
+    "lat": 40.850136,
+    "lon": 111.742051,
+    "phones": [
+      "0471-3367666"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

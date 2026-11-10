@@ -1,0 +1,25 @@
+{
+  "hotelId": "8915992",
+  "success": true,
+  "hotel": {
+    "hotelId": "8915992",
+    "hotelName": "全季广安思源广场酒店",
+    "hotelStyle": 2,
+    "cityId": "5116",
+    "cityName": "广安",
+    "hotelAddress": "广惠街金瑞国际95-6号",
+    "lat": 30.4556,
+    "lon": 106.636,
+    "phones": [
+      "0826-8181118"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

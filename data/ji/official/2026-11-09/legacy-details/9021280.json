@@ -1,0 +1,25 @@
+{
+  "hotelId": "9021280",
+  "success": true,
+  "hotel": {
+    "hotelId": "9021280",
+    "hotelName": "全季蚌埠蚌山万达广场酒店",
+    "hotelStyle": 2,
+    "cityId": "3403",
+    "cityName": "蚌埠",
+    "hotelAddress": "蚌山区红旗四路120号(公交集团对面)(蚌山万达广场北1000米)",
+    "lat": 32.9259,
+    "lon": 117.356,
+    "phones": [
+      "0552-6659999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "9001060",
+  "success": true,
+  "hotel": {
+    "hotelId": "9001060",
+    "hotelName": "全季上海丰庄祁连山南路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "祁连山南路1888号(距13号线祁连山南路站1号口1400米,步行22分钟）(与梅川路交叉口处)",
+    "lat": 31.2484,
+    "lon": 121.372,
+    "phones": [
+      "021-59196999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

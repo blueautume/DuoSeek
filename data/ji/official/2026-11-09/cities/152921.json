@@ -1,0 +1,79 @@
+{
+  "city": {
+    "cityId": "152921",
+    "cityName": "阿拉善左旗",
+    "cityNameCn": "阿拉善左旗",
+    "cityType": "cities",
+    "disPlayName": "阿拉善左旗(阿拉善盟)",
+    "domestic": true,
+    "parentCity": "阿拉善盟",
+    "provinceName": "内蒙古自治区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "hotels": [
+    {
+      "hotelId": "9032049",
+      "hotelName": "全季阿拉善盟贺兰路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "152900",
+      "cityName": "阿拉善盟",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "巴彦浩特镇学苑社区华都宾馆综合商业楼1层部分、2层部分、3-5层(内蒙古阿拉善从容集团有限责任公司南门对面)",
+      "hotelAddressShort": "巴彦浩特镇学苑社区华都宾馆综合商业楼1层部分、2层部分、3-5层",
+      "lat": 38.828607,
+      "lon": 105.717491,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 7, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9014359",
+      "hotelName": "全季阿拉善盟行政公署酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "152900",
+      "cityName": "阿拉善盟",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "巴彦浩特镇额鲁特大街14号（方大银行隔壁）(1、距离军分区50米；\n2、距离阿拉善博物馆300米；\n3、距离中国工商银行，蒙商银行200米；)",
+      "hotelAddressShort": "巴彦浩特镇额鲁特大街14号（方大银行隔壁）",
+      "lat": 38.848474,
+      "lon": 105.717754,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Aug 18, 2022 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2,
+      "newUniqueRows": 2,
+      "wrongBrandIds": [],
+      "tryToFind": false,
+      "tryDistance": 0
+    }
+  ],
+  "reportedTotal": 2,
+  "reportedTotals": [
+    2
+  ],
+  "uniqueHotelCount": 2,
+  "pageCount": 1,
+  "elapsedSeconds": 5.74
+}

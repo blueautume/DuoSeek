@@ -1,0 +1,25 @@
+{
+  "hotelId": "9001916",
+  "success": true,
+  "hotel": {
+    "hotelId": "9001916",
+    "hotelName": "全季成都欢乐谷酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "金府路555号",
+    "lat": 30.7113,
+    "lon": 104.036,
+    "phones": [
+      "028-83188191"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

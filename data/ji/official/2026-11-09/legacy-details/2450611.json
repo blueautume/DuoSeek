@@ -1,0 +1,25 @@
+{
+  "hotelId": "2450611",
+  "success": true,
+  "hotel": {
+    "hotelId": "2450611",
+    "hotelName": "全季黄山屯溪老街酒店",
+    "hotelStyle": 2,
+    "cityId": "3410",
+    "cityName": "黄山",
+    "hotelAddress": "黄山市屯溪区齐云大道8号(桃花源名人俱乐部入口处)",
+    "lat": 29.7225,
+    "lon": 118.297,
+    "phones": [
+      "0559-2115688"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "9008982",
+  "success": true,
+  "hotel": {
+    "hotelId": "9008982",
+    "hotelName": "全季上海青浦新城地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "浦仓路888号(与盈港路路口，近地铁17号线青浦新城站3号口)",
+    "lat": 31.158675,
+    "lon": 121.121155,
+    "phones": [
+      "021-69209888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

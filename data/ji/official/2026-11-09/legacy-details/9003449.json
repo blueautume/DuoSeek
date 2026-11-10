@@ -1,0 +1,25 @@
+{
+  "hotelId": "9003449",
+  "success": true,
+  "hotel": {
+    "hotelId": "9003449",
+    "hotelName": "全季昆明小康大道酒店",
+    "hotelStyle": 2,
+    "cityId": "5301",
+    "cityName": "昆明",
+    "hotelAddress": "小康大道国福现代城茉莉苑6栋1层41-1号",
+    "lat": 25.110387,
+    "lon": 102.73712,
+    "phones": [
+      "0871-68119961"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

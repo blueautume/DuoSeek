@@ -1,0 +1,75 @@
+{
+  "city": {
+    "cityId": "340500",
+    "cityName": "马鞍山",
+    "cityNameCn": "马鞍山",
+    "cityType": "cities",
+    "disPlayName": "马鞍山",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "安徽省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "3405",
+    "cityName": "马鞍山",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9021222",
+      "hotelName": "全季马鞍山经开区慈湖河路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9027174",
+      "hotelName": "全季马鞍山当涂县政府酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9005195",
+      "hotelName": "全季马鞍山市政府酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9008992",
+      "hotelName": "全季马鞍山含山县望梅路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9016277",
+      "hotelName": "全季马鞍山东站慈湖河路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 5,
+      "reportedPageTotal": 1,
+      "returnedRows": 5,
+      "searchCityId": "3405",
+      "searchCityName": "马鞍山",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 5,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    5
+  ],
+  "uniqueHotelCount": 5
+}

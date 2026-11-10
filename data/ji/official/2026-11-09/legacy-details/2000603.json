@@ -1,0 +1,25 @@
+{
+  "hotelId": "2000603",
+  "success": true,
+  "hotel": {
+    "hotelId": "2000603",
+    "hotelName": "全季上海火车站天目西路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "长安路1001号长安大厦(近天目西路)",
+    "lat": 31.244666,
+    "lon": 121.451751,
+    "phones": [
+      "021-60791919"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

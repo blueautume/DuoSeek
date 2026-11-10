@@ -1,0 +1,23 @@
+{
+  "hotelId": "9022236",
+  "success": true,
+  "hotel": {
+    "hotelId": "9022236",
+    "hotelName": "全季-天津津南富力又一城项目",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "咸水沽镇银岛商业街18号楼1层局部及2层至6层整层、20号楼2层至6层整层",
+    "lat": 38.997829,
+    "lon": 117.398604,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

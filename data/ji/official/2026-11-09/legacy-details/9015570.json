@@ -1,0 +1,25 @@
+{
+  "hotelId": "9015570",
+  "success": true,
+  "hotel": {
+    "hotelId": "9015570",
+    "hotelName": "全季北京潘家园酒店",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "朝阳区华威西里55号(近中国医学科学院分院)",
+    "lat": 39.871702,
+    "lon": 116.451283,
+    "phones": [
+      "010-60172399"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

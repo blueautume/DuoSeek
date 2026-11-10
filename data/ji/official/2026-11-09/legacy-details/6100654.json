@@ -1,0 +1,25 @@
+{
+  "hotelId": "6100654",
+  "success": true,
+  "hotel": {
+    "hotelId": "6100654",
+    "hotelName": "全季成都东大街太古里酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "东大街紫东楼段138号",
+    "lat": 30.6462,
+    "lon": 104.09,
+    "phones": [
+      "028-87316333"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

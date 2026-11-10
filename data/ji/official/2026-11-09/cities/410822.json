@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "410822",
+    "cityName": "博爱县",
+    "cityNameCn": "博爱县",
+    "cityType": "cities",
+    "disPlayName": "博爱县(焦作)",
+    "domestic": true,
+    "parentCity": "焦作",
+    "provinceName": "河南省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 10.62
+}

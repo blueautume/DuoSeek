@@ -1,0 +1,57 @@
+{
+  "city": {
+    "cityId": "533100",
+    "cityName": "德宏傣族景颇族自治州",
+    "cityNameCn": "德宏傣族景颇族自治州",
+    "cityType": "cities",
+    "disPlayName": "德宏傣族景颇族自治州",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "云南省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "5331",
+    "cityName": "德宏",
+    "method": "name_checked_official_legacy_id"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9023642",
+      "hotelName": "全季瑞丽大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9024047",
+      "hotelName": "全季芒市广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 2,
+      "reportedPageTotal": 1,
+      "returnedRows": 2,
+      "searchCityId": "5331",
+      "searchCityName": "德宏",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 2,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    2
+  ],
+  "uniqueHotelCount": 2
+}

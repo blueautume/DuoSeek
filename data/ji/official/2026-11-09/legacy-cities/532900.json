@@ -1,0 +1,93 @@
+{
+  "city": {
+    "cityId": "532900",
+    "cityName": "大理白族自治州",
+    "cityNameCn": "大理白族自治州",
+    "cityType": "cities",
+    "disPlayName": "大理白族自治州",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "云南省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "5329",
+    "cityName": "大理州",
+    "method": "name_checked_official_legacy_id"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9029850",
+      "hotelName": "全季大理祥云站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9031404",
+      "hotelName": "全季大理洱海寰球时代酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9032293",
+      "hotelName": "全季大理洱海公园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9036648",
+      "hotelName": "全季大理洱海双廊古镇酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9022671",
+      "hotelName": "全季大理宾川庆远楼酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9026233",
+      "hotelName": "全季大理古城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6710991",
+      "hotelName": "全季大理洱海泰安路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6710004",
+      "hotelName": "全季大理火车站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 8,
+      "reportedPageTotal": 1,
+      "returnedRows": 8,
+      "searchCityId": "5329",
+      "searchCityName": "大理州",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 8,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    8
+  ],
+  "uniqueHotelCount": 8
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "2001265",
+  "success": true,
+  "hotel": {
+    "hotelId": "2001265",
+    "hotelName": "全季上海东方懿德城酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "上海市懿行路603弄3号(距新国际博览中心11公里；距迪士尼15.1公里；与浦江镇仅隔一条马路)",
+    "lat": 31.126508,
+    "lon": 121.50725,
+    "phones": [
+      "021-50901776"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

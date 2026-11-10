@@ -1,0 +1,23 @@
+{
+  "hotelId": "9023777",
+  "success": true,
+  "hotel": {
+    "hotelId": "9023777",
+    "hotelName": "全季-河南安阳林州城投绿港项目",
+    "hotelStyle": 2,
+    "cityId": "4105",
+    "cityName": "安阳",
+    "hotelAddress": "开元办林虑山大道82号兴林世纪(温莎王朝)10幢2201号1层局部、16至22层整层",
+    "lat": 36.089605,
+    "lon": 113.829058,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,81 @@
+{
+  "city": {
+    "cityId": "370900",
+    "cityName": "泰安",
+    "cityNameCn": "泰安",
+    "cityType": "cities",
+    "disPlayName": "泰安",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "山东省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "3709",
+    "cityName": "泰安",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9037595",
+      "hotelName": "全季泰安泰山红门景区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9001809",
+      "hotelName": "全季泰安天外村酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9009083",
+      "hotelName": "全季泰安泰山大街光彩酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9012705",
+      "hotelName": "全季泰安泰山景区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001083",
+      "hotelName": "全季泰安站高铁北街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2710993",
+      "hotelName": "全季泰安万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 6,
+      "reportedPageTotal": 1,
+      "returnedRows": 6,
+      "searchCityId": "3709",
+      "searchCityName": "泰安",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 6,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    6
+  ],
+  "uniqueHotelCount": 6
+}

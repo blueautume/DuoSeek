@@ -1,0 +1,25 @@
+{
+  "hotelId": "9007101",
+  "success": true,
+  "hotel": {
+    "hotelId": "9007101",
+    "hotelName": "全季安顺酒店",
+    "hotelStyle": 2,
+    "cityId": "5204",
+    "cityName": "安顺市",
+    "hotelAddress": "贵州省安顺市开发区西航路绿玉苑综合楼地1-9(近黔中商贸城、距离安顺西站6.5公里、距离黄果树机场4.2公里、距离黄果树瀑布景区38公里)",
+    "lat": 26.242937,
+    "lon": 105.917278,
+    "phones": [
+      "0851-33811666"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

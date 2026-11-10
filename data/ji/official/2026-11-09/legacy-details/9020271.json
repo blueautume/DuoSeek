@@ -1,0 +1,23 @@
+{
+  "hotelId": "9020271",
+  "success": true,
+  "hotel": {
+    "hotelId": "9020271",
+    "hotelName": "全季-北京朝阳芍药居项目",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "芍药居甲31号B1层1层2层3层",
+    "lat": 39.983411,
+    "lon": 116.436819,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

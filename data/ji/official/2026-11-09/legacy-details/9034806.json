@@ -1,0 +1,23 @@
+{
+  "hotelId": "9034806",
+  "success": false,
+  "hotel": {
+    "hotelId": "9034806",
+    "hotelName": "全季成都省体育馆四川大学望江校区酒店",
+    "hotelStyle": 2,
+    "cityId": null,
+    "cityName": "成都",
+    "hotelAddress": "二环路南三段3号(倪家桥地铁站E出口步行500米左右，二环高架桥人南立交旁。)",
+    "lat": 30.620588,
+    "lon": 104.063277,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

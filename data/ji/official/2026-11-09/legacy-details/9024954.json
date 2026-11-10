@@ -1,0 +1,23 @@
+{
+  "hotelId": "9024954",
+  "success": false,
+  "hotel": {
+    "hotelId": "9024954",
+    "hotelName": "全季北京传媒大学朝阳路酒店",
+    "hotelStyle": 2,
+    "cityId": null,
+    "cityName": "北京",
+    "hotelAddress": "高碑店乡兴隆庄甲8号德创文化大厦一层大堂、四层、五层客房(高碑店地铁站B1出口向东700米至北京东亿国际传媒产业园南1门后向北500米、红星美凯龙商场西侧)",
+    "lat": 39.915013,
+    "lon": 116.538474,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

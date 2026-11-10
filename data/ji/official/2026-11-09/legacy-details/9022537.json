@@ -1,0 +1,23 @@
+{
+  "hotelId": "9022537",
+  "success": true,
+  "hotel": {
+    "hotelId": "9022537",
+    "hotelName": "全季-四川甘孜巴塘全季新城项目",
+    "hotelStyle": 2,
+    "cityId": "5133",
+    "cityName": "甘孜州",
+    "hotelAddress": "夏邛镇桃园子1-7层全部",
+    "lat": 30.001506,
+    "lon": 99.105257,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

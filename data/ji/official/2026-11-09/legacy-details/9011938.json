@@ -1,0 +1,25 @@
+{
+  "hotelId": "9011938",
+  "success": true,
+  "hotel": {
+    "hotelId": "9011938",
+    "hotelName": "全季中卫丰安东路酒店",
+    "hotelStyle": 2,
+    "cityId": "6405",
+    "cityName": "中卫",
+    "hotelAddress": "宁夏中卫市沙坡头区怀远路东侧黄河花园3期72#楼(中卫市沙坡头区怀远南街与丰安东路交界口处，政务大厅东面)",
+    "lat": 37.4996,
+    "lon": 105.205,
+    "phones": [
+      "0955-7989999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

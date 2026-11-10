@@ -1,0 +1,31 @@
+{
+  "city": {
+    "cityId": "511800",
+    "cityName": "雅安",
+    "cityNameCn": "雅安",
+    "cityType": "cities",
+    "disPlayName": "雅安",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "四川省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "5118",
+    "cityName": "雅安",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": false,
+  "coverageVerified": false,
+  "hotels": [],
+  "pages": [],
+  "reportedTotal": null,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "error": "Public More response has a different brand filter"
+}

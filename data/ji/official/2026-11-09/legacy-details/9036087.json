@@ -1,0 +1,23 @@
+{
+  "hotelId": "9036087",
+  "success": false,
+  "hotel": {
+    "hotelId": "9036087",
+    "hotelName": "全季九寨沟景区千古情酒店",
+    "hotelStyle": 2,
+    "cityId": "513200",
+    "cityName": "阿坝藏族羌族自治州",
+    "hotelAddress": "漳扎镇漳扎村二组63号-2(四川省阿坝藏族羌族自治州九寨沟县漳扎镇漳扎村二组63号-2)",
+    "lat": 33.294956,
+    "lon": 103.86182,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

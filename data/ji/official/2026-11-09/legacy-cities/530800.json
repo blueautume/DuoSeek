@@ -1,0 +1,51 @@
+{
+  "city": {
+    "cityId": "530800",
+    "cityName": "普洱",
+    "cityNameCn": "普洱",
+    "cityType": "cities",
+    "disPlayName": "普洱",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "云南省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "5308",
+    "cityName": "普洱",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9027839",
+      "hotelName": "全季普洱茶苑路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 1,
+      "reportedPageTotal": 1,
+      "returnedRows": 1,
+      "searchCityId": "5308",
+      "searchCityName": "普洱",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 1,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    1
+  ],
+  "uniqueHotelCount": 1
+}

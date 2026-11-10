@@ -1,0 +1,23 @@
+{
+  "hotelId": "9024260",
+  "success": true,
+  "hotel": {
+    "hotelId": "9024260",
+    "hotelName": "全季-内蒙古包头青山文化路项目",
+    "hotelStyle": 2,
+    "cityId": "1502",
+    "cityName": "包头",
+    "hotelAddress": "文化路北、赛汗路西，九王置业佳禾综合楼一层4#、5#、6#底商、3-6层全部",
+    "lat": 40.651138,
+    "lon": 109.915543,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

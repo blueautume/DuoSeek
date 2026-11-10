@@ -1,0 +1,25 @@
+{
+  "hotelId": "9013037",
+  "success": true,
+  "hotel": {
+    "hotelId": "9013037",
+    "hotelName": "全季长春人民大街东北师范大学酒店",
+    "hotelStyle": 2,
+    "cityId": "2201",
+    "cityName": "长春",
+    "hotelAddress": "人民大街5225号(长春市人民大街与自由大路交汇处，地铁1号线D出口，乘坐公交车自由大路站)",
+    "lat": 43.8625,
+    "lon": 125.325,
+    "phones": [
+      "0431-80571111"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

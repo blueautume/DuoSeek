@@ -1,0 +1,25 @@
+{
+  "hotelId": "2300017",
+  "success": true,
+  "hotel": {
+    "hotelId": "2300017",
+    "hotelName": "全季合肥滨湖酒店",
+    "hotelStyle": 2,
+    "cityId": "3401",
+    "cityName": "合肥",
+    "hotelAddress": "峨眉山路88号(安徽省合肥市包河区滨湖新区峨眉山路88号徽州大道与福州路交口向西300米路南)",
+    "lat": 31.743111,
+    "lon": 117.283622,
+    "phones": [
+      "0551-62156777"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,99 @@
+{
+  "city": {
+    "cityId": "341200",
+    "cityName": "阜阳",
+    "cityNameCn": "阜阳",
+    "cityType": "cities",
+    "disPlayName": "阜阳",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "安徽省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "3412",
+    "cityName": "阜阳",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9020891",
+      "hotelName": "全季阜南百货大楼酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9021509",
+      "hotelName": "全季阜阳界首国祯广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9014022",
+      "hotelName": "全季阜阳西站吾悦广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9010741",
+      "hotelName": "全季阜阳临泉县政府酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2363002",
+      "hotelName": "全季阜南天筑广场富陂大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2362004",
+      "hotelName": "全季颍上五洲万汇城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9004617",
+      "hotelName": "全季阜阳颍州万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9012857",
+      "hotelName": "全季阜阳西站双清湾水街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9023001",
+      "hotelName": "全季阜阳太和万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 9,
+      "reportedPageTotal": 1,
+      "returnedRows": 9,
+      "searchCityId": "3412",
+      "searchCityName": "阜阳",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 9,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    9
+  ],
+  "uniqueHotelCount": 9
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "9012362",
+  "success": true,
+  "hotel": {
+    "hotelId": "9012362",
+    "hotelName": "全季安康育才西路三桥酒店",
+    "hotelStyle": 2,
+    "cityId": "6109",
+    "cityName": "安康",
+    "hotelAddress": "育才西路131-1号三阳商贸综合楼(陕西省安康市汉滨区育才西路131-1号)",
+    "lat": 32.6798,
+    "lon": 109.016,
+    "phones": [
+      "0915-3808666"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

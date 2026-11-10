@@ -1,0 +1,25 @@
+{
+  "hotelId": "9015971",
+  "success": true,
+  "hotel": {
+    "hotelId": "9015971",
+    "hotelName": "全季安庆火车站中兴大道酒店",
+    "hotelStyle": 2,
+    "cityId": "3408",
+    "cityName": "安庆",
+    "hotelAddress": "宜秀区中兴大街1号(宜秀区中兴大街1号（中兴大道和菱湖北路交叉口，近菱湖公园）)",
+    "lat": 30.534117,
+    "lon": 117.052463,
+    "phones": [
+      "0556-5520000"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

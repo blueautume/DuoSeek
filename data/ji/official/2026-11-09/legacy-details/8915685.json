@@ -1,0 +1,25 @@
+{
+  "hotelId": "8915685",
+  "success": true,
+  "hotel": {
+    "hotelId": "8915685",
+    "hotelName": "全季天津滨江道商业街酒店",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "天津市和平区辽宁路175号(滨江道/小白楼.火车站/古文化街)",
+    "lat": 39.1259,
+    "lon": 117.202,
+    "phones": [
+      "022-27115888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

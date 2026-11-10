@@ -1,0 +1,57 @@
+{
+  "city": {
+    "cityId": "511600",
+    "cityName": "广安",
+    "cityNameCn": "广安",
+    "cityType": "cities",
+    "disPlayName": "广安",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "四川省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "5116",
+    "cityName": "广安",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9021787",
+      "hotelName": "全季广安南站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8915992",
+      "hotelName": "全季广安思源广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 2,
+      "reportedPageTotal": 1,
+      "returnedRows": 2,
+      "searchCityId": "5116",
+      "searchCityName": "广安",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 2,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    2
+  ],
+  "uniqueHotelCount": 2
+}

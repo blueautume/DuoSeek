@@ -1,0 +1,25 @@
+{
+  "hotelId": "2001246",
+  "success": true,
+  "hotel": {
+    "hotelId": "2001246",
+    "hotelName": "全季上海康桥沪南路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "沪南公路2568号（距11/18号线御桥地铁站7号口1100米，步行15分钟）(靠近康桥路)",
+    "lat": 31.1496,
+    "lon": 121.566,
+    "phones": [
+      "021-61189118"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

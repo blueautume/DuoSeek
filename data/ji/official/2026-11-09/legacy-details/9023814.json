@@ -1,0 +1,23 @@
+{
+  "hotelId": "9023814",
+  "success": true,
+  "hotel": {
+    "hotelId": "9023814",
+    "hotelName": "全季-吉林长春绿园车城万达项目",
+    "hotelStyle": 2,
+    "cityId": "2201",
+    "cityName": "长春",
+    "hotelAddress": "汽车开发区西湖大路以西与威乐路交汇A2区1期A2-4栋楼1层局部4-8层全部",
+    "lat": 43.82743,
+    "lon": 125.190617,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

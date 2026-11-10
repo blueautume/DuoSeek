@@ -1,0 +1,25 @@
+{
+  "hotelId": "9006666",
+  "success": true,
+  "hotel": {
+    "hotelId": "9006666",
+    "hotelName": "全季昆明国际会展中心酒店",
+    "hotelStyle": 2,
+    "cityId": "5301",
+    "cityName": "昆明",
+    "hotelAddress": "关平路52号银海温泉花园旁（福德地铁站B出口国贸路方向直行1.5公里）(云南省昆明市官渡区关平路52号)",
+    "lat": 25.01222,
+    "lon": 102.741255,
+    "phones": [
+      "0871-68513589"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

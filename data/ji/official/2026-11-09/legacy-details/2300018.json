@@ -1,0 +1,25 @@
+{
+  "hotelId": "2300018",
+  "success": true,
+  "hotel": {
+    "hotelId": "2300018",
+    "hotelName": "全季合肥淮河路步行街酒店(质量整改)",
+    "hotelStyle": 2,
+    "cityId": "3401",
+    "cityName": "合肥",
+    "hotelAddress": "安徽省合肥市庐阳区淮河路1号(环城东路与淮河路交叉口)",
+    "lat": 31.8641,
+    "lon": 117.299,
+    "phones": [
+      "0551-66168888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "9001247",
+  "success": true,
+  "hotel": {
+    "hotelId": "9001247",
+    "hotelName": "全季成都春熙路食界美食广场酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "大业路16号(大业路与向阳街交叉路口(成都城市客运大厦对面）)",
+    "lat": 30.653944,
+    "lon": 104.070603,
+    "phones": [
+      "028-63273999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "9001207",
+  "success": true,
+  "hotel": {
+    "hotelId": "9001207",
+    "hotelName": "全季成都火车东站东广场酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "万宇路199号蓝光锦绣城19栋(凯德广场1号门斜对面)",
+    "lat": 30.6271,
+    "lon": 104.157,
+    "phones": [
+      "028-61111280"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,105 @@
+{
+  "city": {
+    "cityId": "140800",
+    "cityName": "运城",
+    "cityNameCn": "运城",
+    "cityType": "cities",
+    "disPlayName": "运城",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "山西省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "1408",
+    "cityName": "运城",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9025588",
+      "hotelName": "全季运城吾悦广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9029324",
+      "hotelName": "全季运城盐湖区关帝祖庙酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9030875",
+      "hotelName": "全季运城永济舜都大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9036282",
+      "hotelName": "全季运城禹都公园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9028726",
+      "hotelName": "全季运城临猗丰喜大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9030240",
+      "hotelName": "全季运城平陆条山大街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9031165",
+      "hotelName": "全季运城新绛北环大街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9035023",
+      "hotelName": "全季运城万荣香江广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9011885",
+      "hotelName": "全季运城盐湖国际机场店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "0440992",
+      "hotelName": "全季运城条山街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 10,
+      "reportedPageTotal": 1,
+      "returnedRows": 10,
+      "searchCityId": "1408",
+      "searchCityName": "运城",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 10,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    10
+  ],
+  "uniqueHotelCount": 10
+}

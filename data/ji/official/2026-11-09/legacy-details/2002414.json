@@ -1,0 +1,25 @@
+{
+  "hotelId": "2002414",
+  "success": true,
+  "hotel": {
+    "hotelId": "2002414",
+    "hotelName": "全季上海吴泾华师大酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "宝秀路763号（近永德路，距离剑川路宝秀路公交站400米，步行5分钟）(近永德路)",
+    "lat": 31.044331,
+    "lon": 121.463578,
+    "phones": [
+      "021-58951000"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

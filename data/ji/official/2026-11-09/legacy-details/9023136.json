@@ -1,0 +1,23 @@
+{
+  "hotelId": "9023136",
+  "success": true,
+  "hotel": {
+    "hotelId": "9023136",
+    "hotelName": "全季-天津南开全季红旗南路店项目",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "红旗南路508号一层局部、二至六层",
+    "lat": 39.072863,
+    "lon": 117.165704,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

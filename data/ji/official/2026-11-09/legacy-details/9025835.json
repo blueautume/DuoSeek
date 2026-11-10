@@ -1,0 +1,23 @@
+{
+  "hotelId": "9025835",
+  "success": false,
+  "hotel": {
+    "hotelId": "9025835",
+    "hotelName": "全季白城纯阳路欧亚购物中心酒店",
+    "hotelStyle": 2,
+    "cityId": "220800",
+    "cityName": "白城",
+    "hotelAddress": "纯阳路28号(白城市洮北区纯阳路28号)",
+    "lat": 45.603752,
+    "lon": 122.824281,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

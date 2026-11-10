@@ -1,0 +1,25 @@
+{
+  "hotelId": "2460034",
+  "success": true,
+  "hotel": {
+    "hotelId": "2460034",
+    "hotelName": "全季安庆人民路步行街酒店",
+    "hotelStyle": 2,
+    "cityId": "3408",
+    "cityName": "安庆",
+    "hotelAddress": "安徽省安庆市迎江区人民路520号(人民路步行街与龙山路交叉口)",
+    "lat": 30.5065,
+    "lon": 117.041,
+    "phones": [
+      "0556-5431999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

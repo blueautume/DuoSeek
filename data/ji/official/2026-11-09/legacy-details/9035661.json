@@ -1,0 +1,23 @@
+{
+  "hotelId": "9035661",
+  "success": false,
+  "hotel": {
+    "hotelId": "9035661",
+    "hotelName": "全季上海张江总部园酒店",
+    "hotelStyle": 2,
+    "cityId": null,
+    "cityName": "上海",
+    "hotelAddress": "卓远路200弄1号北侧(位于卓远路200弄1号，华夏高架唐黄路出口（S1迎宾高速东向）南侧。)",
+    "lat": 31.193009,
+    "lon": 121.66031,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

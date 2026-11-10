@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "230231",
+    "cityName": "拜泉县",
+    "cityNameCn": "拜泉县",
+    "cityType": "cities",
+    "disPlayName": "拜泉县(齐齐哈尔)",
+    "domestic": true,
+    "parentCity": "齐齐哈尔",
+    "provinceName": "黑龙江省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 15.96
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "9019596",
+  "success": true,
+  "hotel": {
+    "hotelId": "9019596",
+    "hotelName": "全季滁州万达广场酒店",
+    "hotelStyle": 2,
+    "cityId": "3411",
+    "cityName": "滁州",
+    "hotelAddress": "滁州市琅琊区清流西路201号（美达大厦）(美达大厦)",
+    "lat": 32.2874,
+    "lon": 118.317,
+    "phones": [
+      "0550-3538886"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

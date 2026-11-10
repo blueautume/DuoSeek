@@ -1,0 +1,23 @@
+{
+  "hotelId": "9037479",
+  "success": false,
+  "hotel": {
+    "hotelId": "9037479",
+    "hotelName": "全季百色靖西锦绣古镇古龙路酒店",
+    "hotelStyle": 2,
+    "cityId": "451000",
+    "cityName": "百色",
+    "hotelAddress": "古龙路长丰国际大酒店副楼2号(下高速路出口往前行驶大约5分钟往左边长丰商业中心，距锦绣古镇有1.5公里)",
+    "lat": 23.10863,
+    "lon": 106.439245,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

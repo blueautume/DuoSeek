@@ -1,0 +1,25 @@
+{
+  "hotelId": "9007466",
+  "success": true,
+  "hotel": {
+    "hotelId": "9007466",
+    "hotelName": "全季安阳万达广场酒店",
+    "hotelStyle": 2,
+    "cityId": "4105",
+    "cityName": "安阳",
+    "hotelAddress": "德隆街673号(平原路与德隆街交叉口东南角)",
+    "lat": 36.083564,
+    "lon": 114.377904,
+    "phones": [
+      "0372-2906688"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

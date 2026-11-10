@@ -1,0 +1,25 @@
+{
+  "hotelId": "9003457",
+  "success": true,
+  "hotel": {
+    "hotelId": "9003457",
+    "hotelName": "全季北京木樨园地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "北京市丰台区南三环中路70号1-2层",
+    "lat": 39.856395,
+    "lon": 116.403437,
+    "phones": [
+      "010-67666607"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

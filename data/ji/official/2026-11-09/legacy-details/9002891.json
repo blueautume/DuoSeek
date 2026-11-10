@@ -1,0 +1,25 @@
+{
+  "hotelId": "9002891",
+  "success": true,
+  "hotel": {
+    "hotelId": "9002891",
+    "hotelName": "全季宣城敬亭山酒店",
+    "hotelStyle": 2,
+    "cityId": "3418",
+    "cityName": "宣城",
+    "hotelAddress": "安徽省宣城市飞彩办事处梅溪路与宛陵路交叉口西城锦湖1幢(宣城市中央生态绿地公园旁)",
+    "lat": 30.9504,
+    "lon": 118.735,
+    "phones": [
+      "0563-2612222"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

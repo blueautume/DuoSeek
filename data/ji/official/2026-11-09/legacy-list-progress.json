@@ -1,0 +1,312 @@
+{
+  "completedCities": 131,
+  "totalCities": 2418,
+  "successfulCities": 98,
+  "uniqueHotels": 1153,
+  "coverageVerifiedCities": 87,
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "failedCities": [
+    {
+      "cityId": "532600",
+      "cityName": "文山壮族苗族自治州",
+      "success": false,
+      "hotelCount": 0,
+      "coverageVerified": false,
+      "reportedTotal": null,
+      "error": "Public More response has a different brand filter"
+    },
+    {
+      "cityId": "150700",
+      "cityName": "呼伦贝尔",
+      "success": false,
+      "hotelCount": 0,
+      "coverageVerified": false,
+      "reportedTotal": null,
+      "error": "Official search city differs from requested city: {\"searchCityId\": {\"expected\": \"1507\", \"actual\": \"\"}, \"searchCityName\": {\"expected\": \"呼伦贝尔\", \"actual\": \"\"}}"
+    },
+    {
+      "cityId": "150400",
+      "cityName": "赤峰",
+      "success": false,
+      "hotelCount": 0,
+      "coverageVerified": false,
+      "reportedTotal": null,
+      "error": "Official search city differs from requested city: {\"searchCityId\": {\"expected\": \"1504\", \"actual\": \"3101\"}, \"searchCityName\": {\"expected\": \"赤峰\", \"actual\": \"上海\"}}"
+    },
+    {
+      "cityId": "150600",
+      "cityName": "鄂尔多斯",
+      "success": false,
+      "hotelCount": 0,
+      "coverageVerified": false,
+      "reportedTotal": null,
+      "error": "Official search city differs from requested city: {\"searchCityId\": {\"expected\": \"1506\", \"actual\": \"\"}, \"searchCityName\": {\"expected\": \"鄂尔多斯\", \"actual\": \"\"}}"
+    },
+    {
+      "cityId": "152500",
+      "cityName": "锡林郭勒盟",
+      "success": false,
+      "hotelCount": 0,
+      "coverageVerified": false,
+      "reportedTotal": null,
+      "error": "Official search city differs from requested city: {\"searchCityId\": {\"expected\": \"1525\", \"actual\": \"3101\"}, \"searchCityName\": {\"expected\": \"锡林郭勒盟\", \"actual\": \"上海\"}}"
+    },
+    {
+      "cityId": "TW2100",
+      "cityName": "云林县",
+      "success": false,
+      "hotelCount": 0,
+      "coverageVerified": false,
+      "reportedTotal": null,
+      "error": "HTTP 000: curl: (28) Connection timed out after 1052124 milliseconds\n"
+    },
+    {
+      "cityId": "110100",
+      "cityName": "北京",
+      "success": false,
+      "hotelCount": 0,
+      "coverageVerified": false,
+      "reportedTotal": null,
+      "error": "HTTP 000: curl: (28) Connection timed out after 1050526 milliseconds\n"
+    },
+    {
+      "cityId": "TW0900",
+      "cityName": "南投县",
+      "success": false,
+      "hotelCount": 0,
+      "coverageVerified": false,
+      "reportedTotal": null,
+      "error": "HTTP 000: curl: (28) Connection timed out after 1051328 milliseconds\n"
+    },
+    {
+      "cityId": "TW1600",
+      "cityName": "台中",
+      "success": false,
+      "hotelCount": 0,
+      "coverageVerified": false,
+      "reportedTotal": null,
+      "error": "HTTP 000: curl: (28) Connection timed out after 1077925 milliseconds\n"
+    },
+    {
+      "cityId": "TW1000",
+      "cityName": "台北",
+      "success": false,
+      "hotelCount": 0,
+      "coverageVerified": false,
+      "reportedTotal": null,
+      "error": "HTTP 000: curl: (28) Connection timed out after 1078770 milliseconds\n"
+    },
+    {
+      "cityId": "TW1400",
+      "cityName": "台东县",
+      "success": false,
+      "hotelCount": 0,
+      "coverageVerified": false,
+      "reportedTotal": null,
+      "error": "HTTP 000: curl: (28) Connection timed out after 1079791 milliseconds\n"
+    },
+    {
+      "cityId": "TW2000",
+      "cityName": "宜兰县",
+      "success": false,
+      "hotelCount": 0,
+      "coverageVerified": false,
+      "reportedTotal": null,
+      "error": "Official search city differs from requested city: {\"searchCityId\": {\"expected\": \"TW2000\", \"actual\": \"\"}, \"searchCityName\": {\"expected\": \"宜兰县\", \"actual\": \"\"}}"
+    },
+    {
+      "cityId": "TW0300",
+      "cityName": "基隆",
+      "success": false,
+      "hotelCount": 0,
+      "coverageVerified": false,
+      "reportedTotal": null,
+      "error": "Official search city differs from requested city: {\"searchCityId\": {\"expected\": \"TW0300\", \"actual\": \"\"}, \"searchCityName\": {\"expected\": \"基隆\", \"actual\": \"\"}}"
+    },
+    {
+      "cityId": "TW1200",
+      "cityName": "屏东县",
+      "success": false,
+      "hotelCount": 0,
+      "coverageVerified": false,
+      "reportedTotal": null,
+      "error": "Official search city differs from requested city: {\"searchCityId\": {\"expected\": \"TW1200\", \"actual\": \"\"}, \"searchCityName\": {\"expected\": \"屏东县\", \"actual\": \"\"}}"
+    },
+    {
+      "cityId": "TW1900",
+      "cityName": "新竹",
+      "success": false,
+      "hotelCount": 0,
+      "coverageVerified": false,
+      "reportedTotal": null,
+      "error": "HTTP 000: curl: (28) Connection timed out after 914260 milliseconds\n"
+    },
+    {
+      "cityId": "TW1700",
+      "cityName": "桃园",
+      "success": false,
+      "hotelCount": 0,
+      "coverageVerified": false,
+      "reportedTotal": null,
+      "error": "HTTP 000: curl: (28) Operation timed out after 915849 milliseconds with 0 bytes received\n"
+    },
+    {
+      "cityId": "TW1910",
+      "cityName": "新竹县",
+      "success": false,
+      "hotelCount": 0,
+      "coverageVerified": false,
+      "reportedTotal": null,
+      "error": "HTTP 000: curl: (28) Connection timed out after 915039 milliseconds\n"
+    },
+    {
+      "cityId": "TW1100",
+      "cityName": "澎湖县",
+      "success": false,
+      "hotelCount": 0,
+      "coverageVerified": false,
+      "reportedTotal": null,
+      "error": "HTTP 000: curl: (28) Connection timed out after 1077288 milliseconds\n"
+    },
+    {
+      "cityId": "TW0700",
+      "cityName": "连江县",
+      "success": false,
+      "hotelCount": 0,
+      "coverageVerified": false,
+      "reportedTotal": null,
+      "error": "HTTP 000: curl: (28) Connection timed out after 1076760 milliseconds\n"
+    },
+    {
+      "cityId": "TW0600",
+      "cityName": "金门县",
+      "success": false,
+      "hotelCount": 0,
+      "coverageVerified": false,
+      "reportedTotal": null,
+      "error": "HTTP 000: curl: (28) Operation timed out after 1078487 milliseconds with 0 bytes received\n"
+    },
+    {
+      "cityId": "TW0100",
+      "cityName": "高雄",
+      "success": false,
+      "hotelCount": 0,
+      "coverageVerified": false,
+      "reportedTotal": null,
+      "error": "HTTP 000: curl: (28) Connection timed out after 655436 milliseconds\n"
+    },
+    {
+      "cityId": "220200",
+      "cityName": "吉林",
+      "success": false,
+      "hotelCount": 0,
+      "coverageVerified": false,
+      "reportedTotal": null,
+      "error": "HTTP 000: curl: (28) Operation timed out after 656232 milliseconds with 0 bytes received\n"
+    },
+    {
+      "cityId": "220300",
+      "cityName": "四平",
+      "success": false,
+      "hotelCount": 0,
+      "coverageVerified": false,
+      "reportedTotal": null,
+      "error": "HTTP 000: curl: (28) Connection timed out after 654715 milliseconds\n"
+    },
+    {
+      "cityId": "220700",
+      "cityName": "松原",
+      "success": false,
+      "hotelCount": 0,
+      "coverageVerified": false,
+      "reportedTotal": null,
+      "error": "HTTP 000: curl: (28) Connection timed out after 1070940 milliseconds\n"
+    },
+    {
+      "cityId": "222400",
+      "cityName": "延边朝鲜族自治州",
+      "success": false,
+      "hotelCount": 0,
+      "coverageVerified": false,
+      "reportedTotal": null,
+      "error": "HTTP 000: curl: (28) Operation timed out after 1071730 milliseconds with 0 bytes received\n"
+    },
+    {
+      "cityId": "220800",
+      "cityName": "白城",
+      "success": false,
+      "hotelCount": 0,
+      "coverageVerified": false,
+      "reportedTotal": null,
+      "error": "HTTP 000: curl: (28) Connection timed out after 1070128 milliseconds\n"
+    },
+    {
+      "cityId": "220400",
+      "cityName": "辽源",
+      "success": false,
+      "hotelCount": 0,
+      "coverageVerified": false,
+      "reportedTotal": null,
+      "error": "Official search city differs from requested city: {\"searchCityId\": {\"expected\": \"220400\", \"actual\": \"\"}, \"searchCityName\": {\"expected\": \"辽源\", \"actual\": \"\"}}"
+    },
+    {
+      "cityId": "220500",
+      "cityName": "通化",
+      "success": false,
+      "hotelCount": 0,
+      "coverageVerified": false,
+      "reportedTotal": null,
+      "error": "Official search city differs from requested city: {\"searchCityId\": {\"expected\": \"2205\", \"actual\": \"\"}, \"searchCityName\": {\"expected\": \"通化\", \"actual\": \"\"}}"
+    },
+    {
+      "cityId": "220600",
+      "cityName": "白山",
+      "success": false,
+      "hotelCount": 0,
+      "coverageVerified": false,
+      "reportedTotal": null,
+      "error": "Official search city differs from requested city: {\"searchCityId\": {\"expected\": \"2206\", \"actual\": \"\"}, \"searchCityName\": {\"expected\": \"白山\", \"actual\": \"\"}}"
+    },
+    {
+      "cityId": "511800",
+      "cityName": "雅安",
+      "success": false,
+      "hotelCount": 0,
+      "coverageVerified": false,
+      "reportedTotal": null,
+      "error": "Public More response has a different brand filter"
+    },
+    {
+      "cityId": "370300",
+      "cityName": "淄博",
+      "success": false,
+      "hotelCount": 10,
+      "coverageVerified": false,
+      "reportedTotal": 11,
+      "error": "Known-positive city returned zero after initialization; not counted as no hotels"
+    },
+    {
+      "cityId": "370100",
+      "cityName": "济南",
+      "success": false,
+      "hotelCount": 40,
+      "coverageVerified": false,
+      "reportedTotal": 55,
+      "error": "Known-positive city returned zero after initialization; not counted as no hotels"
+    },
+    {
+      "cityId": "370200",
+      "cityName": "青岛",
+      "success": false,
+      "hotelCount": 40,
+      "coverageVerified": false,
+      "reportedTotal": 54,
+      "error": "Known-positive city returned zero after initialization; not counted as no hotels"
+    }
+  ],
+  "blocked": false,
+  "elapsedSeconds": 964.1
+}

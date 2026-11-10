@@ -1,0 +1,23 @@
+{
+  "hotelId": "9015502",
+  "success": true,
+  "hotel": {
+    "hotelId": "9015502",
+    "hotelName": "肥西县政府加盟项目",
+    "hotelStyle": 2,
+    "cityId": "340123",
+    "cityName": "肥西(合肥)",
+    "hotelAddress": "三河路兴众广场8栋",
+    "lat": 31.728047,
+    "lon": 117.156812,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

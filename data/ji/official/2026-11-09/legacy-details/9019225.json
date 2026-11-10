@@ -1,0 +1,25 @@
+{
+  "hotelId": "9019225",
+  "success": true,
+  "hotel": {
+    "hotelId": "9019225",
+    "hotelName": "全季北京望京花家地酒店",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "北京市朝阳区望京花家地1号楼(朝阳区望花路与花家地街十字路口东南角 距地铁14号线阜通地铁站C东南口780米)",
+    "lat": 39.9854,
+    "lon": 116.469,
+    "phones": [
+      "010-61842699"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

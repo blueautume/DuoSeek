@@ -1,0 +1,75 @@
+{
+  "city": {
+    "cityId": "150200",
+    "cityName": "包头",
+    "cityNameCn": "包头",
+    "cityType": "cities",
+    "disPlayName": "包头",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "内蒙古自治区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "1502",
+    "cityName": "包头",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9025743",
+      "hotelName": "全季包头钢铁大街万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9031422",
+      "hotelName": "全季包头青山区王府井文化路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9036801",
+      "hotelName": "全季包头钢铁大街海德酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9023669",
+      "hotelName": "全季包头民族东路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9024260",
+      "hotelName": "全季包头文化路会展中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 5,
+      "reportedPageTotal": 1,
+      "returnedRows": 5,
+      "searchCityId": "1502",
+      "searchCityName": "包头",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 5,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    5
+  ],
+  "uniqueHotelCount": 5
+}

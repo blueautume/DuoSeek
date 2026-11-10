@@ -1,0 +1,25 @@
+{
+  "hotelId": "9016507",
+  "success": true,
+  "hotel": {
+    "hotelId": "9016507",
+    "hotelName": "全季银川火车站农垦大厦酒店",
+    "hotelStyle": 2,
+    "cityId": "6401",
+    "cityName": "银川",
+    "hotelAddress": "银川市金凤区黄河东路西塔楼(全季银川火车站农垦大厦酒店位于银川市金凤区黄河东路与福州街交汇处农垦大厦西塔楼，距离高铁站2公里，距离河东机场24公里。)",
+    "lat": 38.4777,
+    "lon": 106.188,
+    "phones": [
+      "0951-4795777"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

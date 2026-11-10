@@ -1,0 +1,25 @@
+{
+  "hotelId": "9014527",
+  "success": true,
+  "hotel": {
+    "hotelId": "9014527",
+    "hotelName": "全季合肥会展中心包河大道酒店",
+    "hotelStyle": 2,
+    "cityId": "3401",
+    "cityName": "合肥",
+    "hotelAddress": "包河大道与扬子江交口(近滨湖会展中心)",
+    "lat": 31.752631,
+    "lon": 117.320586,
+    "phones": [
+      "0551-63616699"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

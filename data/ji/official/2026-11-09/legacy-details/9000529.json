@@ -1,0 +1,25 @@
+{
+  "hotelId": "9000529",
+  "success": true,
+  "hotel": {
+    "hotelId": "9000529",
+    "hotelName": "全季合肥火车南站北广场酒店",
+    "hotelStyle": 2,
+    "cityId": "3401",
+    "cityName": "合肥",
+    "hotelAddress": "龙川路567号(龙川路567号绿地中央广场S1楼（南站北广场仙人石路东侧50米）)",
+    "lat": 31.8013,
+    "lon": 117.292,
+    "phones": [
+      "0551-67101111"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

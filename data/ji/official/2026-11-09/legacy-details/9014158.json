@@ -1,0 +1,25 @@
+{
+  "hotelId": "9014158",
+  "success": true,
+  "hotel": {
+    "hotelId": "9014158",
+    "hotelName": "全季成都武侯祠高升桥路酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "一环路西一段4号附44号1栋(一环路西一段4号附44号1栋高升大厦对面)",
+    "lat": 30.6437,
+    "lon": 104.041,
+    "phones": [
+      "028-68966699"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

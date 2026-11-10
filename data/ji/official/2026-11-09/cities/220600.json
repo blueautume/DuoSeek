@@ -1,0 +1,99 @@
+{
+  "city": {
+    "cityId": "220600",
+    "cityName": "白山",
+    "cityNameCn": "白山",
+    "cityType": "cities",
+    "disPlayName": "白山",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "吉林省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": true,
+  "hotels": [
+    {
+      "hotelId": "9010649",
+      "hotelName": "全季白山市政府酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "220600",
+      "cityName": "白山",
+      "province": "",
+      "hotelCityArea": "浑江区",
+      "hotelAddress": "白山市浑江区 长白山大街3728号（白山市政府东侧）(吉林省白山市浑江区长白山大街3728号（白山市政府东侧）)",
+      "hotelAddressShort": "白山市浑江区 长白山大街3728号（白山市政府东侧）",
+      "lat": 41.9447,
+      "lon": 126.415,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Nov 18, 2022 12:00:00 AM"
+    },
+    {
+      "hotelId": "9036122",
+      "hotelName": "全季长白山西站酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "220600",
+      "cityName": "白山",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "松江河大街与道路三交汇处(长白山西高铁站东南500米；华龙盛世城东南100米)",
+      "hotelAddressShort": "松江河大街与道路三交汇处",
+      "lat": 42.185325,
+      "lon": 127.482475,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Apr 1, 2026 12:00:00 AM"
+    },
+    {
+      "hotelId": "9034853",
+      "hotelName": "全季长白县G331国道长白口岸酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "220600",
+      "cityName": "白山",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "长白口岸西侧100米(长白口岸景区西侧100米)",
+      "hotelAddressShort": "长白口岸西侧100米",
+      "lat": 41.409399,
+      "lon": 128.178952,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 8, 2026 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3,
+      "newUniqueRows": 3,
+      "wrongBrandIds": [],
+      "tryToFind": false,
+      "tryDistance": 0
+    }
+  ],
+  "reportedTotal": 3,
+  "reportedTotals": [
+    3
+  ],
+  "uniqueHotelCount": 3,
+  "pageCount": 1,
+  "elapsedSeconds": 3.84
+}

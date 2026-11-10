@@ -1,0 +1,25 @@
+{
+  "hotelId": "9017380",
+  "success": true,
+  "hotel": {
+    "hotelId": "9017380",
+    "hotelName": "全季安阳市政府酒店",
+    "hotelStyle": 2,
+    "cityId": "4105",
+    "cityName": "安阳",
+    "hotelAddress": "紫薇大道650号紫薇壹号商住小区二期27号楼",
+    "lat": 36.1002,
+    "lon": 114.41,
+    "phones": [
+      "0372-3955888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

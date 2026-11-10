@@ -1,0 +1,25 @@
+{
+  "hotelId": "2016154",
+  "success": true,
+  "hotel": {
+    "hotelId": "2016154",
+    "hotelName": "全季上海九亭中心酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "虬泾路122号(九亭镇政府旁，距离地铁9号线九亭站4号口1.2公里)(近九亭大街九亭文化广场)",
+    "lat": 31.1327,
+    "lon": 121.331,
+    "phones": [
+      "021-65150999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

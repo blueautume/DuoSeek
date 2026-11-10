@@ -1,0 +1,31 @@
+{
+  "city": {
+    "cityId": "220200",
+    "cityName": "吉林",
+    "cityNameCn": "吉林",
+    "cityType": "cities",
+    "disPlayName": "吉林",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "吉林省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "2202",
+    "cityName": "吉林",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": false,
+  "coverageVerified": false,
+  "hotels": [],
+  "pages": [],
+  "reportedTotal": null,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "error": "HTTP 000: curl: (28) Operation timed out after 656232 milliseconds with 0 bytes received\n"
+}

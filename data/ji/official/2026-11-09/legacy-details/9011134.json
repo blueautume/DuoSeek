@@ -1,0 +1,25 @@
+{
+  "hotelId": "9011134",
+  "success": true,
+  "hotel": {
+    "hotelId": "9011134",
+    "hotelName": "全季宁南水碾坊酒店",
+    "hotelStyle": 2,
+    "cityId": "5134",
+    "cityName": "凉山彝族自治州",
+    "hotelAddress": "宁南县宁远镇水碾西路1号附58号(金沙大道水碾坊商业街区8号楼底商)",
+    "lat": 27.0632,
+    "lon": 102.747,
+    "phones": [
+      "0834-7166666"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

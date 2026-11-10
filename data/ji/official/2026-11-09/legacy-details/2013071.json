@@ -1,0 +1,25 @@
+{
+  "hotelId": "2013071",
+  "success": true,
+  "hotel": {
+    "hotelId": "2013071",
+    "hotelName": "全季上海临港新城酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "港辉路499号(上海市浦东新区南汇新城镇港辉路499号)",
+    "lat": 30.8723,
+    "lon": 121.855,
+    "phones": [
+      "021-58282777"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

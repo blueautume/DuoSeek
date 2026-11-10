@@ -1,0 +1,23 @@
+{
+  "hotelId": "9029649",
+  "success": false,
+  "hotel": {
+    "hotelId": "9029649",
+    "hotelName": "全季吉克普林滑雪场酒店",
+    "hotelStyle": 2,
+    "cityId": "654300",
+    "cityName": "阿勒泰地区",
+    "hotelAddress": "禾木哈纳斯蒙古族乡禾木村禾木路200号1-4层部分（东侧）(距离禾木吉克普林滑雪场步行20分钟)",
+    "lat": 48.583116,
+    "lon": 87.540254,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

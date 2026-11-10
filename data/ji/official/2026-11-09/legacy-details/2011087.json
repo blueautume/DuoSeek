@@ -1,0 +1,25 @@
+{
+  "hotelId": "2011087",
+  "success": true,
+  "hotel": {
+    "hotelId": "2011087",
+    "hotelName": "全季上海虹梅南路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "虹梅南路3135弄-51号综合楼(近虹梅南路双柏路路口)",
+    "lat": 31.0877,
+    "lon": 121.437,
+    "phones": [
+      "021-64960388"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

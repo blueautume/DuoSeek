@@ -1,0 +1,23 @@
+{
+  "hotelId": "9027820",
+  "success": false,
+  "hotel": {
+    "hotelId": "9027820",
+    "hotelName": "全季阿克苏机场解放北路酒店",
+    "hotelStyle": 2,
+    "cityId": "652900",
+    "cityName": "阿克苏地区",
+    "hotelAddress": "天山路与解放北路交叉口东北20米(新疆阿克苏市兰干街道绿苑社区解放北路44号胜利农贸综合市场1区1层1-14号商铺)",
+    "lat": 41.193019,
+    "lon": 80.271189,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

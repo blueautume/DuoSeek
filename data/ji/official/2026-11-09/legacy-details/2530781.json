@@ -1,0 +1,25 @@
+{
+  "hotelId": "2530781",
+  "success": true,
+  "hotel": {
+    "hotelId": "2530781",
+    "hotelName": "全季德州开发区酒店",
+    "hotelStyle": 2,
+    "cityId": "3714",
+    "cityName": "德州",
+    "hotelAddress": "三八东路1266号鑫源国际大厦(经济技术开发区三八东路1266号鑫源国际大厦)",
+    "lat": 37.4491,
+    "lon": 116.359,
+    "phones": [
+      "0534-8018099"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

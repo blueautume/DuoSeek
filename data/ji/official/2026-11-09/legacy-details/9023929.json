@@ -1,0 +1,23 @@
+{
+  "hotelId": "9023929",
+  "success": true,
+  "hotel": {
+    "hotelId": "9023929",
+    "hotelName": "全季-四川成都双流地铁警官学院站项目",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "警校路一段426号8栋4层1号1层部分，5-12层",
+    "lat": 30.514204,
+    "lon": 104.033453,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

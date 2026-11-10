@@ -1,0 +1,25 @@
+{
+  "hotelId": "8915914",
+  "success": true,
+  "hotel": {
+    "hotelId": "8915914",
+    "hotelName": "全季上海中山公园江苏路酒店（原江苏路地铁站店）",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "长宁路350号(近江苏路路口)",
+    "lat": 31.2238,
+    "lon": 121.427,
+    "phones": [
+      "021-52388988"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

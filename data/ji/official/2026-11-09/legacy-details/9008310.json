@@ -1,0 +1,25 @@
+{
+  "hotelId": "9008310",
+  "success": true,
+  "hotel": {
+    "hotelId": "9008310",
+    "hotelName": "全季北京西直门酒店",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "北京市西城区西直门内大街南草厂街11号(近西直门、北京动物园、北京北站、新街口、积水潭医院、北京大学人民医院)",
+    "lat": 39.9391,
+    "lon": 116.364,
+    "phones": [
+      "010-66078585"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

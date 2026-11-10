@@ -1,0 +1,57 @@
+{
+  "city": {
+    "cityId": "150800",
+    "cityName": "巴彦淖尔",
+    "cityNameCn": "巴彦淖尔",
+    "cityType": "cities",
+    "disPlayName": "巴彦淖尔",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "内蒙古自治区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "1508",
+    "cityName": "巴彦淖尔",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9031126",
+      "hotelName": "全季巴彦淖尔市政府酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9001340",
+      "hotelName": "全季巴彦淖尔图书大厦酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 2,
+      "reportedPageTotal": 1,
+      "returnedRows": 2,
+      "searchCityId": "1508",
+      "searchCityName": "巴彦淖尔",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 2,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    2
+  ],
+  "uniqueHotelCount": 2
+}

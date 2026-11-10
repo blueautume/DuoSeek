@@ -1,0 +1,23 @@
+{
+  "hotelId": "9024404",
+  "success": true,
+  "hotel": {
+    "hotelId": "9024404",
+    "hotelName": "全季-山东东营河口区政府海宁路项目",
+    "hotelStyle": 2,
+    "cityId": "3705",
+    "cityName": "东营",
+    "hotelAddress": "海宁路以东、德胜街以北智客汇A座1层，3-7层",
+    "lat": 37.88157,
+    "lon": 118.516865,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

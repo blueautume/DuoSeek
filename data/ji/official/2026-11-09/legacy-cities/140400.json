@@ -1,0 +1,75 @@
+{
+  "city": {
+    "cityId": "140400",
+    "cityName": "长治",
+    "cityNameCn": "长治",
+    "cityType": "cities",
+    "disPlayName": "长治",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "山西省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "1404",
+    "cityName": "长治",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9029331",
+      "hotelName": "全季长治延安南路南广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9030241",
+      "hotelName": "全季长治八一广场市政府酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9030046",
+      "hotelName": "全季长治武乡八路军太行纪念馆酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9001388",
+      "hotelName": "全季长治客运西站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "0473991",
+      "hotelName": "全季长治高新区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 5,
+      "reportedPageTotal": 1,
+      "returnedRows": 5,
+      "searchCityId": "1404",
+      "searchCityName": "长治",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 5,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    5
+  ],
+  "uniqueHotelCount": 5
+}

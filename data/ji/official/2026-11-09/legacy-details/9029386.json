@@ -1,0 +1,23 @@
+{
+  "hotelId": "9029386",
+  "success": false,
+  "hotel": {
+    "hotelId": "9029386",
+    "hotelName": "全季安康高新区万达酒店",
+    "hotelStyle": 2,
+    "cityId": "610900",
+    "cityName": "安康",
+    "hotelAddress": "高新技术产业开发区高新二路3号(安康大道与高新二路十字北50米路西全季酒店。)",
+    "lat": 32.700487,
+    "lon": 108.971806,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "6100814",
+  "success": true,
+  "hotel": {
+    "hotelId": "6100814",
+    "hotelName": "全季成都昭觉寺地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "昭觉寺南路50号2栋",
+    "lat": 30.7009,
+    "lon": 104.096,
+    "phones": [
+      "028-65575888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "9002950",
+  "success": true,
+  "hotel": {
+    "hotelId": "9002950",
+    "hotelName": "全季成都火车东站奥园广场酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "跳蹬河南路18号（7号线双店路站B出口）(奥园广场三期6栋)",
+    "lat": 30.6564,
+    "lon": 104.137,
+    "phones": [
+      "028-62077888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

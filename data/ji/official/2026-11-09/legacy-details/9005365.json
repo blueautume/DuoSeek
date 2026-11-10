@@ -1,0 +1,23 @@
+{
+  "hotelId": "9005365",
+  "success": true,
+  "hotel": {
+    "hotelId": "9005365",
+    "hotelName": "全季-宁国人民医院项目",
+    "hotelStyle": 2,
+    "cityId": "3418",
+    "cityName": "宣城",
+    "hotelAddress": "宁阳东路38号",
+    "lat": 30.621536,
+    "lon": 118.98606,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

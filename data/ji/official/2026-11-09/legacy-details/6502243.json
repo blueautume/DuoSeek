@@ -1,0 +1,25 @@
+{
+  "hotelId": "6502243",
+  "success": true,
+  "hotel": {
+    "hotelId": "6502243",
+    "hotelName": "全季昆明联盟路万宏国际酒店",
+    "hotelStyle": 2,
+    "cityId": "5301",
+    "cityName": "昆明",
+    "hotelAddress": "盘龙区联盟路138号(联盟路尚义花市正对面，酒店距离地铁2号线火车北站900米（步行约15分钟）。酒店周边景点有南屏步行街，翠湖公园，云南民族村，滇池，大观公园、金殿等风景区。)",
+    "lat": 25.0573,
+    "lon": 102.728,
+    "phones": [
+      "0871-68507507"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

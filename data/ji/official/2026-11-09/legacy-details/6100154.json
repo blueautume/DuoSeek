@@ -1,0 +1,25 @@
+{
+  "hotelId": "6100154",
+  "success": true,
+  "hotel": {
+    "hotelId": "6100154",
+    "hotelName": "全季成都文殊坊顺城大街酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "顺城大街316号融城云熙C座(步行5分钟即到地铁1号线，文殊院站H出口390米，8分钟即到地铁4号线，骡马市站F口740米)",
+    "lat": 30.67,
+    "lon": 104.071,
+    "phones": [
+      "028-86782228"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

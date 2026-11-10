@@ -1,0 +1,25 @@
+{
+  "hotelId": "9000404",
+  "success": true,
+  "hotel": {
+    "hotelId": "9000404",
+    "hotelName": "全季凤台凤凰大道酒店",
+    "hotelStyle": 2,
+    "cityId": "340421",
+    "cityName": "凤台(淮南)",
+    "hotelAddress": "安徽省淮南市凤台县凤城大道(淮南市凤台县凤凰大道与胶州路交叉口中和一品)",
+    "lat": 32.7252,
+    "lon": 116.711,
+    "phones": [
+      "0554-8169999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

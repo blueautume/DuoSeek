@@ -1,0 +1,105 @@
+{
+  "city": {
+    "cityId": "370400",
+    "cityName": "枣庄",
+    "cityNameCn": "枣庄",
+    "cityType": "cities",
+    "disPlayName": "枣庄",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "山东省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "3704",
+    "cityName": "枣庄",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9026800",
+      "hotelName": "全季枣庄光明路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9027404",
+      "hotelName": "全季滕州龙泉广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9030852",
+      "hotelName": "全季枣庄台儿庄古城区政府酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9022109",
+      "hotelName": "全季枣庄鲁南双创中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9023792",
+      "hotelName": "全季枣庄市政务中心双子星酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9003096",
+      "hotelName": "全季滕州市政府吾悦广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9020100",
+      "hotelName": "全季枣庄薛城万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9008748",
+      "hotelName": "全季滕州学院路真爱商城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001907",
+      "hotelName": "全季枣庄市政府酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9017206",
+      "hotelName": "全季枣庄高铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 10,
+      "reportedPageTotal": 1,
+      "returnedRows": 10,
+      "searchCityId": "3704",
+      "searchCityName": "枣庄",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 10,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    10
+  ],
+  "uniqueHotelCount": 10
+}

@@ -1,0 +1,51 @@
+{
+  "city": {
+    "cityId": "530500",
+    "cityName": "保山",
+    "cityNameCn": "保山",
+    "cityType": "cities",
+    "disPlayName": "保山",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "云南省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "5306",
+    "cityName": "保山",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9027809",
+      "hotelName": "全季昭通合景广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 1,
+      "reportedPageTotal": 1,
+      "returnedRows": 1,
+      "searchCityId": "5306",
+      "searchCityName": "保山",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 1,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    1
+  ],
+  "uniqueHotelCount": 1
+}

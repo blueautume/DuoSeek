@@ -1,0 +1,25 @@
+{
+  "hotelId": "8000451",
+  "success": true,
+  "hotel": {
+    "hotelId": "8000451",
+    "hotelName": "全季长春远达大街酒店",
+    "hotelStyle": 2,
+    "cityId": "2201",
+    "cityName": "长春",
+    "hotelAddress": "长春市二道区红星美凯龙7号楼(中东瑞家、香江家居、长春师范大学附近)",
+    "lat": 43.906264,
+    "lon": 125.377643,
+    "phones": [
+      "0431-85158888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

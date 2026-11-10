@@ -1,0 +1,25 @@
+{
+  "hotelId": "6710004",
+  "success": true,
+  "hotel": {
+    "hotelId": "6710004",
+    "hotelName": "全季大理火车站酒店",
+    "hotelStyle": 2,
+    "cityId": "532901",
+    "cityName": "大理",
+    "hotelAddress": "下关经济技术开发区巍山路355号(巍山路泛亚国际对面，自由派国际公寓)",
+    "lat": 25.5946,
+    "lon": 100.264,
+    "phones": [
+      "0872-8888222"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

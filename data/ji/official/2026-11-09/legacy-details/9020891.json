@@ -1,0 +1,23 @@
+{
+  "hotelId": "9020891",
+  "success": true,
+  "hotel": {
+    "hotelId": "9020891",
+    "hotelName": "全季-安徽阜阳阜南百货大楼加盟项目",
+    "hotelStyle": 2,
+    "cityId": "341225",
+    "cityName": "阜南",
+    "hotelAddress": "阜南县淮河一期商业楼1层局部，7-12层整体",
+    "lat": 32.630451,
+    "lon": 115.586404,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

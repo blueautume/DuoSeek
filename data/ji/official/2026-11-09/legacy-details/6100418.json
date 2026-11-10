@@ -1,0 +1,25 @@
+{
+  "hotelId": "6100418",
+  "success": true,
+  "hotel": {
+    "hotelId": "6100418",
+    "hotelName": "全季成都新会展中心酒店（质量整改）",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "世纪城路166号西蜀廊桥11栋",
+    "lat": 30.558602,
+    "lon": 104.073036,
+    "phones": [
+      "028-62038111"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

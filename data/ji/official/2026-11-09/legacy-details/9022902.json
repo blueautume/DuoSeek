@@ -1,0 +1,23 @@
+{
+  "hotelId": "9022902",
+  "success": true,
+  "hotel": {
+    "hotelId": "9022902",
+    "hotelName": "全季-四川成都武侯何日君酒店项目",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "人民南路四段30号1层局部，4-6层全部",
+    "lat": 30.624386,
+    "lon": 104.066356,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

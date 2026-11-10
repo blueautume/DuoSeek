@@ -1,0 +1,25 @@
+{
+  "hotelId": "8000586",
+  "success": true,
+  "hotel": {
+    "hotelId": "8000586",
+    "hotelName": "全季上海张江金科路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "盛荣路188弄5号(提供13号线学林路站至酒店免费班车)",
+    "lat": 31.170819,
+    "lon": 121.606581,
+    "phones": [
+      "021-58897688"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

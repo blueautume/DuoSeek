@@ -1,0 +1,25 @@
+{
+  "hotelId": "6100371",
+  "success": true,
+  "hotel": {
+    "hotelId": "6100371",
+    "hotelName": "全季成都盛大国际酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "蜀西路46号(成都市金牛区蜀西路46号盛大国际建设银行旁)",
+    "lat": 30.7155,
+    "lon": 103.99,
+    "phones": [
+      "028-68761999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

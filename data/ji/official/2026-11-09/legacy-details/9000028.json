@@ -1,0 +1,25 @@
+{
+  "hotelId": "9000028",
+  "success": true,
+  "hotel": {
+    "hotelId": "9000028",
+    "hotelName": "全季上海世博耀华路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "西营路78号（地铁7号线长清路站3号出口，沿耀华路向西行至西营路左转，沿西营路直走350米即达）(地铁7号线长清路站3号口出，西营路耀华路红绿灯口左转350米到达酒店，德州一村小学对面)",
+    "lat": 31.1691,
+    "lon": 121.484,
+    "phones": [
+      "021-68585088"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

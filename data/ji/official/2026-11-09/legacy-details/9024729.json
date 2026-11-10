@@ -1,0 +1,23 @@
+{
+  "hotelId": "9024729",
+  "success": true,
+  "hotel": {
+    "hotelId": "9024729",
+    "hotelName": "全季-宁夏银川金凤阅海CBD项目",
+    "hotelStyle": 2,
+    "cityId": "6401",
+    "cityName": "银川",
+    "hotelAddress": "纬二路南侧，力德新科广场1#办公楼20-24层",
+    "lat": 38.521745,
+    "lon": 106.227578,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

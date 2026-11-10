@@ -1,0 +1,93 @@
+{
+  "city": {
+    "cityId": "371700",
+    "cityName": "菏泽",
+    "cityNameCn": "菏泽",
+    "cityType": "cities",
+    "disPlayName": "菏泽",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "山东省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "3717",
+    "cityName": "菏泽",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9035408",
+      "hotelName": "全季菏泽万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9022773",
+      "hotelName": "全季菏泽单县云数中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9023101",
+      "hotelName": "全季菏泽曹县银座商城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001076",
+      "hotelName": "全季菏泽大学城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9007953",
+      "hotelName": "全季菏泽东明锦绣城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8916567",
+      "hotelName": "全季菏泽郓城高铁站水浒好汉城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2749991",
+      "hotelName": "全季菏泽人民路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9010821",
+      "hotelName": "全季菏泽巨野北站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 8,
+      "reportedPageTotal": 1,
+      "returnedRows": 8,
+      "searchCityId": "3717",
+      "searchCityName": "菏泽",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 8,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    8
+  ],
+  "uniqueHotelCount": 8
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "9014409",
+  "success": true,
+  "hotel": {
+    "hotelId": "9014409",
+    "hotelName": "全季黄山宏村风景区酒店",
+    "hotelStyle": 2,
+    "cityId": "341023",
+    "cityName": null,
+    "hotelAddress": "黟县宏村镇雉山村龙池湾温泉民俗度假村A5,A7,A8,A9幢(龙池湾风景区内 )",
+    "lat": 30.008034,
+    "lon": 117.981887,
+    "phones": [
+      "0559-5558988"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

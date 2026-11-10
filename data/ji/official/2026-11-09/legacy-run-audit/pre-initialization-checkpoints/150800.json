@@ -1,0 +1,43 @@
+{
+  "city": {
+    "cityId": "150800",
+    "cityName": "巴彦淖尔",
+    "cityNameCn": "巴彦淖尔",
+    "cityType": "cities",
+    "disPlayName": "巴彦淖尔",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "内蒙古自治区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "1508",
+    "cityName": "巴彦淖尔",
+    "method": "official_legacy_id"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 0,
+      "reportedPageTotal": 0,
+      "returnedRows": 0,
+      "searchCityId": "1508",
+      "searchCityName": "巴彦淖尔",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 0,
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    0
+  ],
+  "uniqueHotelCount": 0
+}

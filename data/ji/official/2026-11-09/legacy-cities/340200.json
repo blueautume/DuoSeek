@@ -1,0 +1,156 @@
+{
+  "city": {
+    "cityId": "340200",
+    "cityName": "芜湖",
+    "cityNameCn": "芜湖",
+    "cityType": "cities",
+    "disPlayName": "芜湖",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "安徽省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "3402",
+    "cityName": "芜湖",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9024793",
+      "hotelName": "全季芜湖无为建工大厦酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9026128",
+      "hotelName": "全季芜湖湾沚区政府酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9027666",
+      "hotelName": "全季芜湖方特南翔万商酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9029899",
+      "hotelName": "全季芜湖站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9031919",
+      "hotelName": "全季芜湖方特万春商业街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9033658",
+      "hotelName": "全季芜湖经开区奇瑞总部园区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9034250",
+      "hotelName": "全季芜湖政务中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9034313",
+      "hotelName": "全季芜湖镜湖区八佰伴酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9036811",
+      "hotelName": "全季芜湖站东广场万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9038467",
+      "hotelName": "全季芜湖奇瑞捷途全球总部酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9039739",
+      "hotelName": "全季芜湖步行街江景酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9033601",
+      "hotelName": "全季芜湖南陵县政务中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9024351",
+      "hotelName": "全季芜湖高新区大学城店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9013310",
+      "hotelName": "全季芜湖三山经济开发区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9020029",
+      "hotelName": "全季芜湖步行街古城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9008428",
+      "hotelName": "全季芜湖松鼠小镇江景酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9013869",
+      "hotelName": "全季芜湖湾沚工业大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 17,
+      "reportedPageTotal": 2,
+      "returnedRows": 10,
+      "searchCityId": "3402",
+      "searchCityName": "芜湖",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 2,
+      "reportedTotal": 17,
+      "reportedPageTotal": 2,
+      "returnedRows": 7,
+      "searchCityId": "3402",
+      "searchCityName": "芜湖",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 17,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    17
+  ],
+  "uniqueHotelCount": 17
+}

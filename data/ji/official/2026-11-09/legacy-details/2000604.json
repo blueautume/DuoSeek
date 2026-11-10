@@ -1,0 +1,25 @@
+{
+  "hotelId": "2000604",
+  "success": true,
+  "hotel": {
+    "hotelId": "2000604",
+    "hotelName": "全季上海长寿路地铁站酒店（质量整改）",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "新会路139号(全季上海长寿路地铁站酒店地理位置优越，地处普陀区商圈毗邻玉佛寺，对面是巴黎春天商场，距离7、13号线长寿路地铁站距离只有500米（5号口出右转直行到十字路口再前200米），距离13号线江宁路站3号出口只有400米。)",
+    "lat": 31.2413,
+    "lon": 121.442,
+    "phones": [
+      "021-32270028"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

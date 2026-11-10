@@ -1,0 +1,81 @@
+{
+  "city": {
+    "cityId": "513400",
+    "cityName": "凉山彝族自治州",
+    "cityNameCn": "凉山彝族自治州",
+    "cityType": "cities",
+    "disPlayName": "凉山彝族自治州",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "四川省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "5134",
+    "cityName": "凉山彝族自治州",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9030903",
+      "hotelName": "全季西昌火把广场月亮湖湿地公园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9023172",
+      "hotelName": "全季会东金环广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001502",
+      "hotelName": "全季木里花园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9011134",
+      "hotelName": "全季宁南水碾坊酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6150991",
+      "hotelName": "全季西昌航天大道月亮湖湿地公园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9020722",
+      "hotelName": "全季西昌邛海17度万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 6,
+      "reportedPageTotal": 1,
+      "returnedRows": 6,
+      "searchCityId": "5134",
+      "searchCityName": "凉山彝族自治州",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 6,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    6
+  ],
+  "uniqueHotelCount": 6
+}

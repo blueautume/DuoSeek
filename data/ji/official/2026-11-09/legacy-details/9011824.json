@@ -1,0 +1,25 @@
+{
+  "hotelId": "9011824",
+  "success": true,
+  "hotel": {
+    "hotelId": "9011824",
+    "hotelName": "全季上海崇明长兴岛酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "长兴岛仁建路299弄2号",
+    "lat": 31.3573,
+    "lon": 121.771,
+    "phones": [
+      "021-56851999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "9013380",
+  "success": true,
+  "hotel": {
+    "hotelId": "9013380",
+    "hotelName": "全季成都新津工业园酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "西新大道3101号 天府创智汇 一期5号楼(酒店位于成都市新津区西新大道3101号天府创智汇5号楼)",
+    "lat": 30.3835,
+    "lon": 103.891,
+    "phones": [
+      "028-61339337"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

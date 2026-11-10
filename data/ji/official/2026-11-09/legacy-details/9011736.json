@@ -1,0 +1,25 @@
+{
+  "hotelId": "9011736",
+  "success": true,
+  "hotel": {
+    "hotelId": "9011736",
+    "hotelName": "全季安新白洋淀景区酒店",
+    "hotelStyle": 2,
+    "cityId": "130632",
+    "cityName": "安新县(保定)",
+    "hotelAddress": "保定市安新县永安大街251号(河北省保定市安新县永安大街中医院北侧30米)",
+    "lat": 38.9424,
+    "lon": 115.929,
+    "phones": [
+      "0312-5280888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "9006617",
+  "success": true,
+  "hotel": {
+    "hotelId": "9006617",
+    "hotelName": "全季成都339电视塔新鸿路酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "成华大道新鸿路398号(距地铁6号线新鸿路站C1.C2出口400米)",
+    "lat": 30.6616,
+    "lon": 104.107,
+    "phones": [
+      "028-67196999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

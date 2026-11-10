@@ -1,0 +1,25 @@
+{
+  "hotelId": "9001384",
+  "success": true,
+  "hotel": {
+    "hotelId": "9001384",
+    "hotelName": "全季上海浦江联航路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "闵行区联航路1501号（距离地铁8号线联航路站600米）(浦江镇人民政府隔壁，复地浦江中心内)",
+    "lat": 31.075263,
+    "lon": 121.517464,
+    "phones": [
+      "021-55697995"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

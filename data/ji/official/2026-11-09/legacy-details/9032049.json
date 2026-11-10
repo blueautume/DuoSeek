@@ -1,0 +1,23 @@
+{
+  "hotelId": "9032049",
+  "success": false,
+  "hotel": {
+    "hotelId": "9032049",
+    "hotelName": "全季阿拉善盟贺兰路酒店",
+    "hotelStyle": 2,
+    "cityId": "152900",
+    "cityName": "阿拉善盟",
+    "hotelAddress": "巴彦浩特镇学苑社区华都宾馆综合商业楼1层部分、2层部分、3-5层(内蒙古阿拉善从容集团有限责任公司南门对面)",
+    "lat": 38.828607,
+    "lon": 105.717491,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "error": "This hotel's detail page requires login; no login or bypass attempted",
+  "requiresLogin": true,
+  "queryDatesAreSourceContextOnly": true
+}

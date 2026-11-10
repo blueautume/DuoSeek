@@ -1,0 +1,23 @@
+{
+  "hotelId": "9019277",
+  "success": true,
+  "hotel": {
+    "hotelId": "9019277",
+    "hotelName": "全季安庆望江世纪华联酒店",
+    "hotelStyle": 2,
+    "cityId": "340827",
+    "cityName": "望江县",
+    "hotelAddress": "东洲路",
+    "lat": 30.124328,
+    "lon": 116.69266,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

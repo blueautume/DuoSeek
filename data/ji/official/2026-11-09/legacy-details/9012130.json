@@ -1,0 +1,23 @@
+{
+  "hotelId": "9012130",
+  "success": true,
+  "hotel": {
+    "hotelId": "9012130",
+    "hotelName": "全季临沂高铁北站酒店",
+    "hotelStyle": 2,
+    "cityId": "3713",
+    "cityName": "临沂",
+    "hotelAddress": "白沙埠镇雄安大道与汤河路交汇处西南B2地块16号楼",
+    "lat": 35.189596,
+    "lon": 118.376064,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

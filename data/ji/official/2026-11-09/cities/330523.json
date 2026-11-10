@@ -1,0 +1,99 @@
+{
+  "city": {
+    "cityId": "330523",
+    "cityName": "安吉县",
+    "cityNameCn": "安吉县",
+    "cityType": "cities",
+    "disPlayName": "安吉县(湖州)",
+    "domestic": true,
+    "parentCity": "湖州",
+    "provinceName": "浙江省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "hotels": [
+    {
+      "hotelId": "9028526",
+      "hotelName": "全季安吉迎宾大道酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "330500",
+      "cityName": "湖州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "昌硕街道昌硕西路209号，红枫苑36幢401室，402室，501室，502室(原六合盛酒店)",
+      "hotelAddressShort": "昌硕街道昌硕西路209号，红枫苑36幢401室，402室，501室，502室",
+      "lat": 30.627646,
+      "lon": 119.680249,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Nov 15, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9029130",
+      "hotelName": "全季安吉古鄣东路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "330500",
+      "cityName": "湖州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "递铺街道古鄣东路1843号（中诚通现代物流城）12幢01单元一层电梯大厅、营02商铺、10-13室（10-13层）(递铺街道古鄣东路1843号)",
+      "hotelAddressShort": "递铺街道古鄣东路1843号（中诚通现代物流城）12幢01单元一层电梯大厅、营02商铺、10-13室（10-13层）",
+      "lat": 30.6597,
+      "lon": 119.710713,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 5, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "3133001",
+      "hotelName": "全季安吉九州昌硕广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "330500",
+      "cityName": "湖州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "天荒坪中路468号(胜利西路与天荒坪中路交叉口，第一国际城停车场内)",
+      "hotelAddressShort": "天荒坪中路468号",
+      "lat": 30.6305,
+      "lon": 119.686,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Oct 9, 2017 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3,
+      "newUniqueRows": 3,
+      "wrongBrandIds": [],
+      "tryToFind": false,
+      "tryDistance": 0
+    }
+  ],
+  "reportedTotal": 3,
+  "reportedTotals": [
+    3
+  ],
+  "uniqueHotelCount": 3,
+  "pageCount": 1,
+  "elapsedSeconds": 8.07
+}

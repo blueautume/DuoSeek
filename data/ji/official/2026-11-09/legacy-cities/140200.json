@@ -1,0 +1,93 @@
+{
+  "city": {
+    "cityId": "140200",
+    "cityName": "大同",
+    "cityNameCn": "大同",
+    "cityType": "cities",
+    "disPlayName": "大同",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "山西省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "1402",
+    "cityName": "大同",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9038753",
+      "hotelName": "全季大同古城东门酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9039183",
+      "hotelName": "全季大同云冈酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9029546",
+      "hotelName": "全季大同灵丘迎宾星城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9018959",
+      "hotelName": "全季大同南站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9004447",
+      "hotelName": "全季大同魏都大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9002894",
+      "hotelName": "全季大同万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000222",
+      "hotelName": "全季大同大有广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001023",
+      "hotelName": "全季大同市政府博物馆酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 8,
+      "reportedPageTotal": 1,
+      "returnedRows": 8,
+      "searchCityId": "1402",
+      "searchCityName": "大同",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 8,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    8
+  ],
+  "uniqueHotelCount": 8
+}

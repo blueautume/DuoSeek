@@ -1,0 +1,23 @@
+{
+  "hotelId": "9022970",
+  "success": true,
+  "hotel": {
+    "hotelId": "9022970",
+    "hotelName": "全季日照莒县酒店",
+    "hotelStyle": 2,
+    "cityId": "371122",
+    "cityName": "莒县",
+    "hotelAddress": "日照路以北、青岛路以西一至五层",
+    "lat": 35.607352,
+    "lon": 118.86253,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

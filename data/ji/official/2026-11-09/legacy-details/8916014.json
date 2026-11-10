@@ -1,0 +1,25 @@
+{
+  "hotelId": "8916014",
+  "success": true,
+  "hotel": {
+    "hotelId": "8916014",
+    "hotelName": "全季宣城火车站酒店",
+    "hotelStyle": 2,
+    "cityId": "3418",
+    "cityName": "宣城",
+    "hotelAddress": "安徽省宣城市宣州区龙川路5号(宣城火车站东广场汽车客运站大楼)",
+    "lat": 30.9481,
+    "lon": 118.778,
+    "phones": [
+      "0563-5205555"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

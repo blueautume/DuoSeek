@@ -1,0 +1,25 @@
+{
+  "hotelId": "9007616",
+  "success": true,
+  "hotel": {
+    "hotelId": "9007616",
+    "hotelName": "全季德州晶华大道酒店",
+    "hotelStyle": 2,
+    "cityId": "3714",
+    "cityName": "德州",
+    "hotelAddress": "德州市经济开发区晶华大道368号",
+    "lat": 37.4345,
+    "lon": 116.378,
+    "phones": [
+      "0534-5021999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

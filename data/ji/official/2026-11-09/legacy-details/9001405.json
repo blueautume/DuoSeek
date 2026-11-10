@@ -1,0 +1,25 @@
+{
+  "hotelId": "9001405",
+  "success": true,
+  "hotel": {
+    "hotelId": "9001405",
+    "hotelName": "全季上海青浦朱家角酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "青浦区朱家角镇漕平路26号(距离17号朱家角地铁站650米，步行10分钟左右。距离朱家角古镇900米，步行15分钟左右。)",
+    "lat": 31.103773,
+    "lon": 121.054323,
+    "phones": [
+      "021-59835566"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "6100145",
+  "success": true,
+  "hotel": {
+    "hotelId": "6100145",
+    "hotelName": "全季成都天府广场人民中路酒店（原骡马市店）",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "人民中路二段39号(距离地铁1号线文殊院站E口100米，地铁4号线骡马市站G口500米)",
+    "lat": 30.6697,
+    "lon": 104.066,
+    "phones": [
+      "028-61104888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

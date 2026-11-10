@@ -1,0 +1,23 @@
+{
+  "hotelId": "9037338",
+  "success": false,
+  "hotel": {
+    "hotelId": "9037338",
+    "hotelName": "全季成都环球中心金融城酒店",
+    "hotelStyle": 2,
+    "cityId": null,
+    "cityName": "成都",
+    "hotelAddress": "蜀锦路88号1栋2单元1层、5-9层(孵化园地铁站A口向北200米)",
+    "lat": 30.578192,
+    "lon": 104.06388,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

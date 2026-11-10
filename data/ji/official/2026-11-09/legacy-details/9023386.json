@@ -1,0 +1,23 @@
+{
+  "hotelId": "9023386",
+  "success": true,
+  "hotel": {
+    "hotelId": "9023386",
+    "hotelName": "全季-云南临沧临翔空港观光项目",
+    "hotelStyle": 2,
+    "cityId": "5309",
+    "cityName": "临沧",
+    "hotelAddress": "章嘎社区世纪路565号1层、4-9层",
+    "lat": 23.88587,
+    "lon": 100.090642,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,23 @@
+{
+  "hotelId": "9021792",
+  "success": true,
+  "hotel": {
+    "hotelId": "9021792",
+    "hotelName": "全季-四川成都温江全季温江项目项目",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "万春镇天乡路二段89号6栋1层部分3-9层",
+    "lat": 30.724147,
+    "lon": 103.836434,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

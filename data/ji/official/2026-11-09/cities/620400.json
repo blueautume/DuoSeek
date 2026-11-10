@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "620400",
+    "cityName": "白银",
+    "cityNameCn": "白银",
+    "cityType": "cities",
+    "disPlayName": "白银",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "甘肃省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 12.12
+}

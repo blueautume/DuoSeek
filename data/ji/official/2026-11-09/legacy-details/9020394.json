@@ -1,0 +1,23 @@
+{
+  "hotelId": "9020394",
+  "success": true,
+  "hotel": {
+    "hotelId": "9020394",
+    "hotelName": "全季天津滨海北塘经济区酒店",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "北塘经济区聚兴商务园8号楼3门和4门1-7层",
+    "lat": 39.093654,
+    "lon": 117.701022,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

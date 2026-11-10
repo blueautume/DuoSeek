@@ -1,0 +1,25 @@
+{
+  "hotelId": "9004788",
+  "success": true,
+  "hotel": {
+    "hotelId": "9004788",
+    "hotelName": "全季成都四川师范大学酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "静渝路48号索尔龙舟大厦34F(乘坐1、4#酒店专用电梯)",
+    "lat": 30.6178,
+    "lon": 104.112,
+    "phones": [
+      "028-63286789"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

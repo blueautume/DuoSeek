@@ -1,0 +1,81 @@
+{
+  "city": {
+    "cityId": "340300",
+    "cityName": "蚌埠",
+    "cityNameCn": "蚌埠",
+    "cityType": "cities",
+    "disPlayName": "蚌埠",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "安徽省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "3403",
+    "cityName": "蚌埠",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9027456",
+      "hotelName": "全季蚌埠火车南站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9027954",
+      "hotelName": "全季蚌埠淮上万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9000328",
+      "hotelName": "全季蚌埠高新区迎宾大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9007723",
+      "hotelName": "全季蚌埠政务中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9011175",
+      "hotelName": "全季蚌埠火车站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9021280",
+      "hotelName": "全季蚌埠蚌山万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 6,
+      "reportedPageTotal": 1,
+      "returnedRows": 6,
+      "searchCityId": "3403",
+      "searchCityName": "蚌埠",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 6,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    6
+  ],
+  "uniqueHotelCount": 6
+}

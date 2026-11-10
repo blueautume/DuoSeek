@@ -1,0 +1,25 @@
+{
+  "hotelId": "9016721",
+  "success": true,
+  "hotel": {
+    "hotelId": "9016721",
+    "hotelName": "全季成都未来中心玉双路酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "一环路东三段11号(成都饭店旁)",
+    "lat": 30.6521,
+    "lon": 104.098,
+    "phones": [
+      "028-88906688"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

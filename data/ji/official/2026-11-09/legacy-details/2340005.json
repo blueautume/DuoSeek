@@ -1,0 +1,25 @@
+{
+  "hotelId": "2340005",
+  "success": true,
+  "hotel": {
+    "hotelId": "2340005",
+    "hotelName": "全季宿州国购广场酒店",
+    "hotelStyle": 2,
+    "cityId": "3413",
+    "cityName": "宿州",
+    "hotelAddress": "汴河路与观音堂巷交叉口(向北20米)",
+    "lat": 33.6318,
+    "lon": 116.989,
+    "phones": [
+      "0557-3285555"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

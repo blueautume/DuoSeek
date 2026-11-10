@@ -1,0 +1,23 @@
+{
+  "hotelId": "9023728",
+  "success": true,
+  "hotel": {
+    "hotelId": "9023728",
+    "hotelName": "全季-安徽滁州定远长征东路体育中心项目",
+    "hotelStyle": 2,
+    "cityId": "341125",
+    "cityName": "定远(滁州)",
+    "hotelAddress": "靠山路与长征东路交口安徽盐业投资有限公司营销中心1层部分，3-6层",
+    "lat": 32.529061,
+    "lon": 117.717916,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

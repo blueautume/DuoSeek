@@ -1,0 +1,25 @@
+{
+  "hotelId": "9012557",
+  "success": true,
+  "hotel": {
+    "hotelId": "9012557",
+    "hotelName": "全季成都青羊工业园区光华大道酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "光华北六路1号13栋附115号",
+    "lat": 30.6693,
+    "lon": 103.949,
+    "phones": [
+      "028-67572666"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "9018750",
+  "success": true,
+  "hotel": {
+    "hotelId": "9018750",
+    "hotelName": "全季六安市政府政务中心酒店",
+    "hotelStyle": 2,
+    "cityId": "3415",
+    "cityName": "六安",
+    "hotelAddress": "梅山路中路与长安南路交汇处向南200米（财富广场北侧）(财富广场北侧)",
+    "lat": 31.7303,
+    "lon": 116.512,
+    "phones": [
+      "0564-5399998"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "6150991",
+  "success": true,
+  "hotel": {
+    "hotelId": "6150991",
+    "hotelName": "全季西昌邛海湿地公园酒店",
+    "hotelStyle": 2,
+    "cityId": "513401",
+    "cityName": "西昌（凉山）",
+    "hotelAddress": "航天路183号(大昌商业城内)",
+    "lat": 27.883,
+    "lon": 102.244,
+    "phones": [
+      "0834-6663333"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

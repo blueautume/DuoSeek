@@ -1,0 +1,23 @@
+{
+  "hotelId": "9022250",
+  "success": true,
+  "hotel": {
+    "hotelId": "9022250",
+    "hotelName": "全季-上海闵行虹桥火车站苏虹路项目",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "申滨南路1099号整栋",
+    "lat": 31.193388,
+    "lon": 121.309851,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

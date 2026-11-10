@@ -1,0 +1,25 @@
+{
+  "hotelId": "9013869",
+  "success": true,
+  "hotel": {
+    "hotelId": "9013869",
+    "hotelName": "全季芜湖湾沚工业大道酒店",
+    "hotelStyle": 2,
+    "cityId": "3402",
+    "cityName": "芜湖",
+    "hotelAddress": "安徽省芜湖市湾沚区纬一路177号品樾红郡商业A栋(酒店位于新芜经济开发区工业大道东侧，靠近世纪广场)",
+    "lat": 31.1492,
+    "lon": 118.597,
+    "phones": [
+      "0553-8128999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

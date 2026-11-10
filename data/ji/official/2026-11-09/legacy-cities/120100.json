@@ -1,0 +1,495 @@
+{
+  "city": {
+    "cityId": "120100",
+    "cityName": "天津",
+    "cityNameCn": "天津",
+    "cityType": "cities",
+    "disPlayName": "天津",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "天津市",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "1201",
+    "cityName": "天津",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9015861",
+      "hotelName": "全季天津滨海开发区泰达足球场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9019980",
+      "hotelName": "全季天津静海火车站静文路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9022236",
+      "hotelName": "全季天津津南新城国家会展中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9022711",
+      "hotelName": "全季天津奥体中心天塔酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9023948",
+      "hotelName": "全季天津之眼古文化街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9025603",
+      "hotelName": "全季天津西站北广场湘潭道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9026225",
+      "hotelName": "全季天津大港东城海景大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9027160",
+      "hotelName": "全季天津奥体中心昌凌路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9027531",
+      "hotelName": "全季天津西北角地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9027837",
+      "hotelName": "全季天津东丽北方五金城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9030014",
+      "hotelName": "全季天津华苑海泰大学城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9030522",
+      "hotelName": "全季天津梅江会展中心友谊南路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9030960",
+      "hotelName": "全季天津鞍山西道地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9031060",
+      "hotelName": "全季天津滨海新区MSD二大街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9031139",
+      "hotelName": "全季天津柳林大沽南路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9032286",
+      "hotelName": "全季天津大港油田三号院步行街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9032959",
+      "hotelName": "全季天津海洋高新区滨海西站宁海路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9033144",
+      "hotelName": "全季天津蓟州人民西大街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9033928",
+      "hotelName": "全季天津南站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9034484",
+      "hotelName": "全季天津之眼新开河酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9036239",
+      "hotelName": "全季天津河东万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9036424",
+      "hotelName": "全季天津陈塘科技商务区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9036475",
+      "hotelName": "全季天津武清京滨工业园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9038736",
+      "hotelName": "全季天津武清京津公路华北城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9021988",
+      "hotelName": "全季天津中山门地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9022517",
+      "hotelName": "全季天津宝坻站潮阳大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9019443",
+      "hotelName": "全季天津蓟州文昌街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9012286",
+      "hotelName": "全季天津宁河开发区五纬路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "3002211",
+      "hotelName": "全季天津梅江会展中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "3001311",
+      "hotelName": "全季天津商业大学酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9020394",
+      "hotelName": "全季天津北塘开发区科技大学酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000841",
+      "hotelName": "全季天津文化中心土城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "3000732",
+      "hotelName": "全季天津海光寺地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "3003042",
+      "hotelName": "全季天津滨海国际机场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001321",
+      "hotelName": "全季天津西站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9004169",
+      "hotelName": "全季天津北辰区政府南仓道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9007504",
+      "hotelName": "全季天津五大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9008735",
+      "hotelName": "全季天津中北新城市中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9014466",
+      "hotelName": "全季天津武清大光明中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8000312",
+      "hotelName": "全季天津津滨大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000592",
+      "hotelName": "全季天津塘沽响螺湾海洋公园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000977",
+      "hotelName": "全季天津滨海机场空港经济区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "3002223",
+      "hotelName": "全季天津梅江会展中心珠江道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001168",
+      "hotelName": "全季天津津南大学城微山南路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000273",
+      "hotelName": "全季天津武清佛罗伦萨小镇酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "3001431",
+      "hotelName": "全季天津之眼中山路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001645",
+      "hotelName": "全季天津文化中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9009236",
+      "hotelName": "全季天津小白楼酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9010286",
+      "hotelName": "全季天津北辰儿童医院酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001416",
+      "hotelName": "全季天津大学鞍山西道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9007927",
+      "hotelName": "全季天津火车站海河津湾酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000681",
+      "hotelName": "全季天津鼓楼酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "3000203",
+      "hotelName": "全季天津五大道吉利大厦酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9013925",
+      "hotelName": "全季天津西青开发区赛达国际工业城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001180",
+      "hotelName": "全季天津滨海站于家堡金融中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8915685",
+      "hotelName": "全季天津滨江道商业街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "3000412",
+      "hotelName": "全季天津火车站津湾广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9023106",
+      "hotelName": "全季天津滨海新区MSD三大街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9023136",
+      "hotelName": "全季天津奥体中心凌奥酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9023647",
+      "hotelName": "全季天津华苑海泰南北大街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9023672",
+      "hotelName": "全季天津塘沽火车站外滩公园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9023797",
+      "hotelName": "全季天津中北地铁站海泰汽车园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9024538",
+      "hotelName": "全季天津北辰道地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9024901",
+      "hotelName": "全季天津中新生态城海博馆酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9025580",
+      "hotelName": "全季天津奥体中心红旗南路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "3001822",
+      "hotelName": "全季天津十一经路音乐学院酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 66,
+      "reportedPageTotal": 7,
+      "returnedRows": 10,
+      "searchCityId": "1201",
+      "searchCityName": "天津",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 2,
+      "reportedTotal": 66,
+      "reportedPageTotal": 7,
+      "returnedRows": 10,
+      "searchCityId": "1201",
+      "searchCityName": "天津",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 3,
+      "reportedTotal": 66,
+      "reportedPageTotal": 7,
+      "returnedRows": 10,
+      "searchCityId": "1201",
+      "searchCityName": "天津",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 4,
+      "reportedTotal": 66,
+      "reportedPageTotal": 7,
+      "returnedRows": 10,
+      "searchCityId": "1201",
+      "searchCityName": "天津",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 5,
+      "reportedTotal": 66,
+      "reportedPageTotal": 7,
+      "returnedRows": 10,
+      "searchCityId": "1201",
+      "searchCityName": "天津",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 6,
+      "reportedTotal": 66,
+      "reportedPageTotal": 7,
+      "returnedRows": 10,
+      "searchCityId": "1201",
+      "searchCityName": "天津",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 7,
+      "reportedTotal": 66,
+      "reportedPageTotal": 7,
+      "returnedRows": 6,
+      "searchCityId": "1201",
+      "searchCityName": "天津",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 66,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    66
+  ],
+  "uniqueHotelCount": 66
+}

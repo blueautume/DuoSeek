@@ -1,0 +1,25 @@
+{
+  "hotelId": "9006693",
+  "success": true,
+  "hotel": {
+    "hotelId": "9006693",
+    "hotelName": "全季上海人民广场南京路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "重庆北路212号靠近威海路(地铁1.2.8号线人民广场站11号口出直行170米至黄陂北路左转直行300米至威海路右转沿威海路前行200米至威海路重庆北路路口即到酒店)",
+    "lat": 31.227122,
+    "lon": 121.469826,
+    "phones": [
+      "021-63596999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

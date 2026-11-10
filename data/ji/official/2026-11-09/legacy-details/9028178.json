@@ -1,0 +1,23 @@
+{
+  "hotelId": "9028178",
+  "success": false,
+  "hotel": {
+    "hotelId": "9028178",
+    "hotelName": "全季安庆吾悦广场酒店",
+    "hotelStyle": 2,
+    "cityId": "340800",
+    "cityName": "安庆",
+    "hotelAddress": "安庆市迎江区香水百合一期18幢001室(吾悦广场向东800米、博爱医院对面)",
+    "lat": 30.516778,
+    "lon": 117.085651,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

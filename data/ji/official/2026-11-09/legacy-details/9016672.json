@@ -1,0 +1,23 @@
+{
+  "hotelId": "9016672",
+  "success": true,
+  "hotel": {
+    "hotelId": "9016672",
+    "hotelName": "全季长春临河街酒店",
+    "hotelStyle": 2,
+    "cityId": "2201",
+    "cityName": "长春",
+    "hotelAddress": "临河街与福祉大路交汇处 豪邦锦上50号楼",
+    "lat": 43.787952,
+    "lon": 125.364334,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

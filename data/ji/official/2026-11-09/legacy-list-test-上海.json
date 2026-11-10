@@ -1,0 +1,28 @@
+{
+  "snapshotDate": "2026-11-09",
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "completedCities": 1,
+  "totalCities": 1,
+  "testOnly": true,
+  "totalOfficialCityCount": 2418,
+  "uniqueHotels": 277,
+  "blocked": false,
+  "cities": [
+    {
+      "cityId": "310100",
+      "cityName": "上海",
+      "success": true,
+      "hotelCount": 277,
+      "coverageVerified": true,
+      "reportedTotal": 277,
+      "error": null
+    }
+  ],
+  "allCityQueriesFinished": true,
+  "failedCities": [],
+  "coverageUnverifiedCities": [],
+  "elapsedSeconds": 212.0
+}

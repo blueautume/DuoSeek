@@ -1,0 +1,23 @@
+{
+  "hotelId": "9025035",
+  "success": true,
+  "hotel": {
+    "hotelId": "9025035",
+    "hotelName": "全季-西藏阿里改则鲁仁路项目",
+    "hotelStyle": 2,
+    "cityId": "5425",
+    "cityName": "阿里地区",
+    "hotelAddress": "鲁仁东路3号1层局部、2-4层全部",
+    "lat": 32.301081,
+    "lon": 84.066424,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "2004335",
+  "success": true,
+  "hotel": {
+    "hotelId": "2004335",
+    "hotelName": "全季上海五角场万达广场酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "国庠路28号(近政旦东路,地铁10号线至江湾体育场站下车，1号口出左转沿政通路直行至国庠路右转直行,步行约5-7分钟)",
+    "lat": 31.3022,
+    "lon": 121.518,
+    "phones": [
+      "021-65189919"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

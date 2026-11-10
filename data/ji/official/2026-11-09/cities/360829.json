@@ -1,0 +1,59 @@
+{
+  "city": {
+    "cityId": "360829",
+    "cityName": "安福县",
+    "cityNameCn": "安福县",
+    "cityType": "cities",
+    "disPlayName": "安福县(吉安)",
+    "domestic": true,
+    "parentCity": "吉安",
+    "provinceName": "江西省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "hotels": [
+    {
+      "hotelId": "9029652",
+      "hotelName": "全季安福广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "360800",
+      "cityName": "吉安",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "安福县泸水河大道（县公安局旁）(泸水河大道，县公安局旁，离县政府很近。)",
+      "hotelAddressShort": "安福县泸水河大道（县公安局旁）",
+      "lat": 27.392762,
+      "lon": 114.6246,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Oct 20, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1,
+      "newUniqueRows": 1,
+      "wrongBrandIds": [],
+      "tryToFind": false,
+      "tryDistance": 0
+    }
+  ],
+  "reportedTotal": 1,
+  "reportedTotals": [
+    1
+  ],
+  "uniqueHotelCount": 1,
+  "pageCount": 1,
+  "elapsedSeconds": 4.98
+}

@@ -1,0 +1,23 @@
+{
+  "hotelId": "9017733",
+  "success": true,
+  "hotel": {
+    "hotelId": "9017733",
+    "hotelName": "全季-四川自贡自流井全季五星街项目项目",
+    "hotelStyle": 2,
+    "cityId": "5103",
+    "cityName": "自贡",
+    "hotelAddress": "龙井街广华路居委会19号",
+    "lat": 29.364873,
+    "lon": 104.77124,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

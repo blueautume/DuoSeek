@@ -1,0 +1,25 @@
+{
+  "hotelId": "8000569",
+  "success": true,
+  "hotel": {
+    "hotelId": "8000569",
+    "hotelName": "全季北京五棵松永定路酒店",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "北京市海淀区永定路68号(长峰假日酒店楼后)",
+    "lat": 39.9094,
+    "lon": 116.266,
+    "phones": [
+      "010-68158185"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

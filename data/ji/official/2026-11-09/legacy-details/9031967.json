@@ -1,0 +1,23 @@
+{
+  "hotelId": "9031967",
+  "success": false,
+  "hotel": {
+    "hotelId": "9031967",
+    "hotelName": "全季上海徐汇东安路地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": null,
+    "cityName": "上海",
+    "hotelAddress": "东安路255号，距地铁（4号线7号线）4号出口9米(地铁4号线、7号线，东安路地铁站，4号口出口右转直行9米即可到达。)",
+    "lat": 31.192342,
+    "lon": 121.454114,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

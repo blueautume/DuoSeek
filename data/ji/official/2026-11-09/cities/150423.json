@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "150423",
+    "cityName": "巴林右旗",
+    "cityNameCn": "巴林右旗",
+    "cityType": "cities",
+    "disPlayName": "巴林右旗(赤峰)",
+    "domestic": true,
+    "parentCity": "赤峰",
+    "provinceName": "内蒙古自治区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 10.3
+}

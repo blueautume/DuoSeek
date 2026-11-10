@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "130632",
+    "cityName": "安新县",
+    "cityNameCn": "安新县",
+    "cityType": "cities",
+    "disPlayName": "安新县(保定)",
+    "domestic": true,
+    "parentCity": "保定",
+    "provinceName": "河北省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "Official site returned HTTP 418; paused shared requests for cooldown",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 120.0
+}

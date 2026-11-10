@@ -1,0 +1,25 @@
+{
+  "hotelId": "8000596",
+  "success": true,
+  "hotel": {
+    "hotelId": "8000596",
+    "hotelName": "全季上海市北高新园区酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "汶水路273号(近万荣路)",
+    "lat": 31.2916,
+    "lon": 121.44,
+    "phones": [
+      "021-56657000"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

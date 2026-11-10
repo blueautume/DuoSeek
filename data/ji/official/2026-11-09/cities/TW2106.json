@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "TW2106",
+    "cityName": "北港镇",
+    "cityNameCn": "北港镇",
+    "cityType": "cities",
+    "disPlayName": "北港镇(云林县)",
+    "domestic": true,
+    "parentCity": "云林县",
+    "provinceName": "台湾",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 13.73
+}

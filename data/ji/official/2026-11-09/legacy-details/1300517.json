@@ -1,0 +1,25 @@
+{
+  "hotelId": "1300517",
+  "success": true,
+  "hotel": {
+    "hotelId": "1300517",
+    "hotelName": "全季长春火车站酒店",
+    "hotelStyle": 2,
+    "cityId": "2201",
+    "cityName": "长春",
+    "hotelAddress": "吉林省长春市宽城区长白路358号(从长春火车站南出口出站，左侧长白路步行500米即可到达酒店。)",
+    "lat": 43.909,
+    "lon": 125.329,
+    "phones": [
+      "0431-85526666"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

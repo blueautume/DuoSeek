@@ -1,0 +1,25 @@
+{
+  "hotelId": "9010286",
+  "success": true,
+  "hotel": {
+    "hotelId": "9010286",
+    "hotelName": "全季天津北辰儿童医院酒店",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "天津市北辰区瑞景街龙居道199号(酒店位于瑞景国际城北侧，距离地铁1号线瑞景新苑站B出口步行571米左右，到天津市儿童医院（龙岩院区）仅6分钟车程，距离天津商业大学仅2.6公里。)",
+    "lat": 39.203,
+    "lon": 117.125,
+    "phones": [
+      "022-26671888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

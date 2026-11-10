@@ -1,0 +1,25 @@
+{
+  "hotelId": "9006360",
+  "success": true,
+  "hotel": {
+    "hotelId": "9006360",
+    "hotelName": "全季北京大兴金星桥酒店",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "北京市大兴区金星路16号(大兴开发区国家新媒体产业基地内，南邻大兴国际机场线大兴新城地铁站，西邻京开高速大兴工业区出入口，北临星光影视园，距地铁4号线高米店南站1.6公里)",
+    "lat": 39.7618,
+    "lon": 116.352,
+    "phones": [
+      "010-61231117"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

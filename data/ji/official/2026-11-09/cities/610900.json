@@ -1,0 +1,79 @@
+{
+  "city": {
+    "cityId": "610900",
+    "cityName": "安康",
+    "cityNameCn": "安康",
+    "cityType": "cities",
+    "disPlayName": "安康",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "陕西省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "hotels": [
+    {
+      "hotelId": "9029386",
+      "hotelName": "全季安康高新区万达酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "610900",
+      "cityName": "安康",
+      "province": "",
+      "hotelCityArea": "汉滨区",
+      "hotelAddress": "高新技术产业开发区高新二路3号(安康大道与高新二路十字北50米路西全季酒店。)",
+      "hotelAddressShort": "高新技术产业开发区高新二路3号",
+      "lat": 32.700487,
+      "lon": 108.971806,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 6, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9012362",
+      "hotelName": "全季安康育才西路三桥酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "610900",
+      "cityName": "安康",
+      "province": "",
+      "hotelCityArea": "汉滨区",
+      "hotelAddress": " 育才西路131-1号三阳商贸综合楼(陕西省安康市汉滨区育才西路131-1号)",
+      "hotelAddressShort": " 育才西路131-1号三阳商贸综合楼",
+      "lat": 32.6798,
+      "lon": 109.016,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 17, 2023 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2,
+      "newUniqueRows": 2,
+      "wrongBrandIds": [],
+      "tryToFind": false,
+      "tryDistance": 0
+    }
+  ],
+  "reportedTotal": 2,
+  "reportedTotals": [
+    2
+  ],
+  "uniqueHotelCount": 2,
+  "pageCount": 1,
+  "elapsedSeconds": 4.99
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "1300311",
+  "success": true,
+  "hotel": {
+    "hotelId": "1300311",
+    "hotelName": "全季长春国际会展中心酒店",
+    "hotelStyle": 2,
+    "cityId": "2201",
+    "cityName": "长春",
+    "hotelAddress": "吉林省长春市经济技术开发区仙台大街8号(全季长春赛德广场酒店位于长春市经济技术开发区仙台大街8号，仙台大街与昆山路交汇，赛德广场北出口沿仙台北行300米即到；)",
+    "lat": 43.8548,
+    "lon": 125.378,
+    "phones": [
+      "0431-85297777"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,23 @@
+{
+  "hotelId": "9035772",
+  "success": false,
+  "hotel": {
+    "hotelId": "9035772",
+    "hotelName": "全季成都高新观东地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": null,
+    "cityName": "成都",
+    "hotelAddress": "成都天府公馆二期东1门7号楼应龙南二路128号(成都天府公馆二期东1门7号楼应龙南二路128号)",
+    "lat": 30.528427,
+    "lon": 104.090228,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

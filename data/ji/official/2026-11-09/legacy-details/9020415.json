@@ -1,0 +1,23 @@
+{
+  "hotelId": "9020415",
+  "success": true,
+  "hotel": {
+    "hotelId": "9020415",
+    "hotelName": "全季-新疆阿克苏库车市水韵天城项目",
+    "hotelStyle": 2,
+    "cityId": "6529",
+    "cityName": "阿克苏地区",
+    "hotelAddress": "福洋路以南长江路以东，水韵天城1~8层",
+    "lat": 41.726614,
+    "lon": 83.008003,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

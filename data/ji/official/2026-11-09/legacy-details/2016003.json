@@ -1,0 +1,25 @@
+{
+  "hotelId": "2016003",
+  "success": true,
+  "hotel": {
+    "hotelId": "2016003",
+    "hotelName": "全季上海松江体育中心酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "乐都路301号（距9号线松江体育中心地铁站2号口316m，步行约5分钟）",
+    "lat": 31.0132,
+    "lon": 121.23,
+    "phones": [
+      "021-37869658"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

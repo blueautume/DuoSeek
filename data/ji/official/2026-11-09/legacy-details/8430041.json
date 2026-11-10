@@ -1,0 +1,25 @@
+{
+  "hotelId": "8430041",
+  "success": true,
+  "hotel": {
+    "hotelId": "8430041",
+    "hotelName": "全季阿克苏酒店",
+    "hotelStyle": 2,
+    "cityId": "6529",
+    "cityName": "阿克苏地区",
+    "hotelAddress": "新疆阿克苏地区阿克苏市红桥街道南昌路15号滨河花园小区宾馆楼",
+    "lat": 41.174023,
+    "lon": 80.251405,
+    "phones": [
+      "0997-2709999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

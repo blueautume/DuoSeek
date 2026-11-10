@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "150430",
+    "cityName": "敖汉旗",
+    "cityNameCn": "敖汉旗",
+    "cityType": "cities",
+    "disPlayName": "敖汉旗(赤峰)",
+    "domestic": true,
+    "parentCity": "赤峰",
+    "provinceName": "内蒙古自治区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "invalid literal for int() with base 10: ''",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 2.77
+}

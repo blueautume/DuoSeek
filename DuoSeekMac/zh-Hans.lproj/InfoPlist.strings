@@ -1,0 +1,4 @@
+"CFBundleDisplayName" = "寻朵";
+"CFBundleName" = "寻朵";
+"NSLocationUsageDescription" = "点击“我的位置”后，寻朵会使用你的位置，在地图上查看附近的亚朵酒店。";
+"NSLocationWhenInUseUsageDescription" = "点击“我的位置”后，寻朵会使用你的位置，在地图上查看附近的亚朵酒店。";

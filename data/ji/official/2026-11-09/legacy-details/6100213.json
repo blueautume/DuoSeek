@@ -1,0 +1,25 @@
+{
+  "hotelId": "6100213",
+  "success": true,
+  "hotel": {
+    "hotelId": "6100213",
+    "hotelName": "全季成都太古里滨江路酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "滨江东路162号(近太古里、春熙路、兰桂坊、九眼桥、四川大学，地铁3号线新南门站C出口步行6分钟即到)",
+    "lat": 30.6455,
+    "lon": 104.079,
+    "phones": [
+      "028-84783777"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

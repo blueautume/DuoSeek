@@ -1,0 +1,23 @@
+{
+  "hotelId": "9011481",
+  "success": true,
+  "hotel": {
+    "hotelId": "9011481",
+    "hotelName": "全季威海乳山银滩银金大道酒店",
+    "hotelStyle": 2,
+    "cityId": "3710",
+    "cityName": "威海",
+    "hotelAddress": "小单家银金大道北侧主楼",
+    "lat": 36.871357,
+    "lon": 121.737069,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

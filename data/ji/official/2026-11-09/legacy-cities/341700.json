@@ -1,0 +1,87 @@
+{
+  "city": {
+    "cityId": "341700",
+    "cityName": "池州",
+    "cityNameCn": "池州",
+    "cityType": "cities",
+    "disPlayName": "池州",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "安徽省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "3417",
+    "cityName": "池州",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9034962",
+      "hotelName": "全季九华山风景区游客服务中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9036267",
+      "hotelName": "全季池州政务中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9029839",
+      "hotelName": "全季池州东至县酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9012231",
+      "hotelName": "全季池州九华山换乘中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9024449",
+      "hotelName": "全季池州青阳大润发酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001428",
+      "hotelName": "全季池州站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9018279",
+      "hotelName": "全季池州石台县人民南路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 7,
+      "reportedPageTotal": 1,
+      "returnedRows": 7,
+      "searchCityId": "3417",
+      "searchCityName": "池州",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 7,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    7
+  ],
+  "uniqueHotelCount": 7
+}

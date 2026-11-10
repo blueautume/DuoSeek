@@ -1,0 +1,23 @@
+{
+  "hotelId": "9019796",
+  "success": true,
+  "hotel": {
+    "hotelId": "9019796",
+    "hotelName": "全季上海奉贤新城南奉公路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "南奉公路8505号3、4幢一楼部分及四楼整层",
+    "lat": 30.916156,
+    "lon": 121.485976,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

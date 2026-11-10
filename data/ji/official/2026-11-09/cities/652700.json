@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "652700",
+    "cityName": "博尔塔拉蒙古自治州",
+    "cityNameCn": "博尔塔拉蒙古自治州",
+    "cityType": "cities",
+    "disPlayName": "博尔塔拉蒙古自治州",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "新疆维吾尔自治区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 10.56
+}

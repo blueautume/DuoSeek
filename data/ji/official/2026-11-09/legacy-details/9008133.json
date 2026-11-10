@@ -1,0 +1,25 @@
+{
+  "hotelId": "9008133",
+  "success": true,
+  "hotel": {
+    "hotelId": "9008133",
+    "hotelName": "全季呼和浩特赛罕万达广场酒店",
+    "hotelStyle": 2,
+    "cityId": "1501",
+    "cityName": "呼和浩特",
+    "hotelAddress": "新华东街与迎新东路交叉口南100米(地铁1号线内蒙古博物馆D出口，内蒙古航天科工集团对面；)",
+    "lat": 40.8344,
+    "lon": 111.726,
+    "phones": [
+      "0471-4316666"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

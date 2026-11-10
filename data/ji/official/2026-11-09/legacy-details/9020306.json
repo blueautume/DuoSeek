@@ -1,0 +1,25 @@
+{
+  "hotelId": "9020306",
+  "success": true,
+  "hotel": {
+    "hotelId": "9020306",
+    "hotelName": "全季德州临邑县邢侗公园酒店",
+    "hotelStyle": 2,
+    "cityId": "371424",
+    "cityName": null,
+    "hotelAddress": "临邑县迎曦大街97号院内西侧(临邑县迎曦大街97号院内西侧)",
+    "lat": 37.1972,
+    "lon": 116.87,
+    "phones": [
+      "0534-4269999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

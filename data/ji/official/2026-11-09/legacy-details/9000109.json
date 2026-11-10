@@ -1,0 +1,25 @@
+{
+  "hotelId": "9000109",
+  "success": true,
+  "hotel": {
+    "hotelId": "9000109",
+    "hotelName": "全季长春吉林大路酒店",
+    "hotelStyle": 2,
+    "cityId": "2201",
+    "cityName": "长春",
+    "hotelAddress": "吉林省长春市二道区吉林大街535号(原长春市老新华印刷厂院内)",
+    "lat": 43.8833,
+    "lon": 125.358,
+    "phones": [
+      "0431-82774999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "9003452",
+  "success": true,
+  "hotel": {
+    "hotelId": "9003452",
+    "hotelName": "全季北京首都师范大学酒店",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "北京市海淀区北洼西里甲22号院1号楼",
+    "lat": 39.935569,
+    "lon": 116.302818,
+    "phones": [
+      "010-88555966"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

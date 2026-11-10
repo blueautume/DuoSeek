@@ -1,0 +1,25 @@
+{
+  "hotelId": "9016766",
+  "success": true,
+  "hotel": {
+    "hotelId": "9016766",
+    "hotelName": "全季威海荣成高铁站酒店",
+    "hotelStyle": 2,
+    "cityId": "3710",
+    "cityName": "威海",
+    "hotelAddress": "威海市荣成市崖头街道黎明北路得润西区1号楼(山东省威海市荣成市崖头街道黎明北路得润西区1号楼)",
+    "lat": 37.155063,
+    "lon": 122.424758,
+    "phones": [
+      "0631-7318000"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,99 @@
+{
+  "city": {
+    "cityId": "654301",
+    "cityName": "阿勒泰",
+    "cityNameCn": "阿勒泰",
+    "cityType": "cities",
+    "disPlayName": "阿勒泰(阿勒泰地区)",
+    "domestic": true,
+    "parentCity": "阿勒泰地区",
+    "provinceName": "新疆维吾尔自治区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "hotels": [
+    {
+      "hotelId": "9026028",
+      "hotelName": "全季阿勒泰体育公园克兰河酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "654300",
+      "cityName": "阿勒泰地区",
+      "province": "",
+      "hotelCityArea": "阿勒泰地区",
+      "hotelAddress": "红墩路东侧，望湖街南侧圣祥雪都汇二号楼一层部分，四至七层全部(雪都不夜城东600米，圣祥雪都汇旁边，翡翠湾小区对面)",
+      "hotelAddressShort": "红墩路东侧，望湖街南侧圣祥雪都汇二号楼一层部分，四至七层全部",
+      "lat": 47.811405,
+      "lon": 88.136478,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Apr 29, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9011996",
+      "hotelName": "全季阿勒泰五百里风情街酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "654300",
+      "cityName": "阿勒泰地区",
+      "province": "",
+      "hotelCityArea": "阿勒泰地区",
+      "hotelAddress": " 惠民路7号阿勒泰风情街11-103号1-7楼(惠民路7号阿勒泰风情街11-103号1层1号)",
+      "hotelAddressShort": " 惠民路7号阿勒泰风情街11-103号1-7楼",
+      "lat": 47.831827,
+      "lon": 88.1349,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Nov 14, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9023712",
+      "hotelName": "全季阿勒泰百货大楼酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "654300",
+      "cityName": "阿勒泰地区",
+      "province": "",
+      "hotelCityArea": "阿勒泰地区",
+      "hotelAddress": "金山北路社区6号华丽汇商业中心1栋全季酒店(金山供水公司对面(老电大位置))",
+      "hotelAddressShort": "金山北路社区6号华丽汇商业中心1栋全季酒店",
+      "lat": 47.857288,
+      "lon": 88.129498,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Nov 23, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3,
+      "newUniqueRows": 3,
+      "wrongBrandIds": [],
+      "tryToFind": false,
+      "tryDistance": 0
+    }
+  ],
+  "reportedTotal": 3,
+  "reportedTotals": [
+    3
+  ],
+  "uniqueHotelCount": 3,
+  "pageCount": 1,
+  "elapsedSeconds": 5.77
+}

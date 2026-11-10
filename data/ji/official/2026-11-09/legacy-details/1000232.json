@@ -1,0 +1,25 @@
+{
+  "hotelId": "1000232",
+  "success": true,
+  "hotel": {
+    "hotelId": "1000232",
+    "hotelName": "全季北京大兴绿地缤纷城酒店",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "北京市大兴区乐园路4号院1号楼(大兴区高米店南 绿地缤纷城东岸)",
+    "lat": 39.7665,
+    "lon": 116.333,
+    "phones": [
+      "010-68151666"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

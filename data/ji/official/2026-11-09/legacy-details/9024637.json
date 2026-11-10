@@ -1,0 +1,23 @@
+{
+  "hotelId": "9024637",
+  "success": true,
+  "hotel": {
+    "hotelId": "9024637",
+    "hotelName": "全季-北京房山区政府项目",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "良乡西潞北大街89号1号楼1层局部，5-7层全部及顶层",
+    "lat": 39.739026,
+    "lon": 116.136615,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

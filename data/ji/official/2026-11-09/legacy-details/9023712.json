@@ -1,0 +1,23 @@
+{
+  "hotelId": "9023712",
+  "success": true,
+  "hotel": {
+    "hotelId": "9023712",
+    "hotelName": "全季-新疆阿勒泰阿勒泰华丽汇商业中心项目",
+    "hotelStyle": 2,
+    "cityId": "6543",
+    "cityName": "阿勒泰地区",
+    "hotelAddress": "金山北路社区6号华丽汇商业综合体酒店一层局部，二层局部，四至七层全部",
+    "lat": 47.857288,
+    "lon": 88.129498,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,23 @@
+{
+  "hotelId": "9022445",
+  "success": true,
+  "hotel": {
+    "hotelId": "9022445",
+    "hotelName": "全季-四川乐山市中乐山祥瑞里项目项目",
+    "hotelStyle": 2,
+    "cityId": "5111",
+    "cityName": "乐山",
+    "hotelAddress": "太白路863号一层部分，20-25层",
+    "lat": 29.59862,
+    "lon": 103.716212,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

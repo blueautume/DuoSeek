@@ -1,0 +1,25 @@
+{
+  "hotelId": "9010741",
+  "success": true,
+  "hotel": {
+    "hotelId": "9010741",
+    "hotelName": "全季阜阳临泉县政府酒店",
+    "hotelStyle": 2,
+    "cityId": "341221",
+    "cityName": "临泉{阜阳}",
+    "hotelAddress": "光明路与幸福路交叉口景宫广场7栋(安徽省阜阳市临泉县城南街道晶宫广场7栋1层21层-25层)",
+    "lat": 33.0334,
+    "lon": 115.261,
+    "phones": [
+      "0558-6217777"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

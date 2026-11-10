@@ -1,0 +1,25 @@
+{
+  "hotelId": "9019949",
+  "success": true,
+  "hotel": {
+    "hotelId": "9019949",
+    "hotelName": "全季日照安泰广场大学城酒店",
+    "hotelStyle": 2,
+    "cityId": "3711",
+    "cityName": "日照",
+    "hotelAddress": "山东省日照市山东路与枣庄路交汇处商务综合楼1-7层（除东侧沿街1、2层5户商务综合楼）",
+    "lat": 35.4328,
+    "lon": 119.518,
+    "phones": [
+      "0633-8688888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

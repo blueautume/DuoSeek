@@ -1,0 +1,25 @@
+{
+  "hotelId": "2760006",
+  "success": true,
+  "hotel": {
+    "hotelId": "2760006",
+    "hotelName": "全季临沂金雀山路酒店",
+    "hotelStyle": 2,
+    "cityId": "3713",
+    "cityName": "临沂",
+    "hotelAddress": "金雀山路139号(金雀山路与开源路交汇处)",
+    "lat": 35.0509,
+    "lon": 118.321,
+    "phones": [
+      "0539-7976777"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

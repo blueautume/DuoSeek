@@ -1,0 +1,25 @@
+{
+  "hotelId": "9006866",
+  "success": true,
+  "hotel": {
+    "hotelId": "9006866",
+    "hotelName": "全季日照海曲中路酒店",
+    "hotelStyle": 2,
+    "cityId": "3711",
+    "cityName": "日照",
+    "hotelAddress": "东港区海曲中路77号(酒店位于日照市主干道。距日照高铁西站6.3公里，开车15分钟。距日照火车站5.7公里，开车20分钟。距日照山子河机场14公里，开车约30分钟。周围有东港区区政府，日照市中心医院，利群商厦，百货大楼等。)",
+    "lat": 35.423,
+    "lon": 119.478,
+    "phones": [
+      "0633-2288808"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

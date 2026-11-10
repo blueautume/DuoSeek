@@ -1,0 +1,25 @@
+{
+  "hotelId": "2011996",
+  "success": true,
+  "hotel": {
+    "hotelId": "2011996",
+    "hotelName": "全季上海莘庄酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "莘北路505号（莘北路与西环路交叉口，距离龙之梦商场1.3公里）(莘北路与西环路交叉口)",
+    "lat": 31.1108,
+    "lon": 121.364,
+    "phones": [
+      "021-65899998"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

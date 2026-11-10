@@ -1,0 +1,25 @@
+{
+  "hotelId": "9000630",
+  "success": true,
+  "hotel": {
+    "hotelId": "9000630",
+    "hotelName": "全季资阳松达广场酒店",
+    "hotelStyle": 2,
+    "cityId": "5120",
+    "cityName": "资阳",
+    "hotelAddress": "骏兴路10号(近松达广场)",
+    "lat": 30.1185,
+    "lon": 104.64,
+    "phones": [
+      "028-23060999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

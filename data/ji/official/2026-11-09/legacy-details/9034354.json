@@ -1,0 +1,23 @@
+{
+  "hotelId": "9034354",
+  "success": false,
+  "hotel": {
+    "hotelId": "9034354",
+    "hotelName": "全季成都电子科大清水河校区酒店",
+    "hotelStyle": 2,
+    "cityId": null,
+    "cityName": "成都",
+    "hotelAddress": "天骄路555号2栋2单元1层局部、7-12层全部(距离地铁6号线红高路站1.4km，距离龙湖时代天街购物中心800米)",
+    "lat": 30.758937,
+    "lon": 103.925616,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

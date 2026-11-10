@@ -1,0 +1,23 @@
+{
+  "hotelId": "9023924",
+  "success": true,
+  "hotel": {
+    "hotelId": "9023924",
+    "hotelName": "全季-上海青浦赵巷项目",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "上海市青浦区盈港东路4639弄4号楼",
+    "lat": 31.164923,
+    "lon": 121.231402,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

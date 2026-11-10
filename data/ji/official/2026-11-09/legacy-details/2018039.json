@@ -1,0 +1,25 @@
+{
+  "hotelId": "2018039",
+  "success": true,
+  "hotel": {
+    "hotelId": "2018039",
+    "hotelName": "全季上海丰庄酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "丰庄路550弄-88号(原上海喜登门宾馆)",
+    "lat": 31.2508,
+    "lon": 121.368,
+    "phones": [
+      "021-59190111"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

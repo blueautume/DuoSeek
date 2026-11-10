@@ -1,0 +1,23 @@
+{
+  "hotelId": "9023172",
+  "success": true,
+  "hotel": {
+    "hotelId": "9023172",
+    "hotelName": "全季-四川凉山会东金环广场项目",
+    "hotelStyle": 2,
+    "cityId": "5134",
+    "cityName": "凉山彝族自治州",
+    "hotelAddress": "金江街道和平街金环广场1号楼1、4、5、6、7层",
+    "lat": 26.631185,
+    "lon": 102.58486,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

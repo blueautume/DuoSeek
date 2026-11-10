@@ -1,0 +1,23 @@
+{
+  "hotelId": "9014024",
+  "success": true,
+  "hotel": {
+    "hotelId": "9014024",
+    "hotelName": "全季北京亦庄经济开发区荣昌东街地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "经济技术开发区56号街区56C1地块信驰大厦南座",
+    "lat": 39.775671,
+    "lon": 116.517295,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

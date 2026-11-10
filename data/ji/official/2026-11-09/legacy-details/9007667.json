@@ -1,0 +1,25 @@
+{
+  "hotelId": "9007667",
+  "success": true,
+  "hotel": {
+    "hotelId": "9007667",
+    "hotelName": "全季泸州步步高广场酒店",
+    "hotelStyle": 2,
+    "cityId": "5105",
+    "cityName": "泸州",
+    "hotelAddress": "龙南路629号",
+    "lat": 28.895296,
+    "lon": 105.435368,
+    "phones": [
+      "0830-6661999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

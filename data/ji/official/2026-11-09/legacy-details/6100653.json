@@ -1,0 +1,25 @@
+{
+  "hotelId": "6100653",
+  "success": true,
+  "hotel": {
+    "hotelId": "6100653",
+    "hotelName": "全季成都双流机场酒店",
+    "hotelStyle": 2,
+    "cityId": "510122",
+    "cityName": "双流(成都)",
+    "hotelAddress": "白衣上街177号(成都市双流县白衣上街177号5栋1单元)",
+    "lat": 30.597464,
+    "lon": 103.911228,
+    "phones": [
+      "028-80205666"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

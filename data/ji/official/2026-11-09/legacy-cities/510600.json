@@ -1,0 +1,63 @@
+{
+  "city": {
+    "cityId": "510600",
+    "cityName": "德阳",
+    "cityNameCn": "德阳",
+    "cityType": "cities",
+    "disPlayName": "德阳",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "四川省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "5106",
+    "cityName": "德阳",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9034325",
+      "hotelName": "全季德阳文庙广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9040998",
+      "hotelName": "全季德阳五洲广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9018907",
+      "hotelName": "全季德阳万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 3,
+      "reportedPageTotal": 1,
+      "returnedRows": 3,
+      "searchCityId": "5106",
+      "searchCityName": "德阳",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 3,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    3
+  ],
+  "uniqueHotelCount": 3
+}

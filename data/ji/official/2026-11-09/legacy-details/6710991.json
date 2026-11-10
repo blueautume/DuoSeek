@@ -1,0 +1,25 @@
+{
+  "hotelId": "6710991",
+  "success": true,
+  "hotel": {
+    "hotelId": "6710991",
+    "hotelName": "全季大理洱海泰安路酒店",
+    "hotelStyle": 2,
+    "cityId": "532901",
+    "cityName": "大理",
+    "hotelAddress": "下关镇泰安南路16号(惠丰新城曲靖商业银行旁边)",
+    "lat": 25.5796,
+    "lon": 100.228,
+    "phones": [
+      "0872-2202999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

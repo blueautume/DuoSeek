@@ -1,0 +1,25 @@
+{
+  "hotelId": "2002315",
+  "success": true,
+  "hotel": {
+    "hotelId": "2002315",
+    "hotelName": "全季上海交大东川路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "沪闵路445号(酒店入口在东川路上)(东川路上，近东川路地铁站)",
+    "lat": 31.014462,
+    "lon": 121.423339,
+    "phones": [
+      "021-60292355"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

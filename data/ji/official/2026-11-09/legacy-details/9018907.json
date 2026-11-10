@@ -1,0 +1,23 @@
+{
+  "hotelId": "9018907",
+  "success": true,
+  "hotel": {
+    "hotelId": "9018907",
+    "hotelName": "全季德阳万达广场酒店",
+    "hotelStyle": 2,
+    "cityId": "5106",
+    "cityName": "德阳",
+    "hotelAddress": "庐山北路一段38号万达广场项目11栋1、25、26、27、28层",
+    "lat": 31.16023,
+    "lon": 104.414329,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

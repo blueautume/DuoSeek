@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "340300",
+    "cityName": "蚌埠",
+    "cityNameCn": "蚌埠",
+    "cityType": "cities",
+    "disPlayName": "蚌埠",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "安徽省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 11.3
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "6500318",
+  "success": true,
+  "hotel": {
+    "hotelId": "6500318",
+    "hotelName": "全季昆明学府路酒店",
+    "hotelStyle": 2,
+    "cityId": "5301",
+    "cityName": "昆明",
+    "hotelAddress": "五华区虹山东路318号距地铁四号线金鼎山北路站500米(学府路和虹山东路交叉口)",
+    "lat": 25.0636,
+    "lon": 102.687,
+    "phones": [
+      "0871-68163555"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

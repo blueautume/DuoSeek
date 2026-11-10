@@ -1,0 +1,25 @@
+{
+  "hotelId": "9010415",
+  "success": true,
+  "hotel": {
+    "hotelId": "9010415",
+    "hotelName": "全季成都青白江凤凰湖酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "凤凰东一路33号(大湾中学附近、蝴蝶洲小区附近)",
+    "lat": 30.883,
+    "lon": 104.281,
+    "phones": [
+      "028-85660399"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

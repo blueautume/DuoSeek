@@ -1,0 +1,25 @@
+{
+  "hotelId": "9016532",
+  "success": true,
+  "hotel": {
+    "hotelId": "9016532",
+    "hotelName": "全季临沂兰山绿爱小镇酒店",
+    "hotelStyle": 2,
+    "cityId": "3713",
+    "cityName": "临沂",
+    "hotelAddress": "经济开发区大阳路绿爱小镇2#楼(山东省临沂市兰山区龙盛路与大阳路交汇处东100米)",
+    "lat": 35.0856,
+    "lon": 118.216,
+    "phones": [
+      "0539-8970777"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "9013925",
+  "success": true,
+  "hotel": {
+    "hotelId": "9013925",
+    "hotelName": "全季天津西青开发区赛达国际工业城酒店",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "经济技术开发区国际工业城B8座(天津市西青区赛达国际工业城B8栋)",
+    "lat": 38.9716,
+    "lon": 117.232,
+    "phones": [
+      "022-23871666"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

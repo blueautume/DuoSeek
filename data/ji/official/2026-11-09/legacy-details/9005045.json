@@ -1,0 +1,25 @@
+{
+  "hotelId": "9005045",
+  "success": true,
+  "hotel": {
+    "hotelId": "9005045",
+    "hotelName": "全季长春新天地长春大街酒店",
+    "hotelStyle": 2,
+    "cityId": "2201",
+    "cityName": "长春",
+    "hotelAddress": "长春南关区大马路1065号(近重庆路)",
+    "lat": 43.8932,
+    "lon": 125.34,
+    "phones": [
+      "0431-84978999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

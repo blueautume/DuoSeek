@@ -1,0 +1,23 @@
+{
+  "hotelId": "9029719",
+  "success": false,
+  "hotel": {
+    "hotelId": "9029719",
+    "hotelName": "全季阿克苏新和玫瑰商业中心酒店",
+    "hotelStyle": 2,
+    "cityId": "652900",
+    "cityName": "阿克苏地区",
+    "hotelAddress": "友谊路南侧、迎宾路以东新和丽商商业综合体项目1层部分9-16层全部(位于都护水韵公园西侧，益康都护豪庭小区正对面，宝地迎宾花园小区)",
+    "lat": 41.553143,
+    "lon": 82.601015,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "540326",
+    "cityName": "八宿县",
+    "cityNameCn": "八宿县",
+    "cityType": "cities",
+    "disPlayName": "八宿县(昌都)",
+    "domestic": true,
+    "parentCity": "昌都",
+    "provinceName": "西藏自治区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 11.63
+}

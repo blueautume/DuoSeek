@@ -1,0 +1,81 @@
+{
+  "city": {
+    "cityId": "513300",
+    "cityName": "甘孜藏族自治州",
+    "cityNameCn": "甘孜藏族自治州",
+    "cityType": "cities",
+    "disPlayName": "甘孜藏族自治州",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "四川省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "5133",
+    "cityName": "甘孜州",
+    "method": "name_checked_official_legacy_id"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9027602",
+      "hotelName": "全季甘孜州雅江县酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9031573",
+      "hotelName": "全季甘孜康定酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9034239",
+      "hotelName": "全季稻城亚丁酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9022511",
+      "hotelName": "全季康定新都桥摄影天堂小镇酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9022535",
+      "hotelName": "全季康定新都桥318国道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9022537",
+      "hotelName": "全季甘孜巴塘318国道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 6,
+      "reportedPageTotal": 1,
+      "returnedRows": 6,
+      "searchCityId": "5133",
+      "searchCityName": "甘孜州",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 6,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    6
+  ],
+  "uniqueHotelCount": 6
+}

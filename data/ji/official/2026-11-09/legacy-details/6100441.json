@@ -1,0 +1,25 @@
+{
+  "hotelId": "6100441",
+  "success": true,
+  "hotel": {
+    "hotelId": "6100441",
+    "hotelName": "全季成都四川大学酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "新南路118号百脑汇资讯广场七层至十一层整层(百脑汇资讯广场，紧邻全国著名学府——四川大学总部及西南地区著名计算机软件卖场集中地：数码广场、东华电脑城及百脑汇毗邻。地铁3号线出A站口步行100米即可到达酒店一楼电梯口)",
+    "lat": 30.6349,
+    "lon": 104.076,
+    "phones": [
+      "028-63927766"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

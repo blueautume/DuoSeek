@@ -1,0 +1,105 @@
+{
+  "city": {
+    "cityId": "371400",
+    "cityName": "德州",
+    "cityNameCn": "德州",
+    "cityType": "cities",
+    "disPlayName": "德州",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "山东省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "3714",
+    "cityName": "德州",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9028677",
+      "hotelName": "全季德州万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9030108",
+      "hotelName": "全季德州乐陵星光大道影视城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9029107",
+      "hotelName": "全季德州武城县政府酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9011754",
+      "hotelName": "全季德州禹城德百广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9013902",
+      "hotelName": "全季德州陵城区信业商厦酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9007616",
+      "hotelName": "全季德州晶华大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9020306",
+      "hotelName": "全季德州临邑县邢侗公园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001286",
+      "hotelName": "全季德州湖滨中大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2530781",
+      "hotelName": "全季德州开发区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9025057",
+      "hotelName": "全季德州市政府酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 10,
+      "reportedPageTotal": 1,
+      "returnedRows": 10,
+      "searchCityId": "3714",
+      "searchCityName": "德州",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 10,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    10
+  ],
+  "uniqueHotelCount": 10
+}

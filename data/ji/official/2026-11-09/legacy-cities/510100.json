@@ -1,0 +1,840 @@
+{
+  "city": {
+    "cityId": "510100",
+    "cityName": "成都",
+    "cityNameCn": "成都",
+    "cityType": "cities",
+    "disPlayName": "成都",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "四川省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "5101",
+    "cityName": "成都",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9022940",
+      "hotelName": "全季成都天府西博城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9024461",
+      "hotelName": "全季成都龙泉驿大运会体育中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9025111",
+      "hotelName": "全季成都高新西区百草路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9026138",
+      "hotelName": "全季成都三河场锦门景区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9026464",
+      "hotelName": "全季成都高新汇融国际广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9026560",
+      "hotelName": "全季成都西南财大地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9028251",
+      "hotelName": "全季成都天府新区二江寺地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9028415",
+      "hotelName": "全季成都牛王庙地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9028563",
+      "hotelName": "全季成都高新张家寺地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9028570",
+      "hotelName": "全季成都崇州市政府酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9028689",
+      "hotelName": "全季成都华阳海昌路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9028802",
+      "hotelName": "全季成都环球中心天府一街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9028999",
+      "hotelName": "全季成都杜甫草堂西南财大光华校区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9029150",
+      "hotelName": "全季成都武侯祠红牌楼地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9029246",
+      "hotelName": "全季成都龙泉驿吾悦广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9029874",
+      "hotelName": "全季成都天府国际生物城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9029975",
+      "hotelName": "全季成都东郊记忆建设路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9030463",
+      "hotelName": "全季成都天府广场华西医院酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9031572",
+      "hotelName": "全季成都高新保税区龙湖蜀新天街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9031763",
+      "hotelName": "全季成都龙泉承和汽车产业园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9032096",
+      "hotelName": "全季成都一品天下蜀汉路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9032551",
+      "hotelName": "全季成都万象城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9032552",
+      "hotelName": "全季成都武侯太平园地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9032867",
+      "hotelName": "全季成都太古里红星桥酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9032898",
+      "hotelName": "全季成都双流机场空港国际城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9032921",
+      "hotelName": "全季成都天府机场空港酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9033355",
+      "hotelName": "全季成都天府新区麓湖酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9033396",
+      "hotelName": "全季成都西博城兴隆湖湿地公园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9033491",
+      "hotelName": "全季成都四川大学华西医院酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9033808",
+      "hotelName": "全季成都龙潭工业园威灵地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9034176",
+      "hotelName": "全季成都太古里春熙路中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9034334",
+      "hotelName": "全季成都邛崃凤凰大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9034354",
+      "hotelName": "全季成都电子科大清水河校区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9034688",
+      "hotelName": "全季成都火车南站金融城东酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9034765",
+      "hotelName": "全季成都一品天下地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9034806",
+      "hotelName": "全季成都省体育馆四川大学望江校区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9035413",
+      "hotelName": "全季简阳文体中心城市候机楼酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9035710",
+      "hotelName": "全季成都太古里望平街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9035772",
+      "hotelName": "全季成都高新观东地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9036478",
+      "hotelName": "全季成都省体育馆衣冠庙地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9037056",
+      "hotelName": "全季成都环球中心天府二街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9037225",
+      "hotelName": "全季成都双流国际机场西航港大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9037338",
+      "hotelName": "全季成都环球中心金融城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9037367",
+      "hotelName": "全季成都东郊记忆电子科大酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9037924",
+      "hotelName": "全季成都春熙路太升南路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9038143",
+      "hotelName": "全季成都高新保税区尚锦路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9038916",
+      "hotelName": "全季成都天府五街华府大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9039865",
+      "hotelName": "全季成都金融城双子塔酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9021545",
+      "hotelName": "全季成都永丰神仙树酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9021792",
+      "hotelName": "全季成都温江国色天乡酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8916262",
+      "hotelName": "全季成都火车东站绿地468酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9003984",
+      "hotelName": "全季成都火车南站西路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9010415",
+      "hotelName": "全季成都青白江凤凰湖酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001207",
+      "hotelName": "全季成都火车东站东广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6100723",
+      "hotelName": "全季成都宽窄巷子西酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9021170",
+      "hotelName": "全季成都四川大学林荫街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001916",
+      "hotelName": "全季成都欢乐谷酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6100653",
+      "hotelName": "全季成都双流机场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8916260",
+      "hotelName": "全季成都牛市口酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6117301",
+      "hotelName": "全季成都高新酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6120001",
+      "hotelName": "全季成都武侯新城西部智谷酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6117313",
+      "hotelName": "全季成都高新电子科大酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9012557",
+      "hotelName": "全季成都青羊万达光华大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9009691",
+      "hotelName": "全季成都双流机场航站楼酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9006617",
+      "hotelName": "全季成都339天府熊猫塔新鸿路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9007434",
+      "hotelName": "全季成都龙泉经开区汽车城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9014158",
+      "hotelName": "全季成都武侯祠高升桥路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6100441",
+      "hotelName": "全季成都四川大学酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6100931",
+      "hotelName": "全季成都武侯祠玉林西路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9004788",
+      "hotelName": "全季成都四川师范大学酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9011010",
+      "hotelName": "全季成都宽窄巷子酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9016932",
+      "hotelName": "全季成都高新天府三街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000739",
+      "hotelName": "全季成都金楠天街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001635",
+      "hotelName": "全季成都金牛万达酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9008135",
+      "hotelName": "全季成都339天府熊猫塔中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9004445",
+      "hotelName": "全季成都宽窄巷子省骨科医院地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9002950",
+      "hotelName": "全季成都火车东站奥园广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9016721",
+      "hotelName": "全季成都万象城玉双路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001783",
+      "hotelName": "全季成都省体育馆玉林路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6100654",
+      "hotelName": "全季成都九眼桥东大街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9008994",
+      "hotelName": "全季成都西博城科学城中路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000643",
+      "hotelName": "全季成都太古里中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9013380",
+      "hotelName": "全季成都新津工业园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9004262",
+      "hotelName": "全季成都九眼桥城市音乐厅酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8916334",
+      "hotelName": "全季成都华西武侯祠大街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6100204",
+      "hotelName": "全季成都天府广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6100145",
+      "hotelName": "全季成都天府广场人民中路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001195",
+      "hotelName": "全季成都华西人民南路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6100156",
+      "hotelName": "全季成都西南石油大学酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6100814",
+      "hotelName": "全季成都昭觉寺地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9008859",
+      "hotelName": "全季成都新都工业区大港路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9017925",
+      "hotelName": "全季成都宽窄巷子中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6100414",
+      "hotelName": "全季成都武侯祠酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6100213",
+      "hotelName": "全季成都太古里滨江路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6100583",
+      "hotelName": "全季成都火车东站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9005488",
+      "hotelName": "全季成都宽窄巷子琴台路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9009684",
+      "hotelName": "全季成都红星桥地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9008979",
+      "hotelName": "全季成都春熙路步行街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9009195",
+      "hotelName": "全季成都天府机场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001247",
+      "hotelName": "全季成都春熙路天府广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6100154",
+      "hotelName": "全季成都春熙路顺城大街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9022902",
+      "hotelName": "全季成都四川大学领事馆路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9023179",
+      "hotelName": "全季成都彭州望蜀里酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9023929",
+      "hotelName": "全季成都高新警官学院酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9024427",
+      "hotelName": "全季成都武侯新城簇桥酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9025243",
+      "hotelName": "全季成都温江大学城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9025253",
+      "hotelName": "全季成都东郊记忆酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9025434",
+      "hotelName": "全季成都金牛万达荷花池酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9026470",
+      "hotelName": "全季成都熊猫基地龙潭寺酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9026719",
+      "hotelName": "全季成都九眼桥顺江路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9026726",
+      "hotelName": "全季成都华西医院省体育馆地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9026823",
+      "hotelName": "全季成都宽窄巷子抚琴地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6100371",
+      "hotelName": "全季成都盛大国际酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "8000010",
+      "hotelName": "全季成都环球中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "6100418",
+      "hotelName": "全季成都新会展中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "6100162",
+      "hotelName": "全季成都春熙路IFS国金中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 116,
+      "reportedPageTotal": 12,
+      "returnedRows": 10,
+      "searchCityId": "5101",
+      "searchCityName": "成都",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 2,
+      "reportedTotal": 116,
+      "reportedPageTotal": 12,
+      "returnedRows": 10,
+      "searchCityId": "5101",
+      "searchCityName": "成都",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 3,
+      "reportedTotal": 116,
+      "reportedPageTotal": 12,
+      "returnedRows": 10,
+      "searchCityId": "5101",
+      "searchCityName": "成都",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 4,
+      "reportedTotal": 116,
+      "reportedPageTotal": 12,
+      "returnedRows": 10,
+      "searchCityId": "5101",
+      "searchCityName": "成都",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 5,
+      "reportedTotal": 116,
+      "reportedPageTotal": 12,
+      "returnedRows": 10,
+      "searchCityId": "5101",
+      "searchCityName": "成都",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 6,
+      "reportedTotal": 116,
+      "reportedPageTotal": 12,
+      "returnedRows": 10,
+      "searchCityId": "5101",
+      "searchCityName": "成都",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 7,
+      "reportedTotal": 116,
+      "reportedPageTotal": 12,
+      "returnedRows": 10,
+      "searchCityId": "5101",
+      "searchCityName": "成都",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 8,
+      "reportedTotal": 116,
+      "reportedPageTotal": 12,
+      "returnedRows": 10,
+      "searchCityId": "5101",
+      "searchCityName": "成都",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 9,
+      "reportedTotal": 116,
+      "reportedPageTotal": 12,
+      "returnedRows": 10,
+      "searchCityId": "5101",
+      "searchCityName": "成都",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 10,
+      "reportedTotal": 116,
+      "reportedPageTotal": 12,
+      "returnedRows": 10,
+      "searchCityId": "5101",
+      "searchCityName": "成都",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 11,
+      "reportedTotal": 116,
+      "reportedPageTotal": 12,
+      "returnedRows": 10,
+      "searchCityId": "5101",
+      "searchCityName": "成都",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 12,
+      "reportedTotal": 116,
+      "reportedPageTotal": 12,
+      "returnedRows": 6,
+      "searchCityId": "5101",
+      "searchCityName": "成都",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 116,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    116
+  ],
+  "uniqueHotelCount": 116
+}

@@ -1,0 +1,23 @@
+{
+  "hotelId": "9035930",
+  "success": false,
+  "hotel": {
+    "hotelId": "9035930",
+    "hotelName": "全季安顺西站迎宾路酒店",
+    "hotelStyle": 2,
+    "cityId": "520400",
+    "cityName": "安顺",
+    "hotelAddress": "安顺市开发区迎宾路30号(酒店停车场位于酒店正门口左侧地下停车场，可乘坐电梯直达酒店一层大堂)",
+    "lat": 26.22829,
+    "lon": 105.89265,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

@@ -1,0 +1,23 @@
+{
+  "hotelId": "9003984",
+  "success": true,
+  "hotel": {
+    "hotelId": "9003984",
+    "hotelName": "全季成都火车南站西路酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "四川省成都市高新新盛路16号",
+    "lat": 30.595404,
+    "lon": 104.032114,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

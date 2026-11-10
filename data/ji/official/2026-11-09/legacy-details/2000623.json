@@ -1,0 +1,25 @@
+{
+  "hotelId": "2000623",
+  "success": true,
+  "hotel": {
+    "hotelId": "2000623",
+    "hotelName": "全季上海长风公园酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "丹巴路28弄26号(近光复西路)",
+    "lat": 31.2218,
+    "lon": 121.382,
+    "phones": [
+      "021-32508300"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

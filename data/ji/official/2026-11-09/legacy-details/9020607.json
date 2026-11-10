@@ -1,0 +1,23 @@
+{
+  "hotelId": "9020607",
+  "success": true,
+  "hotel": {
+    "hotelId": "9020607",
+    "hotelName": "全季通辽明仁大街酒店",
+    "hotelStyle": 2,
+    "cityId": "1505",
+    "cityName": "通辽",
+    "hotelAddress": "明仁办事处西苑二区A#楼1层局部，2-6层整体",
+    "lat": 43.613794,
+    "lon": 122.258034,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

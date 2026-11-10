@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "131081",
+    "cityName": "霸州",
+    "cityNameCn": "霸州",
+    "cityType": "cities",
+    "disPlayName": "霸州(廊坊)",
+    "domestic": true,
+    "parentCity": "廊坊",
+    "provinceName": "河北省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 13.15
+}

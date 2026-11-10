@@ -1,0 +1,25 @@
+{
+  "hotelId": "2300225",
+  "success": true,
+  "hotel": {
+    "hotelId": "2300225",
+    "hotelName": "全季合肥桐城路酒店",
+    "hotelStyle": 2,
+    "cityId": "3401",
+    "cityName": "合肥",
+    "hotelAddress": "桐城南路428号(桐城路与黄山路交口北侧50米)",
+    "lat": 31.843173,
+    "lon": 117.281154,
+    "phones": [
+      "0551-63868787"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

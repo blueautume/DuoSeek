@@ -1,0 +1,25 @@
+{
+  "hotelId": "2011056",
+  "success": true,
+  "hotel": {
+    "hotelId": "2011056",
+    "hotelName": "全季上海虹桥机场沪青平公路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "航新路618号（距离虹桥火车站4.9公里）(近沪青平公路（尊敬的宾客您好！至2023年1月18日至25日接送机服务暂停服务，26日正常接送。给您带来不便敬请谅解！谢谢！）)",
+    "lat": 31.1748,
+    "lon": 121.345,
+    "phones": [
+      "021-64785558"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

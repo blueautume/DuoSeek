@@ -1,0 +1,23 @@
+{
+  "hotelId": "9026719",
+  "success": false,
+  "hotel": {
+    "hotelId": "9026719",
+    "hotelName": "全季成都九眼桥顺江路地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": null,
+    "cityName": "成都",
+    "hotelAddress": "莲花新区北二巷2号1栋(四川师范大学附属中学对面20米（海椒市街）)",
+    "lat": 30.632648,
+    "lon": 104.100791,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

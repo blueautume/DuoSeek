@@ -1,0 +1,25 @@
+{
+  "hotelId": "8000395",
+  "success": true,
+  "hotel": {
+    "hotelId": "8000395",
+    "hotelName": "全季上海商城路地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "浦东南路1078号1088广场9楼（9号线商城路站3号出口对面200米）(邻近地铁9号线3号口马路对面，步行200米即可到达酒店，2号线东昌路站4号口左转步行6分钟到达酒店，公交路线181.338.339583.783，10分钟内即可抵达陆家嘴中心位置，交通出行很便捷。)",
+    "lat": 31.2282,
+    "lon": 121.515,
+    "phones": [
+      "021-62368899"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

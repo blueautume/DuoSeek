@@ -1,0 +1,25 @@
+{
+  "hotelId": "9001416",
+  "success": true,
+  "hotel": {
+    "hotelId": "9001416",
+    "hotelName": "全季天津大学鞍山西道酒店",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "天津市南开区鞍山西道259号学湖里小区31、32号楼(鞍山西道与南丰路交口，时代数码广场旁)",
+    "lat": 39.1135,
+    "lon": 117.165,
+    "phones": [
+      "022-87389898"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

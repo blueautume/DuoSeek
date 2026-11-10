@@ -1,0 +1,25 @@
+{
+  "hotelId": "9008342",
+  "success": true,
+  "hotel": {
+    "hotelId": "9008342",
+    "hotelName": "全季呼和浩特金桥开发区酒店",
+    "hotelStyle": 2,
+    "cityId": "1501",
+    "cityName": "呼和浩特",
+    "hotelAddress": "呼和浩特市赛罕区呼伦贝尔南路582号(公务员小区西门南侧80米)",
+    "lat": 40.7838,
+    "lon": 111.695,
+    "phones": [
+      "0471-3900006"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

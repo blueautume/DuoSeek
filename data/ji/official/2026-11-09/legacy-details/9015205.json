@@ -1,0 +1,25 @@
+{
+  "hotelId": "9015205",
+  "success": true,
+  "hotel": {
+    "hotelId": "9015205",
+    "hotelName": "全季上海徐家汇南丹路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "徐虹中路20号1幢(近4号线宜山路5号口步行50米/9号线/3号线宜山路5号口出口步行50米)",
+    "lat": 31.187772,
+    "lon": 121.424488,
+    "phones": [
+      "021-54358878"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

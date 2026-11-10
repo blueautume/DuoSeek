@@ -1,0 +1,25 @@
+{
+  "hotelId": "2000326",
+  "success": true,
+  "hotel": {
+    "hotelId": "2000326",
+    "hotelName": "全季上海徐家汇肇嘉浜路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "肇嘉浜路221号(地铁12号线、9号线嘉善路站2号口出直行100米)",
+    "lat": 31.203129,
+    "lon": 121.463041,
+    "phones": [
+      "021-64270808"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

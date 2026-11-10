@@ -1,0 +1,25 @@
+{
+  "hotelId": "9000273",
+  "success": true,
+  "hotel": {
+    "hotelId": "9000273",
+    "hotelName": "全季天津武清佛罗伦萨小镇酒店",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "天津市武清区黄庄街道前进道南侧汇鑫商务广场2号楼",
+    "lat": 39.376601,
+    "lon": 117.006619,
+    "phones": [
+      "022-60527777"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,23 @@
+{
+  "hotelId": "9033138",
+  "success": false,
+  "hotel": {
+    "hotelId": "9033138",
+    "hotelName": "全季阿勒泰可可托海文化西路酒店",
+    "hotelStyle": 2,
+    "cityId": "654300",
+    "cityName": "阿勒泰地区",
+    "hotelAddress": "新疆阿勒泰地区富蕴县可可托海镇文化西路105号(酒店距离三号坑较近)",
+    "lat": 47.220169,
+    "lon": 89.812767,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

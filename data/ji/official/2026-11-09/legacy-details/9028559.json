@@ -1,0 +1,23 @@
+{
+  "hotelId": "9028559",
+  "success": false,
+  "hotel": {
+    "hotelId": "9028559",
+    "hotelName": "全季北京西红门新发地酒店",
+    "hotelStyle": 2,
+    "cityId": null,
+    "cityName": "北京",
+    "hotelAddress": "大兴区欣荣北大街与京良路交叉口东120 米(大兴区欣荣北大街与京良路交叉口东120 米)",
+    "lat": 39.801109,
+    "lon": 116.335695,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

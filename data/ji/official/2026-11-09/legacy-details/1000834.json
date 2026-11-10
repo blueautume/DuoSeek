@@ -1,0 +1,25 @@
+{
+  "hotelId": "1000834",
+  "success": true,
+  "hotel": {
+    "hotelId": "1000834",
+    "hotelName": "全季北京中关村科技大学酒店",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "北京市海淀区志新东路14-4号(北京市海淀区志新东路14-4号)",
+    "lat": 39.9921,
+    "lon": 116.369,
+    "phones": [
+      "010-62660890"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

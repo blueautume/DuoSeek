@@ -1,0 +1,25 @@
+{
+  "hotelId": "9000632",
+  "success": true,
+  "hotel": {
+    "hotelId": "9000632",
+    "hotelName": "全季上海龙柏新村地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "金汇路463弄28号B幢1-4层(距离10号龙柏新村地铁站2号口200米(龙柏新村地铁站2号口出来右转直行200米至马路对面金石广场内)",
+    "lat": 31.1784,
+    "lon": 121.373,
+    "phones": [
+      "021-60939878"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

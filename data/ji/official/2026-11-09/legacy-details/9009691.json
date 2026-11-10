@@ -1,0 +1,25 @@
+{
+  "hotelId": "9009691",
+  "success": true,
+  "hotel": {
+    "hotelId": "9009691",
+    "hotelName": "全季成都双流机场航站楼酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "成都市双流区机场路常乐一段17号6栋(机场辅道旁)",
+    "lat": 30.5711,
+    "lon": 103.98,
+    "phones": [
+      "028-64555888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

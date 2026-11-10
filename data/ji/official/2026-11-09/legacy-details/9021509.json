@@ -1,0 +1,23 @@
+{
+  "hotelId": "9021509",
+  "success": true,
+  "hotel": {
+    "hotelId": "9021509",
+    "hotelName": "全季界首国祯广场酒店",
+    "hotelStyle": 2,
+    "cityId": "3412",
+    "cityName": "阜阳",
+    "hotelAddress": "胜利路和天安路交叉口界首市和兴农贸市场一层局部，11-16层整体",
+    "lat": 33.245889,
+    "lon": 115.39787,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

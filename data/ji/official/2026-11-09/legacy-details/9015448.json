@@ -1,0 +1,25 @@
+{
+  "hotelId": "9015448",
+  "success": true,
+  "hotel": {
+    "hotelId": "9015448",
+    "hotelName": "全季上海宝杨路地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "同济路669号T9楼3-8层(酒店位于宝杨宝龙广场双庆路上，免费停车场双庆路入口（B2层C18）)",
+    "lat": 31.3968,
+    "lon": 121.482,
+    "phones": [
+      "021-66786676"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

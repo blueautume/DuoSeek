@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "TW1913",
+    "cityName": "北埔乡",
+    "cityNameCn": "北埔乡",
+    "cityType": "cities",
+    "disPlayName": "北埔乡(新竹县)",
+    "domestic": true,
+    "parentCity": "新竹县",
+    "provinceName": "台湾",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 11.25
+}

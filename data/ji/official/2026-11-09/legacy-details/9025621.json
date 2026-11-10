@@ -1,0 +1,23 @@
+{
+  "hotelId": "9025621",
+  "success": false,
+  "hotel": {
+    "hotelId": "9025621",
+    "hotelName": "全季安庆宿松新发地酒店",
+    "hotelStyle": 2,
+    "cityId": "340800",
+    "cityName": "安庆",
+    "hotelAddress": "龙门南路50号新发地2期1号(新发地大市场二期一栋1号楼)",
+    "lat": 30.150514,
+    "lon": 116.107473,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

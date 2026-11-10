@@ -1,0 +1,23 @@
+{
+  "hotelId": "9022364",
+  "success": true,
+  "hotel": {
+    "hotelId": "9022364",
+    "hotelName": "全季-上海宝山北安路项目",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "月浦镇北安路118号1层大堂，2至4层客房",
+    "lat": 31.420824,
+    "lon": 121.426471,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

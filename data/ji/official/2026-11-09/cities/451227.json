@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "451227",
+    "cityName": "巴马瑶族自治县",
+    "cityNameCn": "巴马瑶族自治县",
+    "cityType": "cities",
+    "disPlayName": "巴马瑶族自治县(河池)",
+    "domestic": true,
+    "parentCity": "河池",
+    "provinceName": "广西壮族自治区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 13.27
+}

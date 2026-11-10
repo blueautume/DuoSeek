@@ -1,0 +1,25 @@
+{
+  "hotelId": "8000498",
+  "success": true,
+  "hotel": {
+    "hotelId": "8000498",
+    "hotelName": "全季合肥长江西路奥园城市天地酒店",
+    "hotelStyle": 2,
+    "cityId": "3401",
+    "cityName": "合肥",
+    "hotelAddress": "安徽省合肥市蜀山区长江西路与蜀峰路交叉口奥园城市天地S11幢(长江西路与蜀峰路交叉口奥园城市广场（地铁2号线蜀山西D出口）)",
+    "lat": 31.851932,
+    "lon": 117.167377,
+    "phones": [
+      "0551-62809788"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

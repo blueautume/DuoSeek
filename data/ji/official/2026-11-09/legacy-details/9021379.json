@@ -1,0 +1,23 @@
+{
+  "hotelId": "9021379",
+  "success": true,
+  "hotel": {
+    "hotelId": "9021379",
+    "hotelName": "全季-安徽合肥包河骆岗公园项目项目",
+    "hotelStyle": 2,
+    "cityId": "3401",
+    "cityName": "合肥",
+    "hotelAddress": "骆岗中央公园S5片区22#、23#、24#",
+    "lat": 31.776759,
+    "lon": 117.315419,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

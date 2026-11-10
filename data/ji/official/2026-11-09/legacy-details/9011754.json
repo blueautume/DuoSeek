@@ -1,0 +1,23 @@
+{
+  "hotelId": "9011754",
+  "success": true,
+  "hotel": {
+    "hotelId": "9011754",
+    "hotelName": "全季德州禹城德百广场酒店",
+    "hotelStyle": 2,
+    "cityId": "3714",
+    "cityName": "德州",
+    "hotelAddress": "迎宾路以东、山东瑞亿高铁科技有限公司以南禹城德百广场德百金街A号楼",
+    "lat": 36.954214,
+    "lon": 116.673968,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "9004002",
+  "success": true,
+  "hotel": {
+    "hotelId": "9004002",
+    "hotelName": "全季上海陆家嘴张杨路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "浦东南路1271-1289号(靠近地铁九号商城路站3号口左边直走500米直达。)",
+    "lat": 31.2262,
+    "lon": 121.517,
+    "phones": [
+      "021-50588868"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

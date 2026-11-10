@@ -1,0 +1,25 @@
+{
+  "hotelId": "6117301",
+  "success": true,
+  "hotel": {
+    "hotelId": "6117301",
+    "hotelName": "全季成都高新酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "天府大道中段萃华路89号(升华路靠近吉泰二路交叉路口，地铁1号线天府三街站A出口)",
+    "lat": 30.5492,
+    "lon": 104.066,
+    "phones": [
+      "028-86038222"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "8000010",
+  "success": true,
+  "hotel": {
+    "hotelId": "8000010",
+    "hotelName": "全季成都环球中心酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "益州大道北段777号3栋(锦尚西一路与交子南二路交叉口处，近奥克斯广场北门，靠近地铁1号线孵化园站A出口)",
+    "lat": 30.5786,
+    "lon": 104.062,
+    "phones": [
+      "028-65195000"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

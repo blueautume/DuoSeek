@@ -1,0 +1,25 @@
+{
+  "hotelId": "2641003",
+  "success": true,
+  "hotel": {
+    "hotelId": "2641003",
+    "hotelName": "全季烟台威海职业学院酒店",
+    "hotelStyle": 2,
+    "cityId": "3706",
+    "cityName": "烟台",
+    "hotelAddress": "烟台市牟平区姜格庄街道滨河路1号C18号楼（近威海职业学院）(距离威海北站15分钟车程)",
+    "lat": 37.449869,
+    "lon": 121.925706,
+    "phones": [
+      "0535-4672888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

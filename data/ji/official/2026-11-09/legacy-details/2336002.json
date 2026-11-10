@@ -1,0 +1,25 @@
+{
+  "hotelId": "2336002",
+  "success": true,
+  "hotel": {
+    "hotelId": "2336002",
+    "hotelName": "全季亳州涡阳向阳大道酒店",
+    "hotelStyle": 2,
+    "cityId": "341621",
+    "cityName": "涡阳(亳州)",
+    "hotelAddress": "安徽省亳州市向阳大道与繁华大道交口",
+    "lat": 33.47201,
+    "lon": 116.204295,
+    "phones": [
+      "0558-5759999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

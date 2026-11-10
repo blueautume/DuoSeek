@@ -1,0 +1,25 @@
+{
+  "hotelId": "9004445",
+  "success": true,
+  "hotel": {
+    "hotelId": "9004445",
+    "hotelName": "全季成都武侯祠大石东路酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "大石东路186号(地铁5号线省骨科医院B出口往大石东路方向步行500米到达酒店。)",
+    "lat": 30.651623,
+    "lon": 104.04655,
+    "phones": [
+      "028-84525888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "9000841",
+  "success": true,
+  "hotel": {
+    "hotelId": "9000841",
+    "hotelName": "全季天津解放南路土城酒店",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "天津市河西区泰山路1号(大沽南路与解放南路交口)",
+    "lat": 39.089539,
+    "lon": 117.230967,
+    "phones": [
+      "022-83659898"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

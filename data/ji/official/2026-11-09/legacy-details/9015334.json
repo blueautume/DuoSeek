@@ -1,0 +1,25 @@
+{
+  "hotelId": "9015334",
+  "success": true,
+  "hotel": {
+    "hotelId": "9015334",
+    "hotelName": "全季九寨沟景区酒店",
+    "hotelStyle": 2,
+    "cityId": "5132",
+    "cityName": "阿坝州",
+    "hotelAddress": "九寨沟县漳扎镇彭丰村一组6号（藏王宴舞旁）距九寨沟游客中心800米(九寨沟县漳扎镇彭丰村一组6号（藏王宴舞旁）距九寨沟游客中心800米)",
+    "lat": 33.268846,
+    "lon": 103.908605,
+    "phones": [
+      "0837-7777333"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,23 @@
+{
+  "hotelId": "9021366",
+  "success": true,
+  "hotel": {
+    "hotelId": "9021366",
+    "hotelName": "全季-上海浦东施新路项目",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "施新路958号4幢1-3层",
+    "lat": 31.148126,
+    "lon": 121.760038,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

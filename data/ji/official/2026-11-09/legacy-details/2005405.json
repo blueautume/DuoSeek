@@ -1,0 +1,25 @@
+{
+  "hotelId": "2005405",
+  "success": true,
+  "hotel": {
+    "hotelId": "2005405",
+    "hotelName": "全季上海金山万达酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "金山区山阳镇蒙山北路520号（距离万达广场800米）(金山区山阳镇蒙山北路520号（距离万达广场800米）)",
+    "lat": 30.747281,
+    "lon": 121.336864,
+    "phones": [
+      "021-60199988"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

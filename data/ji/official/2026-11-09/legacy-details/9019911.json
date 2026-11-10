@@ -1,0 +1,25 @@
+{
+  "hotelId": "9019911",
+  "success": true,
+  "hotel": {
+    "hotelId": "9019911",
+    "hotelName": "全季丽江古城祥和商业广场酒店",
+    "hotelStyle": 2,
+    "cityId": "5307",
+    "cityName": "丽江",
+    "hotelAddress": "祥和街道祥和办事处吉祥上村20号(原嘉年华大酒店）",
+    "lat": 26.8563,
+    "lon": 100.231,
+    "phones": [
+      "0888-6665066"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

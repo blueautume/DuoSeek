@@ -1,0 +1,25 @@
+{
+  "hotelId": "9021106",
+  "success": true,
+  "hotel": {
+    "hotelId": "9021106",
+    "hotelName": "全季上海张江金融信息园酒店(升级中)",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "卡园二路108号9幢3-10层及1楼部分(张江银行卡产业园内，距离中国银行、平台银行总部、中国银联、太平保险、大地保险、交通银行走路仅需5分钟。)",
+    "lat": 31.2385,
+    "lon": 121.669,
+    "phones": [
+      "021-58956990"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

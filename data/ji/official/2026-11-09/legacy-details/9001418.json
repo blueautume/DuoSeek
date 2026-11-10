@@ -1,0 +1,25 @@
+{
+  "hotelId": "9001418",
+  "success": true,
+  "hotel": {
+    "hotelId": "9001418",
+    "hotelName": "全季上海宁国路地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "黄兴路120号(近周家嘴路)",
+    "lat": 31.2711,
+    "lon": 121.532,
+    "phones": [
+      "021-55898277"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

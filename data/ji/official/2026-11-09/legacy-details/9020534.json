@@ -1,0 +1,23 @@
+{
+  "hotelId": "9020534",
+  "success": true,
+  "hotel": {
+    "hotelId": "9020534",
+    "hotelName": "全季上海前滩永泰路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "永泰路160号1层大堂公区，2-3层客房",
+    "lat": 31.1355,
+    "lon": 121.506673,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

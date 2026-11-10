@@ -1,0 +1,23 @@
+{
+  "hotelId": "9015353",
+  "success": true,
+  "hotel": {
+    "hotelId": "9015353",
+    "hotelName": "全季阿图什酒店",
+    "hotelStyle": 2,
+    "cityId": "6530",
+    "cityName": null,
+    "hotelAddress": "博格拉商业步行街二期—5号商业楼",
+    "lat": 39.71077,
+    "lon": 76.1717,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "8000518",
+  "success": true,
+  "hotel": {
+    "hotelId": "8000518",
+    "hotelName": "全季上海淮海中路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "襄阳北路27号(近巨鹿路和长乐路，7号线、2号线静安寺路站8号口，1号、10号、12号线陕西南路站，13号线淮海中路站步行8-10分钟左右。)",
+    "lat": 31.2199,
+    "lon": 121.455,
+    "phones": [
+      "021-64668808"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

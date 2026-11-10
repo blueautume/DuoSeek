@@ -1,0 +1,23 @@
+{
+  "hotelId": "9031833",
+  "success": false,
+  "hotel": {
+    "hotelId": "9031833",
+    "hotelName": "全季上海浦东国际机场闻居路酒店",
+    "hotelStyle": 2,
+    "cityId": null,
+    "cityName": "上海",
+    "hotelAddress": "上海市浦东新区南祝路293号1楼部分、4-6楼(祝桥空港工业园附近，距离天和广场步行8分钟)",
+    "lat": 31.119764,
+    "lon": 121.75794,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

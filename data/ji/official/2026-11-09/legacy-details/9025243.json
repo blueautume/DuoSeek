@@ -1,0 +1,23 @@
+{
+  "hotelId": "9025243",
+  "success": true,
+  "hotel": {
+    "hotelId": "9025243",
+    "hotelName": "全季-四川成都温江明信城项目",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "百信路28号1层局部、11-15层全部",
+    "lat": 30.676177,
+    "lon": 103.835308,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

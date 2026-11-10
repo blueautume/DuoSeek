@@ -1,0 +1,31 @@
+{
+  "city": {
+    "cityId": "532600",
+    "cityName": "文山壮族苗族自治州",
+    "cityNameCn": "文山壮族苗族自治州",
+    "cityType": "cities",
+    "disPlayName": "文山壮族苗族自治州",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "云南省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "5326",
+    "cityName": "文山州",
+    "method": "name_checked_official_legacy_id"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": false,
+  "coverageVerified": false,
+  "hotels": [],
+  "pages": [],
+  "reportedTotal": null,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "error": "Public More response has a different brand filter"
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "9012857",
+  "success": true,
+  "hotel": {
+    "hotelId": "9012857",
+    "hotelName": "全季阜阳西站酒店",
+    "hotelStyle": 2,
+    "cityId": "3412",
+    "cityName": "阜阳",
+    "hotelAddress": "三清路南侧五里路东侧绿城·明月双清S1#商办楼(阜阳软件园西500米)(阜阳软件园西500米)",
+    "lat": 32.8642,
+    "lon": 115.785,
+    "phones": [
+      "0558-2710999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

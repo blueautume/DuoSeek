@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "520500",
+    "cityName": "毕节",
+    "cityNameCn": "毕节",
+    "cityType": "cities",
+    "disPlayName": "毕节",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "贵州省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 14.53
+}

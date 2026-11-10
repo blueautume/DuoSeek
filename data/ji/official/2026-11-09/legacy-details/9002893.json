@@ -1,0 +1,25 @@
+{
+  "hotelId": "9002893",
+  "success": true,
+  "hotel": {
+    "hotelId": "9002893",
+    "hotelName": "全季北京丰台南路地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "北京市丰台区造甲街110号院43号楼(9号线16号线丰台南路地铁站B1、B2出口右转20米)",
+    "lat": 39.8433,
+    "lon": 116.298,
+    "phones": [
+      "010-83630366"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

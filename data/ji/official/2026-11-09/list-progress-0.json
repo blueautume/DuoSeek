@@ -1,0 +1,22 @@
+{
+  "completedCities": 20,
+  "totalCities": 1209,
+  "uniqueHotels": 28,
+  "failedCities": [
+    {
+      "cityId": "222426",
+      "cityName": "安图县",
+      "success": false,
+      "hotelCount": 0,
+      "error": "Official site returned HTTP 418; paused shared requests for cooldown"
+    },
+    {
+      "cityId": "130632",
+      "cityName": "安新县",
+      "success": false,
+      "hotelCount": 0,
+      "error": "Official site returned HTTP 418; paused shared requests for cooldown"
+    }
+  ],
+  "elapsedSeconds": 252.9
+}

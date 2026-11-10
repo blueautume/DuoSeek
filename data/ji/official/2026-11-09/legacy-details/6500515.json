@@ -1,0 +1,25 @@
+{
+  "hotelId": "6500515",
+  "success": true,
+  "hotel": {
+    "hotelId": "6500515",
+    "hotelName": "全季昆明白龙路理工大学酒店",
+    "hotelStyle": 2,
+    "cityId": "5301",
+    "cityName": "昆明",
+    "hotelAddress": "昆明市盘龙区小龙路4号(白龙路地铁站A出口直行100米）(盘龙区小龙路4号)",
+    "lat": 25.049,
+    "lon": 102.734,
+    "phones": [
+      "0871-68116311"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

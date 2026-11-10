@@ -1,0 +1,25 @@
+{
+  "hotelId": "1300006",
+  "success": true,
+  "hotel": {
+    "hotelId": "1300006",
+    "hotelName": "全季长春市政府酒店",
+    "hotelStyle": 2,
+    "cityId": "2201",
+    "cityName": "长春",
+    "hotelAddress": "吉林省长春市南关区亚泰大街与源通路交汇东行100米(亚泰大街南三环交汇处，欧亚南三环购物中心延亚泰大街南行200米即到；距长春市政府0.8公里，距长春世界雕塑公园800米，距高速客运站仅有1.5公里，距卫星广场商圈2.0公里，周围交通便利，地铁1号线，轻轨3，4号线。)",
+    "lat": 43.816714,
+    "lon": 125.338648,
+    "phones": [
+      "0431-81913666"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

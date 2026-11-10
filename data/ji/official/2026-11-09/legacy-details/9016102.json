@@ -1,0 +1,25 @@
+{
+  "hotelId": "9016102",
+  "success": true,
+  "hotel": {
+    "hotelId": "9016102",
+    "hotelName": "全季鞍山海城火车站酒店",
+    "hotelStyle": 2,
+    "cityId": "2103",
+    "cityName": "鞍山",
+    "hotelAddress": "兴海管理区站前街站前委商贸大厦永安路34栋(海城站前（原商贸宾馆）)",
+    "lat": 40.8622,
+    "lon": 122.744,
+    "phones": [
+      "0412-3698999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

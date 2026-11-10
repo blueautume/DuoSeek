@@ -1,0 +1,25 @@
+{
+  "hotelId": "9007704",
+  "success": true,
+  "hotel": {
+    "hotelId": "9007704",
+    "hotelName": "全季上海锦江乐园地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "梅陇镇街道虹梅路241号(锦江乐园北200米)",
+    "lat": 31.1427,
+    "lon": 121.41,
+    "phones": [
+      "021-54880999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

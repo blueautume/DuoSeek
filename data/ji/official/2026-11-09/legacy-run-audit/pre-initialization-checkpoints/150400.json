@@ -1,0 +1,43 @@
+{
+  "city": {
+    "cityId": "150400",
+    "cityName": "赤峰",
+    "cityNameCn": "赤峰",
+    "cityType": "cities",
+    "disPlayName": "赤峰",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "内蒙古自治区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "1504",
+    "cityName": "赤峰",
+    "method": "official_legacy_id"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 0,
+      "reportedPageTotal": 0,
+      "returnedRows": 0,
+      "searchCityId": "1504",
+      "searchCityName": "赤峰",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 0,
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    0
+  ],
+  "uniqueHotelCount": 0
+}

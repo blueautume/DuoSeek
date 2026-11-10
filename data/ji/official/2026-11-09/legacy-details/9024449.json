@@ -1,0 +1,23 @@
+{
+  "hotelId": "9024449",
+  "success": true,
+  "hotel": {
+    "hotelId": "9024449",
+    "hotelName": "全季-安徽池州青阳亿达广场项目",
+    "hotelStyle": 2,
+    "cityId": "341723",
+    "cityName": "青阳县",
+    "hotelAddress": "蓉城镇亿达广场4号楼1层部分，5-10层",
+    "lat": 30.629642,
+    "lon": 117.863333,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

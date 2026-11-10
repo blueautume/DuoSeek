@@ -1,0 +1,51 @@
+{
+  "city": {
+    "cityId": "150300",
+    "cityName": "乌海",
+    "cityNameCn": "乌海",
+    "cityType": "cities",
+    "disPlayName": "乌海",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "内蒙古自治区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "1503",
+    "cityName": "乌海",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9027250",
+      "hotelName": "全季乌海万锦广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 1,
+      "reportedPageTotal": 1,
+      "returnedRows": 1,
+      "searchCityId": "1503",
+      "searchCityName": "乌海",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 1,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    1
+  ],
+  "uniqueHotelCount": 1
+}

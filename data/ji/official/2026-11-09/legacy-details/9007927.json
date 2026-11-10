@@ -1,0 +1,25 @@
+{
+  "hotelId": "9007927",
+  "success": true,
+  "hotel": {
+    "hotelId": "9007927",
+    "hotelName": "全季天津火车站海河津湾酒店",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "天津市河东区六经路11号(天津市河东区六经路11号)",
+    "lat": 39.1299,
+    "lon": 117.219,
+    "phones": [
+      "022-85580888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,23 @@
+{
+  "hotelId": "9023669",
+  "success": true,
+  "hotel": {
+    "hotelId": "9023669",
+    "hotelName": "全季-内蒙古包头九原上都酒店项目",
+    "hotelStyle": 2,
+    "cityId": "1502",
+    "cityName": "包头",
+    "hotelAddress": "高新区阿尔丁大街2号1、2层局部，9-15层全部",
+    "lat": 40.639436,
+    "lon": 109.844116,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

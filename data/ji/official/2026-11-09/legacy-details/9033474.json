@@ -1,0 +1,23 @@
+{
+  "hotelId": "9033474",
+  "success": false,
+  "hotel": {
+    "hotelId": "9033474",
+    "hotelName": "全季安顺西秀顾府街酒店",
+    "hotelStyle": 2,
+    "cityId": "520400",
+    "cityName": "安顺",
+    "hotelAddress": "西秀区中华南路90号2幢1-3层、1-6层（2号楼）(安顺火车站往北方向600米，位于安顺供电局对面。)",
+    "lat": 26.235716,
+    "lon": 105.939376,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

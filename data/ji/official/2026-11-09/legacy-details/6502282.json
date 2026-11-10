@@ -1,0 +1,25 @@
+{
+  "hotelId": "6502282",
+  "success": true,
+  "hotel": {
+    "hotelId": "6502282",
+    "hotelName": "全季昆明呈贡大学城酒店",
+    "hotelStyle": 2,
+    "cityId": "5301",
+    "cityName": "昆明",
+    "hotelAddress": "呈贡区怡香天苑一号商业楼(云南白药街与雨花路交叉口东150米)",
+    "lat": 24.8189,
+    "lon": 102.821,
+    "phones": [
+      "0871-68119606"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

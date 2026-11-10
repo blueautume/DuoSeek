@@ -1,0 +1,21 @@
+{
+  "hotelId": "9007099",
+  "success": true,
+  "hotel": {
+    "hotelId": "9007099",
+    "hotelName": "拜城县全季",
+    "hotelStyle": 2,
+    "cityId": "6529",
+    "cityName": "阿克苏地区",
+    "hotelAddress": "胜利路1幢",
+    "lat": 41.796018,
+    "lon": 81.86223,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "error": null
+}

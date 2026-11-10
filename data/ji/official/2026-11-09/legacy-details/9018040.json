@@ -1,0 +1,25 @@
+{
+  "hotelId": "9018040",
+  "success": true,
+  "hotel": {
+    "hotelId": "9018040",
+    "hotelName": "全季乐山市中区火车站酒店",
+    "hotelStyle": 2,
+    "cityId": "5111",
+    "cityName": "乐山",
+    "hotelAddress": "鹤翔路1005号",
+    "lat": 29.6099,
+    "lon": 103.737,
+    "phones": [
+      "0833-2595888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

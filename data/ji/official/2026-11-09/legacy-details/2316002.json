@@ -1,0 +1,25 @@
+{
+  "hotelId": "2316002",
+  "success": true,
+  "hotel": {
+    "hotelId": "2316002",
+    "hotelName": "全季合肥肥东包公大道酒店",
+    "hotelStyle": 2,
+    "cityId": "340122",
+    "cityName": "肥东县(合肥）",
+    "hotelAddress": "安徽省合肥市肥东县包公大道(合肥市肥东县包公大道与合蚌路交口西100米正飞大厦)",
+    "lat": 31.8907,
+    "lon": 117.483,
+    "phones": [
+      "0551-62632766"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

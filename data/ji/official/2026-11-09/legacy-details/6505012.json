@@ -1,0 +1,25 @@
+{
+  "hotelId": "6505012",
+  "success": true,
+  "hotel": {
+    "hotelId": "6505012",
+    "hotelName": "全季昆明呈贡斗南花市酒店",
+    "hotelStyle": 2,
+    "cityId": "5301",
+    "cityName": "昆明",
+    "hotelAddress": "呈贡区斗南花卉大厦",
+    "lat": 24.8979,
+    "lon": 102.783,
+    "phones": [
+      "0871-68286692"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

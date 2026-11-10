@@ -1,0 +1,43 @@
+{
+  "city": {
+    "cityId": "530800",
+    "cityName": "普洱",
+    "cityNameCn": "普洱",
+    "cityType": "cities",
+    "disPlayName": "普洱",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "云南省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "5308",
+    "cityName": "普洱",
+    "method": "official_legacy_id"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 0,
+      "reportedPageTotal": 0,
+      "returnedRows": 0,
+      "searchCityId": "5308",
+      "searchCityName": "普洱",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 0,
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    0
+  ],
+  "uniqueHotelCount": 0
+}

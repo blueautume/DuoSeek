@@ -1,0 +1,23 @@
+{
+  "hotelId": "9023179",
+  "success": true,
+  "hotel": {
+    "hotelId": "9023179",
+    "hotelName": "全季-四川成都彭州望蜀里项目",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "东大街83-91号，鑫缘酒店主楼3-7层，副楼1-4层",
+    "lat": 30.984266,
+    "lon": 103.94465,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

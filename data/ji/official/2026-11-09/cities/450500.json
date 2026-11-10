@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "450500",
+    "cityName": "北海",
+    "cityNameCn": "北海",
+    "cityType": "cities",
+    "disPlayName": "北海",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "广西壮族自治区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 14.3
+}

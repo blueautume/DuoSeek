@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "420626",
+    "cityName": "保康县",
+    "cityNameCn": "保康县",
+    "cityType": "cities",
+    "disPlayName": "保康县(襄阳)",
+    "domestic": true,
+    "parentCity": "襄阳",
+    "provinceName": "湖北省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 15.28
+}

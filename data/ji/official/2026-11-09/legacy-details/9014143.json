@@ -1,0 +1,23 @@
+{
+  "hotelId": "9014143",
+  "success": true,
+  "hotel": {
+    "hotelId": "9014143",
+    "hotelName": "浦东软件园三林园项目",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "三林环外区域PDP0-0802单元17A-03地块9号楼",
+    "lat": 31.120334,
+    "lon": 121.523026,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

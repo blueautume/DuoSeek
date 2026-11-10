@@ -1,0 +1,38 @@
+{
+  "city": {
+    "cityId": "430721",
+    "cityName": "安乡县",
+    "cityNameCn": "安乡县",
+    "cityType": "cities",
+    "disPlayName": "安乡县(常德)",
+    "domestic": true,
+    "parentCity": "常德",
+    "provinceName": "湖南省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "hotels": [],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 0,
+      "returnedRows": 0,
+      "newUniqueRows": 0,
+      "wrongBrandIds": [],
+      "tryToFind": false,
+      "tryDistance": 0
+    }
+  ],
+  "reportedTotal": 0,
+  "reportedTotals": [
+    0
+  ],
+  "uniqueHotelCount": 0,
+  "pageCount": 1,
+  "elapsedSeconds": 3.65
+}

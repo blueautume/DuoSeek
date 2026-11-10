@@ -1,0 +1,25 @@
+{
+  "hotelId": "9008135",
+  "success": true,
+  "hotel": {
+    "hotelId": "9008135",
+    "hotelName": "全季成都339电视塔中心酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "三槐树路3号",
+    "lat": 30.6622,
+    "lon": 104.091,
+    "phones": [
+      "028-67137666"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

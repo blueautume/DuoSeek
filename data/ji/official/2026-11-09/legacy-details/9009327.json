@@ -1,0 +1,25 @@
+{
+  "hotelId": "9009327",
+  "success": true,
+  "hotel": {
+    "hotelId": "9009327",
+    "hotelName": "全季六安霍山迎驾大道酒店",
+    "hotelStyle": 2,
+    "cityId": "341525",
+    "cityName": "霍山",
+    "hotelAddress": "安徽省六安市霍山县衡山镇迎驾厂社区(营学基地旁边)",
+    "lat": 31.390139,
+    "lon": 116.25245,
+    "phones": [
+      "0564-5109999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

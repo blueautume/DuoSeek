@@ -1,0 +1,23 @@
+{
+  "hotelId": "9024351",
+  "success": true,
+  "hotel": {
+    "hotelId": "9024351",
+    "hotelName": "全季-安徽芜湖弋江华野居项目",
+    "hotelStyle": 2,
+    "cityId": "3402",
+    "cityName": "芜湖",
+    "hotelAddress": "峨山路15号1-7层",
+    "lat": 31.273545,
+    "lon": 118.364592,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

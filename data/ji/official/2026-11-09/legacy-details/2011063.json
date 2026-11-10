@@ -1,0 +1,25 @@
+{
+  "hotelId": "2011063",
+  "success": true,
+  "hotel": {
+    "hotelId": "2011063",
+    "hotelName": "全季上海虹桥国展中心酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "天山西路4138号（虹桥火车站公交189路约20分钟到达）(天山西路与申长路路口)",
+    "lat": 31.2146,
+    "lon": 121.31,
+    "phones": [
+      "021-52238998"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

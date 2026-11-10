@@ -1,0 +1,23 @@
+{
+  "hotelId": "9023917",
+  "success": true,
+  "hotel": {
+    "hotelId": "9023917",
+    "hotelName": "全季-上海松江G60中心项目",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "长浜路501弄44-45号1-4层部分",
+    "lat": 31.098384,
+    "lon": 121.27502,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

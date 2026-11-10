@@ -1,0 +1,23 @@
+{
+  "hotelId": "9023642",
+  "success": true,
+  "hotel": {
+    "hotelId": "9023642",
+    "hotelName": "全季-云南德宏瑞丽瑞丽大道项目",
+    "hotelStyle": 2,
+    "cityId": "5331",
+    "cityName": "德宏",
+    "hotelAddress": "瑞丽市",
+    "lat": 24.017443,
+    "lon": 97.892728,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

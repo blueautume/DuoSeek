@@ -1,0 +1,25 @@
+{
+  "hotelId": "9009684",
+  "success": true,
+  "hotel": {
+    "hotelId": "9009684",
+    "hotelName": "全季成都红星桥酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "建设北路一段99号(2015年全季3.0版本装修风格，红星桥地铁站A出口对面，近成都339电视塔、电子科技大学，距春熙路太古里2.1公里)",
+    "lat": 30.6706,
+    "lon": 104.091,
+    "phones": [
+      "028-85182666"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

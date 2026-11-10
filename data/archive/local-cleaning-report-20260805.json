@@ -1,0 +1,813 @@
+{
+  "sourceFile": "data/raw/全国亚朵地点_20260805.json",
+  "sourceSha256": "7fc166545c3ecf16997411427f786eb173c0b32daad935fac6e9b360f9c61425",
+  "sourceGeneratedAt": "2026-08-05T00:37:41.891Z",
+  "outputFile": "data/processed/hotels.json",
+  "fields": [
+    "id",
+    "name",
+    "province",
+    "city",
+    "district",
+    "address",
+    "phone",
+    "longitude",
+    "latitude"
+  ],
+  "summary": {
+    "inputCount": 1944,
+    "hotelCount": 1854,
+    "excludedNonHotelCount": 81,
+    "mergedDuplicateCount": 9,
+    "excludedByReason": {
+      "hotel_building": {
+        "description": "酒店附属楼栋，不作为独立门店",
+        "count": 14
+      },
+      "hotel_facility": {
+        "description": "酒店内部设施或配套服务",
+        "count": 28
+      },
+      "non_hotel_category": {
+        "description": "原始分类不含住宿服务，无法从本文件确认是酒店",
+        "count": 18
+      },
+      "other_accommodation": {
+        "description": "公寓、民宿、客栈、公馆或非酒店别墅",
+        "count": 18
+      },
+      "unconfirmed_hotel": {
+        "description": "缺少足以确认酒店的分类和名称信息",
+        "count": 3
+      }
+    },
+    "missingAddressCount": 11,
+    "missingPhoneCount": 114
+  },
+  "policy": {
+    "scope": "仅根据原始快照筛选酒店；缺少酒店证据的记录不保留",
+    "lookupFailures": "查询失败地区按用户要求视为无记录，不补采、不生成占位酒店",
+    "missingValues": "缺失地址或电话使用null，不编造补全",
+    "phones": "使用字符串，多号码以分号分隔；去除首尾空白和完全重复号码，保留分机写法",
+    "coordinates": "保留原始经纬度；原始文件未声明坐标系，不推断、不转换",
+    "operatingStatus": "筛选酒店类型；保留原有暂停营业、建设中等名称标记",
+    "ambiguousDuplicates": "仅合并有充分同店证据的记录，名称相近或距离近不能单独作为合并依据",
+    "verification": "未通过外部来源核实酒店归属、营业状态、电话或坐标；不是实时门店清单"
+  },
+  "failedSourceRegions": {
+    "count": 84,
+    "byProvince": {
+      "台湾省": 56,
+      "澳门特别行政区": 9,
+      "香港特别行政区": 19
+    }
+  },
+  "excludedRecords": [
+    {
+      "id": "B0LR0XPFJV",
+      "name": "亚朵酒店119号楼",
+      "city": "北京市",
+      "reason": "hotel_building"
+    },
+    {
+      "id": "B0L12OV92H",
+      "name": "亚朵S酒店(北京上地清河高铁站店)-大堂",
+      "city": "北京市",
+      "reason": "non_hotel_category"
+    },
+    {
+      "id": "B0MB31G931",
+      "name": "亚朵酒店2号楼",
+      "city": "北京市",
+      "reason": "hotel_building"
+    },
+    {
+      "id": "B0MGTH85MQ",
+      "name": "亚朵酒店1001重庆北站南广场",
+      "city": "重庆市",
+      "reason": "unconfirmed_hotel"
+    },
+    {
+      "id": "B0J6DCCJ1G",
+      "name": "厦门e政务便民服务站(亚朵酒店厦门海沧鼓浪屿码头海景店)",
+      "city": "厦门市",
+      "reason": "non_hotel_category"
+    },
+    {
+      "id": "B0FFM93RL2",
+      "name": "厦门厦鼓邮轮中心亚朵酒店-会议厅",
+      "city": "厦门市",
+      "reason": "hotel_facility"
+    },
+    {
+      "id": "B0LD4NGF88",
+      "name": "亚朵精品公馆",
+      "city": "东莞市",
+      "reason": "other_accommodation"
+    },
+    {
+      "id": "B0KAJU4R28",
+      "name": "亚朵酒店地铺",
+      "city": "东莞市",
+      "reason": "unconfirmed_hotel"
+    },
+    {
+      "id": "B0J3LNTRKH",
+      "name": "佛山顺德欢乐海岸亚朵酒店·相招",
+      "city": "佛山市",
+      "reason": "non_hotel_category"
+    },
+    {
+      "id": "B0M66MA5F7",
+      "name": "广州高铁南站亚朵酒店-大堂",
+      "city": "广州市",
+      "reason": "hotel_facility"
+    },
+    {
+      "id": "B0LK61M5Q9",
+      "name": "广州天河路太古汇亚朵酒店-大堂",
+      "city": "广州市",
+      "reason": "hotel_facility"
+    },
+    {
+      "id": "B0FFLKPO2S",
+      "name": "亚朵公寓B栋",
+      "city": "广州市",
+      "reason": "other_accommodation"
+    },
+    {
+      "id": "B0L64H5L4K",
+      "name": "亚朵轻居酒店(五羊新城商住中心店)",
+      "city": "广州市",
+      "reason": "non_hotel_category"
+    },
+    {
+      "id": "B0G3UM0KEG",
+      "name": "清远亚朵精品公寓",
+      "city": "清远市",
+      "reason": "other_accommodation"
+    },
+    {
+      "id": "B0FFJY2ZM6",
+      "name": "亚朵公寓",
+      "city": "汕头市",
+      "reason": "other_accommodation"
+    },
+    {
+      "id": "B0IK5NJI43",
+      "name": "深圳沙井国际会展中心亚朵酒店·相招(大王山广场综合楼店)",
+      "city": "深圳市",
+      "reason": "non_hotel_category"
+    },
+    {
+      "id": "B0I0NOOF9T",
+      "name": "亚朵公寓",
+      "city": "深圳市",
+      "reason": "other_accommodation"
+    },
+    {
+      "id": "B0G1A7ZRV6",
+      "name": "深圳龙岗甘坑古镇亚朵酒店",
+      "city": "深圳市",
+      "reason": "non_hotel_category"
+    },
+    {
+      "id": "B0JU41GY16",
+      "name": "亚朵公寓",
+      "city": "深圳市",
+      "reason": "other_accommodation"
+    },
+    {
+      "id": "B0MA99C8RP",
+      "name": "IBC亚朵酒店A座",
+      "city": "深圳市",
+      "reason": "hotel_building"
+    },
+    {
+      "id": "B0L1CL64TH",
+      "name": "深圳南山科技园澳特科兴亚朵S酒店C栋",
+      "city": "深圳市",
+      "reason": "hotel_building"
+    },
+    {
+      "id": "B0JD911Y5S",
+      "name": "ATOURSHOTEL亚朵",
+      "city": "深圳市",
+      "reason": "non_hotel_category"
+    },
+    {
+      "id": "B0LKFYSMBU",
+      "name": "珠海湾仔口岸国际会展中心亚朵酒店-大堂",
+      "city": "珠海市",
+      "reason": "hotel_facility"
+    },
+    {
+      "id": "B0IA1AV3AS",
+      "name": "亚朵客栈",
+      "city": "北海市",
+      "reason": "other_accommodation"
+    },
+    {
+      "id": "B0IG1SD2JI",
+      "name": "桂林高新亚朵酒店大堂",
+      "city": "桂林市",
+      "reason": "hotel_facility"
+    },
+    {
+      "id": "B0LUOSJL4M",
+      "name": "亚朵·城市民宿(南丹汽车总站店)",
+      "city": "河池市",
+      "reason": "other_accommodation"
+    },
+    {
+      "id": "B0KUJLPISH",
+      "name": "亚朵高空观景民宿",
+      "city": "贵阳市",
+      "reason": "other_accommodation"
+    },
+    {
+      "id": "B0MGUGABG1",
+      "name": "未来方舟亚朵酒店(贵阳未来方舟店)-大堂",
+      "city": "贵阳市",
+      "reason": "hotel_facility"
+    },
+    {
+      "id": "B0JUYAECCB",
+      "name": "vivo官方授权体验店(任丘亚朵酒店裕华路店)",
+      "city": "沧州市",
+      "reason": "non_hotel_category"
+    },
+    {
+      "id": "B0L19OHZRJ",
+      "name": "亚朵酒店(秦皇岛南戴河仙螺岛店)会议厅",
+      "city": "秦皇岛市",
+      "reason": "hotel_facility"
+    },
+    {
+      "id": "B0JD9R2DC4",
+      "name": "亚朵酒店站点",
+      "city": "开封市",
+      "reason": "unconfirmed_hotel"
+    },
+    {
+      "id": "B0LK34YOXV",
+      "name": "洛阳龙门高铁站亚朵酒店-大堂",
+      "city": "洛阳市",
+      "reason": "hotel_facility"
+    },
+    {
+      "id": "B0G3A66P1F",
+      "name": "亚朵酒店餐饮部",
+      "city": "洛阳市",
+      "reason": "non_hotel_category"
+    },
+    {
+      "id": "B0J0DAO2CH",
+      "name": "哈尔滨会展中心红旗大街亚朵酒店大堂",
+      "city": "哈尔滨市",
+      "reason": "hotel_facility"
+    },
+    {
+      "id": "B0I2T6SCBR",
+      "name": "五大连池亚朵客栈",
+      "city": "黑河市",
+      "reason": "other_accommodation"
+    },
+    {
+      "id": "B0K3RNR60Z",
+      "name": "亚朵日租民宿",
+      "city": "齐齐哈尔市",
+      "reason": "other_accommodation"
+    },
+    {
+      "id": "B0JBOZNUPY",
+      "name": "天空之城(鄂州市政府亚朵酒店店)",
+      "city": "鄂州市",
+      "reason": "non_hotel_category"
+    },
+    {
+      "id": "B0LKMO66VH",
+      "name": "亚朵酒店(金涛五福大厦店)-大堂",
+      "city": "武汉市",
+      "reason": "hotel_facility"
+    },
+    {
+      "id": "B0L3ACVABJ",
+      "name": "亚朵S酒店-大堂",
+      "city": "武汉市",
+      "reason": "hotel_facility"
+    },
+    {
+      "id": "B0KAPHMRJC",
+      "name": "亚朵S酒店自助点",
+      "city": "武汉市",
+      "reason": "hotel_facility"
+    },
+    {
+      "id": "B0L1GOBXF9",
+      "name": "亚朵酒店1栋",
+      "city": "衡阳市",
+      "reason": "hotel_building"
+    },
+    {
+      "id": "B0MBFS4O3S",
+      "name": "亚朵酒店宴会中心",
+      "city": "连云港市",
+      "reason": "hotel_facility"
+    },
+    {
+      "id": "B0ID696UF3",
+      "name": "亚朵酒店餐饮(南京南站百家湖亚朵酒店店)",
+      "city": "南京市",
+      "reason": "non_hotel_category"
+    },
+    {
+      "id": "B0G3DR2YU6",
+      "name": "武定门亚朵酒店-竹居",
+      "city": "南京市",
+      "reason": "hotel_facility"
+    },
+    {
+      "id": "B0LKX6H9AF",
+      "name": "濠河风景区南大街亚朵酒店C座",
+      "city": "南通市",
+      "reason": "hotel_building"
+    },
+    {
+      "id": "B0L1YXFJKP",
+      "name": "苏州高新区阳山亚朵酒店1号楼",
+      "city": "苏州市",
+      "reason": "hotel_building"
+    },
+    {
+      "id": "B0MGCRFIU0",
+      "name": "苏州金鸡湖东园区高铁站亚朵酒店(大堂)",
+      "city": "苏州市",
+      "reason": "hotel_facility"
+    },
+    {
+      "id": "B0MB6HNM0T",
+      "name": "无锡梁溪区惠山古镇景区亚朵酒店9号楼(暂停营业)",
+      "city": "无锡市",
+      "reason": "hotel_building"
+    },
+    {
+      "id": "B0M61HHNRL",
+      "name": "洋码头亚朵民宿(上饶站店)",
+      "city": "上饶市",
+      "reason": "other_accommodation"
+    },
+    {
+      "id": "B0JBOZMSVL",
+      "name": "亚朵酒店大连旅顺口店-多功能厅",
+      "city": "大连市",
+      "reason": "hotel_facility"
+    },
+    {
+      "id": "B0M6SY2KXI",
+      "name": "大连中山广场亚朵酒店-大堂",
+      "city": "大连市",
+      "reason": "hotel_facility"
+    },
+    {
+      "id": "B0FFH7J25Z",
+      "name": "亚朵SELF酒店公寓(银座店)",
+      "city": "阜新市",
+      "reason": "other_accommodation"
+    },
+    {
+      "id": "B0J06UPK83",
+      "name": "沈阳北站亚朵酒店-大堂",
+      "city": "沈阳市",
+      "reason": "hotel_facility"
+    },
+    {
+      "id": "B0HRZGOAWC",
+      "name": "亚朵酒店-商务中心",
+      "city": "沈阳市",
+      "reason": "hotel_facility"
+    },
+    {
+      "id": "B0K6HSB8IV",
+      "name": "atour亚朵(洪湖南街店)",
+      "city": "沈阳市",
+      "reason": "non_hotel_category"
+    },
+    {
+      "id": "B0KD4A1Y13",
+      "name": "亚朵温泉别墅(思拉堡温泉小镇店)",
+      "city": "营口市",
+      "reason": "other_accommodation"
+    },
+    {
+      "id": "B0FFJMQOH8",
+      "name": "怪兽充电(亚朵酒店西宁昆仑东路店)",
+      "city": "西宁市",
+      "reason": "non_hotel_category"
+    },
+    {
+      "id": "B0L0T1BUFB",
+      "name": "济南英雄山路亚朵酒店-大堂",
+      "city": "济南市",
+      "reason": "hotel_facility"
+    },
+    {
+      "id": "B0H2RB0SLQ",
+      "name": "亚朵酒店早餐自助",
+      "city": "临沂市",
+      "reason": "non_hotel_category"
+    },
+    {
+      "id": "B0KUOKPS4D",
+      "name": "亚朵行政公寓酒店(青岛蓝谷山东大学店)",
+      "city": "青岛市",
+      "reason": "other_accommodation"
+    },
+    {
+      "id": "B0KUN5SXR4",
+      "name": "太原滨河西路山西博物院亚朵S酒店",
+      "city": "太原市",
+      "reason": "non_hotel_category"
+    },
+    {
+      "id": "B0K67N1CFC",
+      "name": "亚朵酒店",
+      "city": "太原市",
+      "reason": "non_hotel_category"
+    },
+    {
+      "id": "B0L0DNM0Z0",
+      "name": "上海大宁国际亚朵酒店-大堂",
+      "city": "上海市",
+      "reason": "hotel_facility"
+    },
+    {
+      "id": "B0GRTXFETW",
+      "name": "虹桥国展亚朵酒店·宴会厅",
+      "city": "上海市",
+      "reason": "hotel_facility"
+    },
+    {
+      "id": "B0FFI1WTEH",
+      "name": "房东小亚朵公寓(民生路分店)",
+      "city": "上海市",
+      "reason": "other_accommodation"
+    },
+    {
+      "id": "B0L0H7QPU7",
+      "name": "亚朵酒店B幢",
+      "city": "上海市",
+      "reason": "hotel_building"
+    },
+    {
+      "id": "B0L1XOS62C",
+      "name": "亚朵S酒店18号楼",
+      "city": "上海市",
+      "reason": "hotel_building"
+    },
+    {
+      "id": "B0LK0D7ZW9",
+      "name": "上海莘庄亚朵酒店-大堂",
+      "city": "上海市",
+      "reason": "non_hotel_category"
+    },
+    {
+      "id": "B0L3ASS2WO",
+      "name": "亚朵酒店3号楼",
+      "city": "上海市",
+      "reason": "hotel_building"
+    },
+    {
+      "id": "B0M6J7FPDZ",
+      "name": "成都春熙路亚朵酒店-大堂",
+      "city": "成都市",
+      "reason": "hotel_facility"
+    },
+    {
+      "id": "B0L2XRYQX1",
+      "name": "亚朵酒店1栋",
+      "city": "成都市",
+      "reason": "hotel_building"
+    },
+    {
+      "id": "B0L1ARJLE5",
+      "name": "广汉亚朵民宿(三星堆博物馆店)",
+      "city": "德阳市",
+      "reason": "other_accommodation"
+    },
+    {
+      "id": "B0L2O5W7SG",
+      "name": "亚朵酒店1号楼",
+      "city": "天津市",
+      "reason": "hotel_building"
+    },
+    {
+      "id": "B0K06S9X0U",
+      "name": "昌吉万博学府亚朵酒店大堂",
+      "city": "昌吉回族自治州",
+      "reason": "hotel_facility"
+    },
+    {
+      "id": "B0HRH6Z3H9",
+      "name": "亚朵酒店共语演出厅",
+      "city": "杭州市",
+      "reason": "hotel_facility"
+    },
+    {
+      "id": "B0LUK7VLUK",
+      "name": "亚朵X酒店(杭州下沙大学城店)-大堂",
+      "city": "杭州市",
+      "reason": "hotel_facility"
+    },
+    {
+      "id": "B0MG1MRILB",
+      "name": "杭州西溪湿地亚朵酒店-大堂",
+      "city": "杭州市",
+      "reason": "non_hotel_category"
+    },
+    {
+      "id": "B0M6DH5SAH",
+      "name": "亚朵酒店公寓",
+      "city": "杭州市",
+      "reason": "other_accommodation"
+    },
+    {
+      "id": "B0L04LZ0WW",
+      "name": "浙大西溪校区亚朵酒店-大堂",
+      "city": "杭州市",
+      "reason": "hotel_facility"
+    },
+    {
+      "id": "B0L0AKB5AX",
+      "name": "宁波鄞州印象城亚朵酒店-大堂",
+      "city": "宁波市",
+      "reason": "hotel_facility"
+    },
+    {
+      "id": "B0MAOXIUBF",
+      "name": "亚朵酒店B座",
+      "city": "衢州市",
+      "reason": "hotel_building"
+    }
+  ],
+  "mergedRecords": [
+    {
+      "removed": {
+        "id": "B0KG9A4D81",
+        "name": "亚朵酒店(云松大厦店)",
+        "city": "深圳市"
+      },
+      "kept": {
+        "id": "B0IUFDSXKH",
+        "name": "深圳福田车公庙亚朵X酒店",
+        "city": "深圳市"
+      },
+      "distanceMetres": 9.0,
+      "sharedPhones": [
+        "0755-89896333"
+      ],
+      "evidence": "同城、150米内、相同电话，结合名称和地址核对为同店"
+    },
+    {
+      "removed": {
+        "id": "B0IR4U17CL",
+        "name": "亚朵X酒店(华南商业大厦店)",
+        "city": "大连市"
+      },
+      "kept": {
+        "id": "B0LG4RF8NZ",
+        "name": "大连华南广场华东路亚朵X酒店",
+        "city": "大连市"
+      },
+      "distanceMetres": 28.4,
+      "sharedPhones": [
+        "0411-62631111"
+      ],
+      "evidence": "同城、150米内、相同电话，结合名称和地址核对为同店"
+    },
+    {
+      "removed": {
+        "id": "B0M67AW85U",
+        "name": "亚朵酒店(锦州渤海大学万达广场维也纳酒店店)",
+        "city": "锦州市"
+      },
+      "kept": {
+        "id": "B0JKXAP4SP",
+        "name": "锦州渤海大学市府广场亚朵酒店",
+        "city": "锦州市"
+      },
+      "distanceMetres": 48.3,
+      "sharedPhones": [
+        "0416-2865555"
+      ],
+      "evidence": "同城、150米内、相同电话，结合名称和地址核对为同店"
+    },
+    {
+      "removed": {
+        "id": "B0HG251MKP",
+        "name": "亚朵轻居酒店",
+        "city": "沈阳市"
+      },
+      "kept": {
+        "id": "B0K2R7BYPI",
+        "name": "沈阳北站黄河大街亚朵X酒店",
+        "city": "沈阳市"
+      },
+      "distanceMetres": 20.4,
+      "sharedPhones": [
+        "024-88204999"
+      ],
+      "evidence": "同城、150米内、相同电话，结合名称和地址核对为同店"
+    },
+    {
+      "removed": {
+        "id": "B0JKTO916F",
+        "name": "亚朵酒店(滨江大厦店)",
+        "city": "上海市"
+      },
+      "kept": {
+        "id": "B0JRZC3689",
+        "name": "上海陆家嘴滨江大道亚朵X酒店",
+        "city": "上海市"
+      },
+      "distanceMetres": 33.8,
+      "sharedPhones": [
+        "021-58366662"
+      ],
+      "evidence": "同城、150米内、相同电话，结合名称和地址核对为同店"
+    },
+    {
+      "removed": {
+        "id": "B0L03SCHNL",
+        "name": "亚朵X酒店",
+        "city": "成都市"
+      },
+      "kept": {
+        "id": "B0FFIRHYH7",
+        "name": "成都犀浦西南交大亚朵X酒店",
+        "city": "成都市"
+      },
+      "distanceMetres": 23.3,
+      "sharedPhones": [
+        "028-61681133"
+      ],
+      "evidence": "同城、150米内、相同电话，结合名称和地址核对为同店"
+    },
+    {
+      "removed": {
+        "id": "B0K665VQ20",
+        "name": "杭州西湖武林广场延安路亚朵X酒店",
+        "city": "杭州市"
+      },
+      "kept": {
+        "id": "B0JBHSY1QP",
+        "name": "杭州西湖武林广场延安路亚朵X酒店(雅戈尔大厦店)",
+        "city": "杭州市"
+      },
+      "distanceMetres": 17.5,
+      "sharedPhones": [
+        "0571-88920666"
+      ],
+      "evidence": "同城、150米内、相同电话，结合名称和地址核对为同店"
+    },
+    {
+      "removed": {
+        "id": "B0L0S5IU98",
+        "name": "成都春熙亚朵轻居网易云音乐酒店",
+        "city": "成都市"
+      },
+      "kept": {
+        "id": "B0KRRAPGNT",
+        "name": "成都太古里总府王府井亚朵X酒店",
+        "city": "成都市"
+      },
+      "distanceMetres": 28.9,
+      "sharedPhones": [],
+      "evidence": "与B0FFIYTFRN坐标完全重合且名称指向同一门店；后者与保留记录地址、电话相同"
+    },
+    {
+      "removed": {
+        "id": "B0FFIYTFRN",
+        "name": "亚朵轻居酒店(成都春熙路网易云音乐酒店)",
+        "city": "成都市"
+      },
+      "kept": {
+        "id": "B0KRRAPGNT",
+        "name": "成都太古里总府王府井亚朵X酒店",
+        "city": "成都市"
+      },
+      "distanceMetres": 28.9,
+      "sharedPhones": [
+        "028-82120555"
+      ],
+      "evidence": "同城、150米内、相同电话，结合名称和地址核对为同店"
+    }
+  ],
+  "retainedSimilarRecords": [
+    {
+      "records": [
+        {
+          "id": "B0H21D8SWQ",
+          "name": "北京西站六里桥亚朵酒店",
+          "city": "北京市"
+        },
+        {
+          "id": "B0LUVZD5ID",
+          "name": "北京西站六里桥亚朵X酒店",
+          "city": "北京市"
+        }
+      ],
+      "reason": "品牌及地址不同，一条缺电话"
+    },
+    {
+      "records": [
+        {
+          "id": "B0HUVX4SEJ",
+          "name": "深圳南山海岸城亚朵酒店",
+          "city": "深圳市"
+        },
+        {
+          "id": "B0HD5KGAZL",
+          "name": "深圳南山海岸城亚朵X酒店",
+          "city": "深圳市"
+        }
+      ],
+      "reason": "同门牌，但品牌、楼层和电话不同"
+    },
+    {
+      "records": [
+        {
+          "id": "B0IU1S0OQR",
+          "name": "沈阳站东广场亚朵X酒店",
+          "city": "沈阳市"
+        },
+        {
+          "id": "B0I2BBR416",
+          "name": "亚朵悦享酒店(沈阳站东广场店)",
+          "city": "沈阳市"
+        }
+      ],
+      "reason": "门牌不同，一条缺电话"
+    },
+    {
+      "records": [
+        {
+          "id": "B0HGTU9PWP",
+          "name": "沈阳北站金融中心亚朵酒店",
+          "city": "沈阳市"
+        },
+        {
+          "id": "B0KDAUIHP6",
+          "name": "沈阳北站南广场(亚朵轻居酒店)",
+          "city": "沈阳市"
+        }
+      ],
+      "reason": "同门牌，但品牌和电话不同"
+    },
+    {
+      "records": [
+        {
+          "id": "B0L3ZS0R55",
+          "name": "沈阳中街故宫朝阳街亚朵酒店",
+          "city": "沈阳市"
+        },
+        {
+          "id": "B0LK5PS0EH",
+          "name": "沈阳中街故宫朝阳街亚朵酒店V3.6",
+          "city": "沈阳市"
+        }
+      ],
+      "reason": "名称近似但电话不同"
+    },
+    {
+      "records": [
+        {
+          "id": "B0GU36HI3G",
+          "name": "网易云音乐·亚朵轻居(华兴东街店)",
+          "city": "成都市"
+        },
+        {
+          "id": "B0KRRAPGNT",
+          "name": "成都太古里总府王府井亚朵X酒店",
+          "city": "成都市"
+        }
+      ],
+      "reason": "门牌不同，一条缺电话"
+    },
+    {
+      "records": [
+        {
+          "id": "B0HAOCIQP5",
+          "name": "杭州滨江宝龙城诚业路亚朵酒店",
+          "city": "杭州市"
+        },
+        {
+          "id": "B0J297VXA9",
+          "name": "杭州滨江宝龙城亚朵酒店",
+          "city": "杭州市"
+        }
+      ],
+      "reason": "一条缺电话和具体门牌"
+    }
+  ]
+}

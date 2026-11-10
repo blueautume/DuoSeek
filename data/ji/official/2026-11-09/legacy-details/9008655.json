@@ -1,0 +1,23 @@
+{
+  "hotelId": "9008655",
+  "success": true,
+  "hotel": {
+    "hotelId": "9008655",
+    "hotelName": "全季-安徽亳州利辛县万达广场加盟项目",
+    "hotelStyle": 2,
+    "cityId": "341623",
+    "cityName": "利辛县（亳州）",
+    "hotelAddress": "淝河路西侧，文州路北侧，双桥路东侧，国强路南侧智诚御府雅苑三期3#-A楼1层局部，2-7层整体",
+    "lat": 33.150174,
+    "lon": 116.187204,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

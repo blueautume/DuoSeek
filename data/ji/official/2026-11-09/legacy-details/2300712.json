@@ -1,0 +1,25 @@
+{
+  "hotelId": "2300712",
+  "success": true,
+  "hotel": {
+    "hotelId": "2300712",
+    "hotelName": "全季合肥中科大酒店",
+    "hotelStyle": 2,
+    "cityId": "3401",
+    "cityName": "合肥",
+    "hotelAddress": "合肥市黄山路451号(陆军军官学院北门向西50米)",
+    "lat": 31.8409,
+    "lon": 117.241,
+    "phones": [
+      "0551-65109797"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,21 @@
+{
+  "hotelId": "9024932",
+  "success": true,
+  "hotel": {
+    "hotelId": "9024932",
+    "hotelName": "全季-新疆阿拉尔市不夜城项目",
+    "hotelStyle": 2,
+    "cityId": "659002",
+    "cityName": null,
+    "hotelAddress": "金银川路以东、秋收大道以北、铧阳鑫城小区以南，1层部分，2-6层全部",
+    "lat": 40.565378,
+    "lon": 81.278801,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "error": null
+}

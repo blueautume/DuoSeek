@@ -1,0 +1,23 @@
+{
+  "hotelId": "9025111",
+  "success": true,
+  "hotel": {
+    "hotelId": "9025111",
+    "hotelName": "全季-四川成都郫都犀浦项目",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "犀浦街道福粮路79号1层部分、5层整层及10-15层整层",
+    "lat": 30.734189,
+    "lon": 103.992039,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

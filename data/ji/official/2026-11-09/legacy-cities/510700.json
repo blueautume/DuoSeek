@@ -1,0 +1,87 @@
+{
+  "city": {
+    "cityId": "510700",
+    "cityName": "绵阳",
+    "cityNameCn": "绵阳",
+    "cityType": "cities",
+    "disPlayName": "绵阳",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "四川省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "5107",
+    "cityName": "绵阳",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9032489",
+      "hotelName": "全季绵阳园艺山酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9038088",
+      "hotelName": "全季绵阳经开万达酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9028837",
+      "hotelName": "全季绵阳梓潼酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9018301",
+      "hotelName": "全季绵阳王府井酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9023734",
+      "hotelName": "全季江油市政府酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9007141",
+      "hotelName": "全季绵阳安昌桥酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9007098",
+      "hotelName": "全季绵阳市政府酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 7,
+      "reportedPageTotal": 1,
+      "returnedRows": 7,
+      "searchCityId": "5107",
+      "searchCityName": "绵阳",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 7,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    7
+  ],
+  "uniqueHotelCount": 7
+}

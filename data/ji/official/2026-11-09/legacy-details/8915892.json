@@ -1,0 +1,25 @@
+{
+  "hotelId": "8915892",
+  "success": true,
+  "hotel": {
+    "hotelId": "8915892",
+    "hotelName": "全季上海徐家汇冠生园路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "上海市徐汇区冠生园路8号(沪闵路路口，地铁1号线漕宝路站1号出口右转弯直走400米，地铁12号线漕宝路站6号出口右转弯直行500米)",
+    "lat": 31.1632,
+    "lon": 121.433,
+    "phones": [
+      "021-64753315"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

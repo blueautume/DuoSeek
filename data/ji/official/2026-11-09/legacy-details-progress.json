@@ -1,0 +1,1306 @@
+{
+  "discoveredHotels": 1251,
+  "completedDetails": 985,
+  "successfulDetails": 662,
+  "failedDetailCount": 323,
+  "failedDetails": [
+    {
+      "hotelId": "9032049",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9038630",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027622",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9033474",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9035930",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9037479",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9025835",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027820",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9036122",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9034853",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9028526",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9029130",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9029652",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9029719",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027791",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9028178",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027358",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9009588",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9025621",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9028460",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027284",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9034255",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9036087",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9031077",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9029649",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9026028",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9033138",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9028586",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9026286",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9029386",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9039178",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9023147",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9025785",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027281",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027292",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027453",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027644",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027940",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9028246",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9028248",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9028663",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9029187",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9029411",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9029727",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9030379",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9030500",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9030678",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9030997",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9031042",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9031499",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9031510",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9031833",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9031967",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9032084",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9032807",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9033055",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9033215",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9033292",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9033351",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9033716",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9033722",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9034419",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9034677",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9034689",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9035100",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9035282",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9035661",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9037115",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9037189",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9037914",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9038162",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9038187",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9038592",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9038693",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9038751",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9042250",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9026151",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9026659",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9028412",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9029808",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9028583",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9028559",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9028910",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9037090",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9034396",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9024954",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9034176",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9028415",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9034806",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9033396",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9028563",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9025253",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9037367",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9034354",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9038916",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9026823",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9026138",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9026719",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9032551",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9032552",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9035772",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9035710",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9037338",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9039865",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9029150",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9026470",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9022441",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9024953",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027878",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027891",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9028797",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9029127",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9029234",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9024461",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9026464",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9026560",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9028251",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9028570",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9028689",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9028802",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9028999",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9029246",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9029874",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9029975",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9030463",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9031572",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9031763",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9026150",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027839",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9025453",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9025635",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9025707",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9032528",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9030797",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9026661",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9031670",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9026321",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027809",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9034412",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9029850",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9031404",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9036648",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9026233",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9032293",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9026575",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9035191",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9026577",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9025471",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027324",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9030057",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9031368",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9034770",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9036479",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9037677",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9038154",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9038308",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9030704",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027250",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9025545",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9036801",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9025743",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9031422",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9040940",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9031126",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9024541",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9032505",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027048",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9007799",
+      "error": "HTTP 000: curl: (28) Connection timed out after 1052896 milliseconds\n"
+    },
+    {
+      "hotelId": "9026736",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9036032",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9032846",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9023528",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027247",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9030903",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9033857",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9024342",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9025836",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9034089",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9037520",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9038024",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9039298",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9028274",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9029493",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9034325",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9040998",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027583",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9033143",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9031573",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027602",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9034239",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9032489",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9038088",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9028837",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9032858",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9032096",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9032867",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9032898",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9032921",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9033355",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9033491",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9033808",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9034334",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9034688",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9034765",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9035413",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9036478",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9037056",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9037225",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9037924",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9038143",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9026726",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9028084",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9038156",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9021294",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9022711",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9023948",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9025603",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9026225",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027160",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027531",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027837",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9030014",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9030522",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9030960",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9031060",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9031139",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9032286",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9032959",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9033144",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9033928",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9034484",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9036239",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9036424",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9036475",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9038736",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9024901",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9025580",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9028880",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9032998",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9033867",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9034762",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9026949",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9032203",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9033941",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9024566",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9024860",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9025527",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9033237",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9034962",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9036267",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9029839",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027467",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9030405",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9023479",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9025727",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9026129",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9026363",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9028721",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9028722",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9029525",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9030888",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9031505",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9033139",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9033171",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9033704",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9034621",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9034622",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9034995",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9035726",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9031472",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9032831",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9036553",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9020095",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9025526",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9026362",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027667",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9023859",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9032241",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027117",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027452",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027678",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027456",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027954",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9030918",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9026128",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027666",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9029899",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9031919",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9033658",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9034250",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9034313",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9036811",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9038467",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9039739",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9033601",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027174",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9029199",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9035076",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9038099",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027204",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9034633",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9025528",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9026530",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9028997",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9029981",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9030495",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9032617",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9034572",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9034701",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9037244",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9038622",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9027266",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9028914",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9029922",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9029942",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9038584",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9040437",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9028677",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9030108",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9029107",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9028139",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9036933",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    },
+    {
+      "hotelId": "9039899",
+      "error": "This hotel's detail page requires login; no login or bypass attempted"
+    }
+  ],
+  "requiresLoginCount": 322,
+  "inFlight": 3,
+  "listsDone": false,
+  "stoppedByAccessRestriction": false,
+  "metadataScope": "仅公开元数据；queryDates是来源上下文，不是本次详情的入住日期筛选，不据此判定在营",
+  "elapsedSeconds": 19313.3
+}

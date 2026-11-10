@@ -1,0 +1,23 @@
+{
+  "hotelId": "9038751",
+  "success": false,
+  "hotel": {
+    "hotelId": "9038751",
+    "hotelName": "全季上海浦东机场核心区酒店",
+    "hotelStyle": 2,
+    "cityId": null,
+    "cityName": "上海",
+    "hotelAddress": "江镇路1909号(上海市浦东新区江镇路1909号1幢)",
+    "lat": 31.178563,
+    "lon": 121.78676,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

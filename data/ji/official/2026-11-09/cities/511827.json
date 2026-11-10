@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "511827",
+    "cityName": "宝兴县",
+    "cityNameCn": "宝兴县",
+    "cityType": "cities",
+    "disPlayName": "宝兴县(雅安)",
+    "domestic": true,
+    "parentCity": "雅安",
+    "provinceName": "四川省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 11.86
+}

@@ -1,0 +1,23 @@
+{
+  "hotelId": "9017306",
+  "success": true,
+  "hotel": {
+    "hotelId": "9017306",
+    "hotelName": "全季安阳滑县文明路酒店",
+    "hotelStyle": 2,
+    "cityId": "410526",
+    "cityName": "滑县",
+    "hotelAddress": "新区长江路与文明路交叉口滑县绿城新世纪大厦",
+    "lat": 35.547089,
+    "lon": 114.528846,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

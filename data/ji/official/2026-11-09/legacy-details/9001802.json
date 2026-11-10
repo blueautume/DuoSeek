@@ -1,0 +1,25 @@
+{
+  "hotelId": "9001802",
+  "success": true,
+  "hotel": {
+    "hotelId": "9001802",
+    "hotelName": "全季淮南洞山西路酒店",
+    "hotelStyle": 2,
+    "cityId": "3404",
+    "cityName": "淮南",
+    "hotelAddress": "田家庵区泉山大酒店旁洞山西路102号(淮南洞山西路与泉山路交叉口东北角)",
+    "lat": 32.622187,
+    "lon": 116.974829,
+    "phones": [
+      "0554-3344999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,23 @@
+{
+  "hotelId": "9017093",
+  "success": true,
+  "hotel": {
+    "hotelId": "9017093",
+    "hotelName": "全季-新疆阿勒泰富蕴县可可托海项目",
+    "hotelStyle": 2,
+    "cityId": "6543",
+    "cityName": "阿勒泰地区",
+    "hotelAddress": "迎宾东路1号主楼436栋",
+    "lat": 46.989986,
+    "lon": 89.529143,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

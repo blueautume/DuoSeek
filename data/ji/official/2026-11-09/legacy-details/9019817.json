@@ -1,0 +1,25 @@
+{
+  "hotelId": "9019817",
+  "success": true,
+  "hotel": {
+    "hotelId": "9019817",
+    "hotelName": "全季上海松江影视乐园酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "车墩镇南姚路129号(地铁9号线松江体育中心站1号口转坐松卫专线到车墩站步行600米)",
+    "lat": 31.0183,
+    "lon": 121.309,
+    "phones": [
+      "021-67765000"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

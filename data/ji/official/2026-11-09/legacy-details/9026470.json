@@ -1,0 +1,23 @@
+{
+  "hotelId": "9026470",
+  "success": false,
+  "hotel": {
+    "hotelId": "9026470",
+    "hotelName": "全季成都熊猫基地龙潭寺酒店",
+    "hotelStyle": 2,
+    "cityId": null,
+    "cityName": "成都",
+    "hotelAddress": "成都市成华区龙井路65号（龙潭寺地铁站A1出口）(酒店位于成华区龙井路65号1楼，（龙潭寺地铁站/星悦广场旁边）)",
+    "lat": 30.703684,
+    "lon": 104.165253,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

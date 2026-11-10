@@ -1,0 +1,23 @@
+{
+  "hotelId": "9023369",
+  "success": true,
+  "hotel": {
+    "hotelId": "9023369",
+    "hotelName": "全季-安徽合肥巢湖健康西路项目",
+    "hotelStyle": 2,
+    "cityId": "3401",
+    "cityName": "合肥",
+    "hotelAddress": "健康西路丽景国际多功能综合楼55栋1层局部2-3层",
+    "lat": 31.609216,
+    "lon": 117.859073,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

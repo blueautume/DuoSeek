@@ -1,0 +1,25 @@
+{
+  "hotelId": "9001763",
+  "success": true,
+  "hotel": {
+    "hotelId": "9001763",
+    "hotelName": "全季通辽大润发酒店",
+    "hotelStyle": 2,
+    "cityId": "1505",
+    "cityName": "通辽",
+    "hotelAddress": "内蒙古自治区通辽市科尔沁区永清街道霍林河大街707号(体育广场西南角)",
+    "lat": 43.6226,
+    "lon": 122.271,
+    "phones": [
+      "0475-7598888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

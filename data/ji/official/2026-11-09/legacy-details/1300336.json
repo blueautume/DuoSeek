@@ -1,0 +1,25 @@
+{
+  "hotelId": "1300336",
+  "success": true,
+  "hotel": {
+    "hotelId": "1300336",
+    "hotelName": "全季长春会展大街自由大路酒店",
+    "hotelStyle": 2,
+    "cityId": "2201",
+    "cityName": "长春",
+    "hotelAddress": "吉林省长春市二道区经济技术开发区浦东路2758号",
+    "lat": 43.858,
+    "lon": 125.4,
+    "phones": [
+      "0431-85935555"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

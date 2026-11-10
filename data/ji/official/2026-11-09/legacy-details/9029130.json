@@ -1,0 +1,23 @@
+{
+  "hotelId": "9029130",
+  "success": false,
+  "hotel": {
+    "hotelId": "9029130",
+    "hotelName": "全季安吉古鄣东路酒店",
+    "hotelStyle": 2,
+    "cityId": "330500",
+    "cityName": "湖州",
+    "hotelAddress": "递铺街道古鄣东路1843号（中诚通现代物流城）12幢01单元一层电梯大厅、营02商铺、10-13室（10-13层）(递铺街道古鄣东路1843号)",
+    "lat": 30.6597,
+    "lon": 119.710713,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

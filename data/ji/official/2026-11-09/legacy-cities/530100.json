@@ -1,0 +1,282 @@
+{
+  "city": {
+    "cityId": "530100",
+    "cityName": "昆明",
+    "cityNameCn": "昆明",
+    "cityType": "cities",
+    "disPlayName": "昆明",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "云南省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "5301",
+    "cityName": "昆明",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9019558",
+      "hotelName": "全季昆明昌宏西路海乐世界酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9011418",
+      "hotelName": "全季昆明长水国际机场机场东路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9019670",
+      "hotelName": "全季昆明龙湖时代金融中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9025471",
+      "hotelName": "全季昆明北京路永和广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9027324",
+      "hotelName": "全季昆明同德广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9030057",
+      "hotelName": "全季昆明海乐世界广福路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9031368",
+      "hotelName": "全季昆明滇池路爱琴海酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9034770",
+      "hotelName": "全季昆明滇池南亚风情第壹城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9036479",
+      "hotelName": "全季昆明大观公园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9037677",
+      "hotelName": "全季昆明南屏步行街青年路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9038154",
+      "hotelName": "全季昆明滇池公园1903酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9038308",
+      "hotelName": "全季昆明南屏步行街西昌路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9021951",
+      "hotelName": "全季昆明火车站北广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9006231",
+      "hotelName": "全季昆明经开区春漫大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9003449",
+      "hotelName": "全季昆明和谐广场小康大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9006666",
+      "hotelName": "全季昆明火车站国际会展中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6500516",
+      "hotelName": "全季昆明环城北路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6501061",
+      "hotelName": "全季昆明高新区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6502243",
+      "hotelName": "全季昆明联盟路万宏国际酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6502061",
+      "hotelName": "全季昆明经开区云大西路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6500515",
+      "hotelName": "全季昆明白龙路理工大学酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6502281",
+      "hotelName": "全季昆明大商汇儿童医院酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8916079",
+      "hotelName": "全季昆明新螺蛳湾观云海广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6500118",
+      "hotelName": "全季昆明火车站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8000489",
+      "hotelName": "全季昆明翠湖老街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6500318",
+      "hotelName": "全季昆明学府路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6502282",
+      "hotelName": "全季昆明呈贡大学城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9011419",
+      "hotelName": "全季昆明长水国际机场T1航站楼酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6505012",
+      "hotelName": "全季昆明呈贡斗南花市酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6505001",
+      "hotelName": "全季昆明南站涌鑫哈佛中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6502111",
+      "hotelName": "全季昆明长水国际机场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9020261",
+      "hotelName": "全季昆明翠湖云大医院酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6500331",
+      "hotelName": "全季昆明西山区碧鸡广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "6500002",
+      "hotelName": "全季昆明官渡古镇省博物馆酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "6502241",
+      "hotelName": "全季昆明南屏步行街北京路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 35,
+      "reportedPageTotal": 4,
+      "returnedRows": 10,
+      "searchCityId": "5301",
+      "searchCityName": "昆明",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 2,
+      "reportedTotal": 35,
+      "reportedPageTotal": 4,
+      "returnedRows": 10,
+      "searchCityId": "5301",
+      "searchCityName": "昆明",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 3,
+      "reportedTotal": 35,
+      "reportedPageTotal": 4,
+      "returnedRows": 10,
+      "searchCityId": "5301",
+      "searchCityName": "昆明",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 4,
+      "reportedTotal": 35,
+      "reportedPageTotal": 4,
+      "returnedRows": 5,
+      "searchCityId": "5301",
+      "searchCityName": "昆明",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 35,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    35
+  ],
+  "uniqueHotelCount": 35
+}

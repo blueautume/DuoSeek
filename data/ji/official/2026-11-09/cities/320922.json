@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "320922",
+    "cityName": "滨海县",
+    "cityNameCn": "滨海县",
+    "cityType": "cities",
+    "disPlayName": "滨海县(盐城)",
+    "domestic": true,
+    "parentCity": "盐城",
+    "provinceName": "江苏省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 12.19
+}

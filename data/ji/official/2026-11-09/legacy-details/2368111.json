@@ -1,0 +1,25 @@
+{
+  "hotelId": "2368111",
+  "success": true,
+  "hotel": {
+    "hotelId": "2368111",
+    "hotelName": "全季亳州高新万达广场酒店",
+    "hotelStyle": 2,
+    "cityId": "3416",
+    "cityName": "亳州",
+    "hotelAddress": "魏武大道与杜仲路交叉口天兴大厦2栋(魏武大道与杜仲路交叉口西南角，天兴大厦2号楼，距离亳州火车站3.8公里，距离亳州高铁客运南站枢纽5.1公里，距离亳州汽车北站13公里，距离亳州万达广场1.5公里，距离亳州市人民医院南院2公里，距离亳州康美中药城1.7公里)",
+    "lat": 33.8291,
+    "lon": 115.786,
+    "phones": [
+      "0558-5272222"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

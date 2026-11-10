@@ -1,0 +1,23 @@
+{
+  "hotelId": "9028583",
+  "success": false,
+  "hotel": {
+    "hotelId": "9028583",
+    "hotelName": "全季北京清华东路六道口地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": null,
+    "cityName": "北京",
+    "hotelAddress": "北京市海淀区学清路41号1层105室、2-7层、8层801室、房上房(距离六道口地铁站A2口直行360米，农业大学西门对面)",
+    "lat": 40.004262,
+    "lon": 116.35214,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

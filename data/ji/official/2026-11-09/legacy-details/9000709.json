@@ -1,0 +1,25 @@
+{
+  "hotelId": "9000709",
+  "success": true,
+  "hotel": {
+    "hotelId": "9000709",
+    "hotelName": "全季威海市政府威高广场酒店",
+    "hotelStyle": 2,
+    "cityId": "3710",
+    "cityName": "威海",
+    "hotelAddress": "统一路26号(珍珠实业院内)",
+    "lat": 37.51,
+    "lon": 122.117,
+    "phones": [
+      "0631-5861588"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

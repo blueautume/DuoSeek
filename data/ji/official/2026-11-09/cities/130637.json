@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "130637",
+    "cityName": "博野县",
+    "cityNameCn": "博野县",
+    "cityType": "cities",
+    "disPlayName": "博野县(保定)",
+    "domestic": true,
+    "parentCity": "保定",
+    "provinceName": "河北省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 13.69
+}

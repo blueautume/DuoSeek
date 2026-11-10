@@ -1,0 +1,25 @@
+{
+  "hotelId": "2018001",
+  "success": true,
+  "hotel": {
+    "hotelId": "2018001",
+    "hotelName": "全季上海嘉怡路地铁站酒店（原江桥曹安公路店）",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "江佳路35号(距14号线嘉怡路站4号口400米,步行8分钟)(位于江桥老街内，距14号线嘉怡路站4号口400米,步行8分钟)",
+    "lat": 31.257743,
+    "lon": 121.341881,
+    "phones": [
+      "021-59117788"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

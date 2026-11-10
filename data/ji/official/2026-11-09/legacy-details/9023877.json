@@ -1,0 +1,23 @@
+{
+  "hotelId": "9023877",
+  "success": true,
+  "hotel": {
+    "hotelId": "9023877",
+    "hotelName": "全季-宁夏银川兴庆北塔项目",
+    "hotelStyle": 2,
+    "cityId": "6401",
+    "cityName": "银川",
+    "hotelAddress": "民族街东侧，四排沟西侧，世纪怡兰·北塔美居1#宾馆公寓",
+    "lat": 38.492387,
+    "lon": 106.287798,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

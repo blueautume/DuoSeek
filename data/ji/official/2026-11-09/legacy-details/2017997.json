@@ -1,0 +1,25 @@
+{
+  "hotelId": "2017997",
+  "success": true,
+  "hotel": {
+    "hotelId": "2017997",
+    "hotelName": "全季上海青浦吾悦广场酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "青浦区淀山湖大道202号（青浦吾悦广场综合体内）(吾悦广场)",
+    "lat": 31.144,
+    "lon": 121.095,
+    "phones": [
+      "021-59293888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

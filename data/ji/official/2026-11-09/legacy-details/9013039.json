@@ -1,0 +1,25 @@
+{
+  "hotelId": "9013039",
+  "success": true,
+  "hotel": {
+    "hotelId": "9013039",
+    "hotelName": "全季东营东三路银座广场酒店",
+    "hotelStyle": 2,
+    "cityId": "3705",
+    "cityName": "东营",
+    "hotelAddress": "山东省东营市东三路138号东营银座城市广场16号楼(东营银座城市广场16号楼)",
+    "lat": 37.4466,
+    "lon": 118.663,
+    "phones": [
+      "0546-7775566"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

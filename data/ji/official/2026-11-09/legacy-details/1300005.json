@@ -1,0 +1,25 @@
+{
+  "hotelId": "1300005",
+  "success": true,
+  "hotel": {
+    "hotelId": "1300005",
+    "hotelName": "全季长春会展中心世纪广场酒店",
+    "hotelStyle": 2,
+    "cityId": "2201",
+    "cityName": "长春",
+    "hotelAddress": "吉林省长春市经济技术开发区新城大街1号万豪世纪广场21-26层",
+    "lat": 43.838,
+    "lon": 125.406,
+    "phones": [
+      "0431-81986660"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

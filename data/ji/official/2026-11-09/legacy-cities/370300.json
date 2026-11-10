@@ -1,0 +1,103 @@
+{
+  "city": {
+    "cityId": "370300",
+    "cityName": "淄博",
+    "cityNameCn": "淄博",
+    "cityType": "cities",
+    "disPlayName": "淄博",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "山东省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "3703",
+    "cityName": "淄博",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": false,
+  "coverageVerified": false,
+  "hotels": [
+    {
+      "hotelId": "9031441",
+      "hotelName": "全季淄博博山红叶柿岩西冶街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9031822",
+      "hotelName": "全季淄博山东理工大学水晶街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9035611",
+      "hotelName": "全季淄博八大局万象汇酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9012280",
+      "hotelName": "全季淄博临淄大院齐文化博物馆酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9021955",
+      "hotelName": "全季淄博临淄大道人民广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9006572",
+      "hotelName": "全季淄博银座商城人民西路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9016538",
+      "hotelName": "全季淄博海岱楼万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9003810",
+      "hotelName": "全季淄博八大局金晶大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9013685",
+      "hotelName": "全季淄博八大局博物馆酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9025854",
+      "hotelName": "全季淄博桓台信誉楼沿河路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 11,
+      "reportedPageTotal": 2,
+      "returnedRows": 10,
+      "searchCityId": "3703",
+      "searchCityName": "淄博",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 11,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "knownPositiveZero": true,
+  "error": "Known-positive city returned zero after initialization; not counted as no hotels"
+}

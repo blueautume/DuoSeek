@@ -1,0 +1,23 @@
+{
+  "hotelId": "9024895",
+  "success": true,
+  "hotel": {
+    "hotelId": "9024895",
+    "hotelName": "全季-四川宜宾翠屏临港项目",
+    "hotelStyle": 2,
+    "cityId": "5115",
+    "cityName": "宜宾",
+    "hotelAddress": "临港区化工路265号临港中央14号楼一层部分、14层-21层",
+    "lat": 28.788063,
+    "lon": 104.670679,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

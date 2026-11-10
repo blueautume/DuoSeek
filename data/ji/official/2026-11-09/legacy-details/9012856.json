@@ -1,0 +1,25 @@
+{
+  "hotelId": "9012856",
+  "success": true,
+  "hotel": {
+    "hotelId": "9012856",
+    "hotelName": "全季呼和浩特金桥日报社酒店",
+    "hotelStyle": 2,
+    "cityId": "1501",
+    "cityName": "呼和浩特",
+    "hotelAddress": "世纪十六路民智苑小区北侧D4栋(原新乐汇)",
+    "lat": 40.7648,
+    "lon": 111.724,
+    "phones": [
+      "0471-3602555"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

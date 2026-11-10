@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "321023",
+    "cityName": "宝应县",
+    "cityNameCn": "宝应县",
+    "cityType": "cities",
+    "disPlayName": "宝应县(扬州)",
+    "domestic": true,
+    "parentCity": "扬州",
+    "provinceName": "江苏省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 12.01
+}

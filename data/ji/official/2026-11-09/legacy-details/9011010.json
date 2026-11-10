@@ -1,0 +1,25 @@
+{
+  "hotelId": "9011010",
+  "success": true,
+  "hotel": {
+    "hotelId": "9011010",
+    "hotelName": "全季成都宽窄巷子酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "上同仁路1号1栋(地处成都市核心区域，毗邻四川省委、青羊区政府等政务中心；酒店距离宽窄巷子景区650米，步行5-10分钟可以轻松到达景区以及核心区域。)",
+    "lat": 30.671221,
+    "lon": 104.05185,
+    "phones": [
+      "028-61316699"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

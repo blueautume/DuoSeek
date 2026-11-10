@@ -1,0 +1,25 @@
+{
+  "hotelId": "8000461",
+  "success": true,
+  "hotel": {
+    "hotelId": "8000461",
+    "hotelName": "全季上海人民广场酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "西藏中路500号思源商厦2-9楼（靠近凤阳路）(地铁1、2、8号线人民广场站19号口出，穿过地下通道至南京路步行街左转200米至思源商厦9层，即可到达酒店。)",
+    "lat": 31.2364,
+    "lon": 121.474,
+    "phones": [
+      "021-60270333"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

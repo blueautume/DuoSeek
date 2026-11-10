@@ -1,0 +1,23 @@
+{
+  "hotelId": "9023379",
+  "success": true,
+  "hotel": {
+    "hotelId": "9023379",
+    "hotelName": "全季-四川巴中巴州巴中项目",
+    "hotelStyle": 2,
+    "cityId": "5119",
+    "cityName": "巴中",
+    "hotelAddress": "南坝将军大道太子路18号城南华府10号楼1层部分、5-14层整层",
+    "lat": 31.841563,
+    "lon": 106.763778,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

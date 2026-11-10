@@ -1,0 +1,23 @@
+{
+  "hotelId": "9037367",
+  "success": false,
+  "hotel": {
+    "hotelId": "9037367",
+    "hotelName": "全季成都东郊记忆电子科大酒店",
+    "hotelStyle": 2,
+    "cityId": null,
+    "cityName": "成都",
+    "hotelAddress": "桃蹊路70号1层局部、3-6层整层(成华区桃蹊路70号 距地铁17号线踏水桥站C口步行约600米)",
+    "lat": 30.681123,
+    "lon": 104.10767,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

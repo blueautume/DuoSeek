@@ -1,0 +1,25 @@
+{
+  "hotelId": "9007723",
+  "success": true,
+  "hotel": {
+    "hotelId": "9007723",
+    "hotelName": "全季蚌埠市政府酒店",
+    "hotelStyle": 2,
+    "cityId": "3403",
+    "cityName": "蚌埠",
+    "hotelAddress": "蚌山区宏业路千万加大厦103号商铺（蚌埠铁路职工培训技校隔壁）",
+    "lat": 32.9177,
+    "lon": 117.397,
+    "phones": [
+      "0552-3072888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "9013310",
+  "success": true,
+  "hotel": {
+    "hotelId": "9013310",
+    "hotelName": "全季芜湖三山经济开发区酒店",
+    "hotelStyle": 2,
+    "cityId": "3402",
+    "cityName": "芜湖",
+    "hotelAddress": "三山经济开发区沁园S4#楼（酒店）(安徽省芜湖市弋江区磨山路与大福路交叉口沁园小区S4#)",
+    "lat": 31.2173,
+    "lon": 118.266,
+    "phones": [
+      "0553-2711878"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

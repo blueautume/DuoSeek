@@ -1,0 +1,23 @@
+{
+  "hotelId": "9023797",
+  "success": true,
+  "hotel": {
+    "hotelId": "9023797",
+    "hotelName": "全季-天津西青中北海泰汽车园项目",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "中北镇万卉路与开卉道交口西侧10米综合楼1层局部，9层至12层整层",
+    "lat": 39.125686,
+    "lon": 117.090872,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

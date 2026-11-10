@@ -1,0 +1,23 @@
+{
+  "hotelId": "9019597",
+  "success": true,
+  "hotel": {
+    "hotelId": "9019597",
+    "hotelName": "全季-安徽合肥蜀山全季合肥新桥机场加盟项目",
+    "hotelStyle": 2,
+    "cityId": "3401",
+    "cityName": "合肥",
+    "hotelAddress": "机场东路东、龙嘉路南1-10层",
+    "lat": 31.999382,
+    "lon": 116.991209,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

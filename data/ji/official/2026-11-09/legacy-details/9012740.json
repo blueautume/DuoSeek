@@ -1,0 +1,25 @@
+{
+  "hotelId": "9012740",
+  "success": true,
+  "hotel": {
+    "hotelId": "9012740",
+    "hotelName": "全季合肥火车南站南广场酒店",
+    "hotelStyle": 2,
+    "cityId": "3401",
+    "cityName": "合肥",
+    "hotelAddress": "包河区繁华大道99号(昆仑山路与石河子路交叉口，合肥南站南广场斜对面53度广场7层)",
+    "lat": 31.7946,
+    "lon": 117.289,
+    "phones": [
+      "0551-68109990"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

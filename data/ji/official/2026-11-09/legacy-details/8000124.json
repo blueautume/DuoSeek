@@ -1,0 +1,25 @@
+{
+  "hotelId": "8000124",
+  "success": true,
+  "hotel": {
+    "hotelId": "8000124",
+    "hotelName": "全季上海陆家嘴浦东大道酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "浦东大道1139弄3号（14号线/18号线昌邑路站6号口直行500米）(桃林路与浦东大道交界处，酒店正门位于浦东大道上)",
+    "lat": 31.242567,
+    "lon": 121.533788,
+    "phones": [
+      "021-31786260"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

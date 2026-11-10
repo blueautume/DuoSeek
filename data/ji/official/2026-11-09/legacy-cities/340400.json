@@ -1,0 +1,81 @@
+{
+  "city": {
+    "cityId": "340400",
+    "cityName": "淮南",
+    "cityNameCn": "淮南",
+    "cityType": "cities",
+    "disPlayName": "淮南",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "安徽省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "3404",
+    "cityName": "淮南",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9027667",
+      "hotelName": "全季淮南政务中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9023859",
+      "hotelName": "全季寿县寿春南路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9032241",
+      "hotelName": "全季淮南寿县寿蜀产业园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9001802",
+      "hotelName": "全季淮南师范学院泉山酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000404",
+      "hotelName": "全季凤台凤凰大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001086",
+      "hotelName": "全季淮南商贸文化广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 6,
+      "reportedPageTotal": 1,
+      "returnedRows": 6,
+      "searchCityId": "3404",
+      "searchCityName": "淮南",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 6,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    6
+  ],
+  "uniqueHotelCount": 6
+}

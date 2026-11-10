@@ -1,0 +1,25 @@
+{
+  "hotelId": "9002953",
+  "success": true,
+  "hotel": {
+    "hotelId": "9002953",
+    "hotelName": "全季淮北万达广场酒店",
+    "hotelStyle": 2,
+    "cityId": "3406",
+    "cityName": "淮北",
+    "hotelAddress": "安徽省淮北市相山区方安路与黎苑东路交叉口淮海御府14号楼(距离淮北站3公里，紧邻淮北汽车南站，周边拥有万达广场、国购广场等综合性休闲购物广场。)",
+    "lat": 33.9592,
+    "lon": 116.825,
+    "phones": [
+      "0561-5619999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

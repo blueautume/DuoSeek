@@ -1,0 +1,23 @@
+{
+  "hotelId": "9028526",
+  "success": false,
+  "hotel": {
+    "hotelId": "9028526",
+    "hotelName": "全季安吉迎宾大道酒店",
+    "hotelStyle": 2,
+    "cityId": "330500",
+    "cityName": "湖州",
+    "hotelAddress": "昌硕街道昌硕西路209号，红枫苑36幢401室，402室，501室，502室(原六合盛酒店)",
+    "lat": 30.627646,
+    "lon": 119.680249,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

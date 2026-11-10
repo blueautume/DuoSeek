@@ -1,0 +1,25 @@
+{
+  "hotelId": "9014946",
+  "success": true,
+  "hotel": {
+    "hotelId": "9014946",
+    "hotelName": "全季自贡华商国际城酒店",
+    "hotelStyle": 2,
+    "cityId": "5103",
+    "cityName": "自贡",
+    "hotelAddress": "华商国际城三期31号楼（靠近高峰公园、华商小吃街）",
+    "lat": 29.320981,
+    "lon": 104.763734,
+    "phones": [
+      "0813-2709666"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "9012286",
+  "success": true,
+  "hotel": {
+    "hotelId": "9012286",
+    "hotelName": "全季天津宁河开发区五纬路酒店",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "天津市宁河开发区五纬路22号(天津市宁河开发区五纬路22号)",
+    "lat": 39.311333,
+    "lon": 117.790166,
+    "phones": [
+      "022-69219999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

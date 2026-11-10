@@ -1,0 +1,25 @@
+{
+  "hotelId": "2019012",
+  "success": true,
+  "hotel": {
+    "hotelId": "2019012",
+    "hotelName": "全季上海水产路翼生活广场酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "水产路2499号(近翼生活广场)",
+    "lat": 31.3665,
+    "lon": 121.444,
+    "phones": [
+      "021-56935087"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

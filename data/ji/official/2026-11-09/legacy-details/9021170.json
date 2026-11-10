@@ -1,0 +1,23 @@
+{
+  "hotelId": "9021170",
+  "success": true,
+  "hotel": {
+    "hotelId": "9021170",
+    "hotelName": "全季成都华西四川大学酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "胜利村391号1栋与2栋1-5层",
+    "lat": 30.638902,
+    "lon": 104.063079,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

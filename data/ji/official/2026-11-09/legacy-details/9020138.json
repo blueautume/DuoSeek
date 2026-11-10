@@ -1,0 +1,25 @@
+{
+  "hotelId": "9020138",
+  "success": true,
+  "hotel": {
+    "hotelId": "9020138",
+    "hotelName": "全季广德市政府酒店",
+    "hotelStyle": 2,
+    "cityId": "3418",
+    "cityName": "宣城",
+    "hotelAddress": "茗桂大厦（原南苑E家酒店）1层部分、楼上5-8层部分(桃州镇桃州南路133号（茗桂大厦）)",
+    "lat": 30.8817,
+    "lon": 119.418,
+    "phones": [
+      "0563-6787777"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

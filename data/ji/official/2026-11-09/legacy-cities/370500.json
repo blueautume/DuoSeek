@@ -1,0 +1,75 @@
+{
+  "city": {
+    "cityId": "370500",
+    "cityName": "东营",
+    "cityNameCn": "东营",
+    "cityType": "cities",
+    "disPlayName": "东营",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "山东省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "3705",
+    "cityName": "东营",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9008866",
+      "hotelName": "全季广饶中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9024404",
+      "hotelName": "全季东营河口海宁路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8914962",
+      "hotelName": "全季东营万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9013039",
+      "hotelName": "全季东营东三路银座广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9008752",
+      "hotelName": "全季东营金融港万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 5,
+      "reportedPageTotal": 1,
+      "returnedRows": 5,
+      "searchCityId": "3705",
+      "searchCityName": "东营",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 5,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    5
+  ],
+  "uniqueHotelCount": 5
+}

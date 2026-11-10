@@ -1,0 +1,23 @@
+{
+  "hotelId": "9034396",
+  "success": false,
+  "hotel": {
+    "hotelId": "9034396",
+    "hotelName": "全季北京中关村苏州街地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": null,
+    "cityName": "北京",
+    "hotelAddress": "北京市海淀区苏州街26号亿方大厦7-11层全部(全季北京中关村苏州街地铁站酒店)",
+    "lat": 39.976089,
+    "lon": 116.306831,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

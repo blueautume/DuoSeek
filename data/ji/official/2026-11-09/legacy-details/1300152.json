@@ -1,0 +1,25 @@
+{
+  "hotelId": "1300152",
+  "success": true,
+  "hotel": {
+    "hotelId": "1300152",
+    "hotelName": "全季长春硅谷大街酒店",
+    "hotelStyle": 2,
+    "cityId": "2201",
+    "cityName": "长春",
+    "hotelAddress": "吉林省长春市高新区硅谷大街3355号(硅谷大街超达创业园1号楼)",
+    "lat": 43.8155,
+    "lon": 125.252,
+    "phones": [
+      "0431-88609988"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

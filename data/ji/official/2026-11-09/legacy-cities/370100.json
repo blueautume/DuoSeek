@@ -1,0 +1,310 @@
+{
+  "city": {
+    "cityId": "370100",
+    "cityName": "济南",
+    "cityNameCn": "济南",
+    "cityType": "cities",
+    "disPlayName": "济南",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "山东省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "3701",
+    "cityName": "济南",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": false,
+  "coverageVerified": false,
+  "hotels": [
+    {
+      "hotelId": "9024136",
+      "hotelName": "全季济南工业北路龙湖天街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9025964",
+      "hotelName": "全季济南莱芜银座商城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9027796",
+      "hotelName": "全季济南经三路省立医院酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9028668",
+      "hotelName": "全季济南长清大学城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9030609",
+      "hotelName": "全季济南经十路远洋广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9031242",
+      "hotelName": "全季济南奥体西路龙湖天街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9032082",
+      "hotelName": "全季济南经四路省立医院酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9033127",
+      "hotelName": "全季济南汉峪金谷凤凰路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9033514",
+      "hotelName": "全季济南齐鲁软件园舜泰广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9034063",
+      "hotelName": "全季济南起步区黄河会展中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9035743",
+      "hotelName": "全季济南西站印象济南酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9038950",
+      "hotelName": "全季济南奥体中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9041459",
+      "hotelName": "全季济南趵突泉南门酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9020503",
+      "hotelName": "全季济南千佛山舜耕路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9020940",
+      "hotelName": "全季济南东站裴家营地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9017601",
+      "hotelName": "全季济南CBD万象城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9020413",
+      "hotelName": "全季济南CBD中央商务区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9020772",
+      "hotelName": "全季济南CBD省博物馆酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9014161",
+      "hotelName": "全季济南钢城钢都大街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001429",
+      "hotelName": "全季济南山东国际会展中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9002315",
+      "hotelName": "全季济南汉峪金谷奥体中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001140",
+      "hotelName": "全季济南唐冶世纪大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9009536",
+      "hotelName": "全季济南济阳济北公园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000111",
+      "hotelName": "全季济南莱芜高创中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2500019",
+      "hotelName": "全季济南经十路和谐广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2502003",
+      "hotelName": "全季济南章丘明水古城百脉泉酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2501993",
+      "hotelName": "全季济南山东大学中心校区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9008480",
+      "hotelName": "全季济南工业南路枫润大厦酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2501017",
+      "hotelName": "全季济南高新区万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2501181",
+      "hotelName": "全季济南二环西路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9009314",
+      "hotelName": "全季济南经十东路凤凰广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9010655",
+      "hotelName": "全季济南经十路会展中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000935",
+      "hotelName": "全季济南大明湖酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001005",
+      "hotelName": "全季济南东站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9014546",
+      "hotelName": "全季济南山东大学山大南路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9008426",
+      "hotelName": "全季济南趵突泉文化西路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000428",
+      "hotelName": "全季济南千佛山酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9020484",
+      "hotelName": "全季济南花园路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9004302",
+      "hotelName": "全季济南大观园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8916265",
+      "hotelName": "全季济南千佛山英雄山路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 55,
+      "reportedPageTotal": 6,
+      "returnedRows": 10,
+      "searchCityId": "3701",
+      "searchCityName": "济南",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 2,
+      "reportedTotal": 55,
+      "reportedPageTotal": 6,
+      "returnedRows": 10,
+      "searchCityId": "3701",
+      "searchCityName": "济南",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 3,
+      "reportedTotal": 55,
+      "reportedPageTotal": 6,
+      "returnedRows": 10,
+      "searchCityId": "3701",
+      "searchCityName": "济南",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 4,
+      "reportedTotal": 55,
+      "reportedPageTotal": 6,
+      "returnedRows": 10,
+      "searchCityId": "3701",
+      "searchCityName": "济南",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 55,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "knownPositiveZero": true,
+  "error": "Known-positive city returned zero after initialization; not counted as no hotels"
+}

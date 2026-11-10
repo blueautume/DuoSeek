@@ -1,0 +1,25 @@
+{
+  "hotelId": "9010824",
+  "success": true,
+  "hotel": {
+    "hotelId": "9010824",
+    "hotelName": "全季宜宾西站站前广场酒店",
+    "hotelStyle": 2,
+    "cityId": "5115",
+    "cityName": "宜宾",
+    "hotelAddress": "四川省宜宾市叙州区高铁.城际公馆（2号楼）1层1-7号(四川省宜宾市叙州区金沙江南路东段与南八路交叉路口，高铁西站站前广场一期 高铁·城际公馆2号楼一楼)",
+    "lat": 28.7237,
+    "lon": 104.613,
+    "phones": [
+      "0831-8888803"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

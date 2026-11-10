@@ -1,0 +1,25 @@
+{
+  "hotelId": "8916334",
+  "success": true,
+  "hotel": {
+    "hotelId": "8916334",
+    "hotelName": "全季成都华西武侯祠大街酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "凉水井街23号(武侯祠大街15号)",
+    "lat": 30.6459,
+    "lon": 104.057,
+    "phones": [
+      "028-63235000"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

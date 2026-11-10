@@ -1,0 +1,23 @@
+{
+  "hotelId": "9024776",
+  "success": true,
+  "hotel": {
+    "hotelId": "9024776",
+    "hotelName": "全季-北京顺义后沙峪项目",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "后沙峪镇双裕北街21号院新特商业广场1号楼一层大堂、二层至四层客房",
+    "lat": 40.108763,
+    "lon": 116.541383,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

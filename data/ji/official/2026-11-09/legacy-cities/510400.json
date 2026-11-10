@@ -1,0 +1,44 @@
+{
+  "city": {
+    "cityId": "510400",
+    "cityName": "攀枝花",
+    "cityNameCn": "攀枝花",
+    "cityType": "cities",
+    "disPlayName": "攀枝花",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "四川省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "5104",
+    "cityName": "攀枝花",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 0,
+      "reportedPageTotal": 0,
+      "returnedRows": 0,
+      "searchCityId": "5104",
+      "searchCityName": "攀枝花",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 0,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    0
+  ],
+  "uniqueHotelCount": 0
+}

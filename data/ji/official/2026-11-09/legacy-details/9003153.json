@@ -1,0 +1,25 @@
+{
+  "hotelId": "9003153",
+  "success": true,
+  "hotel": {
+    "hotelId": "9003153",
+    "hotelName": "全季北京十里河地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "北京市朝阳区左安门外左安路东口路北C座一层186号(距离地铁10号线，14号线十里河站约200米（E口）)",
+    "lat": 39.8677,
+    "lon": 116.458,
+    "phones": [
+      "010-59123555"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

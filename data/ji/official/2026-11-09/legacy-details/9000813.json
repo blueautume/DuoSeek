@@ -1,0 +1,25 @@
+{
+  "hotelId": "9000813",
+  "success": true,
+  "hotel": {
+    "hotelId": "9000813",
+    "hotelName": "全季长春北湖酒店",
+    "hotelStyle": 2,
+    "cityId": "2201",
+    "cityName": "长春",
+    "hotelAddress": "吉林省长春市宽城区明斯克路与盛德大街交汇(北湖吉大三院旁)",
+    "lat": 43.9678,
+    "lon": 125.41,
+    "phones": [
+      "0431-89391777"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

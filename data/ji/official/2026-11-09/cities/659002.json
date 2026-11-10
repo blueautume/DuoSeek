@@ -1,0 +1,59 @@
+{
+  "city": {
+    "cityId": "659002",
+    "cityName": "阿拉尔",
+    "cityNameCn": "阿拉尔",
+    "cityType": "cities",
+    "disPlayName": "阿拉尔",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "新疆维吾尔自治区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "hotels": [
+    {
+      "hotelId": "9024932",
+      "hotelName": "全季阿拉尔汇嘉时代不夜城酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "659002",
+      "cityName": "阿拉尔",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "阿拉尔市秋收大道西229号(不夜城2号楼)",
+      "hotelAddressShort": "阿拉尔市秋收大道西229号",
+      "lat": 40.566068,
+      "lon": 81.280963,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Aug 24, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1,
+      "newUniqueRows": 1,
+      "wrongBrandIds": [],
+      "tryToFind": false,
+      "tryDistance": 0
+    }
+  ],
+  "reportedTotal": 1,
+  "reportedTotals": [
+    1
+  ],
+  "uniqueHotelCount": 1,
+  "pageCount": 1,
+  "elapsedSeconds": 3.19
+}

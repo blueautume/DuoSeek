@@ -1,0 +1,23 @@
+{
+  "hotelId": "9026286",
+  "success": false,
+  "hotel": {
+    "hotelId": "9026286",
+    "hotelName": "全季南昌安义博览中心客运站酒店",
+    "hotelStyle": 2,
+    "cityId": "360100",
+    "cityName": "南昌",
+    "hotelAddress": "迎宾大道1号(江西省南昌市安义县迎宾大道1号)",
+    "lat": 28.844467,
+    "lon": 115.601381,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

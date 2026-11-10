@@ -1,0 +1,25 @@
+{
+  "hotelId": "9004262",
+  "success": true,
+  "hotel": {
+    "hotelId": "9004262",
+    "hotelName": "全季成都九眼桥城市音乐厅酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "老马路15号(酒店背靠成都九眼桥酒吧一条街和廊桥，左依四川大学和四川音乐厅，右靠四川音乐学院，酒店位于九眼桥商圈的核心位置)",
+    "lat": 30.6389,
+    "lon": 104.085,
+    "phones": [
+      "028-86261188"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

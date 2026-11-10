@@ -1,0 +1,25 @@
+{
+  "hotelId": "9008735",
+  "success": true,
+  "hotel": {
+    "hotelId": "9008735",
+    "hotelName": "全季天津中北新城市中心酒店",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "天津市西青区中北镇万卉路6号(距离地铁2号线曹庄站步行仅需7分钟，紧邻中北永旺购物中心、新城市中心、宜家中北店)",
+    "lat": 39.1429,
+    "lon": 117.085,
+    "phones": [
+      "022-23836666"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

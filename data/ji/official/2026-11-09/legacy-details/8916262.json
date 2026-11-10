@@ -1,0 +1,25 @@
+{
+  "hotelId": "8916262",
+  "success": true,
+  "hotel": {
+    "hotelId": "8916262",
+    "hotelName": "全季成都火车东站绿地468酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "樱花街1338号(酒店坐落于成都市锦江区芙蓉西路与樱花街交汇处——锦江区樱花街1338号5楼整层)",
+    "lat": 30.6097,
+    "lon": 104.142,
+    "phones": [
+      "028-86611177"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,150 @@
+{
+  "city": {
+    "cityId": "371300",
+    "cityName": "临沂",
+    "cityNameCn": "临沂",
+    "cityType": "cities",
+    "disPlayName": "临沂",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "山东省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "3713",
+    "cityName": "临沂",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9028997",
+      "hotelName": "全季临沂北京路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9029981",
+      "hotelName": "全季临沂沂水汽车站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9030495",
+      "hotelName": "全季临沂费县颜真卿公园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9032617",
+      "hotelName": "全季临沂通达路泰盛广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9034572",
+      "hotelName": "全季临沂上海路万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9034701",
+      "hotelName": "全季临沂奥体中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9037244",
+      "hotelName": "全季临沂河东区政府琅琊古城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9038622",
+      "hotelName": "全季临沂滨河路新琅琊景区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9009744",
+      "hotelName": "全季临沂河东国际会展中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9011682",
+      "hotelName": "全季临沂国际博览中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9008749",
+      "hotelName": "全季临沂五洲湖酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9016532",
+      "hotelName": "全季临沂兰山绿爱小镇酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9006654",
+      "hotelName": "全季临沂商城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9008606",
+      "hotelName": "全季临沂平邑滨河一品酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9012130",
+      "hotelName": "全季临沂高铁北站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2760006",
+      "hotelName": "全季临沂金雀山路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 16,
+      "reportedPageTotal": 2,
+      "returnedRows": 10,
+      "searchCityId": "3713",
+      "searchCityName": "临沂",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 2,
+      "reportedTotal": 16,
+      "reportedPageTotal": 2,
+      "returnedRows": 6,
+      "searchCityId": "3713",
+      "searchCityName": "临沂",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 16,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    16
+  ],
+  "uniqueHotelCount": 16
+}

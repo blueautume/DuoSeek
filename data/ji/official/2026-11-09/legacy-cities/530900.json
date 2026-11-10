@@ -1,0 +1,51 @@
+{
+  "city": {
+    "cityId": "530900",
+    "cityName": "临沧",
+    "cityNameCn": "临沧",
+    "cityType": "cities",
+    "disPlayName": "临沧",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "云南省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "5309",
+    "cityName": "临沧",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9023386",
+      "hotelName": "全季临沧市政府广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 1,
+      "reportedPageTotal": 1,
+      "returnedRows": 1,
+      "searchCityId": "5309",
+      "searchCityName": "临沧",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 1,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    1
+  ],
+  "uniqueHotelCount": 1
+}

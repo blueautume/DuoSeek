@@ -1,0 +1,25 @@
+{
+  "hotelId": "2000516",
+  "success": true,
+  "hotel": {
+    "hotelId": "2000516",
+    "hotelName": "全季上海虹桥中山西路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "上海市长宁区中山西路908号(上海东华大学对面)",
+    "lat": 31.2021,
+    "lon": 121.412,
+    "phones": [
+      "021-22134039"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

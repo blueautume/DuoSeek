@@ -1,0 +1,25 @@
+{
+  "hotelId": "9001645",
+  "success": true,
+  "hotel": {
+    "hotelId": "9001645",
+    "hotelName": "全季天津文化中心酒店",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "天津市河西区隆昌路86号",
+    "lat": 39.0919,
+    "lon": 117.22,
+    "phones": [
+      "022-83658811"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

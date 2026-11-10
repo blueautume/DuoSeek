@@ -1,0 +1,25 @@
+{
+  "hotelId": "8000464",
+  "success": true,
+  "hotel": {
+    "hotelId": "8000464",
+    "hotelName": "全季上海虹桥万源路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "闵行区万源路2718号（距9号线合川路站1号口/2号口1.2公里，步行15分钟）(吴中路万源路路口)",
+    "lat": 31.178064,
+    "lon": 121.385469,
+    "phones": [
+      "021-67281198"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

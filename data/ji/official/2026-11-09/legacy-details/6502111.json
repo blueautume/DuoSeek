@@ -1,0 +1,25 @@
+{
+  "hotelId": "6502111",
+  "success": true,
+  "hotel": {
+    "hotelId": "6502111",
+    "hotelName": "全季昆明长水国际机场酒店",
+    "hotelStyle": 2,
+    "cityId": "5301",
+    "cityName": "昆明",
+    "hotelAddress": "官渡区长水航城42号E栋(大板桥街道办事处长水航城42号地块E幢S115号)",
+    "lat": 25.0754,
+    "lon": 102.946,
+    "phones": [
+      "0871-68123222"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

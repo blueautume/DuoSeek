@@ -1,0 +1,23 @@
+{
+  "hotelId": "9013417",
+  "success": true,
+  "hotel": {
+    "hotelId": "9013417",
+    "hotelName": "北京西客站北广场羊坊路项目",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "羊坊店路18号2幢",
+    "lat": 39.898812,
+    "lon": 116.322239,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

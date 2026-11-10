@@ -1,0 +1,25 @@
+{
+  "hotelId": "9000883",
+  "success": true,
+  "hotel": {
+    "hotelId": "9000883",
+    "hotelName": "全季合肥四牌楼地铁站酒店（原四牌楼店）",
+    "hotelStyle": 2,
+    "cityId": "3401",
+    "cityName": "合肥",
+    "hotelAddress": "长江中路168号招商大厦（距淮河路步行街约600米）(老省政府对面,长江中路与花园街交口西北角)",
+    "lat": 31.862,
+    "lon": 117.284,
+    "phones": [
+      "0551-66196166"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

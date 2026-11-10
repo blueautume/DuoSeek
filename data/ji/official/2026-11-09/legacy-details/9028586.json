@@ -1,0 +1,23 @@
+{
+  "hotelId": "9028586",
+  "success": false,
+  "hotel": {
+    "hotelId": "9028586",
+    "hotelName": "全季阿勒泰哈巴河酒店",
+    "hotelStyle": 2,
+    "cityId": "654300",
+    "cityName": "阿勒泰地区",
+    "hotelAddress": "友好路5号桦城商业步行街6号商业楼1层部分3-7层全部(• ✅ 阿克齐镇政府：就在酒店正对面，隔一条马路 • ✅ 哈巴河县高级中学：斜对面 50 米)",
+    "lat": 48.069954,
+    "lon": 86.426716,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

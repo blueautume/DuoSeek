@@ -1,0 +1,25 @@
+{
+  "hotelId": "3002223",
+  "success": true,
+  "hotel": {
+    "hotelId": "3002223",
+    "hotelName": "全季天津珠江道酒店",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "天津市河西区珠江道59号(珠江道59号)",
+    "lat": 39.0637,
+    "lon": 117.239,
+    "phones": [
+      "022-60978666"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

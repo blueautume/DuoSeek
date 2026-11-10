@@ -1,0 +1,23 @@
+{
+  "hotelId": "9037914",
+  "success": false,
+  "hotel": {
+    "hotelId": "9037914",
+    "hotelName": "全季上海虹桥中心酒店",
+    "hotelStyle": 2,
+    "cityId": null,
+    "cityName": "上海",
+    "hotelAddress": "闵行区延安西路3162号（10号线龙溪路站2号口出，距离770m,步行10分钟）(距龙溪路地铁站（10号线）直线距离770m)",
+    "lat": 31.188479,
+    "lon": 121.376027,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

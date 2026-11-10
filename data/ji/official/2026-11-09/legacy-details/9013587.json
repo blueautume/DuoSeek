@@ -1,0 +1,25 @@
+{
+  "hotelId": "9013587",
+  "success": true,
+  "hotel": {
+    "hotelId": "9013587",
+    "hotelName": "全季上海唐镇地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "唐龙路730号(近齐爱路)",
+    "lat": 31.2205,
+    "lon": 121.654,
+    "phones": [
+      "021-61622599"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

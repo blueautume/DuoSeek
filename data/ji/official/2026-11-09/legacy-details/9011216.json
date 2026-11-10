@@ -1,0 +1,25 @@
+{
+  "hotelId": "9011216",
+  "success": true,
+  "hotel": {
+    "hotelId": "9011216",
+    "hotelName": "全季淮北濉溪县政府酒店",
+    "hotelStyle": 2,
+    "cityId": "340621",
+    "cityName": null,
+    "hotelAddress": "淮北市濉溪县闸河路与烈山路交叉口3号楼(城北农贸市场旁边)",
+    "lat": 33.9213,
+    "lon": 116.772,
+    "phones": [
+      "0561-7918999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

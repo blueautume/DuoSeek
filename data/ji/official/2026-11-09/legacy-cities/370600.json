@@ -1,0 +1,231 @@
+{
+  "city": {
+    "cityId": "370600",
+    "cityName": "烟台",
+    "cityNameCn": "烟台",
+    "cityType": "cities",
+    "disPlayName": "烟台",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "山东省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "3706",
+    "cityName": "烟台",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9021567",
+      "hotelName": "全季龙口通海路保利广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9025845",
+      "hotelName": "全季烟台八角湾会展中心海景酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9026086",
+      "hotelName": "全季莱阳市政府五龙北路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9028311",
+      "hotelName": "全季烟台南站迎春大街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9033614",
+      "hotelName": "全季烟台金沙滩振华购物中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9034056",
+      "hotelName": "全季海阳海滨中路万米海滩浴场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9035121",
+      "hotelName": "全季海阳金海螺广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9037130",
+      "hotelName": "全季烟台滨海广场第一海水浴场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9037214",
+      "hotelName": "全季烟台火车站所城里酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9039483",
+      "hotelName": "全季龙口龙湖天街港城大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9020914",
+      "hotelName": "全季烟台蓬莱阁景区海洋极地世界酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9021757",
+      "hotelName": "全季烟台永达街福山站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9006034",
+      "hotelName": "全季烟台金沙滩永旺梦乐城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9008607",
+      "hotelName": "全季烟台鲁东大学芝罘站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000106",
+      "hotelName": "全季烟台金沙滩天马栈桥酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9008006",
+      "hotelName": "全季招远温泉路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9013620",
+      "hotelName": "全季烟台国际博览中心翡翠大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9021185",
+      "hotelName": "全季烟台牟平养马岛新城大街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2641003",
+      "hotelName": "全季威海职业学院威高集团酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2640082",
+      "hotelName": "全季烟台滨海广场烟台山公园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9005966",
+      "hotelName": "全季烟台观海路渔人码头花园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000875",
+      "hotelName": "全季烟台大学万象汇酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9008472",
+      "hotelName": "全季烟台万达广场海水浴场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2656994",
+      "hotelName": "全季烟台蓬莱钟楼东路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9022242",
+      "hotelName": "全季烟台栖霞汽车站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9022873",
+      "hotelName": "全季烟台龙口港和平路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9007952",
+      "hotelName": "全季烟台金沙滩后沙海景酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "2640005",
+      "hotelName": "全季烟台火车站客运码头酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 28,
+      "reportedPageTotal": 3,
+      "returnedRows": 10,
+      "searchCityId": "3706",
+      "searchCityName": "烟台",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 2,
+      "reportedTotal": 28,
+      "reportedPageTotal": 3,
+      "returnedRows": 10,
+      "searchCityId": "3706",
+      "searchCityName": "烟台",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 3,
+      "reportedTotal": 28,
+      "reportedPageTotal": 3,
+      "returnedRows": 8,
+      "searchCityId": "3706",
+      "searchCityName": "烟台",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 28,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    28
+  ],
+  "uniqueHotelCount": 28
+}

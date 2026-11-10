@@ -1,0 +1,25 @@
+{
+  "hotelId": "2001203",
+  "success": true,
+  "hotel": {
+    "hotelId": "2001203",
+    "hotelName": "全季上海东方明珠酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "东方路121号(地铁4号线14号线浦东大道站3号口出，马路对面。)",
+    "lat": 31.239266,
+    "lon": 121.520772,
+    "phones": [
+      "021-50191999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

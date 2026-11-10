@@ -1,0 +1,25 @@
+{
+  "hotelId": "9008562",
+  "success": true,
+  "hotel": {
+    "hotelId": "9008562",
+    "hotelName": "全季合肥高新区银泰城酒店",
+    "hotelStyle": 2,
+    "cityId": "3401",
+    "cityName": "合肥",
+    "hotelAddress": "望江西路5155号(望江西路与创新大道交叉口汇景城市中心C座1楼)",
+    "lat": 31.8298,
+    "lon": 117.136,
+    "phones": [
+      "0551-65579799"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,63 @@
+{
+  "city": {
+    "cityId": "532500",
+    "cityName": "红河哈尼族彝族自治州",
+    "cityNameCn": "红河哈尼族彝族自治州",
+    "cityType": "cities",
+    "disPlayName": "红河哈尼族彝族自治州",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "云南省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "5325",
+    "cityName": "红河哈尼族彝族自治州",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9026575",
+      "hotelName": "全季蒙自州政府北京路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9035191",
+      "hotelName": "全季弥勒湖泉水乡温泉酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9026577",
+      "hotelName": "全季红河州建水古城惠历路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 3,
+      "reportedPageTotal": 1,
+      "returnedRows": 3,
+      "searchCityId": "5325",
+      "searchCityName": "红河哈尼族彝族自治州",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 3,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    3
+  ],
+  "uniqueHotelCount": 3
+}

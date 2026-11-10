@@ -1,0 +1,23 @@
+{
+  "hotelId": "9021951",
+  "success": true,
+  "hotel": {
+    "hotelId": "9021951",
+    "hotelName": "全季-云南昆明官渡火车站北京路项目项目",
+    "hotelStyle": 2,
+    "cityId": "5301",
+    "cityName": "昆明",
+    "hotelAddress": "北京路89号主楼1至10层",
+    "lat": 25.019236,
+    "lon": 102.721578,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

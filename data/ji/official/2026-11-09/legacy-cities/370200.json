@@ -1,0 +1,310 @@
+{
+  "city": {
+    "cityId": "370200",
+    "cityName": "青岛",
+    "cityNameCn": "青岛",
+    "cityType": "cities",
+    "disPlayName": "青岛",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "山东省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "3702",
+    "cityName": "青岛",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": false,
+  "coverageVerified": false,
+  "hotels": [
+    {
+      "hotelId": "9024951",
+      "hotelName": "全季青岛黑龙江中路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9019150",
+      "hotelName": "全季青岛文阳路城阳火车站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9026379",
+      "hotelName": "全季青岛CBD万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9026514",
+      "hotelName": "全季青岛五四广场海景酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9027152",
+      "hotelName": "全季青岛即墨鹤山路大铜马广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9028565",
+      "hotelName": "全季青岛中铁博览城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9031117",
+      "hotelName": "全季青岛五四广场银川西路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9031694",
+      "hotelName": "全季青岛西海岸青大附院地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9032211",
+      "hotelName": "全季青岛海尔工业园万年泉路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9032222",
+      "hotelName": "全季青岛城阳春阳路天安数码城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9032507",
+      "hotelName": "全季青岛崂山中国海洋大学酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9034470",
+      "hotelName": "全季青岛新都心西吴家村地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9034999",
+      "hotelName": "全季青岛台东步行街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9035742",
+      "hotelName": "全季青岛崂山海尔工业园万象汇酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9037450",
+      "hotelName": "全季青岛五四广场山东路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9037727",
+      "hotelName": "全季青岛新都心凯德双山地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9038292",
+      "hotelName": "全季青岛北站中心医院地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9038529",
+      "hotelName": "全季青岛石老人会展中心地铁站店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9010915",
+      "hotelName": "全季青岛即墨创智新区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9015234",
+      "hotelName": "全季青岛城阳万象汇靖城路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9016025",
+      "hotelName": "全季青岛唐岛湾石油大学王家港地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9009531",
+      "hotelName": "全季胶州胶东机场李王路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9021058",
+      "hotelName": "全季青岛李村步行街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9014706",
+      "hotelName": "全季胶州香港东路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000590",
+      "hotelName": "全季平度青岛路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000161",
+      "hotelName": "全季青岛新都心长沙路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9014890",
+      "hotelName": "全季青岛胶东国际机场胶东政府酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9013285",
+      "hotelName": "全季胶州广州北路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000225",
+      "hotelName": "全季青岛西海岸金沙滩酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9014290",
+      "hotelName": "全季平度火车站福州路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2661099",
+      "hotelName": "全季青岛城阳万象汇酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9023577",
+      "hotelName": "全季青岛北站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2663992",
+      "hotelName": "全季胶州酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9011427",
+      "hotelName": "全季青岛黄岛王台镇酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8000510",
+      "hotelName": "全季青岛火车西站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9015069",
+      "hotelName": "全季胶州胶东机场胶州北站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9012930",
+      "hotelName": "全季青岛崂山石老人海水浴场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9008137",
+      "hotelName": "全季青岛李沧万达枣山路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9004003",
+      "hotelName": "全季青岛金沙滩黄岛区政府酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9012305",
+      "hotelName": "全季青岛胶东机场胶州胶东地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 54,
+      "reportedPageTotal": 6,
+      "returnedRows": 10,
+      "searchCityId": "3702",
+      "searchCityName": "青岛",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 2,
+      "reportedTotal": 54,
+      "reportedPageTotal": 6,
+      "returnedRows": 10,
+      "searchCityId": "3702",
+      "searchCityName": "青岛",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 3,
+      "reportedTotal": 54,
+      "reportedPageTotal": 6,
+      "returnedRows": 10,
+      "searchCityId": "3702",
+      "searchCityName": "青岛",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 4,
+      "reportedTotal": 54,
+      "reportedPageTotal": 6,
+      "returnedRows": 10,
+      "searchCityId": "3702",
+      "searchCityName": "青岛",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 54,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "knownPositiveZero": true,
+  "error": "Known-positive city returned zero after initialization; not counted as no hotels"
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "9000114",
+  "success": true,
+  "hotel": {
+    "hotelId": "9000114",
+    "hotelName": "全季上海大宁国际酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "洛川中路840号(近共和新路)",
+    "lat": 31.2656,
+    "lon": 121.452,
+    "phones": [
+      "021-68685838"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

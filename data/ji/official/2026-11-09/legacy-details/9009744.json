@@ -1,0 +1,23 @@
+{
+  "hotelId": "9009744",
+  "success": true,
+  "hotel": {
+    "hotelId": "9009744",
+    "hotelName": "全季临沂国际会展中心酒店",
+    "hotelStyle": 2,
+    "cityId": "3713",
+    "cityName": "临沂",
+    "hotelAddress": "经济区芝麻墩街道府佑书院项目10号楼",
+    "lat": 35.024321,
+    "lon": 118.406904,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

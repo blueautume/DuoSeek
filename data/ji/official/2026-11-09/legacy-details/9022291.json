@@ -1,0 +1,25 @@
+{
+  "hotelId": "9022291",
+  "success": true,
+  "hotel": {
+    "hotelId": "9022291",
+    "hotelName": "全季上海隆昌路地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "上海市杨浦区长阳路2669号(靠近12号线隆昌路站1号口160米)",
+    "lat": 31.2767,
+    "lon": 121.546,
+    "phones": [
+      "021-51670999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

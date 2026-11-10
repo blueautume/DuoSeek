@@ -1,0 +1,23 @@
+{
+  "hotelId": "9021345",
+  "success": true,
+  "hotel": {
+    "hotelId": "9021345",
+    "hotelName": "全季-内蒙古呼和浩特玉泉中山西路项目",
+    "hotelStyle": 2,
+    "cityId": "1501",
+    "cityName": "呼和浩特",
+    "hotelAddress": "大北街1号一层局部、2-6层全部",
+    "lat": 40.807945,
+    "lon": 111.654166,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

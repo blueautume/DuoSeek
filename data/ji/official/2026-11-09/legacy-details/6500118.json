@@ -1,0 +1,25 @@
+{
+  "hotelId": "6500118",
+  "success": true,
+  "hotel": {
+    "hotelId": "6500118",
+    "hotelName": "全季昆明火车站大悦城酒店",
+    "hotelStyle": 2,
+    "cityId": "5301",
+    "cityName": "昆明",
+    "hotelAddress": "官渡区永平路51号鑫都韵城2栋(鑫都韵城2栋A区A0103号 沿河路东，永安商场对面)",
+    "lat": 25.0178,
+    "lon": 102.717,
+    "phones": [
+      "0871-68507799"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

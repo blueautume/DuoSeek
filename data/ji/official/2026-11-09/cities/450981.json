@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "450981",
+    "cityName": "北流",
+    "cityNameCn": "北流",
+    "cityType": "cities",
+    "disPlayName": "北流(玉林)",
+    "domestic": true,
+    "parentCity": "玉林",
+    "provinceName": "广西壮族自治区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 11.79
+}

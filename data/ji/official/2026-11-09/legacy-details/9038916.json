@@ -1,0 +1,23 @@
+{
+  "hotelId": "9038916",
+  "success": false,
+  "hotel": {
+    "hotelId": "9038916",
+    "hotelName": "全季成都天府五街华府大道酒店",
+    "hotelStyle": 2,
+    "cityId": null,
+    "cityName": "成都",
+    "hotelAddress": "华阳街道华府大道一段668号1层部分、2层部分及8-15层(5号线-骑龙地铁站 829路-华府大道益州大道站)",
+    "lat": 30.527618,
+    "lon": 104.055217,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

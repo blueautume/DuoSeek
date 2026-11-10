@@ -1,0 +1,23 @@
+{
+  "hotelId": "9008762",
+  "success": true,
+  "hotel": {
+    "hotelId": "9008762",
+    "hotelName": "上海周家嘴路新华医院项目",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "周家嘴路2398号1层大堂2-3层客房",
+    "lat": 31.270725,
+    "lon": 121.521323,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

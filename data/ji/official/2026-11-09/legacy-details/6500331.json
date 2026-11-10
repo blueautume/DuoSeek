@@ -1,0 +1,25 @@
+{
+  "hotelId": "6500331",
+  "success": true,
+  "hotel": {
+    "hotelId": "6500331",
+    "hotelName": "全季昆明碧鸡广场酒店（质量整改）",
+    "hotelStyle": 2,
+    "cityId": "5301",
+    "cityName": "昆明",
+    "hotelAddress": "西山区云山路357号(云善时尚广场)",
+    "lat": 25.038235,
+    "lon": 102.670375,
+    "phones": [
+      "0871-65379999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

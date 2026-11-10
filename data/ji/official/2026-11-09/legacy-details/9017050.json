@@ -1,0 +1,25 @@
+{
+  "hotelId": "9017050",
+  "success": true,
+  "hotel": {
+    "hotelId": "9017050",
+    "hotelName": "全季北京昌平天通苑北枢纽站酒店",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "立汤路天通苑北枢纽站南楼(酒店位于北京市昌平区交通枢纽东区A座，距天通苑北交通枢纽站10米，天通苑北地铁站100米)",
+    "lat": 40.0827,
+    "lon": 116.413,
+    "phones": [
+      "010-63458868"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

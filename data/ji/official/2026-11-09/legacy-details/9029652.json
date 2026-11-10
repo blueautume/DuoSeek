@@ -1,0 +1,23 @@
+{
+  "hotelId": "9029652",
+  "success": false,
+  "hotel": {
+    "hotelId": "9029652",
+    "hotelName": "全季安福广场酒店",
+    "hotelStyle": 2,
+    "cityId": "360800",
+    "cityName": "吉安",
+    "hotelAddress": "安福县泸水河大道（县公安局旁）(泸水河大道，县公安局旁，离县政府很近。)",
+    "lat": 27.392762,
+    "lon": 114.6246,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

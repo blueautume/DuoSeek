@@ -1,0 +1,25 @@
+{
+  "hotelId": "9011419",
+  "success": true,
+  "hotel": {
+    "hotelId": "9011419",
+    "hotelName": "全季昆明长水国际机场T1航站楼酒店",
+    "hotelStyle": 2,
+    "cityId": "5301",
+    "cityName": "昆明",
+    "hotelAddress": "长水机场-T1航站楼-东国际区-乘1号门对面电梯至2层",
+    "lat": 25.0952,
+    "lon": 102.928795,
+    "phones": [
+      "0871-67086868"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,12 @@
+{
+  "httpStatus": "200",
+  "code": 200,
+  "message": "OK",
+  "hotelRows": 20,
+  "totalCount": "277",
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "note": "单次正常访问复查，未改变网络或身份"
+}

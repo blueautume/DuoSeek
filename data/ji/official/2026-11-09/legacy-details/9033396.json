@@ -1,0 +1,23 @@
+{
+  "hotelId": "9033396",
+  "success": false,
+  "hotel": {
+    "hotelId": "9033396",
+    "hotelName": "全季成都西博城兴隆湖湿地公园酒店",
+    "hotelStyle": 2,
+    "cityId": null,
+    "cityName": "成都",
+    "hotelAddress": "三岔堰街139号(四川省成都市双流区三岔堰街139号)",
+    "lat": 30.397046,
+    "lon": 104.114163,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

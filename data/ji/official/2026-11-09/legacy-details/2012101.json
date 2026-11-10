@@ -1,0 +1,25 @@
+{
+  "hotelId": "2012101",
+  "success": true,
+  "hotel": {
+    "hotelId": "2012101",
+    "hotelName": "全季上海张江路地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "孙桥路18号（距离张江路地铁站2号口450米，步行6分钟）(地铁13号线张江路站下车2号口出步行450米即可到达酒店)",
+    "lat": 31.185522,
+    "lon": 121.630068,
+    "phones": [
+      "021-68811658"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

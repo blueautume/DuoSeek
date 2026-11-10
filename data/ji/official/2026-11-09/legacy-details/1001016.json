@@ -1,0 +1,25 @@
+{
+  "hotelId": "1001016",
+  "success": true,
+  "hotel": {
+    "hotelId": "1001016",
+    "hotelName": "全季北京亚运村鸟巢酒店",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "北京市朝阳区小营东路3号凯基伦大厦四层",
+    "lat": 39.9939,
+    "lon": 116.427,
+    "phones": [
+      "010-84888335"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

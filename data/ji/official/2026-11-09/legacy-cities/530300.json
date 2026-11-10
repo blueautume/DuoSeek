@@ -1,0 +1,57 @@
+{
+  "city": {
+    "cityId": "530300",
+    "cityName": "曲靖",
+    "cityNameCn": "曲靖",
+    "cityType": "cities",
+    "disPlayName": "曲靖",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "云南省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "5303",
+    "cityName": "曲靖",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9030704",
+      "hotelName": "全季曲靖南城门酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9012873",
+      "hotelName": "全季曲靖麒麟区翠峰东路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 2,
+      "reportedPageTotal": 1,
+      "returnedRows": 2,
+      "searchCityId": "5303",
+      "searchCityName": "曲靖",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 2,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    2
+  ],
+  "uniqueHotelCount": 2
+}

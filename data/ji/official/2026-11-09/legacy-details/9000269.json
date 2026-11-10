@@ -1,0 +1,25 @@
+{
+  "hotelId": "9000269",
+  "success": true,
+  "hotel": {
+    "hotelId": "9000269",
+    "hotelName": "全季上海凯旋路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "上海长宁区凯旋路1278号（距3.4.10号线虹桥路站1号口600米，步行6分钟）(近安顺路)",
+    "lat": 31.2029,
+    "lon": 121.419,
+    "phones": [
+      "021-39787799"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

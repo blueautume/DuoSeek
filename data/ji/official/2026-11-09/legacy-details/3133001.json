@@ -1,0 +1,25 @@
+{
+  "hotelId": "3133001",
+  "success": true,
+  "hotel": {
+    "hotelId": "3133001",
+    "hotelName": "全季安吉胜利西路酒店",
+    "hotelStyle": 2,
+    "cityId": "330523",
+    "cityName": "安吉(湖州)",
+    "hotelAddress": "天荒坪中路468号(胜利西路与天荒坪中路交叉口，第一国际城停车场内)",
+    "lat": 30.6305,
+    "lon": 119.686,
+    "phones": [
+      "0572-5680777"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

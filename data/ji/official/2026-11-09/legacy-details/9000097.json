@@ -1,0 +1,25 @@
+{
+  "hotelId": "9000097",
+  "success": true,
+  "hotel": {
+    "hotelId": "9000097",
+    "hotelName": "全季上海人民广场成都北路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "成都北路600号靠近凤阳路（地铁1、2、8号线人民广场站8、9、10号口出700米，13号线自然博物馆站1号口出600米）(毗邻上海长征医院、上海自然博物馆。)",
+    "lat": 31.2341,
+    "lon": 121.467,
+    "phones": [
+      "021-58588998"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,23 @@
+{
+  "hotelId": "9034176",
+  "success": false,
+  "hotel": {
+    "hotelId": "9034176",
+    "hotelName": "全季成都太古里春熙路中心酒店",
+    "hotelStyle": 2,
+    "cityId": null,
+    "cityName": "成都",
+    "hotelAddress": "成都市锦江区交通路8号(天府广场地铁站E口向西步行900米、中环广场2座。)",
+    "lat": 30.655985,
+    "lon": 104.072005,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

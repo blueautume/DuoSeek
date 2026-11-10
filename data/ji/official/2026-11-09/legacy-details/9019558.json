@@ -1,0 +1,23 @@
+{
+  "hotelId": "9019558",
+  "success": true,
+  "hotel": {
+    "hotelId": "9019558",
+    "hotelName": "全季-云南昆明官渡昌宏西路项目",
+    "hotelStyle": 2,
+    "cityId": "5301",
+    "cityName": "昆明",
+    "hotelAddress": "昌宏西路东聚嘉信地产项目2栋（3#－8#）负一层、一层部分、九至十三层",
+    "lat": 24.982644,
+    "lon": 102.748121,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

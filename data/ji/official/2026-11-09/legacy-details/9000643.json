@@ -1,0 +1,25 @@
+{
+  "hotelId": "9000643",
+  "success": true,
+  "hotel": {
+    "hotelId": "9000643",
+    "hotelName": "全季成都太古里中心酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "下东大街169号(地铁2号线东门大桥D2出口，直行482米即达)",
+    "lat": 30.6504,
+    "lon": 104.083,
+    "phones": [
+      "028-67539666"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

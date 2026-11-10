@@ -1,0 +1,25 @@
+{
+  "hotelId": "8916079",
+  "success": true,
+  "hotel": {
+    "hotelId": "8916079",
+    "hotelName": "全季昆明新螺蛳湾酒店",
+    "hotelStyle": 2,
+    "cityId": "5301",
+    "cityName": "昆明",
+    "hotelAddress": "官渡区先锋路官渡区矣六实验学校旁边(官渡区矣六实验学校旁边)",
+    "lat": 24.9318,
+    "lon": 102.761,
+    "phones": [
+      "0871-68286689"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

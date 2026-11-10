@@ -1,0 +1,23 @@
+{
+  "hotelId": "9024538",
+  "success": true,
+  "hotel": {
+    "hotelId": "9024538",
+    "hotelName": "全季-天津北辰道地铁站项目",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "外环线西侧、北仓道北侧北仓道5009号1-5层",
+    "lat": 39.24365,
+    "lon": 117.175668,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

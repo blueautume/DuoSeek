@@ -1,0 +1,23 @@
+{
+  "hotelId": "9024116",
+  "success": true,
+  "hotel": {
+    "hotelId": "9024116",
+    "hotelName": "全季-新疆阿克苏阿克苏南宁路项目",
+    "hotelStyle": 2,
+    "cityId": "6529",
+    "cityName": "阿克苏地区",
+    "hotelAddress": "幸福南路24号3#商业楼1层部分，4-11层全部",
+    "lat": 41.150344,
+    "lon": 80.287023,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

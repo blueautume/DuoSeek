@@ -1,0 +1,25 @@
+{
+  "hotelId": "1300211",
+  "success": true,
+  "hotel": {
+    "hotelId": "1300211",
+    "hotelName": "全季长春金融中心解放大路酒店",
+    "hotelStyle": 2,
+    "cityId": "2201",
+    "cityName": "长春",
+    "hotelAddress": "吉林省长春市朝阳区解放大路2518号(与吉林省交通厅，吉林省移动通讯公司，吉林省联通公司，吉林白求恩医学院一院，吉大附中等机关企事业单位相毗邻，距地铁一号二号线解放大路地铁站380米，乘地铁一号线到达长春北站8分钟车程，乘地铁二号线到达长春西站12分钟车程，距长春龙嘉国际机场乘车50分钟车程，交通十分便利.)",
+    "lat": 43.8776,
+    "lon": 125.32,
+    "phones": [
+      "0431-81858666"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

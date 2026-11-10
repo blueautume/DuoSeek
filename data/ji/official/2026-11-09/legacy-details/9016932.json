@@ -1,0 +1,25 @@
+{
+  "hotelId": "9016932",
+  "success": true,
+  "hotel": {
+    "hotelId": "9016932",
+    "hotelName": "全季成都高新天府三街酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "高新区天府三街1174号(成都市高新区天府三街1174号（近大源地铁站）)",
+    "lat": 30.5469,
+    "lon": 104.045,
+    "phones": [
+      "028-86936868"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

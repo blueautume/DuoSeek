@@ -1,0 +1,144 @@
+{
+  "city": {
+    "cityId": "370700",
+    "cityName": "潍坊",
+    "cityNameCn": "潍坊",
+    "cityType": "cities",
+    "disPlayName": "潍坊",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "山东省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "3707",
+    "cityName": "潍坊",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9023331",
+      "hotelName": "全季潍坊昌邑湿地公园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9030094",
+      "hotelName": "全季潍坊东方路谷德广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9034810",
+      "hotelName": "全季潍坊高密人民大街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9037147",
+      "hotelName": "全季青州古城万年桥酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9011972",
+      "hotelName": "全季寿光国际会展中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9021014",
+      "hotelName": "全季潍坊保税区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9005223",
+      "hotelName": "全季潍坊青州古城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2626002",
+      "hotelName": "全季潍坊临朐龙韵酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2610413",
+      "hotelName": "全季潍坊东风东街市政府酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9011342",
+      "hotelName": "全季潍坊高新区谷德茂酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9005297",
+      "hotelName": "全季潍坊泰华城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2627371",
+      "hotelName": "全季潍坊渤海之眼酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9016785",
+      "hotelName": "全季潍坊诸城得利斯世纪城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9012238",
+      "hotelName": "全季青州宋城古城景区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9021538",
+      "hotelName": "全季潍坊诸城恐龙公园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 15,
+      "reportedPageTotal": 2,
+      "returnedRows": 10,
+      "searchCityId": "3707",
+      "searchCityName": "潍坊",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 2,
+      "reportedTotal": 15,
+      "reportedPageTotal": 2,
+      "returnedRows": 5,
+      "searchCityId": "3707",
+      "searchCityName": "潍坊",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 15,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    15
+  ],
+  "uniqueHotelCount": 15
+}

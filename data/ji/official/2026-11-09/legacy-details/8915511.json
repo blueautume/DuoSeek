@@ -1,0 +1,25 @@
+{
+  "hotelId": "8915511",
+  "success": true,
+  "hotel": {
+    "hotelId": "8915511",
+    "hotelName": "全季上海四川北路地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "武进路255号(近10号线四川北路地铁站2号口，武进路口马路对面50米)",
+    "lat": 31.2521,
+    "lon": 121.486,
+    "phones": [
+      "021-63095099"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

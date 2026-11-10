@@ -1,0 +1,25 @@
+{
+  "hotelId": "8916416",
+  "success": true,
+  "hotel": {
+    "hotelId": "8916416",
+    "hotelName": "全季上海塘桥世茂滨江酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "上海市浦东新区张家浜路37弄-5号一至三层(近浦城路)",
+    "lat": 31.215511,
+    "lon": 121.516897,
+    "phones": [
+      "021-58818885"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

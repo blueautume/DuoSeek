@@ -1,0 +1,25 @@
+{
+  "hotelId": "2018015",
+  "success": true,
+  "hotel": {
+    "hotelId": "2018015",
+    "hotelName": "全季上海嘉定百联购物中心酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "澄浏中路2539号(近嘉戬公路)",
+    "lat": 31.3796,
+    "lon": 121.28,
+    "phones": [
+      "021-57503999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "9009134",
+  "success": true,
+  "hotel": {
+    "hotelId": "9009134",
+    "hotelName": "全季安阳东站文明大道酒店",
+    "hotelStyle": 2,
+    "cityId": "410522",
+    "cityName": "安阳县（安阳）",
+    "hotelAddress": "文明大道安鑫苑小区10号楼(文明大道与辛安路交叉口向西50米)",
+    "lat": 36.09,
+    "lon": 114.438,
+    "phones": [
+      "0372-2758888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "2011026",
+  "success": true,
+  "hotel": {
+    "hotelId": "2011026",
+    "hotelName": "全季上海漕河泾古美路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "古美路1388号（近地铁12号线虹梅路站2号口）(近漕河泾印象城)",
+    "lat": 31.1577,
+    "lon": 121.4,
+    "phones": [
+      "021-54263398"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

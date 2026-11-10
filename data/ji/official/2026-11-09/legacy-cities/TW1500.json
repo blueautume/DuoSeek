@@ -1,0 +1,46 @@
+{
+  "city": {
+    "cityId": "TW1500",
+    "cityName": "台南",
+    "cityNameCn": "台南",
+    "cityType": "cities",
+    "disPlayName": "台南",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "台湾",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "TW1500",
+    "cityName": "台南",
+    "method": "modern_official_city_id",
+    "nameAmbiguous": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": false,
+  "hotels": [],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 0,
+      "reportedPageTotal": 0,
+      "returnedRows": 0,
+      "searchCityId": "TW1500",
+      "searchCityName": "台南",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 0,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    0
+  ],
+  "uniqueHotelCount": 0,
+  "coverageNote": "Explicit zero was re-read, but this modern city ID is absent from the legacy city selector; zero alone does not prove no hotels"
+}

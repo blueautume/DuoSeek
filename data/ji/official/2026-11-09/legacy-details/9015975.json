@@ -1,0 +1,25 @@
+{
+  "hotelId": "9015975",
+  "success": true,
+  "hotel": {
+    "hotelId": "9015975",
+    "hotelName": "全季合肥龙湖龙誉中心酒店",
+    "hotelStyle": 2,
+    "cityId": "340122",
+    "cityName": "肥东县(合肥）",
+    "hotelAddress": "新安江路与大众路交叉口东南角龙湖·龙誉城17#(肥东县大众路与新安江路交口东南角龙湖龙誉中心17栋)",
+    "lat": 31.8594,
+    "lon": 117.398,
+    "phones": [
+      "0551-66669777"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

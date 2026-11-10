@@ -1,0 +1,23 @@
+{
+  "hotelId": "9010108",
+  "success": true,
+  "hotel": {
+    "hotelId": "9010108",
+    "hotelName": "巴楚县新联未来城全季项目",
+    "hotelStyle": 2,
+    "cityId": "6531",
+    "cityName": "喀什",
+    "hotelAddress": "迎宾南路东侧，文化中路北侧新联未来城二期13号楼",
+    "lat": 39.785051,
+    "lon": 78.544996,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

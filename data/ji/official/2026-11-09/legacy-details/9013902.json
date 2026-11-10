@@ -1,0 +1,23 @@
+{
+  "hotelId": "9013902",
+  "success": true,
+  "hotel": {
+    "hotelId": "9013902",
+    "hotelName": "全季德州陵城区信业商厦酒店",
+    "hotelStyle": 2,
+    "cityId": "3714",
+    "cityName": "德州",
+    "hotelAddress": "南环路南侧政府路西侧",
+    "lat": 37.323343,
+    "lon": 116.572295,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

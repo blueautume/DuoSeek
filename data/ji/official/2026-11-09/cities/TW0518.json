@@ -1,0 +1,38 @@
+{
+  "city": {
+    "cityId": "TW0518",
+    "cityName": "阿里山乡",
+    "cityNameCn": "阿里山乡",
+    "cityType": "cities",
+    "disPlayName": "阿里山乡(嘉义县)",
+    "domestic": true,
+    "parentCity": "嘉义县",
+    "provinceName": "台湾",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "hotels": [],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 0,
+      "returnedRows": 0,
+      "newUniqueRows": 0,
+      "wrongBrandIds": [],
+      "tryToFind": false,
+      "tryDistance": 0
+    }
+  ],
+  "reportedTotal": 0,
+  "reportedTotals": [
+    0
+  ],
+  "uniqueHotelCount": 0,
+  "pageCount": 1,
+  "elapsedSeconds": 3.99
+}

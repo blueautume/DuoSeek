@@ -1,0 +1,23 @@
+{
+  "hotelId": "9025253",
+  "success": false,
+  "hotel": {
+    "hotelId": "9025253",
+    "hotelName": "全季成都东郊记忆酒店",
+    "hotelStyle": 2,
+    "cityId": null,
+    "cityName": "成都",
+    "hotelAddress": "建设南支路4号19栋，1F部分，2-3-4-5F(成都市成华区建设南支路4号，靠近东郊记忆北大门左边100米。)",
+    "lat": 30.669581,
+    "lon": 104.12116,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

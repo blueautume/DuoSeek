@@ -1,0 +1,63 @@
+{
+  "city": {
+    "cityId": "152900",
+    "cityName": "阿拉善盟",
+    "cityNameCn": "阿拉善盟",
+    "cityType": "cities",
+    "disPlayName": "阿拉善盟",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "内蒙古自治区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "1529",
+    "cityName": "阿拉善盟",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9032049",
+      "hotelName": "全季阿拉善盟贺兰路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9038630",
+      "hotelName": "全季阿拉善盟额济纳胡杨林酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9014359",
+      "hotelName": "全季阿拉善盟行政公署酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 3,
+      "reportedPageTotal": 1,
+      "returnedRows": 3,
+      "searchCityId": "1529",
+      "searchCityName": "阿拉善盟",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 3,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    3
+  ],
+  "uniqueHotelCount": 3
+}

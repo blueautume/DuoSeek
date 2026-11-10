@@ -1,0 +1,22 @@
+{
+  "completedCities": 26,
+  "totalCities": 1209,
+  "uniqueHotels": 27,
+  "failedCities": [
+    {
+      "cityId": "653001",
+      "cityName": "阿图什",
+      "success": false,
+      "hotelCount": 0,
+      "error": "Official site returned HTTP 418; paused shared requests for cooldown"
+    },
+    {
+      "cityId": "653130",
+      "cityName": "巴楚县",
+      "success": false,
+      "hotelCount": 0,
+      "error": "Official site returned HTTP 418; paused shared requests for cooldown"
+    }
+  ],
+  "elapsedSeconds": 216.6
+}

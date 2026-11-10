@@ -1,0 +1,57 @@
+{
+  "city": {
+    "cityId": "640500",
+    "cityName": "中卫",
+    "cityNameCn": "中卫",
+    "cityType": "cities",
+    "disPlayName": "中卫",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "宁夏回族自治区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "6405",
+    "cityName": "中卫",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9021294",
+      "hotelName": "全季中宁恒辰世纪广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9011938",
+      "hotelName": "全季中卫丰安东路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 2,
+      "reportedPageTotal": 1,
+      "returnedRows": 2,
+      "searchCityId": "6405",
+      "searchCityName": "中卫",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 2,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    2
+  ],
+  "uniqueHotelCount": 2
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "1000856",
+  "success": true,
+  "hotel": {
+    "hotelId": "1000856",
+    "hotelName": "全季合肥滨湖时代广场酒店",
+    "hotelStyle": 2,
+    "cityId": "3401",
+    "cityName": "合肥",
+    "hotelAddress": "西藏路1318号(西藏路与武汉路交口东北角众悦广场)",
+    "lat": 31.7159,
+    "lon": 117.281,
+    "phones": [
+      "0551-65590188"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

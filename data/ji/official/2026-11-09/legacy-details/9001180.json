@@ -1,0 +1,25 @@
+{
+  "hotelId": "9001180",
+  "success": true,
+  "hotel": {
+    "hotelId": "9001180",
+    "hotelName": "全季天津自贸区滨海站酒店",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "天津市滨海新区新港路111号(天津市滨海新区新港路金元宝购物中心对面)",
+    "lat": 39.004,
+    "lon": 117.7,
+    "phones": [
+      "022-25788888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "9000604",
+  "success": true,
+  "hotel": {
+    "hotelId": "9000604",
+    "hotelName": "全季上海中山公园武夷路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "武夷路418弄3号(近凯旋路)",
+    "lat": 31.2126,
+    "lon": 121.422,
+    "phones": [
+      "021-62131328"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

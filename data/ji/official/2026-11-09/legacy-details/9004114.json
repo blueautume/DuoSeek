@@ -1,0 +1,25 @@
+{
+  "hotelId": "9004114",
+  "success": true,
+  "hotel": {
+    "hotelId": "9004114",
+    "hotelName": "全季库车天山中路酒店",
+    "hotelStyle": 2,
+    "cityId": "6529",
+    "cityName": "阿克苏地区",
+    "hotelAddress": "新疆阿克苏地区库车市新城街道新华社区名爵苑小区1-1商业2层6号商铺(酒店距离飞机场12公里，距离火车站7.4公里，距离客运站2公里。)",
+    "lat": 41.7115,
+    "lon": 82.964,
+    "phones": [
+      "0997-6859999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "TW1105",
+    "cityName": "白沙乡",
+    "cityNameCn": "白沙乡",
+    "cityType": "cities",
+    "disPlayName": "白沙乡(澎湖县)",
+    "domestic": true,
+    "parentCity": "澎湖县",
+    "provinceName": "台湾",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 10.68
+}

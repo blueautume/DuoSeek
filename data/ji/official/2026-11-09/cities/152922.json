@@ -1,0 +1,38 @@
+{
+  "city": {
+    "cityId": "152922",
+    "cityName": "阿拉善右旗",
+    "cityNameCn": "阿拉善右旗",
+    "cityType": "cities",
+    "disPlayName": "阿拉善右旗(阿拉善盟)",
+    "domestic": true,
+    "parentCity": "阿拉善盟",
+    "provinceName": "内蒙古自治区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "hotels": [],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 0,
+      "returnedRows": 0,
+      "newUniqueRows": 0,
+      "wrongBrandIds": [],
+      "tryToFind": false,
+      "tryDistance": 0
+    }
+  ],
+  "reportedTotal": 0,
+  "reportedTotals": [
+    0
+  ],
+  "uniqueHotelCount": 0,
+  "pageCount": 1,
+  "elapsedSeconds": 2.59
+}

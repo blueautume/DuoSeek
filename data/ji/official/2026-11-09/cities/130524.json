@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "130524",
+    "cityName": "柏乡县",
+    "cityNameCn": "柏乡县",
+    "cityType": "cities",
+    "disPlayName": "柏乡县(邢台)",
+    "domestic": true,
+    "parentCity": "邢台",
+    "provinceName": "河北省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 10.52
+}

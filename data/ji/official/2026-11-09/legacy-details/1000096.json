@@ -1,0 +1,25 @@
+{
+  "hotelId": "1000096",
+  "success": true,
+  "hotel": {
+    "hotelId": "1000096",
+    "hotelName": "全季北京安定门酒店",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "北京市东城区安定门内车辇店胡同甲11号(原北京河北饭店)",
+    "lat": 39.9455,
+    "lon": 116.406,
+    "phones": [
+      "010-84066266"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

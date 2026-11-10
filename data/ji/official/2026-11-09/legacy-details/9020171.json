@@ -1,0 +1,23 @@
+{
+  "hotelId": "9020171",
+  "success": true,
+  "hotel": {
+    "hotelId": "9020171",
+    "hotelName": "全季-宁夏银川金凤大阅城项目",
+    "hotelStyle": 2,
+    "cityId": "6401",
+    "cityName": "银川",
+    "hotelAddress": "万科锦宸苑2号楼综合文化活动中心2层部分，8层部分，12-16层",
+    "lat": 38.502913,
+    "lon": 106.258725,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

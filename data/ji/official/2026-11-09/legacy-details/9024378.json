@@ -1,0 +1,23 @@
+{
+  "hotelId": "9024378",
+  "success": true,
+  "hotel": {
+    "hotelId": "9024378",
+    "hotelName": "全季-安徽淮北相山体育馆项目",
+    "hotelStyle": 2,
+    "cityId": "3406",
+    "cityName": "淮北",
+    "hotelAddress": "长山路281号商业中心1#1-3层",
+    "lat": 33.946707,
+    "lon": 116.807086,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

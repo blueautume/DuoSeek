@@ -1,0 +1,23 @@
+{
+  "hotelId": "9023677",
+  "success": true,
+  "hotel": {
+    "hotelId": "9023677",
+    "hotelName": "全季-安徽安庆太湖县体育馆项目",
+    "hotelStyle": 2,
+    "cityId": "340825",
+    "cityName": "太湖县",
+    "hotelAddress": "晋熙镇天华路、体育东路北侧（御湖城B2区）B8幢1层部分，3-6层",
+    "lat": 30.439448,
+    "lon": 116.321173,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

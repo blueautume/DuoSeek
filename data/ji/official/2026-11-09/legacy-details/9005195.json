@@ -1,0 +1,25 @@
+{
+  "hotelId": "9005195",
+  "success": true,
+  "hotel": {
+    "hotelId": "9005195",
+    "hotelName": "全季马鞍山市政府酒店",
+    "hotelStyle": 2,
+    "cityId": "3405",
+    "cityName": "马鞍山",
+    "hotelAddress": "太白大道3980号(雨山路与太白大道交叉口，鹏容大厦隔壁，（原鸿泰酒店）。)",
+    "lat": 31.67208,
+    "lon": 118.504887,
+    "phones": [
+      "0555-8888999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

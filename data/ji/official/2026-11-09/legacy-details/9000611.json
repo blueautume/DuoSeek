@@ -1,0 +1,25 @@
+{
+  "hotelId": "9000611",
+  "success": true,
+  "hotel": {
+    "hotelId": "9000611",
+    "hotelName": "全季呼和浩特鼓楼酒店",
+    "hotelStyle": 2,
+    "cityId": "1501",
+    "cityName": "呼和浩特",
+    "hotelAddress": "新华大街47号(酒店距离呼和浩特白塔机场约14公里)",
+    "lat": 40.825,
+    "lon": 111.683,
+    "phones": [
+      "0471-3316777"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

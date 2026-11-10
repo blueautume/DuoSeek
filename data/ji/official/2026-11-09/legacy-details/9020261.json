@@ -1,0 +1,25 @@
+{
+  "hotelId": "9020261",
+  "success": true,
+  "hotel": {
+    "hotelId": "9020261",
+    "hotelName": "全季昆明翠湖云大医院酒店",
+    "hotelStyle": 2,
+    "cityId": "5301",
+    "cityName": "昆明",
+    "hotelAddress": "东风西路241号（近翠湖公园、潘家湾地铁站、云大医院、云南陆军讲武堂）(在南疆宾馆院内)",
+    "lat": 25.0454,
+    "lon": 102.697,
+    "phones": [
+      "0871-68138777"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

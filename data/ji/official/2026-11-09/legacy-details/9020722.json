@@ -1,0 +1,25 @@
+{
+  "hotelId": "9020722",
+  "success": true,
+  "hotel": {
+    "hotelId": "9020722",
+    "hotelName": "全季西昌邛海湿地公园中心酒店",
+    "hotelStyle": 2,
+    "cityId": "5134",
+    "cityName": "凉山彝族自治州",
+    "hotelAddress": "建昌坊历史风貌区西昌鑫海国际20幢、1层部分、13-18层全部(月海路二段鑫海国际20幢)",
+    "lat": 27.8767,
+    "lon": 102.281,
+    "phones": [
+      "0834-7278888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

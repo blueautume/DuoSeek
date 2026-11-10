@@ -1,0 +1,63 @@
+{
+  "city": {
+    "cityId": "140300",
+    "cityName": "阳泉",
+    "cityNameCn": "阳泉",
+    "cityType": "cities",
+    "disPlayName": "阳泉",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "山西省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "1403",
+    "cityName": "阳泉",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9021665",
+      "hotelName": "全季阳泉万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9026869",
+      "hotelName": "全季阳泉滨河新天地商业广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9023119",
+      "hotelName": "全季阳泉盂县秀水西街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 3,
+      "reportedPageTotal": 1,
+      "returnedRows": 3,
+      "searchCityId": "1403",
+      "searchCityName": "阳泉",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 3,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    3
+  ],
+  "uniqueHotelCount": 3
+}

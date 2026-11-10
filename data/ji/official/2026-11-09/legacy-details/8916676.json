@@ -1,0 +1,25 @@
+{
+  "hotelId": "8916676",
+  "success": true,
+  "hotel": {
+    "hotelId": "8916676",
+    "hotelName": "全季北京石景山万达台湾街酒店",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "北京市石景山区石景山路2号北京台湾街C-02区11号楼11-4-A至Z(地铁一号线八宝山站C口出向南150米红绿灯左转300米即到，北京台湾街)",
+    "lat": 39.9044,
+    "lon": 116.241,
+    "phones": [
+      "010-68668276"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

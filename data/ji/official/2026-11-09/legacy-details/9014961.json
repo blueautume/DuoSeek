@@ -1,0 +1,25 @@
+{
+  "hotelId": "9014961",
+  "success": true,
+  "hotel": {
+    "hotelId": "9014961",
+    "hotelName": "全季乌兰浩特兴安盟政府酒店",
+    "hotelStyle": 2,
+    "cityId": "1522",
+    "cityName": "兴安盟",
+    "hotelAddress": "罕山街南侧，铁西大路东侧 金泽时代大厦(罕山街南侧，铁西大路东侧 金泽时代大厦)",
+    "lat": 46.08,
+    "lon": 122.049,
+    "phones": [
+      "0482-3822222"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

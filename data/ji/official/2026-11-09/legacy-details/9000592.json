@@ -1,0 +1,25 @@
+{
+  "hotelId": "9000592",
+  "success": true,
+  "hotel": {
+    "hotelId": "9000592",
+    "hotelName": "全季天津滨海新区响螺湾酒店",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "天津市滨海新区迎宾大道东侧万隆大厦2号楼4-6层(滨海公安局出入境服务中心旁)",
+    "lat": 39.0045,
+    "lon": 117.667,
+    "phones": [
+      "022-65212288"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

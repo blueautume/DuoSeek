@@ -1,0 +1,23 @@
+{
+  "hotelId": "9026138",
+  "success": false,
+  "hotel": {
+    "hotelId": "9026138",
+    "hotelName": "全季成都三河场锦门景区酒店",
+    "hotelStyle": 2,
+    "cityId": null,
+    "cityName": "成都",
+    "hotelAddress": "成都市新都区三河街道承顺街17号10栋(四川省成都市新都区三河街道锦门景区内)",
+    "lat": 30.780657,
+    "lon": 104.130067,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

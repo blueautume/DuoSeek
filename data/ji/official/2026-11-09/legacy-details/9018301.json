@@ -1,0 +1,23 @@
+{
+  "hotelId": "9018301",
+  "success": true,
+  "hotel": {
+    "hotelId": "9018301",
+    "hotelName": "全季-四川绵阳涪城嘉来南河广场项目",
+    "hotelStyle": 2,
+    "cityId": "5107",
+    "cityName": "绵阳",
+    "hotelAddress": "南河路16号，1层部分，14至19层",
+    "lat": 31.450948,
+    "lon": 104.756024,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,23 @@
+{
+  "hotelId": "9025434",
+  "success": true,
+  "hotel": {
+    "hotelId": "9025434",
+    "hotelName": "全季-四川成都金牛全季成都火车北站项目",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "二环路北三段151号1层部分及2-6层",
+    "lat": 30.694211,
+    "lon": 104.086149,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

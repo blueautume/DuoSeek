@@ -1,0 +1,25 @@
+{
+  "hotelId": "2300711",
+  "success": true,
+  "hotel": {
+    "hotelId": "2300711",
+    "hotelName": "全季合肥1912酒吧街酒店",
+    "hotelStyle": 2,
+    "cityId": "3401",
+    "cityName": "合肥",
+    "hotelAddress": "黄山路金大地1912-8号楼(黄山路与怀宁路交叉口天桥旁)",
+    "lat": 31.840773,
+    "lon": 117.221795,
+    "phones": [
+      "0551-65589699"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

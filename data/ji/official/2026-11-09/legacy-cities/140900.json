@@ -1,0 +1,93 @@
+{
+  "city": {
+    "cityId": "140900",
+    "cityName": "忻州",
+    "cityNameCn": "忻州",
+    "cityType": "cities",
+    "disPlayName": "忻州",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "山西省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "1409",
+    "cityName": "忻州",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9033947",
+      "hotelName": "全季忻州古城北门酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9036929",
+      "hotelName": "全季忻州经济开发区紫檀街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9038732",
+      "hotelName": "全季忻州古城景区中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9025321",
+      "hotelName": "全季忻州定襄西环路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9037275",
+      "hotelName": "全季忻州五寨万通南路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9039072",
+      "hotelName": "全季忻州五台山高铁高速路口酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9022358",
+      "hotelName": "全季忻州五台山景区中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9007915",
+      "hotelName": "全季忻州雁门大厦酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 8,
+      "reportedPageTotal": 1,
+      "returnedRows": 8,
+      "searchCityId": "1409",
+      "searchCityName": "忻州",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 8,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    8
+  ],
+  "uniqueHotelCount": 8
+}

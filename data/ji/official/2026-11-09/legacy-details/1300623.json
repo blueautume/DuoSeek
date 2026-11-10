@@ -1,0 +1,25 @@
+{
+  "hotelId": "1300623",
+  "success": true,
+  "hotel": {
+    "hotelId": "1300623",
+    "hotelName": "全季长春一汽酒店",
+    "hotelStyle": 2,
+    "cityId": "2201",
+    "cityName": "长春",
+    "hotelAddress": "吉林省长春市汽车产业开发区创业大街819号(汽开区创业大街与春城大街交汇西行50米)",
+    "lat": 43.871539,
+    "lon": 125.262551,
+    "phones": [
+      "0431-89162288"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "2362004",
+  "success": true,
+  "hotel": {
+    "hotelId": "2362004",
+    "hotelName": "全季颍上五洲万汇城酒店",
+    "hotelStyle": 2,
+    "cityId": "341226",
+    "cityName": "颍上县(阜阳)",
+    "hotelAddress": "阜阳市颍上县政务北街四维路口(慎城镇五洲万汇城二期)",
+    "lat": 32.654008,
+    "lon": 116.239794,
+    "phones": [
+      "0558-4121111"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

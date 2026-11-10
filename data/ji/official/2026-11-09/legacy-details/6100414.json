@@ -1,0 +1,25 @@
+{
+  "hotelId": "6100414",
+  "success": true,
+  "hotel": {
+    "hotelId": "6100414",
+    "hotelName": "全季成都武侯祠酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "一环路西一段35号(四川省骨科医院斜对面)",
+    "lat": 30.649528,
+    "lon": 104.041418,
+    "phones": [
+      "028-65163333"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

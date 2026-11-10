@@ -1,0 +1,75 @@
+{
+  "city": {
+    "cityId": "371600",
+    "cityName": "滨州",
+    "cityNameCn": "滨州",
+    "cityType": "cities",
+    "disPlayName": "滨州",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "山东省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "3716",
+    "cityName": "滨州",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9027437",
+      "hotelName": "全季滨州中心黄河五路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9033915",
+      "hotelName": "全季滨州沾化区政府酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9005562",
+      "hotelName": "全季滨州山东医药大学滨医附院酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2562992",
+      "hotelName": "全季邹平铝谷酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9009328",
+      "hotelName": "全季滨州山东航空学院酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 5,
+      "reportedPageTotal": 1,
+      "returnedRows": 5,
+      "searchCityId": "3716",
+      "searchCityName": "滨州",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 5,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    5
+  ],
+  "uniqueHotelCount": 5
+}

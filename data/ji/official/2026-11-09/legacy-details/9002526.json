@@ -1,0 +1,25 @@
+{
+  "hotelId": "9002526",
+  "success": true,
+  "hotel": {
+    "hotelId": "9002526",
+    "hotelName": "全季上海长寿路陕西北路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "上海市陕西北路1612-1622号(地铁7号线、13号线2号口左转步行400米，到陕西北路左转100米至陕西北路和普陀路路口，酒店大堂入口在普陀路上。酒店停车场入口从澳门路华生大厦停车场入口进入，当天可提前预约部分免费停车位，先到先得)",
+    "lat": 31.244609,
+    "lon": 121.440151,
+    "phones": [
+      "021-62678788"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

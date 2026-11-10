@@ -1,0 +1,31 @@
+{
+  "city": {
+    "cityId": "220800",
+    "cityName": "白城",
+    "cityNameCn": "白城",
+    "cityType": "cities",
+    "disPlayName": "白城",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "吉林省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "2208",
+    "cityName": "白城",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": false,
+  "coverageVerified": false,
+  "hotels": [],
+  "pages": [],
+  "reportedTotal": null,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "error": "HTTP 000: curl: (28) Connection timed out after 1070128 milliseconds\n"
+}

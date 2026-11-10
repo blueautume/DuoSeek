@@ -1,0 +1,25 @@
+{
+  "hotelId": "3001311",
+  "success": true,
+  "hotel": {
+    "hotelId": "3001311",
+    "hotelName": "全季天津商业大学酒店",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "天津市红桥区咸阳北路48号银泰大厦C座全季酒店",
+    "lat": 39.1759,
+    "lon": 117.142,
+    "phones": [
+      "022-58988777"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

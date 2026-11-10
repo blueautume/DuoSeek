@@ -1,0 +1,23 @@
+{
+  "hotelId": "9028415",
+  "success": false,
+  "hotel": {
+    "hotelId": "9028415",
+    "hotelName": "全季成都牛王庙地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": null,
+    "cityName": "成都",
+    "hotelAddress": "成都市锦江区一环路东四段14号西南机械大厦(2号线、6号线牛王庙地铁站D口200米)",
+    "lat": 30.648138,
+    "lon": 104.095376,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

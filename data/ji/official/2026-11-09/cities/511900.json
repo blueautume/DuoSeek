@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "511900",
+    "cityName": "巴中",
+    "cityNameCn": "巴中",
+    "cityType": "cities",
+    "disPlayName": "巴中",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "四川省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 14.57
+}

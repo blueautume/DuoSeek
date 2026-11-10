@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "TW1306",
+    "cityName": "北斗镇",
+    "cityNameCn": "北斗镇",
+    "cityType": "cities",
+    "disPlayName": "北斗镇(彰化县)",
+    "domestic": true,
+    "parentCity": "彰化县",
+    "provinceName": "台湾",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 14.01
+}

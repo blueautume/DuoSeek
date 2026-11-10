@@ -1,0 +1,25 @@
+{
+  "hotelId": "9001635",
+  "success": true,
+  "hotel": {
+    "hotelId": "9001635",
+    "hotelName": "全季成都金牛万达酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "北站西二路17号(一环边，毗邻金牛万达广场，龙湖天街，地铁1.5.6.7号线)",
+    "lat": 30.6875,
+    "lon": 104.066,
+    "phones": [
+      "028-62612666"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

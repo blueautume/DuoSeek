@@ -1,0 +1,25 @@
+{
+  "hotelId": "9008749",
+  "success": true,
+  "hotel": {
+    "hotelId": "9008749",
+    "hotelName": "全季临沂五洲湖酒店",
+    "hotelStyle": 2,
+    "cityId": "3713",
+    "cityName": "临沂",
+    "hotelAddress": "府前路和智圣路交汇五洲华府H4号楼",
+    "lat": 35.0996,
+    "lon": 118.352,
+    "phones": [
+      "0539-5133888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

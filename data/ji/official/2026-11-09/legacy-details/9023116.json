@@ -1,0 +1,23 @@
+{
+  "hotelId": "9023116",
+  "success": true,
+  "hotel": {
+    "hotelId": "9023116",
+    "hotelName": "全季-吉林长春南关净月管委会项目",
+    "hotelStyle": 2,
+    "cityId": "2201",
+    "cityName": "长春",
+    "hotelAddress": "生态东街与天普路交汇处3800号1-7层",
+    "lat": 43.771557,
+    "lon": 125.387588,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

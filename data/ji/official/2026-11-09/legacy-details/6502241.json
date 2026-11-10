@@ -1,0 +1,25 @@
+{
+  "hotelId": "6502241",
+  "success": true,
+  "hotel": {
+    "hotelId": "6502241",
+    "hotelName": "全季昆明北京路恒隆广场酒店",
+    "hotelStyle": 2,
+    "cityId": "5301",
+    "cityName": "昆明",
+    "hotelAddress": "盘龙区拓东路4号（塘子巷地铁站F口直行20米）(北京路与拓东路交叉口，塘子巷地铁站F口直行20米)",
+    "lat": 25.0337,
+    "lon": 102.72,
+    "phones": [
+      "0871-68010101"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

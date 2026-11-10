@@ -1,0 +1,23 @@
+{
+  "hotelId": "9015861",
+  "success": true,
+  "hotel": {
+    "hotelId": "9015861",
+    "hotelName": "天津泰达足球场项目",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "奥运路160号",
+    "lat": 39.030516,
+    "lon": 117.726042,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

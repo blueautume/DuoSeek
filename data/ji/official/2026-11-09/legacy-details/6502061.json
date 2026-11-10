@@ -1,0 +1,25 @@
+{
+  "hotelId": "6502061",
+  "success": true,
+  "hotel": {
+    "hotelId": "6502061",
+    "hotelName": "全季昆明经开区云大西路酒店",
+    "hotelStyle": 2,
+    "cityId": "5301",
+    "cityName": "昆明",
+    "hotelAddress": "官渡区云大西路10号(新诚综合市场1栋)",
+    "lat": 24.988976,
+    "lon": 102.775516,
+    "phones": [
+      "0871-68119911"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

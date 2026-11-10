@@ -1,0 +1,25 @@
+{
+  "hotelId": "9001502",
+  "success": true,
+  "hotel": {
+    "hotelId": "9001502",
+    "hotelName": "全季木里花园酒店",
+    "hotelStyle": 2,
+    "cityId": "5134",
+    "cityName": "凉山彝族自治州",
+    "hotelAddress": "锄头湾村1组1号附6号(木里环城路红科桥头)",
+    "lat": 27.9458,
+    "lon": 101.272,
+    "phones": [
+      "0834-6668111"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

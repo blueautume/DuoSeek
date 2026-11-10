@@ -1,0 +1,23 @@
+{
+  "hotelId": "9029808",
+  "success": false,
+  "hotel": {
+    "hotelId": "9029808",
+    "hotelName": "全季北京西三旗酒店",
+    "hotelStyle": 2,
+    "cityId": null,
+    "cityName": "北京",
+    "hotelAddress": "北京市昌平区南店社区服务楼1号楼(邮政研究院站50米，西三旗建材城西北方向500米。)",
+    "lat": 40.059366,
+    "lon": 116.335736,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

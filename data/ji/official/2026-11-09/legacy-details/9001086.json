@@ -1,0 +1,25 @@
+{
+  "hotelId": "9001086",
+  "success": true,
+  "hotel": {
+    "hotelId": "9001086",
+    "hotelName": "全季淮南商贸文化广场酒店",
+    "hotelStyle": 2,
+    "cityId": "3404",
+    "cityName": "淮南",
+    "hotelAddress": "田家庵区朝阳中路18号(商贸广场东侧20米)",
+    "lat": 32.641,
+    "lon": 117.017,
+    "phones": [
+      "0554-8222555"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

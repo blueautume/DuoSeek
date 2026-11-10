@@ -1,0 +1,25 @@
+{
+  "hotelId": "9004662",
+  "success": true,
+  "hotel": {
+    "hotelId": "9004662",
+    "hotelName": "全季北京长楹天街酒店",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "北京市朝阳区常营乡东方华瑞北区8号楼八层A801号至A813号，九层A901号至A913号(九层A901号至A913号，常营站地铁F西南口向西700米)",
+    "lat": 39.924024,
+    "lon": 116.590717,
+    "phones": [
+      "010-85360828"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

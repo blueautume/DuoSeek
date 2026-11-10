@@ -1,0 +1,23 @@
+{
+  "hotelId": "9028460",
+  "success": false,
+  "hotel": {
+    "hotelId": "9028460",
+    "hotelName": "全季长白山北坡集散中心酒店",
+    "hotelStyle": 2,
+    "cityId": "222400",
+    "cityName": "延边朝鲜族自治州",
+    "hotelAddress": "池北区池北大街以东上轩美人松B6号楼(吉林省长白山保护开发区池北区池北大街东上轩美人松B6号104)",
+    "lat": 42.432284,
+    "lon": 128.124274,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

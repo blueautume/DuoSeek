@@ -1,0 +1,25 @@
+{
+  "hotelId": "9001195",
+  "success": true,
+  "hotel": {
+    "hotelId": "9001195",
+    "hotelName": "全季成都华西人民南路酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "中学路17号5号楼(酒店位于国内著名医疗机构华西医院旁)",
+    "lat": 30.6376,
+    "lon": 104.063,
+    "phones": [
+      "028-82376789"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

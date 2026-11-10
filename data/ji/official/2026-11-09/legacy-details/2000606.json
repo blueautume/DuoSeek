@@ -1,0 +1,25 @@
+{
+  "hotelId": "2000606",
+  "success": true,
+  "hotel": {
+    "hotelId": "2000606",
+    "hotelName": "全季上海江宁路地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "江宁路1286号(地铁13号线江宁路站4号口右拐直走100米左右。普陀路与江宁路路口)",
+    "lat": 31.246,
+    "lon": 121.442,
+    "phones": [
+      "021-63820007"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

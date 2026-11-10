@@ -1,0 +1,126 @@
+{
+  "city": {
+    "cityId": "341000",
+    "cityName": "黄山",
+    "cityNameCn": "黄山",
+    "cityType": "cities",
+    "disPlayName": "黄山",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "安徽省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "3410",
+    "cityName": "黄山",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9029199",
+      "hotelName": "全季黄山北站西溪南酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9035076",
+      "hotelName": "全季黄山风景区换乘中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9038099",
+      "hotelName": "全季黄山风景区东大门酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9027204",
+      "hotelName": "全季休宁齐云山西大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9034633",
+      "hotelName": "全季黄山宏村风景区游客中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9022851",
+      "hotelName": "全季黄山风景区北门酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9023564",
+      "hotelName": "全季黄山屯溪老街中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2450611",
+      "hotelName": "全季黄山屯溪老街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2458994",
+      "hotelName": "全季黄山风景区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9014409",
+      "hotelName": "全季黄山宏村风景区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9025528",
+      "hotelName": "全季黄山风景区南大门换乘中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9026530",
+      "hotelName": "全季黄山高新区梅林大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 12,
+      "reportedPageTotal": 2,
+      "returnedRows": 10,
+      "searchCityId": "3410",
+      "searchCityName": "黄山",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 2,
+      "reportedTotal": 12,
+      "reportedPageTotal": 2,
+      "returnedRows": 2,
+      "searchCityId": "3410",
+      "searchCityName": "黄山",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 12,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    12
+  ],
+  "uniqueHotelCount": 12
+}

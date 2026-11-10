@@ -1,0 +1,23 @@
+{
+  "hotelId": "9023853",
+  "success": true,
+  "hotel": {
+    "hotelId": "9023853",
+    "hotelName": "全季-宁夏银川金凤华雁湖项目",
+    "hotelStyle": 2,
+    "cityId": "6401",
+    "cityName": "银川",
+    "hotelAddress": "花样年华苑北区2号楼1~2层部分、3~8层全部",
+    "lat": 38.462045,
+    "lon": 106.234235,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

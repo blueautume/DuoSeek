@@ -1,0 +1,23 @@
+{
+  "hotelId": "9018279",
+  "success": true,
+  "hotel": {
+    "hotelId": "9018279",
+    "hotelName": "全季池州石台县酒店",
+    "hotelStyle": 2,
+    "cityId": "341722",
+    "cityName": null,
+    "hotelAddress": "智慧综合农贸市场9号楼1-5层",
+    "lat": 30.206515,
+    "lon": 117.485477,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "410421",
+    "cityName": "宝丰县",
+    "cityNameCn": "宝丰县",
+    "cityType": "cities",
+    "disPlayName": "宝丰县(平顶山)",
+    "domestic": true,
+    "parentCity": "平顶山",
+    "provinceName": "河南省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 11.26
+}

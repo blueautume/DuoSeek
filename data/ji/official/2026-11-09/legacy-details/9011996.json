@@ -1,0 +1,23 @@
+{
+  "hotelId": "9011996",
+  "success": true,
+  "hotel": {
+    "hotelId": "9011996",
+    "hotelName": "阿勒泰五百里项目",
+    "hotelStyle": 2,
+    "cityId": "6543",
+    "cityName": "阿勒泰地区",
+    "hotelAddress": "惠民路7号阿勒泰风情街11-103号",
+    "lat": 47.836158,
+    "lon": 88.135308,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

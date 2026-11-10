@@ -1,0 +1,23 @@
+{
+  "hotelId": "9032551",
+  "success": false,
+  "hotel": {
+    "hotelId": "9032551",
+    "hotelName": "全季成都万象城酒店",
+    "hotelStyle": 2,
+    "cityId": null,
+    "cityName": "成都",
+    "hotelAddress": "成都市成华区双庆路77号（万象城A座/成华发展大厦A座对面）(4号线双桥路D口/8号线万年路C口步行516米;万象城A座/成华发展大厦A座对面； )",
+    "lat": 30.651108,
+    "lon": 104.115676,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

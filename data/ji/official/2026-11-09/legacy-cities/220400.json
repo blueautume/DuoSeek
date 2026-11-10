@@ -1,0 +1,32 @@
+{
+  "city": {
+    "cityId": "220400",
+    "cityName": "辽源",
+    "cityNameCn": "辽源",
+    "cityType": "cities",
+    "disPlayName": "辽源",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "吉林省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "220400",
+    "cityName": "辽源",
+    "method": "modern_official_city_id",
+    "nameAmbiguous": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": false,
+  "coverageVerified": false,
+  "hotels": [],
+  "pages": [],
+  "reportedTotal": null,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "error": "Official search city differs from requested city: {\"searchCityId\": {\"expected\": \"220400\", \"actual\": \"\"}, \"searchCityName\": {\"expected\": \"辽源\", \"actual\": \"\"}}"
+}

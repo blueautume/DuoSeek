@@ -1,0 +1,471 @@
+{
+  "city": {
+    "cityId": "340100",
+    "cityName": "合肥",
+    "cityNameCn": "合肥",
+    "cityType": "cities",
+    "disPlayName": "合肥",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "安徽省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "3401",
+    "cityName": "合肥",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9020426",
+      "hotelName": "全季合肥高新龙湖天街长江西路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9023479",
+      "hotelName": "全季合肥经开区合工大酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9025727",
+      "hotelName": "全季合肥庐阳经开区工业园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9026129",
+      "hotelName": "全季合肥高新银泰中国声谷酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9026363",
+      "hotelName": "全季合肥高新区金桂路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9028721",
+      "hotelName": "全季合肥火车站信地广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9028722",
+      "hotelName": "全季合肥创新产业园龙湖天街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9029525",
+      "hotelName": "全季合肥滨湖CBD会展中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9030888",
+      "hotelName": "全季合肥西站西广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9031505",
+      "hotelName": "全季合肥经开区锦绣大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9033139",
+      "hotelName": "全季合肥安徽大学龙河路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9033171",
+      "hotelName": "全季合肥经开区南艳湖科技园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9033704",
+      "hotelName": "全季合肥南站繁华大道贡街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9034621",
+      "hotelName": "全季合肥政务区合柴1972酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9034622",
+      "hotelName": "全季合肥江淮大众宿松路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9034995",
+      "hotelName": "全季合肥天鹅湖政务中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9035726",
+      "hotelName": "全季巢湖人民路步行街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9015502",
+      "hotelName": "全季合肥肥西金寨南路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9031472",
+      "hotelName": "全季合肥高新产业园明珠路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9032831",
+      "hotelName": "全季合肥肥西翡翠路大学城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9036553",
+      "hotelName": "全季庐江安德利广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9019597",
+      "hotelName": "全季合肥新桥国际机场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9020095",
+      "hotelName": "全季合肥西站四里河万科酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9012465",
+      "hotelName": "全季合肥西站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2300092",
+      "hotelName": "全季合肥宁国路美食街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "1000856",
+      "hotelName": "全季合肥滨湖云谷金融城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2300019",
+      "hotelName": "全季合肥滨湖银泰城云谷路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9015975",
+      "hotelName": "全季合肥瑶海龙湖天街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9014527",
+      "hotelName": "全季合肥会展中心包河大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000529",
+      "hotelName": "全季合肥火车南站北广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2300117",
+      "hotelName": "全季合肥长江东路瑶海万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2300123",
+      "hotelName": "全季合肥火车站新蚌埠路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9013172",
+      "hotelName": "全季合肥火车南站包河工业园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000569",
+      "hotelName": "全季合肥火车南站宿松路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9004449",
+      "hotelName": "全季合肥明珠广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2300116",
+      "hotelName": "全季合肥裕溪路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2300711",
+      "hotelName": "全季合肥金大地1912新粮仓酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2300413",
+      "hotelName": "全季合肥亳州路庐阳万象汇酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9008562",
+      "hotelName": "全季合肥高新区银泰城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8000498",
+      "hotelName": "全季合肥长江西路奥园城市天地酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9014334",
+      "hotelName": "全季合肥西七里塘地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9012740",
+      "hotelName": "全季合肥火车南站南广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9014526",
+      "hotelName": "全季合肥滨湖新区省府酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2306011",
+      "hotelName": "全季合肥经开区大学城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2300225",
+      "hotelName": "全季合肥桐城路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000883",
+      "hotelName": "全季合肥步行街四牌楼地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2300414",
+      "hotelName": "全季合肥蒙城路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2300712",
+      "hotelName": "全季合肥中科大酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2300018",
+      "hotelName": "全季合肥淮河路步行街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9020156",
+      "hotelName": "全季合肥南站包河万象汇酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9021379",
+      "hotelName": "全季合肥南站骆岗中央公园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9023369",
+      "hotelName": "全季巢湖健康西路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9023525",
+      "hotelName": "全季合肥新蚌埠路禹洲中央城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9025526",
+      "hotelName": "全季合肥京商商贸城铜陵北路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9026362",
+      "hotelName": "全季合肥宁国路罍街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9017241",
+      "hotelName": "全季合肥经开区综合保税区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9017658",
+      "hotelName": "全季合肥长丰比亚迪工业园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2316002",
+      "hotelName": "全季合肥肥东包公大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "2300881",
+      "hotelName": "全季合肥之心城安农大地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "2300022",
+      "hotelName": "全季合肥南站马鞍山路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "2300024",
+      "hotelName": "全季合肥政务区万象城潜山路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "2300017",
+      "hotelName": "全季合肥滨湖酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 62,
+      "reportedPageTotal": 7,
+      "returnedRows": 10,
+      "searchCityId": "3401",
+      "searchCityName": "合肥",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 2,
+      "reportedTotal": 62,
+      "reportedPageTotal": 7,
+      "returnedRows": 10,
+      "searchCityId": "3401",
+      "searchCityName": "合肥",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 3,
+      "reportedTotal": 62,
+      "reportedPageTotal": 7,
+      "returnedRows": 10,
+      "searchCityId": "3401",
+      "searchCityName": "合肥",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 4,
+      "reportedTotal": 62,
+      "reportedPageTotal": 7,
+      "returnedRows": 10,
+      "searchCityId": "3401",
+      "searchCityName": "合肥",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 5,
+      "reportedTotal": 62,
+      "reportedPageTotal": 7,
+      "returnedRows": 10,
+      "searchCityId": "3401",
+      "searchCityName": "合肥",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 6,
+      "reportedTotal": 62,
+      "reportedPageTotal": 7,
+      "returnedRows": 10,
+      "searchCityId": "3401",
+      "searchCityName": "合肥",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 7,
+      "reportedTotal": 62,
+      "reportedPageTotal": 7,
+      "returnedRows": 2,
+      "searchCityId": "3401",
+      "searchCityName": "合肥",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 62,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    62
+  ],
+  "uniqueHotelCount": 62
+}

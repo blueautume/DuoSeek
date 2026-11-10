@@ -1,0 +1,23 @@
+{
+  "hotelId": "9025000",
+  "success": true,
+  "hotel": {
+    "hotelId": "9025000",
+    "hotelName": "全季-安徽铜陵铜官全季铜陵万达广场项目",
+    "hotelStyle": 2,
+    "cityId": "3407",
+    "cityName": "铜陵",
+    "hotelAddress": "天津路238号诚兴大厦1楼4楼5楼6楼7楼",
+    "lat": 30.945981,
+    "lon": 117.829312,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

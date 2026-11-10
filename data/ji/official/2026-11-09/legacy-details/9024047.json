@@ -1,0 +1,23 @@
+{
+  "hotelId": "9024047",
+  "success": true,
+  "hotel": {
+    "hotelId": "9024047",
+    "hotelName": "全季-云南德宏芒市芒市广场酒店项目",
+    "hotelStyle": 2,
+    "cityId": "5331",
+    "cityName": "德宏",
+    "hotelAddress": "金孔雀大街、目瑙纵歌路北海苑居8栋，一楼部分、2至8楼",
+    "lat": 24.433231,
+    "lon": 98.562856,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

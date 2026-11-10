@@ -1,0 +1,25 @@
+{
+  "hotelId": "9009126",
+  "success": true,
+  "hotel": {
+    "hotelId": "9009126",
+    "hotelName": "全季上海崇明行政中心酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "城桥镇翠竹路1588弄2号(距离万达广场800米,崇明区行政服务中心对面,绿地新都会2号楼)",
+    "lat": 31.6262,
+    "lon": 121.428,
+    "phones": [
+      "021-69696888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

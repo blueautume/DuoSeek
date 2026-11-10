@@ -1,0 +1,1950 @@
+{
+  "city": {
+    "cityId": "310100",
+    "cityName": "上海",
+    "cityNameCn": "上海",
+    "cityType": "cities",
+    "disPlayName": "上海",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "上海市",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "3101",
+    "cityName": "上海",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9008762",
+      "hotelName": "全季上海新华医院江浦路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9014143",
+      "hotelName": "全季上海前滩三林软件园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9014783",
+      "hotelName": "全季上海曹路顾唐路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9015303",
+      "hotelName": "全季上海新天地酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9015379",
+      "hotelName": "全季上海静安闸北公园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9021366",
+      "hotelName": "全季上海浦东机场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9022364",
+      "hotelName": "全季上海月浦宝钢月罗公路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9023147",
+      "hotelName": "全季上海外高桥自贸区金京路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9023917",
+      "hotelName": "全季上海松江G60洞泾酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9025785",
+      "hotelName": "全季上海世博雪野路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9027281",
+      "hotelName": "全季上海漕河泾虹梅路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9027292",
+      "hotelName": "全季上海青浦重固酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9027453",
+      "hotelName": "全季上海新国际博览中心御河硅谷酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9027644",
+      "hotelName": "全季上海曹路招商花园城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9027940",
+      "hotelName": "全季上海青浦汇金路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9028246",
+      "hotelName": "全季上海虹桥枢纽纪鹤路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9028248",
+      "hotelName": "全季上海松江万达酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9028663",
+      "hotelName": "全季上海松江泗泾地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9029187",
+      "hotelName": "全季上海徐汇滨江西岸中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9029411",
+      "hotelName": "全季上海松江车墩工业园区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9029727",
+      "hotelName": "全季上海西藏北路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9030379",
+      "hotelName": "全季上海徐家汇小木桥路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9030500",
+      "hotelName": "全季上海外高桥自贸区洲海路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9030678",
+      "hotelName": "全季上海宝山江杨北路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9030997",
+      "hotelName": "全季上海南翔印象城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9031042",
+      "hotelName": "全季上海惠南野生动物园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9031499",
+      "hotelName": "全季上海奉贤远东路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9031510",
+      "hotelName": "全季上海张江集电港酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9031833",
+      "hotelName": "全季上海浦东国际机场闻居路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9031967",
+      "hotelName": "全季上海徐汇东安路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9032084",
+      "hotelName": "全季上海七宝地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9032807",
+      "hotelName": "全季上海佘山大众国际会议中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9033055",
+      "hotelName": "全季上海安亭汽车城创新港酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9033215",
+      "hotelName": "全季上海北外滩丹阳路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9033292",
+      "hotelName": "全季上海松江G60科创走廊酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9033351",
+      "hotelName": "全季上海徐家汇中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9033716",
+      "hotelName": "全季上海新国际博览中心嘉里城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9033722",
+      "hotelName": "全季上海虹桥火车站国展中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9034419",
+      "hotelName": "全季上海金山枫泾酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9034677",
+      "hotelName": "全季上海虹桥国展中心平乐路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9034689",
+      "hotelName": "全季上海虹桥火车站航中路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9035100",
+      "hotelName": "全季上海松江佘山旭辉里酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9035282",
+      "hotelName": "全季上海虹桥机场国家会展中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9035661",
+      "hotelName": "全季上海张江总部园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9037115",
+      "hotelName": "全季上海松江G60云廊天街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9037189",
+      "hotelName": "全季上海陆家嘴世纪大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9037914",
+      "hotelName": "全季上海虹桥中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9038162",
+      "hotelName": "全季上海嘉定新城宝龙广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9038187",
+      "hotelName": "全季上海漕河泾桂林公园地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9038592",
+      "hotelName": "全季上海颛桥地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9038693",
+      "hotelName": "全季上海周浦东地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9038751",
+      "hotelName": "全季上海浦东机场核心区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9042250",
+      "hotelName": "全季上海莘庄商务区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "2016125",
+      "hotelName": "全季上海松江新桥酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9017472",
+      "hotelName": "全季上海周浦周星路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9016067",
+      "hotelName": "全季上海真北路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9009854",
+      "hotelName": "全季上海镇坪路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001098",
+      "hotelName": "全季上海莘庄沪闵路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9022659",
+      "hotelName": "全季上海奉贤海湾大学城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2011087",
+      "hotelName": "全季上海虹梅南路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2018039",
+      "hotelName": "全季上海丰庄酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9011824",
+      "hotelName": "全季上海崇明长兴岛酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9009126",
+      "hotelName": "全季上海崇明行政中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8915995",
+      "hotelName": "全季上海五角场翔殷路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9010001",
+      "hotelName": "全季上海宝安公路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2017997",
+      "hotelName": "全季上海青浦吾悦广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2016154",
+      "hotelName": "全季上海九亭中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2005405",
+      "hotelName": "全季上海金山万达酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2004334",
+      "hotelName": "全季上海五角场市光路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8000596",
+      "hotelName": "全季上海市北高新园区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8916379",
+      "hotelName": "全季上海大学塔城路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9013587",
+      "hotelName": "全季上海唐镇地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9010378",
+      "hotelName": "全季上海东靖路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2000623",
+      "hotelName": "全季上海长风公园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9004163",
+      "hotelName": "全季上海大学沪太路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9002208",
+      "hotelName": "全季上海金桥云山路地铁站店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9004663",
+      "hotelName": "全季上海通河新村地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000738",
+      "hotelName": "全季上海美兰湖陆翔路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2011996",
+      "hotelName": "全季上海莘庄酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8000527",
+      "hotelName": "全季上海七宝七莘路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2016207",
+      "hotelName": "全季上海松江大学城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000057",
+      "hotelName": "全季上海交大沧源路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2003362",
+      "hotelName": "全季上海虹桥吴中路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8000586",
+      "hotelName": "全季上海张江金科路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9022291",
+      "hotelName": "全季上海隆昌路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001060",
+      "hotelName": "全季上海丰庄祁连山南路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2002327",
+      "hotelName": "全季上海徐汇滨江酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2016157",
+      "hotelName": "全季上海九亭大街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2017998",
+      "hotelName": "全季上海虹桥国展中心徐泾酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2018015",
+      "hotelName": "全季上海嘉定百联购物中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2001246",
+      "hotelName": "全季上海康桥沪南路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2012047",
+      "hotelName": "全季上海新国际博览中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9015205",
+      "hotelName": "全季上海徐家汇宜山路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9021106",
+      "hotelName": "全季上海张江金融信息园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2018023",
+      "hotelName": "全季上海南翔地铁站酒店(原太茂商业广场店）",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2001131",
+      "hotelName": "全季上海漕河泾酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8000020",
+      "hotelName": "全季上海虹桥古北路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9022570",
+      "hotelName": "全季上海浦东机场川沙路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001896",
+      "hotelName": "全季上海海伦路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001405",
+      "hotelName": "全季上海青浦朱家角地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8000652",
+      "hotelName": "全季上海体育场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001102",
+      "hotelName": "全季上海莘庄南广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9007220",
+      "hotelName": "全季上海莘庄七莘路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000028",
+      "hotelName": "全季上海世博耀华路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000114",
+      "hotelName": "全季上海静安大宁国际酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9007704",
+      "hotelName": "全季上海南站锦江乐园酒店（原锦江乐园地铁站店）",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9015448",
+      "hotelName": "全季上海宝杨路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9019817",
+      "hotelName": "全季上海松江影视乐园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000059",
+      "hotelName": "全季上海杨浦体育馆酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000821",
+      "hotelName": "全季上海中环百联梅川路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2013153",
+      "hotelName": "全季上海康桥秀浦路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2019082",
+      "hotelName": "全季上海美兰湖美安路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2001265",
+      "hotelName": "全季上海前滩东方懿德城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2002414",
+      "hotelName": "全季上海吴泾华师大酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001113",
+      "hotelName": "全季上海梅陇万辉国际广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2012046",
+      "hotelName": "全季上海世博上南路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2002315",
+      "hotelName": "全季上海交大东川路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2011026",
+      "hotelName": "全季上海漕河泾虹梅路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2000236",
+      "hotelName": "全季上海局门路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2004338",
+      "hotelName": "全季上海五角场黄兴路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2018026",
+      "hotelName": "全季上海南翔古猗园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2016003",
+      "hotelName": "全季上海松江体育中心地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9007863",
+      "hotelName": "全季上海大宁宜川路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000269",
+      "hotelName": "全季上海凯旋路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9008982",
+      "hotelName": "全季上海青浦新城地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8000600",
+      "hotelName": "全季上海陆家嘴昌邑路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000716",
+      "hotelName": "全季上海大学沪宜公路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9012180",
+      "hotelName": "全季上海新国际博览中心锦绣路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9009074",
+      "hotelName": "全季上海中兴路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9011429",
+      "hotelName": "全季上海张江孙耀路商业广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9002712",
+      "hotelName": "全季上海虹桥国展中心申虹路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9009533",
+      "hotelName": "全季上海淀山湖大道地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9014097",
+      "hotelName": "全季上海张江科学城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8915511",
+      "hotelName": "全季上海四川北路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8916098",
+      "hotelName": "全季上海浦江召稼楼古镇酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001384",
+      "hotelName": "全季上海浦江联航路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2018056",
+      "hotelName": "全季上海汽车城地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8916416",
+      "hotelName": "全季上海陆家嘴世茂滨江酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2009403",
+      "hotelName": "全季上海宝山吴淞国际邮轮码头酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2004393",
+      "hotelName": "全季上海殷高西路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2011004",
+      "hotelName": "全季上海虹桥金汇路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2000516",
+      "hotelName": "全季上海虹桥中山西路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2012068",
+      "hotelName": "全季上海金桥台儿庄地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2004394",
+      "hotelName": "全季上海殷高路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2000603",
+      "hotelName": "全季上海火车站天目西路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2018991",
+      "hotelName": "全季上海大学清河路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000604",
+      "hotelName": "全季上海中山公园武夷路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9002884",
+      "hotelName": "全季上海嘉定同济大学酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2011086",
+      "hotelName": "全季上海颛桥万达酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2018001",
+      "hotelName": "全季上海嘉怡路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9002088",
+      "hotelName": "全季上海人民广场北京西路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2011993",
+      "hotelName": "全季上海莘庄龙之梦酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2011063",
+      "hotelName": "全季上海虹桥国展中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001797",
+      "hotelName": "全季上海徐家汇漕宝路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001006",
+      "hotelName": "全季上海顾村公园地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2000008",
+      "hotelName": "全季上海金桥路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2001255",
+      "hotelName": "全季上海世博杨高南路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8916565",
+      "hotelName": "全季上海新国际博览中心高科西路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2000406",
+      "hotelName": "全季上海静安寺康定路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2017051",
+      "hotelName": "全季上海虹桥国展中心华翔路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9006860",
+      "hotelName": "全季上海新国际博览中心龙阳路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9010288",
+      "hotelName": "全季上海打浦桥日月光中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9015347",
+      "hotelName": "全季上海新金桥路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8916077",
+      "hotelName": "全季上海世博东明路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001066",
+      "hotelName": "全季上海虹桥火车站北翟路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2011084",
+      "hotelName": "全季上海虹梅南路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001412",
+      "hotelName": "全季上海新天地西藏南路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9002691",
+      "hotelName": "全季上海浦东机场祝桥酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8915914",
+      "hotelName": "全季上海中山公园江苏路酒店（原江苏路地铁站店）",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2004335",
+      "hotelName": "全季上海五角场万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2018034",
+      "hotelName": "全季上海江桥万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001100",
+      "hotelName": "全季上海徐家汇酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2002339",
+      "hotelName": "全季上海虹桥万象城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8000464",
+      "hotelName": "全季上海虹桥万源路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2011019",
+      "hotelName": "全季上海虹桥机场七莘路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001796",
+      "hotelName": "全季上海环球港中山北路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8000518",
+      "hotelName": "全季上海静安寺淮海中路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2004442",
+      "hotelName": "全季上海宝山城市工业园区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2012101",
+      "hotelName": "全季上海张江路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8000253",
+      "hotelName": "全季上海静安大宁公园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2018222",
+      "hotelName": "全季上海嘉定新城远香湖酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8915892",
+      "hotelName": "全季上海徐汇万科中心酒店（原冠生园路店）",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001338",
+      "hotelName": "全季上海五角场长海医院酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9010509",
+      "hotelName": "全季上海陆家嘴北洋泾路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001246",
+      "hotelName": "全季上海虹桥古北财富中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2019012",
+      "hotelName": "全季上海水产路翼生活广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9014948",
+      "hotelName": "全季上海漕河泾虹漕路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9003394",
+      "hotelName": "全季上海北外滩长阳路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9006693",
+      "hotelName": "全季上海人民广场南京路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001418",
+      "hotelName": "全季上海北外滩宁国路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2018051",
+      "hotelName": "全季上海安亭地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9005566",
+      "hotelName": "全季上海漕河泾漕宝路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000632",
+      "hotelName": "全季上海龙柏新村地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2012034",
+      "hotelName": "全季上海张江酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2013071",
+      "hotelName": "全季上海临港新城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2017025",
+      "hotelName": "全季上海虹桥国展中心徐泾北城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8000392",
+      "hotelName": "全季上海虹桥水城路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8916679",
+      "hotelName": "全季上海梅岭北路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000003",
+      "hotelName": "全季上海娄山关路地铁站酒店（原茅台路店）",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2011083",
+      "hotelName": "全季上海金都路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2019002",
+      "hotelName": "全季上海宝山友谊路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2000521",
+      "hotelName": "全季上海延安路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8000386",
+      "hotelName": "全季上海北新泾地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2013995",
+      "hotelName": "全季上海龙阳路磁悬浮酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000767",
+      "hotelName": "全季上海南站华东理工大学酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9011601",
+      "hotelName": "全季上海前滩海阳路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9020534",
+      "hotelName": "全季上海前滩永泰路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2001203",
+      "hotelName": "全季上海东方明珠酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9004002",
+      "hotelName": "全季上海陆家嘴张杨路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000155",
+      "hotelName": "全季上海大华虎城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000923",
+      "hotelName": "全季上海江湾镇地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2017003",
+      "hotelName": "全季上海世博三林路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8000288",
+      "hotelName": "全季上海外滩宁波路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2000606",
+      "hotelName": "全季上海江宁路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2000326",
+      "hotelName": "全季上海徐家汇肇嘉浜路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2003335",
+      "hotelName": "全季上海金沙江路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2001264",
+      "hotelName": "全季上海陆家嘴浦东南路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2001204",
+      "hotelName": "全季上海陆家嘴八佰伴酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2011042",
+      "hotelName": "全季上海景洪路地铁站酒店(原春申路店)",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001468",
+      "hotelName": "全季上海漕河泾莲花路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2003353",
+      "hotelName": "全季上海虹桥枢纽淞虹路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8916574",
+      "hotelName": "全季上海陆家嘴商城路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001181",
+      "hotelName": "全季上海武宁路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2012048",
+      "hotelName": "全季上海新国际博览中心博华路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8000461",
+      "hotelName": "全季上海人民广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8000488",
+      "hotelName": "全季上海人民广场福州路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9009408",
+      "hotelName": "全季上海滴水湖地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000518",
+      "hotelName": "全季上海同济大学酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2002354",
+      "hotelName": "全季上海漕宝路日月光中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9002526",
+      "hotelName": "全季上海长寿路陕西北路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8000348",
+      "hotelName": "全季上海虹桥机场空港酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8000134",
+      "hotelName": "全季上海虹桥机场北翟路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8000395",
+      "hotelName": "全季上海商城路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8916581",
+      "hotelName": "全季上海黄兴路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9004066",
+      "hotelName": "全季上海斜土东路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8916345",
+      "hotelName": "全季上海浦东机场自贸区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2013157",
+      "hotelName": "全季上海康桥秀沿路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2000852",
+      "hotelName": "全季上海外滩天潼路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000930",
+      "hotelName": "全季上海人民广场福建中路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2016124",
+      "hotelName": "全季上海九亭临港科技城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001332",
+      "hotelName": "全季上海陆家嘴世界广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2003313",
+      "hotelName": "全季上海武威东路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000653",
+      "hotelName": "全季上海外滩四川中路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2000314",
+      "hotelName": "全季上海徐汇岳阳路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8915662",
+      "hotelName": "全季上海陆家浜路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8000336",
+      "hotelName": "全季上海虹桥机场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8915054",
+      "hotelName": "全季上海北外滩外白渡桥酒店（原四川北路店）",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000097",
+      "hotelName": "全季上海人民广场成都北路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8000595",
+      "hotelName": "全季上海中山公园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8000124",
+      "hotelName": "全季上海陆家嘴浦东大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2000026",
+      "hotelName": "全季上海外滩金陵东路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000520",
+      "hotelName": "全季上海外滩山东中路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2000032",
+      "hotelName": "全季上海外滩九江路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2000604",
+      "hotelName": "全季上海长寿路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9019796",
+      "hotelName": "全季上海奉贤百联南桥购物中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9021009",
+      "hotelName": "全季上海奉贤四团宝龙广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9021032",
+      "hotelName": "全季上海临港新城万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9021842",
+      "hotelName": "全季上海浦江五官科医院酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9021850",
+      "hotelName": "全季上海后滩地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9022250",
+      "hotelName": "全季上海虹桥火车站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9022937",
+      "hotelName": "全季上海松江小昆山酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9023831",
+      "hotelName": "全季上海桃浦南大路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9023924",
+      "hotelName": "全季上海虹桥国展中心奥特莱斯酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9025027",
+      "hotelName": "全季上海周浦医谷酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9025113",
+      "hotelName": "全季上海金山工业区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9025118",
+      "hotelName": "全季上海大宁市北高新园区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9025393",
+      "hotelName": "全季上海火车站南广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9025453",
+      "hotelName": "全季上海交大金平路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9025635",
+      "hotelName": "全季上海长寿路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9025707",
+      "hotelName": "全季上海虹桥古北壹号酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9026151",
+      "hotelName": "全季上海制造局路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9026659",
+      "hotelName": "全季上海虹桥枢纽华新酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9028412",
+      "hotelName": "全季上海国际旅游度假区六奉公路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9007449",
+      "hotelName": "全季上海陆家嘴民生路地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9011408",
+      "hotelName": "全季上海国际旅游度假区崇溪路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "2013184",
+      "hotelName": "全季上海周浦万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "2011056",
+      "hotelName": "全季上海虹桥火车站沪青平公路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 277,
+      "reportedPageTotal": 28,
+      "returnedRows": 10,
+      "searchCityId": "3101",
+      "searchCityName": "上海",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 2,
+      "reportedTotal": 277,
+      "reportedPageTotal": 28,
+      "returnedRows": 10,
+      "searchCityId": "3101",
+      "searchCityName": "上海",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 3,
+      "reportedTotal": 277,
+      "reportedPageTotal": 28,
+      "returnedRows": 10,
+      "searchCityId": "3101",
+      "searchCityName": "上海",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 4,
+      "reportedTotal": 277,
+      "reportedPageTotal": 28,
+      "returnedRows": 10,
+      "searchCityId": "3101",
+      "searchCityName": "上海",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 5,
+      "reportedTotal": 277,
+      "reportedPageTotal": 28,
+      "returnedRows": 10,
+      "searchCityId": "3101",
+      "searchCityName": "上海",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 6,
+      "reportedTotal": 277,
+      "reportedPageTotal": 28,
+      "returnedRows": 10,
+      "searchCityId": "3101",
+      "searchCityName": "上海",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 7,
+      "reportedTotal": 277,
+      "reportedPageTotal": 28,
+      "returnedRows": 10,
+      "searchCityId": "3101",
+      "searchCityName": "上海",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 8,
+      "reportedTotal": 277,
+      "reportedPageTotal": 28,
+      "returnedRows": 10,
+      "searchCityId": "3101",
+      "searchCityName": "上海",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 9,
+      "reportedTotal": 277,
+      "reportedPageTotal": 28,
+      "returnedRows": 10,
+      "searchCityId": "3101",
+      "searchCityName": "上海",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 10,
+      "reportedTotal": 277,
+      "reportedPageTotal": 28,
+      "returnedRows": 10,
+      "searchCityId": "3101",
+      "searchCityName": "上海",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 11,
+      "reportedTotal": 277,
+      "reportedPageTotal": 28,
+      "returnedRows": 10,
+      "searchCityId": "3101",
+      "searchCityName": "上海",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 12,
+      "reportedTotal": 277,
+      "reportedPageTotal": 28,
+      "returnedRows": 10,
+      "searchCityId": "3101",
+      "searchCityName": "上海",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 13,
+      "reportedTotal": 277,
+      "reportedPageTotal": 28,
+      "returnedRows": 10,
+      "searchCityId": "3101",
+      "searchCityName": "上海",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 14,
+      "reportedTotal": 277,
+      "reportedPageTotal": 28,
+      "returnedRows": 10,
+      "searchCityId": "3101",
+      "searchCityName": "上海",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 15,
+      "reportedTotal": 277,
+      "reportedPageTotal": 28,
+      "returnedRows": 10,
+      "searchCityId": "3101",
+      "searchCityName": "上海",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 16,
+      "reportedTotal": 277,
+      "reportedPageTotal": 28,
+      "returnedRows": 10,
+      "searchCityId": "3101",
+      "searchCityName": "上海",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 17,
+      "reportedTotal": 277,
+      "reportedPageTotal": 28,
+      "returnedRows": 10,
+      "searchCityId": "3101",
+      "searchCityName": "上海",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 18,
+      "reportedTotal": 277,
+      "reportedPageTotal": 28,
+      "returnedRows": 10,
+      "searchCityId": "3101",
+      "searchCityName": "上海",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 19,
+      "reportedTotal": 277,
+      "reportedPageTotal": 28,
+      "returnedRows": 10,
+      "searchCityId": "3101",
+      "searchCityName": "上海",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 20,
+      "reportedTotal": 277,
+      "reportedPageTotal": 28,
+      "returnedRows": 10,
+      "searchCityId": "3101",
+      "searchCityName": "上海",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 21,
+      "reportedTotal": 277,
+      "reportedPageTotal": 28,
+      "returnedRows": 10,
+      "searchCityId": "3101",
+      "searchCityName": "上海",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 22,
+      "reportedTotal": 277,
+      "reportedPageTotal": 28,
+      "returnedRows": 10,
+      "searchCityId": "3101",
+      "searchCityName": "上海",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 23,
+      "reportedTotal": 277,
+      "reportedPageTotal": 28,
+      "returnedRows": 10,
+      "searchCityId": "3101",
+      "searchCityName": "上海",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 24,
+      "reportedTotal": 277,
+      "reportedPageTotal": 28,
+      "returnedRows": 10,
+      "searchCityId": "3101",
+      "searchCityName": "上海",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 25,
+      "reportedTotal": 277,
+      "reportedPageTotal": 28,
+      "returnedRows": 10,
+      "searchCityId": "3101",
+      "searchCityName": "上海",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 26,
+      "reportedTotal": 277,
+      "reportedPageTotal": 28,
+      "returnedRows": 10,
+      "searchCityId": "3101",
+      "searchCityName": "上海",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 27,
+      "reportedTotal": 277,
+      "reportedPageTotal": 28,
+      "returnedRows": 10,
+      "searchCityId": "3101",
+      "searchCityName": "上海",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 28,
+      "reportedTotal": 277,
+      "reportedPageTotal": 28,
+      "returnedRows": 7,
+      "searchCityId": "3101",
+      "searchCityName": "上海",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 277,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    277
+  ],
+  "uniqueHotelCount": 277
+}

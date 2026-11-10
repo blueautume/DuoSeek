@@ -1,0 +1,25 @@
+{
+  "hotelId": "9004313",
+  "success": true,
+  "hotel": {
+    "hotelId": "9004313",
+    "hotelName": "全季长春桂林路酒店",
+    "hotelStyle": 2,
+    "cityId": "2201",
+    "cityName": "长春",
+    "hotelAddress": "长春市朝阳区同志街2548号，同志街与桂林胡同交口，近桂林路。(同志街与桂林胡同交口)",
+    "lat": 43.8664,
+    "lon": 125.318,
+    "phones": [
+      "0431-81122333"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

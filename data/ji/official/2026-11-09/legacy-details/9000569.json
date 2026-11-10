@@ -1,0 +1,25 @@
+{
+  "hotelId": "9000569",
+  "success": true,
+  "hotel": {
+    "hotelId": "9000569",
+    "hotelName": "全季合肥火车南站宿松路酒店（原汽车客运南站酒店）",
+    "hotelStyle": 2,
+    "cityId": "3401",
+    "cityName": "合肥",
+    "hotelAddress": "西递路66号(距火车高铁南站北广场2.3公里（国贸天悦B3栋）)",
+    "lat": 31.8016,
+    "lon": 117.266,
+    "phones": [
+      "0551-65261888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,23 @@
+{
+  "hotelId": "9018423",
+  "success": true,
+  "hotel": {
+    "hotelId": "9018423",
+    "hotelName": "全季北京学院路矿业大学酒店",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "学院路丁11号1/2-5层",
+    "lat": 39.998043,
+    "lon": 116.348638,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

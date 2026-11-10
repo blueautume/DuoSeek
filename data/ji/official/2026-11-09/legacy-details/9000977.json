@@ -1,0 +1,25 @@
+{
+  "hotelId": "9000977",
+  "success": true,
+  "hotel": {
+    "hotelId": "9000977",
+    "hotelName": "全季天津空港经济区酒店",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "天津空港经济区瑞航广场20栋A座(丰和路与东三道交口)",
+    "lat": 39.1559,
+    "lon": 117.396,
+    "phones": [
+      "022-58955898"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

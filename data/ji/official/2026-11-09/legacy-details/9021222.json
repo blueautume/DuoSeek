@@ -1,0 +1,23 @@
+{
+  "hotelId": "9021222",
+  "success": true,
+  "hotel": {
+    "hotelId": "9021222",
+    "hotelName": "全季-安徽马鞍山雨山马鞍山市公安局项目",
+    "hotelStyle": 2,
+    "cityId": "3405",
+    "cityName": "马鞍山",
+    "hotelAddress": "九华东路866号（凯悦大厦）（109--112、401--418、501--518、601--618、701--712、801--812、901--912、1001--1012、1101--1112号）",
+    "lat": 31.653678,
+    "lon": 118.532768,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

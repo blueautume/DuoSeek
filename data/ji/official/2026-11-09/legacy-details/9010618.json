@@ -1,0 +1,25 @@
+{
+  "hotelId": "9010618",
+  "success": true,
+  "hotel": {
+    "hotelId": "9010618",
+    "hotelName": "全季长春硅谷大街市委党校酒店",
+    "hotelStyle": 2,
+    "cityId": "2201",
+    "cityName": "长春",
+    "hotelAddress": "高新区硅谷大街7139号(长春市高新区硅谷大街与西顺达路交汇)",
+    "lat": 43.7961,
+    "lon": 125.229,
+    "phones": [
+      "0431-85075111"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

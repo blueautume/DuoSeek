@@ -1,0 +1,25 @@
+{
+  "hotelId": "2012046",
+  "success": true,
+  "hotel": {
+    "hotelId": "2012046",
+    "hotelName": "全季上海世博上南路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "上南路3030号(地铁8号线杨思路站1号口出左转步行5分钟，距离梅赛德斯奔驰文化中心、世博中国馆、世博展览中心2公里)",
+    "lat": 31.1622,
+    "lon": 121.497,
+    "phones": [
+      "021-58982588"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

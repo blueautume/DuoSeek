@@ -1,0 +1,23 @@
+{
+  "hotelId": "9021032",
+  "success": true,
+  "hotel": {
+    "hotelId": "9021032",
+    "hotelName": "全季-上海浦东鸿音路项目",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "鸿音路1888弄2号楼11-13层及1楼部分",
+    "lat": 30.87812,
+    "lon": 121.816014,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

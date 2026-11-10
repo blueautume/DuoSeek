@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "540628",
+    "cityName": "巴青县",
+    "cityNameCn": "巴青县",
+    "cityType": "cities",
+    "disPlayName": "巴青县(那曲)",
+    "domestic": true,
+    "parentCity": "那曲",
+    "provinceName": "西藏自治区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 11.72
+}

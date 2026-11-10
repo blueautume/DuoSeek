@@ -1,0 +1,25 @@
+{
+  "hotelId": "9013774",
+  "success": true,
+  "hotel": {
+    "hotelId": "9013774",
+    "hotelName": "全季威海山东大学海水浴场酒店",
+    "hotelStyle": 2,
+    "cityId": "3710",
+    "cityName": "威海",
+    "hotelAddress": "高新技术开发区文化西路196号（原长威大酒店）(高新技术开发区文化西路196号（原长威大酒店）)",
+    "lat": 37.5256,
+    "lon": 122.054,
+    "phones": [
+      "0631-5751777"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

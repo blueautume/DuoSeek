@@ -1,0 +1,23 @@
+{
+  "hotelId": "9025461",
+  "success": true,
+  "hotel": {
+    "hotelId": "9025461",
+    "hotelName": "全季-四川乐山市中大渡河府项目项目",
+    "hotelStyle": 2,
+    "cityId": "5111",
+    "cityName": "乐山",
+    "hotelAddress": "乐山高新区临江东路1239号1层部分、2-4层",
+    "lat": 29.548141,
+    "lon": 103.727344,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,23 @@
+{
+  "hotelId": "9023672",
+  "success": true,
+  "hotel": {
+    "hotelId": "9023672",
+    "hotelName": "全季-天津滨海外滩中心路塘沽地铁站项目",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "塘沽营口道831号南楼1层局部、2层至4层",
+    "lat": 39.0215,
+    "lon": 117.652767,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

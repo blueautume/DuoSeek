@@ -1,0 +1,25 @@
+{
+  "hotelId": "1000397",
+  "success": true,
+  "hotel": {
+    "hotelId": "1000397",
+    "hotelName": "全季北京五棵松酒店",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "北京市丰台区大成路3号(北京市丰台区大成路3号)",
+    "lat": 39.889902,
+    "lon": 116.271462,
+    "phones": [
+      "010-88272288"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

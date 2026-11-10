@@ -1,0 +1,25 @@
+{
+  "hotelId": "9014530",
+  "success": true,
+  "hotel": {
+    "hotelId": "9014530",
+    "hotelName": "全季北京高米店北地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "北京市 大兴区 兴华大街2号 1幢(距离高米店北地铁站（4号线）B1出口 200米)",
+    "lat": 39.7762,
+    "lon": 116.331,
+    "phones": [
+      "010-82228788"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

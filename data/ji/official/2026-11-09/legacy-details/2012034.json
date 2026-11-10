@@ -1,0 +1,25 @@
+{
+  "hotelId": "2012034",
+  "success": true,
+  "hotel": {
+    "hotelId": "2012034",
+    "hotelName": "全季上海张江酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "上海市浦东新区张衡路1717号(张衡路与伽俐略路交叉口向东20米)",
+    "lat": 31.192976,
+    "lon": 121.616396,
+    "phones": [
+      "021-68587777"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

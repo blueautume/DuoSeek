@@ -1,0 +1,25 @@
+{
+  "hotelId": "2300019",
+  "success": true,
+  "hotel": {
+    "hotelId": "2300019",
+    "hotelName": "全季合肥滨湖银泰城酒店",
+    "hotelStyle": 2,
+    "cityId": "3401",
+    "cityName": "合肥",
+    "hotelAddress": "云谷路1943号(云谷路1943号东方蓝海BS1栋（云谷路与韶山路交口）)",
+    "lat": 31.7128,
+    "lon": 117.299563,
+    "phones": [
+      "0551-62651588"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

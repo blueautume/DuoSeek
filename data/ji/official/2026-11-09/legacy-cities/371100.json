@@ -1,0 +1,99 @@
+{
+  "city": {
+    "cityId": "371100",
+    "cityName": "日照",
+    "cityNameCn": "日照",
+    "cityType": "cities",
+    "disPlayName": "日照",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "山东省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "3711",
+    "cityName": "日照",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9028139",
+      "hotelName": "全季日照岚山区政府酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9036933",
+      "hotelName": "全季日照站万象汇万平口景区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9039899",
+      "hotelName": "全季日照万平口灯塔海景酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9022970",
+      "hotelName": "全季日照莒县莒国古城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9023798",
+      "hotelName": "全季日照五莲县酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9019949",
+      "hotelName": "全季日照市政府万象汇酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9006866",
+      "hotelName": "全季日照西站海曲公园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2768262",
+      "hotelName": "全季日照站灯塔景区万平口酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9007546",
+      "hotelName": "全季日照东夷小镇万平口景区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 9,
+      "reportedPageTotal": 1,
+      "returnedRows": 9,
+      "searchCityId": "3711",
+      "searchCityName": "日照",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 9,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    9
+  ],
+  "uniqueHotelCount": 9
+}

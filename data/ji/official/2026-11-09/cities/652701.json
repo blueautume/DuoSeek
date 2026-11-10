@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "652701",
+    "cityName": "博乐",
+    "cityNameCn": "博乐",
+    "cityType": "cities",
+    "disPlayName": "博乐(博尔塔拉蒙古自治州)",
+    "domestic": true,
+    "parentCity": "博尔塔拉蒙古自治州",
+    "provinceName": "新疆维吾尔自治区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 12.27
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "9007537",
+  "success": true,
+  "hotel": {
+    "hotelId": "9007537",
+    "hotelName": "全季威海荣成成山大道酒店",
+    "hotelStyle": 2,
+    "cityId": "3710",
+    "cityName": "威海",
+    "hotelAddress": "成山大道东段199号",
+    "lat": 37.1575,
+    "lon": 122.465,
+    "phones": [
+      "0631-7588699"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

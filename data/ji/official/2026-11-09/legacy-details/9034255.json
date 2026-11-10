@@ -1,0 +1,23 @@
+{
+  "hotelId": "9034255",
+  "success": false,
+  "hotel": {
+    "hotelId": "9034255",
+    "hotelName": "全季九寨沟景区游客中心酒店",
+    "hotelStyle": 2,
+    "cityId": "513200",
+    "cityName": "阿坝藏族羌族自治州",
+    "hotelAddress": "九寨沟县漳扎镇火地坝26号(国大停车场旁)",
+    "lat": 33.278278,
+    "lon": 103.930369,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

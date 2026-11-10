@@ -1,0 +1,25 @@
+{
+  "hotelId": "2458994",
+  "success": true,
+  "hotel": {
+    "hotelId": "2458994",
+    "hotelName": "全季黄山风景区酒店",
+    "hotelStyle": 2,
+    "cityId": "3410",
+    "cityName": "黄山",
+    "hotelAddress": "黄山市黄山景区汤口镇汤川路天都大市场主楼1号(汤口镇黄山风景区南大门天都汤川路附近)",
+    "lat": 30.074378,
+    "lon": 118.186078,
+    "phones": [
+      "0559-5575888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "9018814",
+  "success": true,
+  "hotel": {
+    "hotelId": "9018814",
+    "hotelName": "全季宿州萧县张江高科技园酒店",
+    "hotelStyle": 2,
+    "cityId": "341322",
+    "cityName": "萧县(宿州)",
+    "hotelAddress": "顺河路100号张江科萧县高科技园人才公寓一层大堂，A栋及B栋1至4层(张江高科技园1号楼)",
+    "lat": 34.2034,
+    "lon": 116.961,
+    "phones": [
+      "0557-2139999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

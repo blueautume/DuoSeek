@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "210782",
+    "cityName": "北镇",
+    "cityNameCn": "北镇",
+    "cityType": "cities",
+    "disPlayName": "北镇(锦州)",
+    "domestic": true,
+    "parentCity": "锦州",
+    "provinceName": "辽宁省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 13.14
+}

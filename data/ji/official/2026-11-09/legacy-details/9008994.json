@@ -1,0 +1,25 @@
+{
+  "hotelId": "9008994",
+  "success": true,
+  "hotel": {
+    "hotelId": "9008994",
+    "hotelName": "全季成都西博城科学城中路酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "天府新区创意路1975号(创意路1975号)",
+    "lat": 30.3875,
+    "lon": 104.086,
+    "phones": [
+      "028-87366633"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

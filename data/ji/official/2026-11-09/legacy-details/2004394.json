@@ -1,0 +1,25 @@
+{
+  "hotelId": "2004394",
+  "success": true,
+  "hotel": {
+    "hotelId": "2004394",
+    "hotelName": "全季上海殷高路地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "殷高路65号(地铁3号线殷高西路站，地铁18号线殷高路站，旗开坊)",
+    "lat": 31.32062,
+    "lon": 121.489381,
+    "phones": [
+      "021-55895799"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "9007968",
+  "success": true,
+  "hotel": {
+    "hotelId": "9007968",
+    "hotelName": "全季北京燕莎三元桥酒店",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "北京市朝阳区东三环北路1号(中国旅贸大厦)",
+    "lat": 39.9536,
+    "lon": 116.459,
+    "phones": [
+      "010-64605668"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

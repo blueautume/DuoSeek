@@ -1,0 +1,25 @@
+{
+  "hotelId": "9011739",
+  "success": true,
+  "hotel": {
+    "hotelId": "9011739",
+    "hotelName": "全季宣城市政府酒店",
+    "hotelStyle": 2,
+    "cityId": "3418",
+    "cityName": "宣城",
+    "hotelAddress": "宣城市宣州区鳌峰中路文景苑商业楼1号(市政府信访办旁边)",
+    "lat": 30.9396,
+    "lon": 118.761,
+    "phones": [
+      "0563-5227777"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

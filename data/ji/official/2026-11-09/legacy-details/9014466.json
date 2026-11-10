@@ -1,0 +1,25 @@
+{
+  "hotelId": "9014466",
+  "success": true,
+  "hotel": {
+    "hotelId": "9014466",
+    "hotelName": "全季天津武清大光明中心酒店",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "光明道1号君利大厦(天津市武清区光明道1号君利大厦3-4层)",
+    "lat": 39.3858,
+    "lon": 117.069,
+    "phones": [
+      "022-22136999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

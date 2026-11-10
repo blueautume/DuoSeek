@@ -1,0 +1,25 @@
+{
+  "hotelId": "8000386",
+  "success": true,
+  "hotel": {
+    "hotelId": "8000386",
+    "hotelName": "全季上海北新泾地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "哈密路388号(近新渔路)",
+    "lat": 31.2135,
+    "lon": 121.375,
+    "phones": [
+      "021-62917000"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

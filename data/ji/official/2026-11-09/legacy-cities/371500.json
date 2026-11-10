@@ -1,0 +1,99 @@
+{
+  "city": {
+    "cityId": "371500",
+    "cityName": "聊城",
+    "cityNameCn": "聊城",
+    "cityType": "cities",
+    "disPlayName": "聊城",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "山东省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "3715",
+    "cityName": "聊城",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9021911",
+      "hotelName": "全季临清温泉路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9036034",
+      "hotelName": "全季聊城开发区金融中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9025771",
+      "hotelName": "全季聊城茌平龙山南街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9008765",
+      "hotelName": "全季聊城阳谷燕山路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2520002",
+      "hotelName": "全季聊城万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2524351",
+      "hotelName": "全季聊城滨河大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9009237",
+      "hotelName": "全季聊城莘县汽车站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2520042",
+      "hotelName": "全季聊城东昌湖酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9005362",
+      "hotelName": "全季高唐双隆购物广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 9,
+      "reportedPageTotal": 1,
+      "returnedRows": 9,
+      "searchCityId": "3715",
+      "searchCityName": "聊城",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 9,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    9
+  ],
+  "uniqueHotelCount": 9
+}

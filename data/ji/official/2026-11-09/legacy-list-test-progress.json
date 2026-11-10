@@ -1,0 +1,14 @@
+{
+  "completedCities": 1,
+  "totalCities": 1,
+  "successfulCities": 1,
+  "uniqueHotels": 277,
+  "coverageVerifiedCities": 1,
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "failedCities": [],
+  "blocked": false,
+  "elapsedSeconds": 212.0
+}

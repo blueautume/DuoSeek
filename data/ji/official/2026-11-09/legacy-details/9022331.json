@@ -1,0 +1,23 @@
+{
+  "hotelId": "9022331",
+  "success": true,
+  "hotel": {
+    "hotelId": "9022331",
+    "hotelName": "全季威海乳山人民广场胜利路酒店",
+    "hotelStyle": 2,
+    "cityId": "3710",
+    "cityName": "威海",
+    "hotelAddress": "胜利街北、青山路西荣茂花园12号楼12-8门市、3层-11层",
+    "lat": 36.916987,
+    "lon": 121.520161,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

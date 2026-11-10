@@ -1,0 +1,150 @@
+{
+  "city": {
+    "cityId": "371000",
+    "cityName": "威海",
+    "cityNameCn": "威海",
+    "cityType": "cities",
+    "disPlayName": "威海",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "山东省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "3710",
+    "cityName": "威海",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9011481",
+      "hotelName": "全季威海乳山银滩山东外事大学酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9021755",
+      "hotelName": "全季威海北站火炬八街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9027266",
+      "hotelName": "全季威海临港管委酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9028914",
+      "hotelName": "全季威海泉乐坊商业步行街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9029922",
+      "hotelName": "全季威海石岛赤山凤凰湖酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9029942",
+      "hotelName": "全季威海高铁站韩乐坊酒店（原九龙湾公园店）",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9038584",
+      "hotelName": "全季威海站韩乐坊酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9040437",
+      "hotelName": "全季威海火车站韩乐坊酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9022331",
+      "hotelName": "全季威海乳山胜利街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2641003",
+      "hotelName": "全季威海职业学院威高集团酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9007537",
+      "hotelName": "全季威海荣成成山大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9016766",
+      "hotelName": "全季威海荣成高铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9008320",
+      "hotelName": "全季威海公园刘公岛码头酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9013774",
+      "hotelName": "全季威海山东大学海水浴场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000709",
+      "hotelName": "全季威海市政府威高广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9014820",
+      "hotelName": "全季威海文登九龙城香山路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 16,
+      "reportedPageTotal": 2,
+      "returnedRows": 10,
+      "searchCityId": "3710",
+      "searchCityName": "威海",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 2,
+      "reportedTotal": 16,
+      "reportedPageTotal": 2,
+      "returnedRows": 6,
+      "searchCityId": "3710",
+      "searchCityName": "威海",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 16,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    16
+  ],
+  "uniqueHotelCount": 16
+}

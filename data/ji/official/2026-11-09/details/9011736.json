@@ -1,0 +1,9 @@
+{
+  "hotelId": "9011736",
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "error": "HTTP 418: "
+}

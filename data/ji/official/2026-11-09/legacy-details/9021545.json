@@ -1,0 +1,23 @@
+{
+  "hotelId": "9021545",
+  "success": true,
+  "hotel": {
+    "hotelId": "9021545",
+    "hotelName": "全季-四川成都武侯高新神仙树大院项目",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "紫丁巷8号（原紫荆西路25号） 1-5层整层",
+    "lat": 30.618674,
+    "lon": 104.044933,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

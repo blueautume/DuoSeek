@@ -1,0 +1,25 @@
+{
+  "hotelId": "2009403",
+  "success": true,
+  "hotel": {
+    "hotelId": "2009403",
+    "hotelName": "全季上海宝山吴淞国际邮轮码头酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "长江路180号(近军工路)",
+    "lat": 31.3515,
+    "lon": 121.497,
+    "phones": [
+      "021-66150808"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

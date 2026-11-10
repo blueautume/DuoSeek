@@ -1,0 +1,23 @@
+{
+  "hotelId": "9018155",
+  "success": true,
+  "hotel": {
+    "hotelId": "9018155",
+    "hotelName": "全季长春龙嘉国际机场酒店",
+    "hotelStyle": 2,
+    "cityId": "2201",
+    "cityName": "长春",
+    "hotelAddress": "东湖街道办事处玫瑰园1#号商业楼",
+    "lat": 43.95457,
+    "lon": 125.649808,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,201 @@
+{
+  "city": {
+    "cityId": "140100",
+    "cityName": "太原",
+    "cityNameCn": "太原",
+    "cityType": "cities",
+    "disPlayName": "太原",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "山西省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "1401",
+    "cityName": "太原",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9025916",
+      "hotelName": "全季太原东中环朝阳街地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9027095",
+      "hotelName": "全季太原南内环西街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9027523",
+      "hotelName": "全季太原北中环森林公园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9028421",
+      "hotelName": "全季太原迎泽大街五一广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9029094",
+      "hotelName": "全季太原晋阳湖万科中央公园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9033358",
+      "hotelName": "全季太原迎泽大街山西博物院酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9022121",
+      "hotelName": "全季太原建设北路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9023137",
+      "hotelName": "全季太原南站学府东街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8000401",
+      "hotelName": "全季太原白求恩医院酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "0410006",
+      "hotelName": "全季临汾解放东路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9012145",
+      "hotelName": "全季太原清徐文源路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000013",
+      "hotelName": "全季太原长风街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "0300245",
+      "hotelName": "全季太原迎泽西大街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001157",
+      "hotelName": "全季太原千峰南路万象城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000904",
+      "hotelName": "全季太原体育路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "0300027",
+      "hotelName": "全季太原市政府酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9010625",
+      "hotelName": "全季太原南内环街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "0300017",
+      "hotelName": "全季太原五一路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9023475",
+      "hotelName": "全季太原晋阳里红灯笼体育场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "0300003",
+      "hotelName": "全季太原火车南站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "0300321",
+      "hotelName": "全季太原综改昌盛万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "0300123",
+      "hotelName": "全季太原建设南路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "0300311",
+      "hotelName": "全季太原晋阳街地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 23,
+      "reportedPageTotal": 3,
+      "returnedRows": 10,
+      "searchCityId": "1401",
+      "searchCityName": "太原",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 2,
+      "reportedTotal": 23,
+      "reportedPageTotal": 3,
+      "returnedRows": 10,
+      "searchCityId": "1401",
+      "searchCityName": "太原",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 3,
+      "reportedTotal": 23,
+      "reportedPageTotal": 3,
+      "returnedRows": 3,
+      "searchCityId": "1401",
+      "searchCityName": "太原",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 23,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    23
+  ],
+  "uniqueHotelCount": 23
+}

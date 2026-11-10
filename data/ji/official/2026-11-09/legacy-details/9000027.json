@@ -1,0 +1,25 @@
+{
+  "hotelId": "9000027",
+  "success": true,
+  "hotel": {
+    "hotelId": "9000027",
+    "hotelName": "全季乌兰浩特万达广场酒店",
+    "hotelStyle": 2,
+    "cityId": "1522",
+    "cityName": "兴安盟",
+    "hotelAddress": "兴安盟乌兰浩特市札萨克图西街万达广场1号门正对面",
+    "lat": 46.0866,
+    "lon": 122.029,
+    "phones": [
+      "0482-3833333"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

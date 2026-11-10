@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "652928",
+    "cityName": "阿瓦提县",
+    "cityNameCn": "阿瓦提县",
+    "cityType": "cities",
+    "disPlayName": "阿瓦提县(阿克苏地区)",
+    "domestic": true,
+    "parentCity": "阿克苏地区",
+    "provinceName": "新疆维吾尔自治区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "invalid literal for int() with base 10: ''",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 2.77
+}

@@ -1,0 +1,23 @@
+{
+  "hotelId": "9025004",
+  "success": true,
+  "hotel": {
+    "hotelId": "9025004",
+    "hotelName": "全季-四川阿坝九寨沟全季四川九寨县项目",
+    "hotelStyle": 2,
+    "cityId": "5132",
+    "cityName": "阿坝州",
+    "hotelAddress": "永乐镇滨江路1层部分3-6层",
+    "lat": 33.262105,
+    "lon": 104.238618,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

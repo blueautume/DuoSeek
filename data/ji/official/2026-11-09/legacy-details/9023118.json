@@ -1,0 +1,23 @@
+{
+  "hotelId": "9023118",
+  "success": true,
+  "hotel": {
+    "hotelId": "9023118",
+    "hotelName": "全季-内蒙古通辽科尔沁河西创业大道项目",
+    "hotelStyle": 2,
+    "cityId": "1505",
+    "cityName": "通辽",
+    "hotelAddress": "通辽经济技术开发区创业大道以西香山大街以北占文综合楼1-4层",
+    "lat": 43.626204,
+    "lon": 122.222554,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

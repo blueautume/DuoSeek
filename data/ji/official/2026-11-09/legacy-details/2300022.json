@@ -1,0 +1,25 @@
+{
+  "hotelId": "2300022",
+  "success": true,
+  "hotel": {
+    "hotelId": "2300022",
+    "hotelName": "全季合肥火车南站酒店",
+    "hotelStyle": 2,
+    "cityId": "3401",
+    "cityName": "合肥",
+    "hotelAddress": "包河区马鞍山路与南二环交口加侨广场Ｃ座－近肯德基(包河区马鞍山南路与南二环交口加侨广场C座－近肯德基)",
+    "lat": 31.8147,
+    "lon": 117.301,
+    "phones": [
+      "0551-67192299"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

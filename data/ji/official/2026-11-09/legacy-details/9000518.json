@@ -1,0 +1,25 @@
+{
+  "hotelId": "9000518",
+  "success": true,
+  "hotel": {
+    "hotelId": "9000518",
+    "hotelName": "全季上海同济大学酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "鞍山路180号(近锦西路)",
+    "lat": 31.2772,
+    "lon": 121.511,
+    "phones": [
+      "021-65686188"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

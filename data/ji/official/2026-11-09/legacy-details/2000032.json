@@ -1,0 +1,25 @@
+{
+  "hotelId": "2000032",
+  "success": true,
+  "hotel": {
+    "hotelId": "2000032",
+    "hotelName": "全季上海外滩九江路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "九江路230号(靠近河南中路，地铁南京东路站2号线2号口出，10号线7号口出河南中路向南直走至九江路左拐即可到达)",
+    "lat": 31.2369,
+    "lon": 121.486,
+    "phones": [
+      "021-63085808"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

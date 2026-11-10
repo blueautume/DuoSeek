@@ -1,0 +1,23 @@
+{
+  "hotelId": "9014526",
+  "success": true,
+  "hotel": {
+    "hotelId": "9014526",
+    "hotelName": "全季合肥滨湖新区省府酒店",
+    "hotelStyle": 2,
+    "cityId": "3401",
+    "cityName": "合肥",
+    "hotelAddress": "杭州路1108号塘溪津门D6、D7、D8幢",
+    "lat": 31.715519,
+    "lon": 117.318095,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

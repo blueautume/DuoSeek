@@ -1,0 +1,23 @@
+{
+  "hotelId": "9019673",
+  "success": true,
+  "hotel": {
+    "hotelId": "9019673",
+    "hotelName": "全季-安徽亳州谯城华富广场项目",
+    "hotelStyle": 2,
+    "cityId": "3416",
+    "cityName": "亳州",
+    "hotelAddress": "牡丹路以南、希夷大道以东、嵇康路以西、雪莲路以北2#1层局部，3-8层整体",
+    "lat": 33.806349,
+    "lon": 115.779013,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

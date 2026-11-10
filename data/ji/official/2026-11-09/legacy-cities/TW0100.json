@@ -1,0 +1,32 @@
+{
+  "city": {
+    "cityId": "TW0100",
+    "cityName": "高雄",
+    "cityNameCn": "高雄",
+    "cityType": "cities",
+    "disPlayName": "高雄",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "台湾",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "TW0100",
+    "cityName": "高雄",
+    "method": "modern_official_city_id",
+    "nameAmbiguous": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": false,
+  "coverageVerified": false,
+  "hotels": [],
+  "pages": [],
+  "reportedTotal": null,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "error": "HTTP 000: curl: (28) Connection timed out after 655436 milliseconds\n"
+}

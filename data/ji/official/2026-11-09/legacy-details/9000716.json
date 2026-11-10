@@ -1,0 +1,25 @@
+{
+  "hotelId": "9000716",
+  "success": true,
+  "hotel": {
+    "hotelId": "9000716",
+    "hotelName": "全季上海大学沪宜公路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "沪宜公路3188-16号(近福海路，地铁11号线嘉定北站，换乘公交嘉定9路（嘉定新城方向）到沪宜公路福海路下车即到；)",
+    "lat": 31.3706,
+    "lon": 121.257,
+    "phones": [
+      "021-59922616"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

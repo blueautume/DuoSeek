@@ -1,0 +1,25 @@
+{
+  "hotelId": "9004163",
+  "success": true,
+  "hotel": {
+    "hotelId": "9004163",
+    "hotelName": "全季上海大学沪太路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "沪太路3100号(近上大路、址铁7号线上大路站)",
+    "lat": 31.3165,
+    "lon": 121.407,
+    "phones": [
+      "021-56701669"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

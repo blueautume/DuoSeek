@@ -1,0 +1,60 @@
+{
+  "pausedAt": "2026-11-10T04:23:05.653467+08:00",
+  "pausedByUser": true,
+  "hotelCount": 1247,
+  "uniqueHotelIds": 1247,
+  "completeNineFieldsCount": 161,
+  "withCoordinates": 723,
+  "withAddress": 723,
+  "withPhone": 507,
+  "sourceStatuses": {
+    "即将开放预订": 418
+  },
+  "completeCityTraversal": false,
+  "sourceSummary": {
+    "hotelCount": 1247,
+    "officialCityEntries": 2418,
+    "legacyCitiesChecked": 131,
+    "legacyCitiesSuccessful": 98,
+    "successfulDetails": 661,
+    "detailRequiresLoginCount": 321,
+    "missingCoordinatesCount": 524,
+    "missingByField": {
+      "id": 0,
+      "name": 0,
+      "province": 70,
+      "city": 60,
+      "district": 1022,
+      "address": 524,
+      "phone": 740,
+      "longitude": 524,
+      "latitude": 524
+    },
+    "provinceByHotelCount": {
+      "内蒙古自治区": 33,
+      "山西省": 77,
+      "unknown": 70,
+      "北京市": 53,
+      "安徽省": 168,
+      "吉林省": 35,
+      "上海市": 277,
+      "山东省": 213,
+      "天津市": 66,
+      "浙江省": 3,
+      "四川省": 165,
+      "云南省": 46,
+      "宁夏回族自治区": 7,
+      "新疆维吾尔自治区": 16,
+      "贵州省": 3,
+      "河南省": 5,
+      "陕西省": 2,
+      "辽宁省": 3,
+      "西藏自治区": 1,
+      "江西省": 2,
+      "广西壮族自治区": 1,
+      "河北省": 1
+    }
+  },
+  "output": "data/ji/processed/hotels.partial.json",
+  "note": "已暂停采集。当前为官方已观察记录去重后的部分数据，包含筹备/即将开放预订记录；城市范围和旧协议空结果仍需复核，不能视为全国在营酒店总量。"
+}

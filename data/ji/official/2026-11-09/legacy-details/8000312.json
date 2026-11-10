@@ -1,0 +1,25 @@
+{
+  "hotelId": "8000312",
+  "success": true,
+  "hotel": {
+    "hotelId": "8000312",
+    "hotelName": "全季天津津滨大道酒店",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "天津市东丽区津滨大道津滨置地广场1号楼6层（紧邻地铁登州南路站A2出口）",
+    "lat": 39.1158,
+    "lon": 117.306,
+    "phones": [
+      "022-84750999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

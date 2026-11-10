@@ -1,0 +1,367 @@
+[
+  {
+    "hotel": {
+      "chainId": 3100062,
+      "name": "上海外滩南京东路地铁站亚朵X酒店",
+      "cityName": "上海市",
+      "chainArea": "上海市/黄浦区",
+      "address": "上海市黄浦区汉口路130号北楼近四川中路（距离地铁10号线/2号线南京东路站2号口350米）",
+      "telephone": "",
+      "longitude": 121.487411,
+      "latitude": 31.236708,
+      "newly": 0,
+      "fullRoom": false,
+      "isForeignGuests": 1
+    },
+    "reason": "本地仅有190米外的路口描述记录，缺少准确门牌",
+    "candidates": [
+      {
+        "localId": "B0FFLII4A4",
+        "officialId": 3100062,
+        "localName": "上海外滩南京东路亚朵酒店",
+        "officialName": "上海外滩南京东路地铁站亚朵X酒店",
+        "distanceMetres": 253.4,
+        "nameSimilarity": 0.8571,
+        "sameAddress": false,
+        "localAddress": "福州路105-1号",
+        "officialAddress": "上海市黄浦区汉口路130号北楼近四川中路（距离地铁10号线/2号线南京东路站2号口350米）",
+        "method": null,
+        "rank": 0
+      },
+      {
+        "localId": "B0IK3ZPRTF",
+        "officialId": 3100062,
+        "localName": "上海南京西路太古汇亚朵X酒店",
+        "officialName": "上海外滩南京东路地铁站亚朵X酒店",
+        "distanceMetres": 2295.7,
+        "nameSimilarity": 0.6667,
+        "sameAddress": false,
+        "localAddress": "南京西路698号(上海电视台对面)",
+        "officialAddress": "上海市黄浦区汉口路130号北楼近四川中路（距离地铁10号线/2号线南京东路站2号口350米）",
+        "method": null,
+        "rank": 0
+      },
+      {
+        "localId": "B0JB1LO7XK",
+        "officialId": 3100062,
+        "localName": "上海外滩置地广场亚朵酒店",
+        "officialName": "上海外滩南京东路地铁站亚朵X酒店",
+        "distanceMetres": 522.5,
+        "nameSimilarity": 0.6429,
+        "sameAddress": false,
+        "localAddress": "上海置地广场8层(南京东路地铁站4号口旁)",
+        "officialAddress": "上海市黄浦区汉口路130号北楼近四川中路（距离地铁10号线/2号线南京东路站2号口350米）",
+        "method": null,
+        "rank": 0
+      }
+    ]
+  },
+  {
+    "hotel": {
+      "chainId": 3100136,
+      "name": "上海浦东金桥地铁站亚朵酒店",
+      "cityName": "上海市",
+      "chainArea": "上海市/浦东新区",
+      "address": "上海市浦东新区金湘路268号（9号线金桥站3号口步行700m）",
+      "telephone": "",
+      "longitude": 121.611401,
+      "latitude": 31.25567,
+      "newly": 0,
+      "fullRoom": false,
+      "isForeignGuests": 1
+    },
+    "reason": "与3100184仅87米，金湘路268号与金港路299号不同；需核对独立门店",
+    "candidates": [
+      {
+        "localId": "B0L15O1FQO",
+        "officialId": 3100136,
+        "localName": "亚朵轻居酒店",
+        "officialName": "上海浦东金桥地铁站亚朵酒店",
+        "distanceMetres": 52.1,
+        "nameSimilarity": 0.4211,
+        "sameAddress": false,
+        "localAddress": "金港路299号",
+        "officialAddress": "上海市浦东新区金湘路268号（9号线金桥站3号口步行700m）",
+        "method": null,
+        "rank": 0
+      }
+    ]
+  },
+  {
+    "hotel": {
+      "chainId": 3100242,
+      "name": "上海五角场三门路地铁站轻居酒店",
+      "cityName": "上海市",
+      "chainArea": "上海市/杨浦区",
+      "address": "上海市杨浦区国通路133号(同和国际大厦A座酒店1层，距离10号线三门路地铁站3号口650米，酒店周边复旦大学管理学院距离150米，哔哩哔哩总部300米，抖音集团上海总部1公里) ",
+      "telephone": "",
+      "longitude": 121.507919,
+      "latitude": 31.309048,
+      "newly": 0,
+      "fullRoom": false,
+      "isForeignGuests": 1
+    },
+    "reason": "与3100168同国通路133号同和国际A座1层，官网双编号同址待确认",
+    "candidates": [
+      {
+        "localId": "B0HAYDYTDZ",
+        "officialId": 3100242,
+        "localName": "上海五角场大学路亚朵酒店",
+        "officialName": "上海五角场三门路地铁站轻居酒店",
+        "distanceMetres": 189.8,
+        "nameSimilarity": 0.5926,
+        "sameAddress": false,
+        "localAddress": "政恒路88号(三门路地铁站3号口步行470米)",
+        "officialAddress": "上海市杨浦区国通路133号(同和国际大厦A座酒店1层，距离10号线三门路地铁站3号口650米，酒店周边复旦大学管理学院距离150米，哔哩哔哩总部300米，抖音集团上海总部1公里) ",
+        "method": null,
+        "rank": 0
+      },
+      {
+        "localId": "B0JKMSJ6SH",
+        "officialId": 3100242,
+        "localName": "上海五角场合生汇亚朵酒店",
+        "officialName": "上海五角场三门路地铁站轻居酒店",
+        "distanceMetres": 1829.2,
+        "nameSimilarity": 0.5185,
+        "sameAddress": false,
+        "localAddress": "国定东路297号",
+        "officialAddress": "上海市杨浦区国通路133号(同和国际大厦A座酒店1层，距离10号线三门路地铁站3号口650米，酒店周边复旦大学管理学院距离150米，哔哩哔哩总部300米，抖音集团上海总部1公里) ",
+        "method": null,
+        "rank": 0
+      },
+      {
+        "localId": "B0FFHML3O3",
+        "officialId": 3100242,
+        "localName": "上海五角场大柏树亚朵酒店",
+        "officialName": "上海五角场三门路地铁站轻居酒店",
+        "distanceMetres": 2444.9,
+        "nameSimilarity": 0.5185,
+        "sameAddress": false,
+        "localAddress": "曲阳路1000号",
+        "officialAddress": "上海市杨浦区国通路133号(同和国际大厦A座酒店1层，距离10号线三门路地铁站3号口650米，酒店周边复旦大学管理学院距离150米，哔哩哔哩总部300米，抖音集团上海总部1公里) ",
+        "method": null,
+        "rank": 0
+      }
+    ]
+  },
+  {
+    "hotel": {
+      "chainId": 3201083,
+      "name": "南京北站生物医药谷轻居酒店",
+      "cityName": "南京市",
+      "chainArea": "南京市/浦口区",
+      "address": "南京市浦口区兰海路13号北联永康广场2期1楼",
+      "telephone": "",
+      "longitude": 118.713266,
+      "latitude": 32.174481,
+      "newly": 0,
+      "fullRoom": false,
+      "isForeignGuests": 1
+    },
+    "reason": "与3201082同广场双品牌；一条本地记录已匹配后者",
+    "candidates": [
+      {
+        "localId": "B0I3SUWPT3",
+        "officialId": 3201083,
+        "localName": "南京北站生物医药谷亚朵酒店",
+        "officialName": "南京北站生物医药谷轻居酒店",
+        "distanceMetres": 1730.4,
+        "nameSimilarity": 0.8462,
+        "sameAddress": false,
+        "localAddress": "探秘路72号",
+        "officialAddress": "南京市浦口区兰海路13号北联永康广场2期1楼",
+        "method": null,
+        "rank": 0
+      },
+      {
+        "localId": "B0LKDSNTCP",
+        "officialId": 3201083,
+        "localName": "南京北站南京大学浦口校区亚朵酒店",
+        "officialName": "南京北站生物医药谷轻居酒店",
+        "distanceMetres": 67.3,
+        "nameSimilarity": 0.4138,
+        "sameAddress": false,
+        "localAddress": "学府路63号",
+        "officialAddress": "南京市浦口区兰海路13号北联永康广场2期1楼",
+        "method": null,
+        "rank": 0
+      }
+    ]
+  },
+  {
+    "hotel": {
+      "chainId": 3301095,
+      "name": "杭州拱墅大运河轻居酒店",
+      "cityName": "杭州市",
+      "chainArea": "杭州市/拱墅区",
+      "address": "杭州市拱墅区祥符街道湖州街555号，地铁5号线大运河站步行8-10分钟，毗邻拱宸桥，小河直街，汽车北站仅10分钟左右车程，距离运河大剧院、汽车城、汽配城仅需步行3-5分钟，周边配套设施齐全，只需15分钟车程即可到达银泰城、大悦城、万达广场、龙湖天街等商场～",
+      "telephone": "",
+      "longitude": 120.125737,
+      "latitude": 30.321907,
+      "newly": 0,
+      "fullRoom": false,
+      "isForeignGuests": 1
+    },
+    "reason": "与3301096均湖州街555号，双品牌同址待确认",
+    "candidates": [
+      {
+        "localId": "B0KA2AGD5W",
+        "officialId": 3301095,
+        "localName": "杭州拱墅拱宸桥亚朵酒店",
+        "officialName": "杭州拱墅大运河轻居酒店",
+        "distanceMetres": 24.0,
+        "nameSimilarity": 0.5455,
+        "sameAddress": true,
+        "localAddress": "湖州街555号",
+        "officialAddress": "杭州市拱墅区祥符街道湖州街555号，地铁5号线大运河站步行8-10分钟，毗邻拱宸桥，小河直街，汽车北站仅10分钟左右车程，距离运河大剧院、汽车城、汽配城仅需步行3-5分钟，周边配套设施齐全，只需15分钟车程即可到达银泰城、大悦城、万达广场、龙湖天街等商场～",
+        "method": "address_and_location",
+        "rank": 4
+      }
+    ]
+  },
+  {
+    "hotel": {
+      "chainId": 4301052,
+      "name": "长沙岳麓山橘子洲轻居酒店",
+      "cityName": "长沙市",
+      "chainArea": "长沙市/岳麓区",
+      "address": "湖南省长沙市岳麓区望月湖街道枫林一路8号绿地湖湘商业中心(含S16地块4栋、5栋)LG商铺08-09，18-20号，2-4楼",
+      "telephone": "",
+      "longitude": 112.954429,
+      "latitude": 28.198065,
+      "newly": 0,
+      "fullRoom": false,
+      "isForeignGuests": 1
+    },
+    "reason": "与4301044同绿地湖湘中心5栋，但品牌和楼层不同",
+    "candidates": [
+      {
+        "localId": "B0LRUSD2SR",
+        "officialId": 4301052,
+        "localName": "长沙岳麓山橘子洲亚朵酒店",
+        "officialName": "长沙岳麓山橘子洲轻居酒店",
+        "distanceMetres": 48.8,
+        "nameSimilarity": 0.8333,
+        "sameAddress": false,
+        "localAddress": "银盆南路绿地湖湘中心5栋",
+        "officialAddress": "湖南省长沙市岳麓区望月湖街道枫林一路8号绿地湖湘商业中心(含S16地块4栋、5栋)LG商铺08-09，18-20号，2-4楼",
+        "method": "similar_name_and_location",
+        "rank": 2
+      },
+      {
+        "localId": "B0FFJKRP0O",
+        "officialId": 4301052,
+        "localName": "长沙国金中心亚朵酒店",
+        "officialName": "长沙岳麓山橘子洲轻居酒店",
+        "distanceMetres": 2713.3,
+        "nameSimilarity": 0.3636,
+        "sameAddress": false,
+        "localAddress": "蔡锷南路119号丰泉大厦1-6层",
+        "officialAddress": "湖南省长沙市岳麓区望月湖街道枫林一路8号绿地湖湘商业中心(含S16地块4栋、5栋)LG商铺08-09，18-20号，2-4楼",
+        "method": null,
+        "rank": 0
+      },
+      {
+        "localId": "B0I1D7RHQ8",
+        "officialId": 4301052,
+        "localName": "长沙滨江金融中心亚朵酒店",
+        "officialName": "长沙岳麓山橘子洲轻居酒店",
+        "distanceMetres": 2690.3,
+        "nameSimilarity": 0.3333,
+        "sameAddress": false,
+        "localAddress": "银盆岭街道银双路49号弘坤君寓大厦",
+        "officialAddress": "湖南省长沙市岳麓区望月湖街道枫林一路8号绿地湖湘商业中心(含S16地块4栋、5栋)LG商铺08-09，18-20号，2-4楼",
+        "method": null,
+        "rank": 0
+      }
+    ]
+  },
+  {
+    "hotel": {
+      "chainId": 4401018,
+      "name": "广州珠江新城五羊邨地铁站亚朵酒店",
+      "cityName": "广州市",
+      "chainArea": "广州市/越秀区",
+      "address": "广州市越秀区寺右新马路168号1楼亚朵酒店(位于五羊邨地铁站A出口50米)",
+      "telephone": "",
+      "longitude": 113.312622,
+      "latitude": 23.119495,
+      "newly": 0,
+      "fullRoom": false,
+      "isForeignGuests": 1
+    },
+    "reason": "与4401022同168号但1楼、6楼不同，品牌亦不同",
+    "candidates": [
+      {
+        "localId": "B0JD5ZC684",
+        "officialId": 4401018,
+        "localName": "广州珠江新城太古汇亚朵酒店",
+        "officialName": "广州珠江新城五羊邨地铁站亚朵酒店",
+        "distanceMetres": 2509.3,
+        "nameSimilarity": 0.6897,
+        "sameAddress": false,
+        "localAddress": "天河东路65号(石牌桥地铁站B口步行260米)",
+        "officialAddress": "广州市越秀区寺右新马路168号1楼亚朵酒店(位于五羊邨地铁站A出口50米)",
+        "method": null,
+        "rank": 0
+      },
+      {
+        "localId": "B0LR2U58UT",
+        "officialId": 4401018,
+        "localName": "广州珠江新城珠江公园亚朵酒店",
+        "officialName": "广州珠江新城五羊邨地铁站亚朵酒店",
+        "distanceMetres": 2942.8,
+        "nameSimilarity": 0.6667,
+        "sameAddress": false,
+        "localAddress": "海安路18号",
+        "officialAddress": "广州市越秀区寺右新马路168号1楼亚朵酒店(位于五羊邨地铁站A出口50米)",
+        "method": null,
+        "rank": 0
+      },
+      {
+        "localId": "B0L26XEYM4",
+        "officialId": 4401018,
+        "localName": "广州珠江新城寺右新马路亚朵X酒店",
+        "officialName": "广州珠江新城五羊邨地铁站亚朵酒店",
+        "distanceMetres": 94.3,
+        "nameSimilarity": 0.625,
+        "sameAddress": false,
+        "localAddress": "寺右新马路168号(五羊邨地铁站A口旁)",
+        "officialAddress": "广州市越秀区寺右新马路168号1楼亚朵酒店(位于五羊邨地铁站A出口50米)",
+        "method": null,
+        "rank": 0
+      }
+    ]
+  },
+  {
+    "hotel": {
+      "chainId": 4401059,
+      "name": "广州北京路步行街天字码头轻居酒店",
+      "cityName": "广州市",
+      "chainArea": "广州市/越秀区",
+      "address": "广州市越秀区沿江中路199号首层G12号，二层至四层（距热门旅游景点珠江夜游天字码头49米；北京路步行街700米；大佛古寺800米；南越王博物馆1.3KM；临近购物中心北京路天河城1KM，附近交通便利美食丰富，是旅行和商务出差首选）",
+      "telephone": "",
+      "longitude": 113.270675,
+      "latitude": 23.114975,
+      "newly": 0,
+      "fullRoom": false,
+      "isForeignGuests": 1
+    },
+    "reason": "轻居沿江中路199号与本地S店233号不同，可能两家或变更",
+    "candidates": [
+      {
+        "localId": "B0HK3LXGI9",
+        "officialId": 4401059,
+        "localName": "广州北京路天字码头亚朵S酒店",
+        "officialName": "广州北京路步行街天字码头轻居酒店",
+        "distanceMetres": 80.2,
+        "nameSimilarity": 0.7333,
+        "sameAddress": false,
+        "localAddress": "沿江中路233号(北京路地铁站A1口步行400米)",
+        "officialAddress": "广州市越秀区沿江中路199号首层G12号，二层至四层（距热门旅游景点珠江夜游天字码头49米；北京路步行街700米；大佛古寺800米；南越王博物馆1.3KM；临近购物中心北京路天河城1KM，附近交通便利美食丰富，是旅行和商务出差首选）",
+        "method": null,
+        "rank": 0
+      }
+    ]
+  }
+]

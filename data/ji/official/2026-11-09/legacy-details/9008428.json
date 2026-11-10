@@ -1,0 +1,25 @@
+{
+  "hotelId": "9008428",
+  "success": true,
+  "hotel": {
+    "hotelId": "9008428",
+    "hotelName": "全季芜湖松鼠小镇红花山路酒店",
+    "hotelStyle": 2,
+    "cityId": "3402",
+    "cityName": "芜湖",
+    "hotelAddress": "芜湖市弋江区红花山路2号",
+    "lat": 31.3029,
+    "lon": 118.362,
+    "phones": [
+      "0553-5624888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

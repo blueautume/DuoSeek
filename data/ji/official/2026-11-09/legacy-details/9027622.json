@@ -1,0 +1,23 @@
+{
+  "hotelId": "9027622",
+  "success": false,
+  "hotel": {
+    "hotelId": "9027622",
+    "hotelName": "全季鞍山高新区万达广场酒店",
+    "hotelStyle": 2,
+    "cityId": "210300",
+    "cityName": "鞍山",
+    "hotelAddress": "高新区深峪路39号1-4层全部(鼎祥家园东100米，距科技大学约 700 米万达约 900 米可步行；距千山约14 公里20分钟车程)",
+    "lat": 41.110521,
+    "lon": 123.068701,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

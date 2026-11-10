@@ -1,0 +1,25 @@
+{
+  "hotelId": "6100156",
+  "success": true,
+  "hotel": {
+    "hotelId": "6100156",
+    "hotelName": "全季成都西南石油大学酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "同仁路64号友盛上都一楼(西南石油大学地铁站C出口400米，邻近成都医学院，距新都工业园区10分钟，新都高速收费站5分钟，地铁换乘直达成都双流机场、成都火车东站)",
+    "lat": 30.8193,
+    "lon": 104.191,
+    "phones": [
+      "028-61626363"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

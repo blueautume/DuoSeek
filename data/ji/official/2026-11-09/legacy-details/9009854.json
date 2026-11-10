@@ -1,0 +1,25 @@
+{
+  "hotelId": "9009854",
+  "success": true,
+  "hotel": {
+    "hotelId": "9009854",
+    "hotelName": "全季上海镇坪路地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "中山北路2336号与岚皋路交叉口（距3.4.7号线镇坪路地铁站3号口350米）(中山北路2336号与岚皋路交叉口（距3.4.7号线镇坪路地铁站3号口350米）)",
+    "lat": 31.2451,
+    "lon": 121.427,
+    "phones": [
+      "021-60821538"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "2300123",
+  "success": true,
+  "hotel": {
+    "hotelId": "2300123",
+    "hotelName": "全季合肥新蚌埠路酒店",
+    "hotelStyle": 2,
+    "cityId": "3401",
+    "cityName": "合肥",
+    "hotelAddress": "新蚌埠路38号(新蚌埠路38号时代之光6A#楼)",
+    "lat": 31.8835,
+    "lon": 117.296,
+    "phones": [
+      "0551-65853333"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

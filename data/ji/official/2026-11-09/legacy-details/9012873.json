@@ -1,0 +1,25 @@
+{
+  "hotelId": "9012873",
+  "success": true,
+  "hotel": {
+    "hotelId": "9012873",
+    "hotelName": "全季曲靖安厦酒店",
+    "hotelStyle": 2,
+    "cityId": "5303",
+    "cityName": "曲靖",
+    "hotelAddress": "翠峰东路172号附1号(西苑小区门口，房管局隔壁)",
+    "lat": 25.506666,
+    "lon": 103.773239,
+    "phones": [
+      "0874-3411111"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

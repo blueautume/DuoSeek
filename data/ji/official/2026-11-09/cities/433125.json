@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "433125",
+    "cityName": "保靖县",
+    "cityNameCn": "保靖县",
+    "cityType": "cities",
+    "disPlayName": "保靖县(湘西土家族苗族自治州)",
+    "domestic": true,
+    "parentCity": "湘西土家族苗族自治州",
+    "provinceName": "湖南省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 10.78
+}

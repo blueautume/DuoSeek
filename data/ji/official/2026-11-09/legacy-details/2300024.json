@@ -1,0 +1,25 @@
+{
+  "hotelId": "2300024",
+  "success": true,
+  "hotel": {
+    "hotelId": "2300024",
+    "hotelName": "全季合肥金潜广场酒店",
+    "hotelStyle": 2,
+    "cityId": "3401",
+    "cityName": "合肥",
+    "hotelAddress": "金寨路4680号(酒店位金寨南路与潜山路交叉口金潜广场南门，尚爵酒楼旁。)",
+    "lat": 31.7926,
+    "lon": 117.234,
+    "phones": [
+      "0551-63630688"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

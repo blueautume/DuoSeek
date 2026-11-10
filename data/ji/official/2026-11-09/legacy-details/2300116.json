@@ -1,0 +1,25 @@
+{
+  "hotelId": "2300116",
+  "success": true,
+  "hotel": {
+    "hotelId": "2300116",
+    "hotelName": "全季合肥裕溪路酒店",
+    "hotelStyle": 2,
+    "cityId": "3401",
+    "cityName": "合肥",
+    "hotelAddress": "合裕路1579号(合裕路与塘桥西路交口南侧先锋大厦)",
+    "lat": 31.8485,
+    "lon": 117.324,
+    "phones": [
+      "0551-67158666"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

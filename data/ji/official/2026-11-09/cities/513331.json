@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "513331",
+    "cityName": "白玉县",
+    "cityNameCn": "白玉县",
+    "cityType": "cities",
+    "disPlayName": "白玉县(甘孜藏族自治州)",
+    "domestic": true,
+    "parentCity": "甘孜藏族自治州",
+    "provinceName": "四川省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 12.78
+}

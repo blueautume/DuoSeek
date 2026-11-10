@@ -1,0 +1,25 @@
+{
+  "hotelId": "9009589",
+  "success": true,
+  "hotel": {
+    "hotelId": "9009589",
+    "hotelName": "全季宿州市政府酒店",
+    "hotelStyle": 2,
+    "cityId": "3413",
+    "cityName": "宿州",
+    "hotelAddress": "埇桥区三八街道银河三路(上河城综合（商业）楼001号)",
+    "lat": 33.6533,
+    "lon": 116.961,
+    "phones": [
+      "0557-3295555"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

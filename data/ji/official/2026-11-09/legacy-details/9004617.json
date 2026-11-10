@@ -1,0 +1,25 @@
+{
+  "hotelId": "9004617",
+  "success": true,
+  "hotel": {
+    "hotelId": "9004617",
+    "hotelName": "全季阜阳颍州万达广场酒店",
+    "hotelStyle": 2,
+    "cityId": "3412",
+    "cityName": "阜阳",
+    "hotelAddress": "安徽省阜阳市颍州区清河街道颍州南路西侧颍州碧桂园商业S7号楼(颍州万达北400米)",
+    "lat": 32.875706,
+    "lon": 115.820142,
+    "phones": [
+      "0558-2333666"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

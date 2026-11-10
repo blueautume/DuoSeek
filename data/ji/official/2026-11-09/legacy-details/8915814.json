@@ -1,0 +1,25 @@
+{
+  "hotelId": "8915814",
+  "success": true,
+  "hotel": {
+    "hotelId": "8915814",
+    "hotelName": "全季北京广渠路酒店",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "北京市朝阳区广渠路1347号(位于国贸百子湾商务区，四惠高碑店区域，临近北京欢乐谷、高碑店文化区，合生汇、新东郊商城、燕莎奥特莱斯等场所近在咫尺，周边地铁线路有八通线四惠东站、7号线百子湾站，交通方便。)",
+    "lat": 39.895,
+    "lon": 116.524,
+    "phones": [
+      "010-85766685"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

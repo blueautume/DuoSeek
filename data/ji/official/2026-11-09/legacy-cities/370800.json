@@ -1,0 +1,150 @@
+{
+  "city": {
+    "cityId": "370800",
+    "cityName": "济宁",
+    "cityNameCn": "济宁",
+    "cityType": "cities",
+    "disPlayName": "济宁",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "山东省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "3708",
+    "cityName": "济宁",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9022796",
+      "hotelName": "全季济宁微山奎文路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9026498",
+      "hotelName": "全季曲阜三孔景区孔庙酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9030006",
+      "hotelName": "全季曲阜尼山酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9036616",
+      "hotelName": "全季济宁高新区三角绿地公园酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9002176",
+      "hotelName": "全季邹城崇义路孟子湖酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9022550",
+      "hotelName": "全季济宁太白路万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8916669",
+      "hotelName": "全季济宁兖州建设东路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9007534",
+      "hotelName": "全季济宁嘉祥高铁站银泰广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9017603",
+      "hotelName": "全季济宁金乡中心街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2735002",
+      "hotelName": "全季邹城万德广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9009310",
+      "hotelName": "全季济宁高新区海川路万象汇酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9008098",
+      "hotelName": "全季济宁政务服务奥体中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9006224",
+      "hotelName": "全季济宁泗水龙城时代大厦酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2731004",
+      "hotelName": "全季曲阜三孔景区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2731006",
+      "hotelName": "全季曲阜孔府游客中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "2720731",
+      "hotelName": "全季济宁金宇路龙贵购物广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 16,
+      "reportedPageTotal": 2,
+      "returnedRows": 10,
+      "searchCityId": "3708",
+      "searchCityName": "济宁",
+      "selectionEchoVerified": true
+    },
+    {
+      "requestedPage": 2,
+      "reportedTotal": 16,
+      "reportedPageTotal": 2,
+      "returnedRows": 6,
+      "searchCityId": "3708",
+      "searchCityName": "济宁",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 16,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    16
+  ],
+  "uniqueHotelCount": 16
+}

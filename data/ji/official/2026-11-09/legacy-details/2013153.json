@@ -1,0 +1,25 @@
+{
+  "hotelId": "2013153",
+  "success": true,
+  "hotel": {
+    "hotelId": "2013153",
+    "hotelName": "全季上海康桥秀浦路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "秀浦路886号（18号线康桥站3号出口沪南公路400米右转秀浦路500米左右）(临近地铁18号线康桥站)",
+    "lat": 31.1272,
+    "lon": 121.573,
+    "phones": [
+      "021-61621121"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

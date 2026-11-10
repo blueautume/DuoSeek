@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "512021",
+    "cityName": "安岳县",
+    "cityNameCn": "安岳县",
+    "cityType": "cities",
+    "disPlayName": "安岳县(资阳)",
+    "domestic": true,
+    "parentCity": "资阳",
+    "provinceName": "四川省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "invalid literal for int() with base 10: ''",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 3.31
+}

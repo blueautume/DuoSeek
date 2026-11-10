@@ -1,0 +1,25 @@
+{
+  "hotelId": "9001797",
+  "success": true,
+  "hotel": {
+    "hotelId": "9001797",
+    "hotelName": "全季上海徐家汇漕宝路地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "上海市徐汇区龙漕路1弄8号(龙漕路漕溪路交叉口；苹果花园小区内)",
+    "lat": 31.1691,
+    "lon": 121.436,
+    "phones": [
+      "021-64338838"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

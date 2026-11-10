@@ -1,0 +1,25 @@
+{
+  "hotelId": "1000521",
+  "success": true,
+  "hotel": {
+    "hotelId": "1000521",
+    "hotelName": "全季北京宣武门酒店",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "北京市西城区宣武门外大街92号(地铁二号线、四号线宣武门站东南口，北邻庄胜崇光百货，位于菜市口路口北400米)",
+    "lat": 39.893901,
+    "lon": 116.375041,
+    "phones": [
+      "010-63189988"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

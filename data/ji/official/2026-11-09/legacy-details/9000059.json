@@ -1,0 +1,25 @@
+{
+  "hotelId": "9000059",
+  "success": true,
+  "hotel": {
+    "hotelId": "9000059",
+    "hotelName": "全季上海杨浦体育馆酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "周家嘴路3815号(近内江路)",
+    "lat": 31.2803,
+    "lon": 121.545,
+    "phones": [
+      "021-55271128"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

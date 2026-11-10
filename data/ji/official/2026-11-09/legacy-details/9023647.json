@@ -1,0 +1,23 @@
+{
+  "hotelId": "9023647",
+  "success": true,
+  "hotel": {
+    "hotelId": "9023647",
+    "hotelName": "全季-天津西青海泰项目",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "新科道南侧新科园(一区) 7栋1-3门 1-11层",
+    "lat": 39.102922,
+    "lon": 117.095756,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

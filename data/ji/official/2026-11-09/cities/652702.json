@@ -1,0 +1,38 @@
+{
+  "city": {
+    "cityId": "652702",
+    "cityName": "阿拉山口",
+    "cityNameCn": "阿拉山口",
+    "cityType": "cities",
+    "disPlayName": "阿拉山口(博尔塔拉蒙古自治州)",
+    "domestic": true,
+    "parentCity": "博尔塔拉蒙古自治州",
+    "provinceName": "新疆维吾尔自治区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "hotels": [],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 0,
+      "returnedRows": 0,
+      "newUniqueRows": 0,
+      "wrongBrandIds": [],
+      "tryToFind": false,
+      "tryDistance": 0
+    }
+  ],
+  "reportedTotal": 0,
+  "reportedTotals": [
+    0
+  ],
+  "uniqueHotelCount": 0,
+  "pageCount": 1,
+  "elapsedSeconds": 3.98
+}

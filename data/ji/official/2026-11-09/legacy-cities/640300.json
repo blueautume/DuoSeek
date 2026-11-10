@@ -1,0 +1,44 @@
+{
+  "city": {
+    "cityId": "640300",
+    "cityName": "吴忠",
+    "cityNameCn": "吴忠",
+    "cityType": "cities",
+    "disPlayName": "吴忠",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "宁夏回族自治区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "6403",
+    "cityName": "吴忠",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 0,
+      "reportedPageTotal": 0,
+      "returnedRows": 0,
+      "searchCityId": "6403",
+      "searchCityName": "吴忠",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 0,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    0
+  ],
+  "uniqueHotelCount": 0
+}

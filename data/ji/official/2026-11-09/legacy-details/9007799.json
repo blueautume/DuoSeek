@@ -1,0 +1,12 @@
+{
+  "hotelId": "9007799",
+  "success": false,
+  "hotel": null,
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": "HTTP 000: curl: (28) Connection timed out after 1052896 milliseconds\n"
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "9004449",
+  "success": true,
+  "hotel": {
+    "hotelId": "9004449",
+    "hotelName": "全季合肥明珠广场酒店",
+    "hotelStyle": 2,
+    "cityId": "3401",
+    "cityName": "合肥",
+    "hotelAddress": "莲花路599号",
+    "lat": 31.7739,
+    "lon": 117.233,
+    "phones": [
+      "0551-66862777"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

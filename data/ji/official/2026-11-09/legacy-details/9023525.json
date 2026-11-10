@@ -1,0 +1,23 @@
+{
+  "hotelId": "9023525",
+  "success": true,
+  "hotel": {
+    "hotelId": "9023525",
+    "hotelName": "全季-安徽合肥瑶海新站区禹州中央城项目",
+    "hotelStyle": 2,
+    "cityId": "3401",
+    "cityName": "合肥",
+    "hotelAddress": "新站区新蚌埠路1990号香缇雅居15幢一层部分，14-18层全部",
+    "lat": 31.900451,
+    "lon": 117.312084,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

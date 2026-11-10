@@ -1,0 +1,31 @@
+{
+  "city": {
+    "cityId": "150600",
+    "cityName": "鄂尔多斯",
+    "cityNameCn": "鄂尔多斯",
+    "cityType": "cities",
+    "disPlayName": "鄂尔多斯",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "内蒙古自治区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "1506",
+    "cityName": "鄂尔多斯",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": false,
+  "coverageVerified": false,
+  "hotels": [],
+  "pages": [],
+  "reportedTotal": null,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "error": "Official search city differs from requested city: {\"searchCityId\": {\"expected\": \"1506\", \"actual\": \"\"}, \"searchCityName\": {\"expected\": \"鄂尔多斯\", \"actual\": \"\"}}"
+}

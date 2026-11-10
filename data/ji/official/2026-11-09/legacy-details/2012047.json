@@ -1,0 +1,25 @@
+{
+  "hotelId": "2012047",
+  "success": true,
+  "hotel": {
+    "hotelId": "2012047",
+    "hotelName": "全季上海新国际博览中心酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "上海市浦东新区申波路398号(近高科西路)",
+    "lat": 31.1911,
+    "lon": 121.562,
+    "phones": [
+      "021-58336830"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

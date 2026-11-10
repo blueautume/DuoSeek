@@ -1,0 +1,25 @@
+{
+  "hotelId": "9009236",
+  "success": true,
+  "hotel": {
+    "hotelId": "9009236",
+    "hotelName": "全季天津小白楼酒店",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "天津市和平区彰德道18号",
+    "lat": 39.119,
+    "lon": 117.216,
+    "phones": [
+      "022-59980999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

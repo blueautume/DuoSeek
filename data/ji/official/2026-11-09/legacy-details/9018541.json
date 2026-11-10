@@ -1,0 +1,25 @@
+{
+  "hotelId": "9018541",
+  "success": true,
+  "hotel": {
+    "hotelId": "9018541",
+    "hotelName": "全季蒙城万达广场酒店",
+    "hotelStyle": 2,
+    "cityId": "341622",
+    "cityName": "蒙城(亳州)",
+    "hotelAddress": "蒙城县文体路与政通路交叉口万达广场1号门（万达广场）",
+    "lat": 33.2456,
+    "lon": 116.535,
+    "phones": [
+      "0558-7990888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

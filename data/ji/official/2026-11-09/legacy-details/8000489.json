@@ -1,0 +1,25 @@
+{
+  "hotelId": "8000489",
+  "success": true,
+  "hotel": {
+    "hotelId": "8000489",
+    "hotelName": "全季昆明翠湖人民中路酒店",
+    "hotelStyle": 2,
+    "cityId": "5301",
+    "cityName": "昆明",
+    "hotelAddress": "五华区人民中路202号(美辰百货大楼正对面，紧邻交通银行，毗邻翠湖公园、陆军讲武堂、云南大学)",
+    "lat": 25.0438,
+    "lon": 102.702,
+    "phones": [
+      "0871-68012998"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

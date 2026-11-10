@@ -1,0 +1,25 @@
+{
+  "hotelId": "9007141",
+  "success": true,
+  "hotel": {
+    "hotelId": "9007141",
+    "hotelName": "全季绵阳安昌桥酒店",
+    "hotelStyle": 2,
+    "cityId": "5107",
+    "cityName": "绵阳",
+    "hotelAddress": "御安街10号御营广场1栋1单元(绵阳市消防救援支队)",
+    "lat": 31.4564,
+    "lon": 104.738,
+    "phones": [
+      "0816-2335777"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

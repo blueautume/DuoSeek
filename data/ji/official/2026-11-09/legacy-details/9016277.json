@@ -1,0 +1,25 @@
+{
+  "hotelId": "9016277",
+  "success": true,
+  "hotel": {
+    "hotelId": "9016277",
+    "hotelName": "全季马鞍山火车东站酒店",
+    "hotelStyle": 2,
+    "cityId": "3405",
+    "cityName": "马鞍山",
+    "hotelAddress": "马鞍山市花山区慈湖河路2599号",
+    "lat": 31.6997,
+    "lon": 118.532,
+    "phones": [
+      "0555-2222229"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

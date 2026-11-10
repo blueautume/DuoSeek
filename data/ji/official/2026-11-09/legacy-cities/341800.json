@@ -1,0 +1,105 @@
+{
+  "city": {
+    "cityId": "341800",
+    "cityName": "宣城",
+    "cityNameCn": "宣城",
+    "cityType": "cities",
+    "disPlayName": "宣城",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "安徽省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "3418",
+    "cityName": "宣城",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9024566",
+      "hotelName": "全季宁国华贝广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9024860",
+      "hotelName": "全季宣城绩溪酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9025527",
+      "hotelName": "全季宣城郎溪国购广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9033237",
+      "hotelName": "全季宣城泾县政务中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9005365",
+      "hotelName": "全季宁国步行街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9009853",
+      "hotelName": "全季宣城东部新城阳德路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9002891",
+      "hotelName": "全季宣城敬亭山酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9011739",
+      "hotelName": "全季宣城市政府酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "8916014",
+      "hotelName": "全季宣城火车站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9020138",
+      "hotelName": "全季广德市政府酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 10,
+      "reportedPageTotal": 1,
+      "returnedRows": 10,
+      "searchCityId": "3418",
+      "searchCityName": "宣城",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 10,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    10
+  ],
+  "uniqueHotelCount": 10
+}

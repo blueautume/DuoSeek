@@ -1,0 +1,23 @@
+{
+  "hotelId": "9023904",
+  "success": true,
+  "hotel": {
+    "hotelId": "9023904",
+    "hotelName": "全季-北京丰台园博园项目",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "北宫镇东河沿村北庙村村南、北宫路西侧1-5层",
+    "lat": 39.874953,
+    "lon": 116.166465,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

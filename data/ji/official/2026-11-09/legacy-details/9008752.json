@@ -1,0 +1,25 @@
+{
+  "hotelId": "9008752",
+  "success": true,
+  "hotel": {
+    "hotelId": "9008752",
+    "hotelName": "全季东营金融港酒店",
+    "hotelStyle": 2,
+    "cityId": "3705",
+    "cityName": "东营",
+    "hotelAddress": "悦来港新天地9号楼",
+    "lat": 37.4432,
+    "lon": 118.704,
+    "phones": [
+      "0546-5356666"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

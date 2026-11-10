@@ -1,0 +1,25 @@
+{
+  "hotelId": "9000577",
+  "success": true,
+  "hotel": {
+    "hotelId": "9000577",
+    "hotelName": "全季北京国贸酒店",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "北京市朝阳区西大望路甲12号(北京市朝阳区西大望路甲12号西侧1、2、3号楼)",
+    "lat": 39.9028,
+    "lon": 116.473,
+    "phones": [
+      "010-67700111"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

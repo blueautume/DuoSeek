@@ -1,0 +1,25 @@
+{
+  "hotelId": "9006654",
+  "success": true,
+  "hotel": {
+    "hotelId": "9006654",
+    "hotelName": "全季临沂商城酒店",
+    "hotelStyle": 2,
+    "cityId": "3713",
+    "cityName": "临沂",
+    "hotelAddress": "工业大道0003号1号楼101(临沂市工业大道与前十街交汇处北50米路西)",
+    "lat": 35.0958,
+    "lon": 118.296,
+    "phones": [
+      "0539-5133777"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

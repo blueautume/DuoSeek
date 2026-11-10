@@ -1,0 +1,471 @@
+import MapKit
+import SwiftUI
+
+/// A one-shot map operation. A new identifier runs the same operation again.
+struct MapCommand: Identifiable {
+  let id = UUID()
+  let action: Action
+
+  enum Action {
+    case fit([Hotel])
+    case center(CLLocationCoordinate2D, span: Double)
+    case zoomIn
+    case zoomOut
+  }
+}
+
+struct HotelMapView: UIViewRepresentable {
+  let hotels: [Hotel]
+  let selectedHotelID: String?
+  let command: MapCommand?
+  var showsUserLocation = false
+  var contentInsets = UIEdgeInsets(top: 64, left: 24, bottom: 160, right: 84)
+  let onSelect: (Hotel) -> Void
+  let onRegionChange: (MKCoordinateRegion) -> Void
+  var onOpenList: (() -> Void)? = nil
+  var selectedPlace: PlaceResult? = nil
+  var onSelectPlace: (() -> Void)? = nil
+
+  func makeCoordinator() -> Coordinator {
+    Coordinator(self)
+  }
+
+  func makeUIView(context: Context) -> MKMapView {
+    let map = ContentInsetMapView(frame: .zero)
+    map.delegate = context.coordinator
+    map.mapType = .standard
+    map.pointOfInterestFilter = .includingAll
+    map.showsCompass = true
+    map.showsScale = true
+    map.isPitchEnabled = false
+    map.showsUserLocation = showsUserLocation
+    // Expose one actionable summary; the searchable list is the accessible
+    // equivalent of the thousands of annotations on this dense canvas.
+    map.accessibilityElementsHidden = false
+    map.isAccessibilityElement = false
+    map.updateAccessibilitySummary(hotelCount: hotels.count) {
+      [weak coordinator = context.coordinator] in
+      guard let action = coordinator?.parent.onOpenList else { return false }
+      action()
+      return true
+    }
+    map.insetsLayoutMarginsFromSafeArea = false
+    map.preferredContentInsets = contentInsets
+    map.register(
+      HotelMarkerView.self, forAnnotationViewWithReuseIdentifier: HotelMarkerView.reuseID)
+    map.register(
+      HotelClusterView.self, forAnnotationViewWithReuseIdentifier: HotelClusterView.reuseID)
+    map.register(
+      PlaceMarkerView.self, forAnnotationViewWithReuseIdentifier: PlaceMarkerView.reuseID)
+    map.setRegion(Self.nationalRegion, animated: false)
+    return map
+  }
+
+  func updateUIView(_ map: MKMapView, context: Context) {
+    let coordinator = context.coordinator
+    coordinator.parent = self
+    if let map = map as? ContentInsetMapView {
+      map.preferredContentInsets = contentInsets
+      map.updateAccessibilitySummary(hotelCount: hotels.count) { [weak coordinator] in
+        guard let action = coordinator?.parent.onOpenList else { return false }
+        action()
+        return true
+      }
+    }
+    if map.showsUserLocation != showsUserLocation {
+      map.showsUserLocation = showsUserLocation
+    }
+    coordinator.updateAnnotations(in: map)
+    coordinator.updatePlaceAnnotation(in: map)
+
+    if let command, coordinator.lastCommandID != command.id {
+      coordinator.lastCommandID = command.id
+      coordinator.perform(command.action, in: map)
+    }
+    coordinator.updateSelection(in: map)
+  }
+
+  static func dismantleUIView(_ map: MKMapView, coordinator: Coordinator) {
+    map.delegate = nil
+  }
+
+  private static let nationalRegion = MKCoordinateRegion(
+    center: CLLocationCoordinate2D(latitude: 35.2, longitude: 104.5),
+    span: MKCoordinateSpan(latitudeDelta: 38, longitudeDelta: 52)
+  )
+
+  final class Coordinator: NSObject, MKMapViewDelegate {
+    var parent: HotelMapView
+    var lastCommandID: UUID?
+    private var annotationsByID: [String: HotelAnnotation] = [:]
+    private var placeAnnotation: PlaceAnnotation?
+    private var lastSelectedID: String?
+    private var isSynchronizingSelection = false
+
+    init(_ parent: HotelMapView) {
+      self.parent = parent
+    }
+
+    func updateAnnotations(in map: MKMapView) {
+      let incomingIDs = Set(parent.hotels.map(\.id))
+      let removedIDs = Set(annotationsByID.keys).subtracting(incomingIDs)
+      let removed = removedIDs.compactMap { annotationsByID.removeValue(forKey: $0) }
+      if !removed.isEmpty { map.removeAnnotations(removed) }
+
+      var additions: [HotelAnnotation] = []
+      for hotel in parent.hotels {
+        if let existing = annotationsByID[hotel.id] {
+          // A refreshed catalogue may change an address or coordinate.
+          if existing.hotel != hotel {
+            map.removeAnnotation(existing)
+            let replacement = HotelAnnotation(hotel: hotel)
+            annotationsByID[hotel.id] = replacement
+            additions.append(replacement)
+          }
+        } else {
+          let annotation = HotelAnnotation(hotel: hotel)
+          annotationsByID[hotel.id] = annotation
+          additions.append(annotation)
+        }
+      }
+      if !additions.isEmpty { map.addAnnotations(additions) }
+    }
+
+    func updatePlaceAnnotation(in map: MKMapView) {
+      guard placeAnnotation?.place != parent.selectedPlace else { return }
+      if let placeAnnotation { map.removeAnnotation(placeAnnotation) }
+      placeAnnotation = parent.selectedPlace.map(PlaceAnnotation.init(place:))
+      if let placeAnnotation { map.addAnnotation(placeAnnotation) }
+    }
+
+    func updateSelection(in map: MKMapView, retry: Bool = false) {
+      let changed = parent.selectedHotelID != lastSelectedID
+      guard changed || retry else { return }
+      let previousID = lastSelectedID
+      lastSelectedID = parent.selectedHotelID
+      isSynchronizingSelection = true
+      defer { isSynchronizingSelection = false }
+
+      for selected in map.selectedAnnotations {
+        if let hotel = selected as? HotelAnnotation,
+          hotel.hotel.id != parent.selectedHotelID
+        {
+          map.deselectAnnotation(selected, animated: false)
+        }
+      }
+      if changed {
+        // A clustered member has no view to reconfigure. Reinsert just the
+        // affected annotations so MapKit reevaluates their clustering rules.
+        let changedIDs = Set([previousID, parent.selectedHotelID].compactMap { $0 })
+        let changedAnnotations = changedIDs.compactMap { annotationsByID[$0] }
+        for annotation in changedAnnotations {
+          (map.view(for: annotation) as? HotelMarkerView)?.configure(
+            annotation.hotel, selected: annotation.hotel.id == parent.selectedHotelID
+          )
+        }
+        map.removeAnnotations(changedAnnotations)
+        map.addAnnotations(changedAnnotations)
+      }
+      if let id = parent.selectedHotelID, let annotation = annotationsByID[id] {
+        let isAlreadySelected = map.selectedAnnotations.contains {
+          ($0 as? HotelAnnotation)?.hotel.id == id
+        }
+        if !isAlreadySelected { map.selectAnnotation(annotation, animated: false) }
+      }
+    }
+
+    func perform(_ action: MapCommand.Action, in map: MKMapView) {
+      (map as? ContentInsetMapView)?.applyContentInsets()
+      // MapKit already uses layoutMargins for camera framing. Additional edge
+      // padding would shift the selected place twice, up toward the status bar.
+      switch action {
+      case .fit(let hotels):
+        guard !hotels.isEmpty else { return }
+        if hotels.count == 1, let hotel = hotels.first {
+          focus(on: hotel.coordinate, span: 0.025, in: map, animated: false)
+        } else {
+          let rect = hotels.reduce(MKMapRect.null) { rect, hotel in
+            let point = MKMapPoint(hotel.coordinate)
+            return rect.union(MKMapRect(x: point.x, y: point.y, width: 1, height: 1))
+          }
+          map.setVisibleMapRect(rect, edgePadding: .zero, animated: false)
+        }
+      case .center(let coordinate, let span):
+        let delta = min(max(span, 0.002), 100)
+        focus(on: coordinate, span: delta, in: map)
+      case .zoomIn:
+        zoom(map, factor: 0.5)
+      case .zoomOut:
+        zoom(map, factor: 2)
+      }
+    }
+
+    private func focus(
+      on coordinate: CLLocationCoordinate2D, span: Double, in map: MKMapView, animated: Bool = true
+    ) {
+      let northWest = MKMapPoint(
+        CLLocationCoordinate2D(
+          latitude: min(85, coordinate.latitude + span / 2),
+          longitude: coordinate.longitude - span / 2
+        ))
+      let southEast = MKMapPoint(
+        CLLocationCoordinate2D(
+          latitude: max(-85, coordinate.latitude - span / 2),
+          longitude: coordinate.longitude + span / 2
+        ))
+      let rect = MKMapRect(
+        x: min(northWest.x, southEast.x), y: min(northWest.y, southEast.y),
+        width: max(abs(southEast.x - northWest.x), 1),
+        height: max(abs(southEast.y - northWest.y), 1)
+      )
+      map.setVisibleMapRect(rect, edgePadding: .zero, animated: animated)
+    }
+
+    private func zoom(_ map: MKMapView, factor: Double) {
+      var region = map.region
+      region.span.latitudeDelta = min(max(region.span.latitudeDelta * factor, 0.002), 150)
+      region.span.longitudeDelta = min(max(region.span.longitudeDelta * factor, 0.002), 180)
+      map.setRegion(region, animated: true)
+    }
+
+    func mapView(_ mapView: MKMapView, viewFor annotation: MKAnnotation) -> MKAnnotationView? {
+      if let place = annotation as? PlaceAnnotation {
+        let view =
+          mapView.dequeueReusableAnnotationView(
+            withIdentifier: PlaceMarkerView.reuseID, for: place
+          ) as! PlaceMarkerView
+        view.configure(place.place)
+        return view
+      }
+      if let cluster = annotation as? MKClusterAnnotation {
+        let view =
+          mapView.dequeueReusableAnnotationView(
+            withIdentifier: HotelClusterView.reuseID, for: cluster
+          ) as! HotelClusterView
+        view.configure(cluster)
+        return view
+      }
+      guard let annotation = annotation as? HotelAnnotation else { return nil }
+      let view =
+        mapView.dequeueReusableAnnotationView(
+          withIdentifier: HotelMarkerView.reuseID, for: annotation
+        ) as! HotelMarkerView
+      view.configure(annotation.hotel, selected: annotation.hotel.id == parent.selectedHotelID)
+      return view
+    }
+
+    func mapView(_ mapView: MKMapView, didSelect view: MKAnnotationView) {
+      if let place = view.annotation as? PlaceAnnotation {
+        guard !isSynchronizingSelection else { return }
+        // Keep the location tappable when switching between its details and
+        // the nearby-hotel list; the blue marker itself remains on the map.
+        mapView.deselectAnnotation(place, animated: false)
+        DispatchQueue.main.async { [weak self] in self?.parent.onSelectPlace?() }
+        return
+      }
+      if let cluster = view.annotation as? MKClusterAnnotation {
+        mapView.deselectAnnotation(cluster, animated: false)
+        (mapView as? ContentInsetMapView)?.applyContentInsets()
+        let points = cluster.memberAnnotations.map { MKMapPoint($0.coordinate) }
+        let rect = points.reduce(MKMapRect.null) { rect, point in
+          rect.union(MKMapRect(x: point.x, y: point.y, width: 1, height: 1))
+        }
+        // Co-located properties still need a useful zoom rather than a zero-size rect.
+        if rect.width < 500 && rect.height < 500 {
+          focus(on: cluster.coordinate, span: 0.008, in: mapView)
+        } else {
+          mapView.setVisibleMapRect(rect, edgePadding: .zero, animated: true)
+        }
+        return
+      }
+      guard !isSynchronizingSelection,
+        let annotation = view.annotation as? HotelAnnotation
+      else { return }
+      let hotel = annotation.hotel
+      DispatchQueue.main.async { [weak self] in self?.parent.onSelect(hotel) }
+    }
+
+    func mapView(_ mapView: MKMapView, regionDidChangeAnimated animated: Bool) {
+      updateSelection(in: mapView, retry: true)
+      let region = mapView.region
+      DispatchQueue.main.async { [weak self] in self?.parent.onRegionChange(region) }
+    }
+  }
+}
+
+/// Keeps framing padding valid as the map rotates or its SwiftUI container resizes.
+/// Updating margins deliberately does not change the camera or discard a user's pan.
+private final class ContentInsetMapView: MKMapView {
+  // MapKit otherwise expands cluster members during accessibility snapshots.
+  // Use the public container API to expose only this constant-size leaf.
+  private lazy var summaryElement: MapSummaryAccessibilityElement = {
+    let element = MapSummaryAccessibilityElement(accessibilityContainer: self)
+    element.isAccessibilityElement = true
+    element.accessibilityIdentifier = "hotelMap"
+    element.accessibilityTraits = .button
+    element.accessibilityHint = "双击打开酒店列表"
+    return element
+  }()
+
+  override var accessibilityElements: [Any]? {
+    get { [summaryElement] }
+    set {}
+  }
+
+  override func accessibilityElementCount() -> Int { 1 }
+  override func accessibilityElement(at index: Int) -> Any? {
+    index == 0 ? summaryElement : nil
+  }
+  override func index(ofAccessibilityElement element: Any) -> Int {
+    guard let element = element as? UIAccessibilityElement else { return NSNotFound }
+    return element === summaryElement ? 0 : NSNotFound
+  }
+
+  func updateAccessibilitySummary(hotelCount: Int, onActivate: @escaping () -> Bool) {
+    summaryElement.accessibilityLabel = "酒店地图，\(hotelCount) 家酒店"
+    summaryElement.accessibilityFrameInContainerSpace = bounds
+    summaryElement.onActivate = onActivate
+  }
+
+  var preferredContentInsets: UIEdgeInsets = .zero {
+    didSet { applyContentInsets() }
+  }
+
+  override func layoutSubviews() {
+    super.layoutSubviews()
+    applyContentInsets()
+    summaryElement.accessibilityFrameInContainerSpace = bounds
+  }
+
+  func applyContentInsets() {
+    func finitePositive(_ value: CGFloat) -> CGFloat {
+      value.isFinite ? max(0, value) : 0
+    }
+    var top = finitePositive(preferredContentInsets.top)
+    var bottom = finitePositive(preferredContentInsets.bottom)
+    var left = finitePositive(preferredContentInsets.left)
+    var right = finitePositive(preferredContentInsets.right)
+    let verticalLimit = max(0, bounds.height * 0.78)
+    let horizontalLimit = max(0, bounds.width * 0.78)
+    if top + bottom > verticalLimit, top + bottom > 0 {
+      let ratio = verticalLimit / (top + bottom)
+      top *= ratio
+      bottom *= ratio
+    }
+    if left + right > horizontalLimit, left + right > 0 {
+      let ratio = horizontalLimit / (left + right)
+      left *= ratio
+      right *= ratio
+    }
+    let adjusted = UIEdgeInsets(top: top, left: left, bottom: bottom, right: right)
+    if layoutMargins != adjusted { layoutMargins = adjusted }
+  }
+}
+
+private final class MapSummaryAccessibilityElement: UIAccessibilityElement {
+  var onActivate: (() -> Bool)?
+
+  override func accessibilityActivate() -> Bool {
+    onActivate?() ?? false
+  }
+}
+
+private final class HotelAnnotation: NSObject, MKAnnotation {
+  let hotel: Hotel
+  var coordinate: CLLocationCoordinate2D { hotel.coordinate }
+  var title: String? { hotel.name }
+  var subtitle: String? { hotel.address }
+
+  init(hotel: Hotel) { self.hotel = hotel }
+}
+
+/// A searched location stays independent of the hotel clustering collection.
+private final class PlaceAnnotation: NSObject, MKAnnotation {
+  let place: PlaceResult
+  var coordinate: CLLocationCoordinate2D { place.coordinate }
+  var title: String? { place.name }
+  var subtitle: String? { place.address }
+
+  init(place: PlaceResult) { self.place = place }
+}
+
+private final class PlaceMarkerView: MKMarkerAnnotationView {
+  static let reuseID = "SearchedPlaceMarker"
+
+  func configure(_ place: PlaceResult) {
+    clusteringIdentifier = nil
+    displayPriority = .required
+    // The searched place must not suppress nearby hotel markers or clusters.
+    collisionMode = .none
+    markerTintColor = .systemBlue
+    glyphTintColor = .white
+    glyphText = nil
+    glyphImage = UIImage(systemName: "mappin")
+    titleVisibility = .visible
+    subtitleVisibility = .hidden
+    canShowCallout = false
+    animatesWhenAdded = false
+    accessibilityLabel = place.name
+    accessibilityHint = "查看地点信息和附近亚朵"
+  }
+}
+
+private final class HotelMarkerView: MKMarkerAnnotationView {
+  static let reuseID = "AtourHotelMarker"
+
+  func configure(_ hotel: Hotel, selected: Bool) {
+    clusteringIdentifier = selected ? nil : "AtourHotels"
+    collisionMode = .circle
+    displayPriority = selected ? .required : .defaultLow
+    markerTintColor = UIColor(hotel.brand.color)
+    glyphTintColor = .white
+    glyphText = hotel.brand.shortName
+    titleVisibility = .adaptive
+    subtitleVisibility = .hidden
+    canShowCallout = false
+    animatesWhenAdded = false
+    accessibilityLabel = hotel.name
+    accessibilityHint = "查看酒店详情"
+  }
+}
+
+private final class HotelClusterView: MKAnnotationView {
+  static let reuseID = "AtourHotelCluster"
+
+  func configure(_ cluster: MKClusterAnnotation) {
+    clusteringIdentifier = nil
+    collisionMode = .circle
+    displayPriority = .defaultHigh
+    canShowCallout = false
+    let count = cluster.memberAnnotations.count
+    let diameter: CGFloat = count >= 100 ? 52 : count >= 10 ? 46 : 40
+    let canvas = CGSize(width: diameter + 10, height: diameter + 10)
+    image = UIGraphicsImageRenderer(size: canvas).image { renderer in
+      let context = renderer.cgContext
+      let circle = CGRect(x: 5, y: 3, width: diameter, height: diameter)
+      context.setShadow(
+        offset: CGSize(width: 0, height: 2), blur: 5,
+        color: UIColor.black.withAlphaComponent(0.18).cgColor)
+      UIColor(red: 0.16, green: 0.31, blue: 0.27, alpha: 1).setFill()
+      UIBezierPath(ovalIn: circle).fill()
+      context.setShadow(offset: .zero, blur: 0)
+      UIColor.white.withAlphaComponent(0.88).setStroke()
+      let ring = UIBezierPath(ovalIn: circle.insetBy(dx: 2, dy: 2))
+      ring.lineWidth = 1.5
+      ring.stroke()
+      let attributes: [NSAttributedString.Key: Any] = [
+        .font: UIFont.monospacedDigitSystemFont(
+          ofSize: count >= 1_000 ? 15 : 17, weight: .semibold),
+        .foregroundColor: UIColor.white,
+      ]
+      let label = "\(count)" as NSString
+      let size = label.size(withAttributes: attributes)
+      label.draw(
+        at: CGPoint(x: circle.midX - size.width / 2, y: circle.midY - size.height / 2),
+        withAttributes: attributes)
+    }
+    centerOffset = .zero
+    accessibilityLabel = "\(count) 家亚朵酒店"
+    accessibilityHint = "轻点放大地图"
+  }
+}

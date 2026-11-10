@@ -1,0 +1,46 @@
+{
+  "city": {
+    "cityId": "533300",
+    "cityName": "怒江傈僳族自治州",
+    "cityNameCn": "怒江傈僳族自治州",
+    "cityType": "cities",
+    "disPlayName": "怒江傈僳族自治州",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "云南省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "533300",
+    "cityName": "怒江傈僳族自治州",
+    "method": "modern_official_city_id",
+    "nameAmbiguous": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": false,
+  "hotels": [],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 0,
+      "reportedPageTotal": 0,
+      "returnedRows": 0,
+      "searchCityId": "533300",
+      "searchCityName": "怒江傈僳族自治州",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 0,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    0
+  ],
+  "uniqueHotelCount": 0,
+  "coverageNote": "Explicit zero was re-read, but this modern city ID is absent from the legacy city selector; zero alone does not prove no hotels"
+}

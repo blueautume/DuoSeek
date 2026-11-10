@@ -1,0 +1,25 @@
+{
+  "hotelId": "9008992",
+  "success": true,
+  "hotel": {
+    "hotelId": "9008992",
+    "hotelName": "全季马鞍山含山县望梅路酒店",
+    "hotelStyle": 2,
+    "cityId": "340522",
+    "cityName": "含山县（马鞍山）",
+    "hotelAddress": "望梅路62号(望梅路与华阳东路交叉口向南50米，平安医院旁)",
+    "lat": 31.7251,
+    "lon": 118.113,
+    "phones": [
+      "0555-4326666"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

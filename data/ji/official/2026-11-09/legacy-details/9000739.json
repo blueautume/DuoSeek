@@ -1,0 +1,25 @@
+{
+  "hotelId": "9000739",
+  "success": true,
+  "hotel": {
+    "hotelId": "9000739",
+    "hotelName": "全季成都金楠天街酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "武晋路1488号17栋1单元5-9层(酒店坐落于成都市武侯区武晋路与晋阳路交汇处----龙湖金楠天街17栋)",
+    "lat": 30.6479,
+    "lon": 103.994,
+    "phones": [
+      "028-63231222"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

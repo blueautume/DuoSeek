@@ -1,0 +1,25 @@
+{
+  "hotelId": "2018991",
+  "success": true,
+  "hotel": {
+    "hotelId": "2018991",
+    "hotelName": "全季上海嘉定清河路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "清河路151号(近城中路)",
+    "lat": 31.3824,
+    "lon": 121.244,
+    "phones": [
+      "021-69522111"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

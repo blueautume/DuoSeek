@@ -1,0 +1,25 @@
+{
+  "hotelId": "9004663",
+  "success": true,
+  "hotel": {
+    "hotelId": "9004663",
+    "hotelName": "全季上海通河新村地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "纪蕰路38号(地铁1号线通河新村站，4号口出右转步行2分钟，距离宝山万达广场1公里)",
+    "lat": 31.332226,
+    "lon": 121.440222,
+    "phones": [
+      "021-65063918"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

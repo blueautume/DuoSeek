@@ -1,0 +1,23 @@
+{
+  "hotelId": "9026823",
+  "success": false,
+  "hotel": {
+    "hotelId": "9026823",
+    "hotelName": "全季成都宽窄巷子抚琴地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": null,
+    "cityName": "成都",
+    "hotelAddress": "一环路西三段138号（地铁5号线抚琴地铁D口（楼梯）10米）(地铁5号线抚琴地铁口（D出口，适合无行李箱的旅客，C1口出适合有行李的旅客）)",
+    "lat": 30.677339,
+    "lon": 104.042322,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

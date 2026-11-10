@@ -1,0 +1,25 @@
+{
+  "hotelId": "9009195",
+  "success": true,
+  "hotel": {
+    "hotelId": "9009195",
+    "hotelName": "全季成都天府机场迎宾大道酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "简城镇街道大井村8组、高屋村2组、金光村1组(四川省成都市简城镇街道大井村8组、高屋村2组、金光村1组 万汇中心)",
+    "lat": 30.3508,
+    "lon": 104.515,
+    "phones": [
+      "028-81325666"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

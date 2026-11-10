@@ -1,0 +1,25 @@
+{
+  "hotelId": "8914962",
+  "success": true,
+  "hotel": {
+    "hotelId": "8914962",
+    "hotelName": "全季东营万达广场酒店",
+    "hotelStyle": 2,
+    "cityId": "3705",
+    "cityName": "东营",
+    "hotelAddress": "西二路480-1号(酒店位于东营市西城区西二路与北一路路口南100米路东)",
+    "lat": 37.4555,
+    "lon": 118.52,
+    "phones": [
+      "0546-7133777"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

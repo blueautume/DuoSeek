@@ -1,0 +1,25 @@
+{
+  "hotelId": "2013157",
+  "success": true,
+  "hotel": {
+    "hotelId": "2013157",
+    "hotelName": "全季上海康桥秀沿路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "秀沿路2532号(地铁11号线秀沿路站2号出口左行约500米到达酒店)",
+    "lat": 31.1371,
+    "lon": 121.604,
+    "phones": [
+      "021-20789696"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

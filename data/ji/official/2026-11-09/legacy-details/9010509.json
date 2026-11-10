@@ -1,0 +1,25 @@
+{
+  "hotelId": "9010509",
+  "success": true,
+  "hotel": {
+    "hotelId": "9010509",
+    "hotelName": "全季上海陆家嘴北洋泾路地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "崮山路500号(明悦大厦南面；地铁6号线北洋泾路地铁站1号口沿张杨路步行600米即达；距LCM旭辉广场120米；)",
+    "lat": 31.243,
+    "lon": 121.557,
+    "phones": [
+      "021-58561866"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

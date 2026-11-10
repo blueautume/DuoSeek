@@ -1,0 +1,25 @@
+{
+  "hotelId": "9007504",
+  "success": true,
+  "hotel": {
+    "hotelId": "9007504",
+    "hotelName": "全季天津五大道酒店",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "天津市和平区沙市道40号",
+    "lat": 39.1088,
+    "lon": 117.191,
+    "phones": [
+      "022-23527788"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

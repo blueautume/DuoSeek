@@ -1,0 +1,93 @@
+{
+  "city": {
+    "cityId": "150500",
+    "cityName": "通辽",
+    "cityNameCn": "通辽",
+    "cityType": "cities",
+    "disPlayName": "通辽",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "内蒙古自治区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "1505",
+    "cityName": "通辽",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9027048",
+      "hotelName": "全季通辽新城区悦来河酒店（原清河大街店）",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9032505",
+      "hotelName": "全季通辽扎鲁特旗金街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9023118",
+      "hotelName": "全季通辽河西创业大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9024541",
+      "hotelName": "全季通辽火车站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9020607",
+      "hotelName": "全季通辽明仁大街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9014656",
+      "hotelName": "全季通辽市政府广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9007799",
+      "hotelName": "全季通辽奈曼王府酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9001763",
+      "hotelName": "全季通辽大润发酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 8,
+      "reportedPageTotal": 1,
+      "returnedRows": 8,
+      "searchCityId": "1505",
+      "searchCityName": "通辽",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 8,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    8
+  ],
+  "uniqueHotelCount": 8
+}

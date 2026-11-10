@@ -1,0 +1,25 @@
+{
+  "hotelId": "3001822",
+  "success": true,
+  "hotel": {
+    "hotelId": "3001822",
+    "hotelName": "全季天津十一经路酒店",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "天津市河东区十一经路与津塘路交口鼎泰大厦(十一经路立交桥旁)",
+    "lat": 39.1256,
+    "lon": 117.23,
+    "phones": [
+      "022-58958800"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

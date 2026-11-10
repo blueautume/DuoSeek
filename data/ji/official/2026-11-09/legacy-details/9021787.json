@@ -1,0 +1,23 @@
+{
+  "hotelId": "9021787",
+  "success": true,
+  "hotel": {
+    "hotelId": "9021787",
+    "hotelName": "全季-四川广安广安枣山园区幸福时光项目",
+    "hotelStyle": 2,
+    "cityId": "5116",
+    "cityName": "广安",
+    "hotelAddress": "蚕房湾街与广高路交叉口西40米",
+    "lat": 30.451757,
+    "lon": 106.603371,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,23 @@
+{
+  "hotelId": "9023798",
+  "success": true,
+  "hotel": {
+    "hotelId": "9023798",
+    "hotelName": "全季-山东日照五莲长青路项目",
+    "hotelStyle": 2,
+    "cityId": "371121",
+    "cityName": null,
+    "hotelAddress": "文化路以南、长青路以西文化市场010幢1层-4层",
+    "lat": 35.750476,
+    "lon": 119.197699,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

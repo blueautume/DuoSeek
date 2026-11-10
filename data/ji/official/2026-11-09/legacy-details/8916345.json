@@ -1,0 +1,25 @@
+{
+  "hotelId": "8916345",
+  "success": true,
+  "hotel": {
+    "hotelId": "8916345",
+    "hotelName": "全季上海浦东机场自贸区酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "施湾六路566号2幢(上海市浦东新区施湾六路566号2幢)",
+    "lat": 31.1439,
+    "lon": 121.763,
+    "phones": [
+      "021-58818008"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

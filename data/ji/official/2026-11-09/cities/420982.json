@@ -1,0 +1,38 @@
+{
+  "city": {
+    "cityId": "420982",
+    "cityName": "安陆",
+    "cityNameCn": "安陆",
+    "cityType": "cities",
+    "disPlayName": "安陆(孝感)",
+    "domestic": true,
+    "parentCity": "孝感",
+    "provinceName": "湖北省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "hotels": [],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 0,
+      "returnedRows": 0,
+      "newUniqueRows": 0,
+      "wrongBrandIds": [],
+      "tryToFind": false,
+      "tryDistance": 0
+    }
+  ],
+  "reportedTotal": 0,
+  "reportedTotals": [
+    0
+  ],
+  "uniqueHotelCount": 0,
+  "pageCount": 1,
+  "elapsedSeconds": 2.99
+}

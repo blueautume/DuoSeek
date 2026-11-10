@@ -1,0 +1,25 @@
+{
+  "hotelId": "2017003",
+  "success": true,
+  "hotel": {
+    "hotelId": "2017003",
+    "hotelName": "全季上海世博三林路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "杨高南路5139号(杨高南路御桥路交叉口，地铁11号线浦三路站3号口出口约700米步行10分钟左右到达酒店)",
+    "lat": 31.1484,
+    "lon": 121.532,
+    "phones": [
+      "021-50858588"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

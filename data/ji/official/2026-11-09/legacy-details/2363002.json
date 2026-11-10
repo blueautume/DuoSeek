@@ -1,0 +1,25 @@
+{
+  "hotelId": "2363002",
+  "success": true,
+  "hotel": {
+    "hotelId": "2363002",
+    "hotelName": "全季阜南富陂大道酒店",
+    "hotelStyle": 2,
+    "cityId": "341225",
+    "cityName": "阜南",
+    "hotelAddress": "富陂大道和纬二路交叉口正基领尚城1号楼(阜南县富陂大道与纬二路交口正基领尚城1号楼)",
+    "lat": 32.666091,
+    "lon": 115.606288,
+    "phones": [
+      "0558-6888999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

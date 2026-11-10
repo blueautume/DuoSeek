@@ -1,0 +1,23 @@
+{
+  "hotelId": "9022377",
+  "success": true,
+  "hotel": {
+    "hotelId": "9022377",
+    "hotelName": "全季-内蒙古乌兰察布察右中旗新维花园酒店项目",
+    "hotelStyle": 2,
+    "cityId": "1509",
+    "cityName": "乌兰察布",
+    "hotelAddress": "科镇幸福路东，纳令河北，新维花园酒店一层局部，2-4层全部",
+    "lat": 41.285505,
+    "lon": 112.640608,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

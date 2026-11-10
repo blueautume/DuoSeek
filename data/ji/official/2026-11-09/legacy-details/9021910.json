@@ -1,0 +1,23 @@
+{
+  "hotelId": "9021910",
+  "success": true,
+  "hotel": {
+    "hotelId": "9021910",
+    "hotelName": "全季西双版纳告庄星光夜市酒店",
+    "hotelStyle": 2,
+    "cityId": "5328",
+    "cityName": "西双版纳",
+    "hotelAddress": "曼泐路曼斗社区曼斗居民小组61-4号负1层至7层",
+    "lat": 22.01881,
+    "lon": 100.804563,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

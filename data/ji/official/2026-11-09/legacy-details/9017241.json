@@ -1,0 +1,23 @@
+{
+  "hotelId": "9017241",
+  "success": true,
+  "hotel": {
+    "hotelId": "9017241",
+    "hotelName": "全季-安徽合肥经开区智能装配科技园项目",
+    "hotelStyle": 2,
+    "cityId": "340123",
+    "cityName": "肥西(合肥)",
+    "hotelAddress": "经开区青龙潭路与卫星路交口东南侧，1层局部、6-10层",
+    "lat": 31.725637,
+    "lon": 117.181978,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

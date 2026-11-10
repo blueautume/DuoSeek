@@ -1,0 +1,23 @@
+{
+  "hotelId": "9023106",
+  "success": true,
+  "hotel": {
+    "hotelId": "9023106",
+    "hotelName": "全季天津滨海开发区二大街酒店",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "经济技术开发区第二大街25号1层部分5层6层7层",
+    "lat": 39.030832,
+    "lon": 117.693044,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

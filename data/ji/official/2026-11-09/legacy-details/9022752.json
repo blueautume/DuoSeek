@@ -1,0 +1,21 @@
+{
+  "hotelId": "9022752",
+  "success": true,
+  "hotel": {
+    "hotelId": "9022752",
+    "hotelName": "全季-辽宁鞍山铁东鞍山胜利广场项目项目",
+    "hotelStyle": 2,
+    "cityId": "2103",
+    "cityName": "鞍山",
+    "hotelAddress": "北五道街53号1-9层",
+    "lat": 41.112091,
+    "lon": 122.994691,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "error": null
+}

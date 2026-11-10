@@ -1,0 +1,23 @@
+{
+  "hotelId": "9023536",
+  "success": true,
+  "hotel": {
+    "hotelId": "9023536",
+    "hotelName": "全季-四川南充南部县政府项目",
+    "hotelStyle": 2,
+    "cityId": "511321",
+    "cityName": null,
+    "hotelAddress": "南隆镇桂仙路银都大酒店酒店幢1层部分、2层及4至13层",
+    "lat": 31.349144,
+    "lon": 106.03196,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "2300413",
+  "success": true,
+  "hotel": {
+    "hotelId": "2300413",
+    "hotelName": "全季合肥亳州路酒店",
+    "hotelStyle": 2,
+    "cityId": "3401",
+    "cityName": "合肥",
+    "hotelAddress": "肥西路1028号(亳州路与肥西路交叉口天宇大厦)",
+    "lat": 31.8818,
+    "lon": 117.255,
+    "phones": [
+      "0551-63501388"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

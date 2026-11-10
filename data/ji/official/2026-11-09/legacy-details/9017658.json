@@ -1,0 +1,23 @@
+{
+  "hotelId": "9017658",
+  "success": true,
+  "hotel": {
+    "hotelId": "9017658",
+    "hotelName": "全季-安徽合肥长丰下塘商业街项目",
+    "hotelStyle": 2,
+    "cityId": "340121",
+    "cityName": "长丰县（合肥）",
+    "hotelAddress": "下塘镇凤麟大道与下塘支路交口下塘里商业街酒店项目1层部门2-6层全部",
+    "lat": 32.15946,
+    "lon": 117.233553,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "210521",
+    "cityName": "本溪满族自治县",
+    "cityNameCn": "本溪满族自治县",
+    "cityType": "cities",
+    "disPlayName": "本溪满族自治县(本溪)",
+    "domestic": true,
+    "parentCity": "本溪",
+    "provinceName": "辽宁省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 10.72
+}

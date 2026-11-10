@@ -1,0 +1,25 @@
+{
+  "hotelId": "9014656",
+  "success": true,
+  "hotel": {
+    "hotelId": "9014656",
+    "hotelName": "全季通辽市政府广场酒店",
+    "hotelStyle": 2,
+    "cityId": "1505",
+    "cityName": "通辽",
+    "hotelAddress": "内蒙古自治区通辽市经济技术开发区门达路与凤凰山大街交叉口荣升广场A座",
+    "lat": 43.656915,
+    "lon": 122.246301,
+    "phones": [
+      "0475-5559666"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

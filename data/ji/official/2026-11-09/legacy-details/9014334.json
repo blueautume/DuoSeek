@@ -1,0 +1,25 @@
+{
+  "hotelId": "9014334",
+  "success": true,
+  "hotel": {
+    "hotelId": "9014334",
+    "hotelName": "全季合肥西七里塘地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": "3401",
+    "cityName": "合肥",
+    "hotelAddress": "合肥市蜀山区长江西路563号(近西七里塘地铁站)",
+    "lat": 31.8535,
+    "lon": 117.227,
+    "phones": [
+      "0551-65378888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

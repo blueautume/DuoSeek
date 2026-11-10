@@ -1,0 +1,25 @@
+{
+  "hotelId": "6500002",
+  "success": true,
+  "hotel": {
+    "hotelId": "6500002",
+    "hotelName": "全季昆明珥季路官渡古镇酒店",
+    "hotelStyle": 2,
+    "cityId": "5301",
+    "cityName": "昆明",
+    "hotelAddress": "官渡区珥季路与季宏路交叉口银海金岸广场B栋(珥季路与季宏路交叉口银海金岸广场B栋，离官渡区政府、官渡区第一中学仅200米，到官渡古镇、云南省博物馆、云南省大剧院步行10分钟即到，距滇池会展中心、螺蛳湾、新亚洲体育城仅15分钟车程)",
+    "lat": 24.95293,
+    "lon": 102.74781,
+    "phones": [
+      "0871-68011155"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

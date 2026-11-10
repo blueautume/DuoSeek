@@ -1,0 +1,25 @@
+{
+  "hotelId": "2019002",
+  "success": true,
+  "hotel": {
+    "hotelId": "2019002",
+    "hotelName": "全季上海宝山友谊路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "同济路999号1号楼(创邑幸福湾内)",
+    "lat": 31.4038,
+    "lon": 121.478,
+    "phones": [
+      "021-66188866"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

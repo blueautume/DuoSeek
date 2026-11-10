@@ -1,0 +1,23 @@
+{
+  "hotelId": "9031499",
+  "success": false,
+  "hotel": {
+    "hotelId": "9031499",
+    "hotelName": "全季上海奉贤远东路酒店",
+    "hotelStyle": 2,
+    "cityId": null,
+    "cityName": "上海",
+    "hotelAddress": "远东路2299弄11 幢 37、 41-43号3-7层及11幢40号、11幢39号02室(运河北路和远东路路口,S4南桥远东路出口)",
+    "lat": 30.924101,
+    "lon": 121.476321,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

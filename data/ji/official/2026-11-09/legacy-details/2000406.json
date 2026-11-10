@@ -1,0 +1,25 @@
+{
+  "hotelId": "2000406",
+  "success": true,
+  "hotel": {
+    "hotelId": "2000406",
+    "hotelName": "全季上海静安寺康定路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "康定路1018号(上海市静安区康定路1018号（成象大厦）)",
+    "lat": 31.230746,
+    "lon": 121.437241,
+    "phones": [
+      "021-62307755"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

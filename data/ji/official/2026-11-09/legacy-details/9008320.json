@@ -1,0 +1,25 @@
+{
+  "hotelId": "9008320",
+  "success": true,
+  "hotel": {
+    "hotelId": "9008320",
+    "hotelName": "全季威海刘公岛码头青岛北路酒店",
+    "hotelStyle": 2,
+    "cityId": "3710",
+    "cityName": "威海",
+    "hotelAddress": "青岛北路25号(威海市民航大厦旁)",
+    "lat": 37.4832,
+    "lon": 122.134,
+    "phones": [
+      "0631-5281188"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

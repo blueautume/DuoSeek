@@ -1,0 +1,21 @@
+{
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "completedCities": 1,
+  "totalCities": 2418,
+  "uniqueHotels": 0,
+  "blocked": true,
+  "cities": [
+    {
+      "cityId": "310100",
+      "cityName": "上海",
+      "success": false,
+      "hotelCount": 0,
+      "reportedTotal": null,
+      "error": "Public website restricted access; collection stopped"
+    }
+  ],
+  "elapsedSeconds": 0.0
+}

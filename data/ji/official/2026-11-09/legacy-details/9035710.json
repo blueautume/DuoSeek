@@ -1,0 +1,23 @@
+{
+  "hotelId": "9035710",
+  "success": false,
+  "hotel": {
+    "hotelId": "9035710",
+    "hotelName": "全季成都太古里望平街酒店",
+    "hotelStyle": 2,
+    "cityId": null,
+    "cityName": "成都",
+    "hotelAddress": "均隆街59号(太古里步行400米，锦江夜游步行300米，地铁2号线东门大桥D1口400米，望平街美食街店500米)",
+    "lat": 30.650764,
+    "lon": 104.088859,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

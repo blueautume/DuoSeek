@@ -1,0 +1,25 @@
+{
+  "hotelId": "9002208",
+  "success": true,
+  "hotel": {
+    "hotelId": "9002208",
+    "hotelName": "全季上海金桥云山路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "金杨路35号(云山路与金杨路交叉口向西150米)",
+    "lat": 31.2464,
+    "lon": 121.571,
+    "phones": [
+      "021-50615808"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

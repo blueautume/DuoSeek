@@ -1,0 +1,25 @@
+{
+  "hotelId": "2002327",
+  "success": true,
+  "hotel": {
+    "hotelId": "2002327",
+    "hotelName": "全季上海徐汇滨江酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "上海市龙水南路330号(地铁11号线龙耀路站3号出口步行1000米即可到达。地铁3号线龙漕路站4号出口乘坐932或733乘坐4站至龙水南路天钥桥南路下车即可到达。)",
+    "lat": 31.153002,
+    "lon": 121.453943,
+    "phones": [
+      "021-80197799"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

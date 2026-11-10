@@ -1,0 +1,23 @@
+{
+  "hotelId": "9029150",
+  "success": false,
+  "hotel": {
+    "hotelId": "9029150",
+    "hotelName": "全季成都武侯祠红牌楼地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": null,
+    "cityName": "成都",
+    "hotelAddress": "高升桥路19号（3/10地铁口红牌楼站E3口距离酒店200米，1站路即可到达武侯祠/锦里）(成都市武侯区高升桥路19号，（3号线、10号线红牌楼站E3出口，出出口直行200米到达酒店）)",
+    "lat": 30.637163,
+    "lon": 104.034242,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

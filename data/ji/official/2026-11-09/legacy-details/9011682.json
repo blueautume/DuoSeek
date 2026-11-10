@@ -1,0 +1,23 @@
+{
+  "hotelId": "9011682",
+  "success": true,
+  "hotel": {
+    "hotelId": "9011682",
+    "hotelName": "临西十二路双岭路项目",
+    "hotelStyle": 2,
+    "cityId": "3713",
+    "cityName": "临沂",
+    "hotelAddress": "临西十二路与双岭路交汇南300米路西沿街楼1层大厅、5-9层客房",
+    "lat": 35.123768,
+    "lon": 118.261765,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

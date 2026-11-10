@@ -1,0 +1,23 @@
+{
+  "hotelId": "9022671",
+  "success": true,
+  "hotel": {
+    "hotelId": "9022671",
+    "hotelName": "全季-云南大理宾川庆远楼项目",
+    "hotelStyle": 2,
+    "cityId": "5329",
+    "cityName": "大理州",
+    "hotelAddress": "金牛镇金牛路南侧238号1层部分2-6层全部",
+    "lat": 25.823782,
+    "lon": 100.59643,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

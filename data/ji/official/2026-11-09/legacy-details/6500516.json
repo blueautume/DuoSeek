@@ -1,0 +1,25 @@
+{
+  "hotelId": "6500516",
+  "success": true,
+  "hotel": {
+    "hotelId": "6500516",
+    "hotelName": "全季昆明环城北路火车北站酒店",
+    "hotelStyle": 2,
+    "cityId": "5301",
+    "cityName": "昆明",
+    "hotelAddress": "环城北路62号(距离火车北站地铁C出口427米）(环城北路62号(距离火车北站地铁C出口427米）)",
+    "lat": 25.0536,
+    "lon": 102.723,
+    "phones": [
+      "0871-68289688"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

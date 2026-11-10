@@ -1,0 +1,25 @@
+{
+  "hotelId": "1301174",
+  "success": true,
+  "hotel": {
+    "hotelId": "1301174",
+    "hotelName": "全季长春净月新城大街建筑大学酒店",
+    "hotelStyle": 2,
+    "cityId": "2201",
+    "cityName": "长春",
+    "hotelAddress": "吉林省长春市净月开发区朗天国际B区4号楼(新城大街与天富南路交汇口，西行100米即是，吉林建筑大学斜对过)",
+    "lat": 43.7968,
+    "lon": 125.399,
+    "phones": [
+      "0431-84922111"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

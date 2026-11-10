@@ -1,0 +1,25 @@
+{
+  "hotelId": "6440061",
+  "success": true,
+  "hotel": {
+    "hotelId": "6440061",
+    "hotelName": "全季宜宾西站酒店",
+    "hotelStyle": 2,
+    "cityId": "5115",
+    "cityName": "宜宾",
+    "hotelAddress": "南丝绸路山水原著公馆贰号3幢(南丝绸路山水原著公馆贰号3幢全季酒店)",
+    "lat": 28.7378,
+    "lon": 104.631,
+    "phones": [
+      "0831-8068888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

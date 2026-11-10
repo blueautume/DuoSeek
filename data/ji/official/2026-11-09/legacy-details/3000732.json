@@ -1,0 +1,25 @@
+{
+  "hotelId": "3000732",
+  "success": true,
+  "hotel": {
+    "hotelId": "3000732",
+    "hotelName": "全季天津海光寺酒店",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "天津市南开区万德庄大街1号(地铁1号线海光寺站B口出50米)(地铁1号线海光寺站B口出50米)",
+    "lat": 39.1214,
+    "lon": 117.177,
+    "phones": [
+      "022-87908888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

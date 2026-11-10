@@ -1,0 +1,25 @@
+{
+  "hotelId": "9010649",
+  "success": true,
+  "hotel": {
+    "hotelId": "9010649",
+    "hotelName": "全季白山市政府酒店",
+    "hotelStyle": 2,
+    "cityId": "2206",
+    "cityName": "白山",
+    "hotelAddress": "白山市浑江区 长白山大街3728号(吉林省白山市浑江区长白山大街3728号)",
+    "lat": 41.9447,
+    "lon": 126.415,
+    "phones": [
+      "0439-3396666"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

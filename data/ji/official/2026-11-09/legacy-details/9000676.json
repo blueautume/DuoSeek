@@ -1,0 +1,25 @@
+{
+  "hotelId": "9000676",
+  "success": true,
+  "hotel": {
+    "hotelId": "9000676",
+    "hotelName": "全季长春北湖吾悦广场酒店",
+    "hotelStyle": 2,
+    "cityId": "2201",
+    "cityName": "长春",
+    "hotelAddress": "吉林省长春市宽城区北远达大街与雅园路交汇(中国华录B座)",
+    "lat": 43.9623,
+    "lon": 125.386,
+    "phones": [
+      "0431-81975777"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

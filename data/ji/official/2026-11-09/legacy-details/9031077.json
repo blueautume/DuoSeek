@@ -1,0 +1,23 @@
+{
+  "hotelId": "9031077",
+  "success": false,
+  "hotel": {
+    "hotelId": "9031077",
+    "hotelName": "全季阿坝州茂县古羌城酒店",
+    "hotelStyle": 2,
+    "cityId": "513200",
+    "cityName": "阿坝藏族羌族自治州",
+    "hotelAddress": "四川省阿坝藏族羌族自治州茂县凤仪镇晋茂大道141号(四川省阿坝藏族羌族自治州茂县凤仪镇晋茂大道141号尔玛天街全季酒店。)",
+    "lat": 31.66514,
+    "lon": 103.835774,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "2004442",
+  "success": true,
+  "hotel": {
+    "hotelId": "2004442",
+    "hotelName": "全季上海宝山城市工业园区酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "市台路400号(上海市宝山区市台路400号)",
+    "lat": 31.3153,
+    "lon": 121.353,
+    "phones": [
+      "021-33711999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

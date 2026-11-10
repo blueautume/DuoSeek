@@ -1,0 +1,25 @@
+{
+  "hotelId": "2001131",
+  "success": true,
+  "hotel": {
+    "hotelId": "2001131",
+    "hotelName": "全季上海漕河泾酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "闵行区宜山路1888号（地铁9号线合川路站1号口出左转步行5分钟即到）(距合川路（9号线）416米，步行5分钟)",
+    "lat": 31.167994,
+    "lon": 121.388798,
+    "phones": [
+      "021-64912211"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

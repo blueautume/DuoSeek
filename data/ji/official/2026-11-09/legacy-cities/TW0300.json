@@ -1,0 +1,32 @@
+{
+  "city": {
+    "cityId": "TW0300",
+    "cityName": "基隆",
+    "cityNameCn": "基隆",
+    "cityType": "cities",
+    "disPlayName": "基隆",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "台湾",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "TW0300",
+    "cityName": "基隆",
+    "method": "modern_official_city_id",
+    "nameAmbiguous": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": false,
+  "coverageVerified": false,
+  "hotels": [],
+  "pages": [],
+  "reportedTotal": null,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "error": "Official search city differs from requested city: {\"searchCityId\": {\"expected\": \"TW0300\", \"actual\": \"\"}, \"searchCityName\": {\"expected\": \"基隆\", \"actual\": \"\"}}"
+}

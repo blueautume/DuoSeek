@@ -1,0 +1,25 @@
+{
+  "hotelId": "9001783",
+  "success": true,
+  "hotel": {
+    "hotelId": "9001783",
+    "hotelName": "全季成都省体育馆玉林路酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "玉林中路30号",
+    "lat": 30.6256,
+    "lon": 104.058,
+    "phones": [
+      "028-63279888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

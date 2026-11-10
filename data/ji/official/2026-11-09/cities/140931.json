@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "140931",
+    "cityName": "保德县",
+    "cityNameCn": "保德县",
+    "cityType": "cities",
+    "disPlayName": "保德县(忻州)",
+    "domestic": true,
+    "parentCity": "忻州",
+    "provinceName": "山西省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 14.48
+}

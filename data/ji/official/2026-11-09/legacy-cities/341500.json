@@ -1,0 +1,105 @@
+{
+  "city": {
+    "cityId": "341500",
+    "cityName": "六安",
+    "cityNameCn": "六安",
+    "cityType": "cities",
+    "disPlayName": "六安",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "安徽省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "3415",
+    "cityName": "六安",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9028880",
+      "hotelName": "全季六安红街步行街酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9032998",
+      "hotelName": "全季六安站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9033867",
+      "hotelName": "全季六安裕安区万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9034762",
+      "hotelName": "全季六安银泰百货酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9026949",
+      "hotelName": "全季六安霍邱万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9032203",
+      "hotelName": "全季六安霍山县政务中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9033941",
+      "hotelName": "全季舒城万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9009327",
+      "hotelName": "全季六安霍山迎驾大道酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000399",
+      "hotelName": "全季六安金寨梅山湖路酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9018750",
+      "hotelName": "全季六安市政府政务中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 10,
+      "reportedPageTotal": 1,
+      "returnedRows": 10,
+      "searchCityId": "3415",
+      "searchCityName": "六安",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 10,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    10
+  ],
+  "uniqueHotelCount": 10
+}

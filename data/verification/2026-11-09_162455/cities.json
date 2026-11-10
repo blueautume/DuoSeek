@@ -1,0 +1,2423 @@
+[
+  {
+    "cityId": 1,
+    "cityName": "北京市",
+    "image": "http://atour-east.qiniu.yaduo.com/city/beijing.png",
+    "locationCode": "110000",
+    "pinyin": "beijing",
+    "postCode": "100000",
+    "provinceId": 11
+  },
+  {
+    "cityId": 3,
+    "cityName": "天津市",
+    "image": "",
+    "locationCode": "120000",
+    "pinyin": "tianjin",
+    "postCode": "100000",
+    "provinceId": 12
+  },
+  {
+    "cityId": 5,
+    "cityName": "石家庄市",
+    "image": "",
+    "locationCode": "130100",
+    "pinyin": "shijiazhuang",
+    "postCode": "050000",
+    "provinceId": 13
+  },
+  {
+    "cityId": 6,
+    "cityName": "唐山市",
+    "image": "",
+    "locationCode": "130200",
+    "pinyin": "tangshan",
+    "postCode": "063000",
+    "provinceId": 13
+  },
+  {
+    "cityId": 7,
+    "cityName": "秦皇岛市",
+    "image": "",
+    "locationCode": "130300",
+    "pinyin": "qinhuangdao",
+    "postCode": "066000",
+    "provinceId": 13
+  },
+  {
+    "cityId": 8,
+    "cityName": "邯郸市",
+    "image": "",
+    "locationCode": "130400",
+    "pinyin": "handan",
+    "postCode": "056000",
+    "provinceId": 13
+  },
+  {
+    "cityId": 9,
+    "cityName": "邢台市",
+    "image": "",
+    "locationCode": "130500",
+    "pinyin": "xingtai",
+    "postCode": "054000",
+    "provinceId": 13
+  },
+  {
+    "cityId": 10,
+    "cityName": "保定市",
+    "image": "",
+    "locationCode": "130600",
+    "pinyin": "baoding",
+    "postCode": "071000",
+    "provinceId": 13
+  },
+  {
+    "cityId": 11,
+    "cityName": "张家口市",
+    "image": "",
+    "locationCode": "130700",
+    "pinyin": "zhangjiakou",
+    "postCode": "075000",
+    "provinceId": 13
+  },
+  {
+    "cityId": 12,
+    "cityName": "承德市",
+    "image": "",
+    "locationCode": "130800",
+    "pinyin": "chengde",
+    "postCode": "067000",
+    "provinceId": 13
+  },
+  {
+    "cityId": 13,
+    "cityName": "沧州市",
+    "image": "",
+    "locationCode": "130900",
+    "pinyin": "cangzhou",
+    "postCode": "061000",
+    "provinceId": 13
+  },
+  {
+    "cityId": 14,
+    "cityName": "廊坊市",
+    "image": "",
+    "locationCode": "131000",
+    "pinyin": "langfang",
+    "postCode": "065000",
+    "provinceId": 13
+  },
+  {
+    "cityId": 15,
+    "cityName": "衡水市",
+    "image": "",
+    "locationCode": "131100",
+    "pinyin": "hengshui",
+    "postCode": "053000",
+    "provinceId": 13
+  },
+  {
+    "cityId": 553,
+    "cityName": "三河市",
+    "image": "",
+    "locationCode": "131082",
+    "pinyin": "sanhe",
+    "postCode": "65200",
+    "provinceId": 13
+  },
+  {
+    "cityId": 661,
+    "cityName": "侯马市",
+    "image": "",
+    "locationCode": "141081",
+    "pinyin": "houma",
+    "postCode": "43000",
+    "provinceId": 14
+  },
+  {
+    "cityId": 16,
+    "cityName": "太原市",
+    "image": "",
+    "locationCode": "140100",
+    "pinyin": "taiyuan",
+    "postCode": "030000",
+    "provinceId": 14
+  },
+  {
+    "cityId": 17,
+    "cityName": "大同市",
+    "image": "",
+    "locationCode": "140200",
+    "pinyin": "datong",
+    "postCode": "037000",
+    "provinceId": 14
+  },
+  {
+    "cityId": 19,
+    "cityName": "长治市",
+    "image": "",
+    "locationCode": "140400",
+    "pinyin": "changzhi",
+    "postCode": "046000",
+    "provinceId": 14
+  },
+  {
+    "cityId": 20,
+    "cityName": "晋城市",
+    "image": "",
+    "locationCode": "140500",
+    "pinyin": "jincheng",
+    "postCode": "048000",
+    "provinceId": 14
+  },
+  {
+    "cityId": 22,
+    "cityName": "晋中平遥",
+    "image": "",
+    "locationCode": "140700",
+    "pinyin": "jinzhong",
+    "postCode": "030600",
+    "provinceId": 14
+  },
+  {
+    "cityId": 23,
+    "cityName": "运城市",
+    "image": "",
+    "locationCode": "140800",
+    "pinyin": "yuncheng",
+    "postCode": "044000",
+    "provinceId": 14
+  },
+  {
+    "cityId": 24,
+    "cityName": "忻州市",
+    "image": "",
+    "locationCode": "140900",
+    "pinyin": "xinzhou",
+    "postCode": "034000",
+    "provinceId": 14
+  },
+  {
+    "cityId": 25,
+    "cityName": "临汾市",
+    "image": "",
+    "locationCode": "141000",
+    "pinyin": "linfen",
+    "postCode": "041000",
+    "provinceId": 14
+  },
+  {
+    "cityId": 26,
+    "cityName": "吕梁市",
+    "image": "",
+    "locationCode": "141100",
+    "pinyin": "lvliang",
+    "postCode": "030500",
+    "provinceId": 14
+  },
+  {
+    "cityId": 27,
+    "cityName": "呼和浩特市",
+    "image": "",
+    "locationCode": "150100",
+    "pinyin": "huhehaote",
+    "postCode": "010000",
+    "provinceId": 15
+  },
+  {
+    "cityId": 28,
+    "cityName": "包头市",
+    "image": "",
+    "locationCode": "150200",
+    "pinyin": "baotou",
+    "postCode": "014000",
+    "provinceId": 15
+  },
+  {
+    "cityId": 30,
+    "cityName": "赤峰市",
+    "image": "",
+    "locationCode": "150400",
+    "pinyin": "chifeng",
+    "postCode": "024000",
+    "provinceId": 15
+  },
+  {
+    "cityId": 31,
+    "cityName": "通辽市",
+    "image": "",
+    "locationCode": "150500",
+    "pinyin": "tongliao",
+    "postCode": "028000",
+    "provinceId": 15
+  },
+  {
+    "cityId": 32,
+    "cityName": "鄂尔多斯市",
+    "image": "",
+    "locationCode": "150600",
+    "pinyin": "eerduosi",
+    "postCode": "010300",
+    "provinceId": 15
+  },
+  {
+    "cityId": 34,
+    "cityName": "巴彦淖尔市",
+    "image": "",
+    "locationCode": "150800",
+    "pinyin": "bayannaoer",
+    "postCode": "014400",
+    "provinceId": 15
+  },
+  {
+    "cityId": 35,
+    "cityName": "乌兰察布市",
+    "image": "",
+    "locationCode": "150900",
+    "pinyin": "wulanchabu",
+    "postCode": "011800",
+    "provinceId": 15
+  },
+  {
+    "cityId": 778,
+    "cityName": "锡林浩特市",
+    "image": "",
+    "locationCode": "152502",
+    "pinyin": "xilinhaote",
+    "postCode": "26021",
+    "provinceId": 15
+  },
+  {
+    "cityId": 39,
+    "cityName": "沈阳市",
+    "image": "",
+    "locationCode": "210100",
+    "pinyin": "shenyang",
+    "postCode": "110000",
+    "provinceId": 21
+  },
+  {
+    "cityId": 40,
+    "cityName": "大连市",
+    "image": "",
+    "locationCode": "210200",
+    "pinyin": "dalian",
+    "postCode": "116000",
+    "provinceId": 21
+  },
+  {
+    "cityId": 41,
+    "cityName": "鞍山市",
+    "image": "",
+    "locationCode": "210300",
+    "pinyin": "anshan",
+    "postCode": "114000",
+    "provinceId": 21
+  },
+  {
+    "cityId": 42,
+    "cityName": "抚顺市",
+    "image": "",
+    "locationCode": "210400",
+    "pinyin": "fushun",
+    "postCode": "113000",
+    "provinceId": 21
+  },
+  {
+    "cityId": 44,
+    "cityName": "丹东市",
+    "image": "",
+    "locationCode": "210600",
+    "pinyin": "dandong",
+    "postCode": "118000",
+    "provinceId": 21
+  },
+  {
+    "cityId": 45,
+    "cityName": "锦州市",
+    "image": "",
+    "locationCode": "210700",
+    "pinyin": "jinzhou",
+    "postCode": "121000",
+    "provinceId": 21
+  },
+  {
+    "cityId": 48,
+    "cityName": "辽阳市",
+    "image": "",
+    "locationCode": "211000",
+    "pinyin": "liaoyang",
+    "postCode": "111000",
+    "provinceId": 21
+  },
+  {
+    "cityId": 51,
+    "cityName": "朝阳市",
+    "image": "",
+    "locationCode": "211300",
+    "pinyin": "chaoyang",
+    "postCode": "122000",
+    "provinceId": 21
+  },
+  {
+    "cityId": 53,
+    "cityName": "长春市",
+    "image": "",
+    "locationCode": "220100",
+    "pinyin": "changchun",
+    "postCode": "130000",
+    "provinceId": 22
+  },
+  {
+    "cityId": 54,
+    "cityName": "吉林市",
+    "image": "",
+    "locationCode": "220200",
+    "pinyin": "jilin",
+    "postCode": "132000",
+    "provinceId": 22
+  },
+  {
+    "cityId": 55,
+    "cityName": "四平市",
+    "image": "",
+    "locationCode": "220300",
+    "pinyin": "siping",
+    "postCode": "136000",
+    "provinceId": 22
+  },
+  {
+    "cityId": 57,
+    "cityName": "通化市",
+    "image": "",
+    "locationCode": "220500",
+    "pinyin": "tonghua",
+    "postCode": "134000",
+    "provinceId": 22
+  },
+  {
+    "cityId": 59,
+    "cityName": "松原市",
+    "image": "",
+    "locationCode": "220700",
+    "pinyin": "songyuan",
+    "postCode": "131100",
+    "provinceId": 22
+  },
+  {
+    "cityId": 60,
+    "cityName": "白城市",
+    "image": "",
+    "locationCode": "220800",
+    "pinyin": "baicheng",
+    "postCode": "137000",
+    "provinceId": 22
+  },
+  {
+    "cityId": 61,
+    "cityName": "延边朝鲜族自治州",
+    "image": "",
+    "locationCode": "222400",
+    "pinyin": "yanbian",
+    "postCode": "133000",
+    "provinceId": 22
+  },
+  {
+    "cityId": 948,
+    "cityName": "珲春市",
+    "image": "",
+    "locationCode": "222404",
+    "pinyin": "hunchun",
+    "postCode": "133300",
+    "provinceId": 22
+  },
+  {
+    "cityId": 62,
+    "cityName": "哈尔滨市",
+    "image": "",
+    "locationCode": "230100",
+    "pinyin": "haerbin",
+    "postCode": "150000",
+    "provinceId": 23
+  },
+  {
+    "cityId": 69,
+    "cityName": "佳木斯市",
+    "image": "",
+    "locationCode": "230800",
+    "pinyin": "jiamusi",
+    "postCode": "154000",
+    "provinceId": 23
+  },
+  {
+    "cityId": 71,
+    "cityName": "牡丹江市",
+    "image": "",
+    "locationCode": "231000",
+    "pinyin": "mudanjiang",
+    "postCode": "157000",
+    "provinceId": 23
+  },
+  {
+    "cityId": 75,
+    "cityName": "上海市",
+    "image": "http://atour-east.qiniu.yaduo.com/city/shanghai.png",
+    "locationCode": "310000",
+    "pinyin": "shanghai",
+    "postCode": "200000",
+    "provinceId": 31
+  },
+  {
+    "cityId": 77,
+    "cityName": "南京市",
+    "image": "http://atour-east.qiniu.yaduo.com/city/nanjing.png",
+    "locationCode": "320100",
+    "pinyin": "nanjing",
+    "postCode": "210000",
+    "provinceId": 32
+  },
+  {
+    "cityId": 78,
+    "cityName": "无锡市",
+    "image": "",
+    "locationCode": "320200",
+    "pinyin": "wuxi",
+    "postCode": "214000",
+    "provinceId": 32
+  },
+  {
+    "cityId": 79,
+    "cityName": "徐州市",
+    "image": "",
+    "locationCode": "320300",
+    "pinyin": "xuzhou",
+    "postCode": "221000",
+    "provinceId": 32
+  },
+  {
+    "cityId": 80,
+    "cityName": "常州市",
+    "image": "",
+    "locationCode": "320400",
+    "pinyin": "changzhou",
+    "postCode": "213000",
+    "provinceId": 32
+  },
+  {
+    "cityId": 81,
+    "cityName": "苏州市",
+    "image": "",
+    "locationCode": "320500",
+    "pinyin": "suzhou",
+    "postCode": "215000",
+    "provinceId": 32
+  },
+  {
+    "cityId": 82,
+    "cityName": "南通市",
+    "image": "",
+    "locationCode": "320600",
+    "pinyin": "nantong",
+    "postCode": "226000",
+    "provinceId": 32
+  },
+  {
+    "cityId": 83,
+    "cityName": "连云港市",
+    "image": "",
+    "locationCode": "320700",
+    "pinyin": "lianyungang",
+    "postCode": "222000",
+    "provinceId": 32
+  },
+  {
+    "cityId": 84,
+    "cityName": "淮安市",
+    "image": "",
+    "locationCode": "320800",
+    "pinyin": "huaian",
+    "postCode": "223200",
+    "provinceId": 32
+  },
+  {
+    "cityId": 85,
+    "cityName": "盐城市",
+    "image": "",
+    "locationCode": "320900",
+    "pinyin": "yancheng",
+    "postCode": "224000",
+    "provinceId": 32
+  },
+  {
+    "cityId": 86,
+    "cityName": "扬州市",
+    "image": "",
+    "locationCode": "321000",
+    "pinyin": "yangzhou",
+    "postCode": "225000",
+    "provinceId": 32
+  },
+  {
+    "cityId": 87,
+    "cityName": "镇江市",
+    "image": "",
+    "locationCode": "321100",
+    "pinyin": "zhenjiang",
+    "postCode": "212000",
+    "provinceId": 32
+  },
+  {
+    "cityId": 88,
+    "cityName": "泰州市",
+    "image": "",
+    "locationCode": "321200",
+    "pinyin": "taizhou",
+    "postCode": "225300",
+    "provinceId": 32
+  },
+  {
+    "cityId": 89,
+    "cityName": "宿迁市",
+    "image": "",
+    "locationCode": "321300",
+    "pinyin": "suqian",
+    "postCode": "223800",
+    "provinceId": 32
+  },
+  {
+    "cityId": 1113,
+    "cityName": "江阴市",
+    "image": "",
+    "locationCode": "320281",
+    "pinyin": "jiangyin",
+    "postCode": "214431",
+    "provinceId": 32
+  },
+  {
+    "cityId": 1114,
+    "cityName": "宜兴市",
+    "image": "",
+    "locationCode": "320282",
+    "pinyin": "yixing",
+    "postCode": "214200",
+    "provinceId": 32
+  },
+  {
+    "cityId": 1136,
+    "cityName": "常熟市",
+    "image": "",
+    "locationCode": "320581",
+    "pinyin": "changshu",
+    "postCode": "215500",
+    "provinceId": 32
+  },
+  {
+    "cityId": 1137,
+    "cityName": "张家港市",
+    "image": "",
+    "locationCode": "320582",
+    "pinyin": "zhangjiagang",
+    "postCode": "215600",
+    "provinceId": 32
+  },
+  {
+    "cityId": 1138,
+    "cityName": "昆山市",
+    "image": "",
+    "locationCode": "320583",
+    "pinyin": "kunshan",
+    "postCode": "215300",
+    "provinceId": 32
+  },
+  {
+    "cityId": 1139,
+    "cityName": "太仓市",
+    "image": "",
+    "locationCode": "320585",
+    "pinyin": "taicang",
+    "postCode": "215400",
+    "provinceId": 32
+  },
+  {
+    "cityId": 1174,
+    "cityName": "高邮市",
+    "image": "",
+    "locationCode": "321084",
+    "pinyin": "gaoyou",
+    "postCode": "225600",
+    "provinceId": 32
+  },
+  {
+    "cityId": 1204,
+    "cityName": "桐庐县",
+    "image": "",
+    "locationCode": "330122",
+    "pinyin": "tonglu",
+    "postCode": "311500",
+    "provinceId": 33
+  },
+  {
+    "cityId": 1205,
+    "cityName": "淳安县",
+    "image": "",
+    "locationCode": "330127",
+    "pinyin": "chunan",
+    "postCode": "311700",
+    "provinceId": 33
+  },
+  {
+    "cityId": 1214,
+    "cityName": "象山县",
+    "image": "",
+    "locationCode": "330225",
+    "pinyin": "xiangshan",
+    "postCode": "315700",
+    "provinceId": 33
+  },
+  {
+    "cityId": 1215,
+    "cityName": "宁海县",
+    "image": "",
+    "locationCode": "330226",
+    "pinyin": "ninghai",
+    "postCode": "315600",
+    "provinceId": 33
+  },
+  {
+    "cityId": 1229,
+    "cityName": "海宁市",
+    "image": "",
+    "locationCode": "330481",
+    "pinyin": "haining",
+    "postCode": "314400",
+    "provinceId": 33
+  },
+  {
+    "cityId": 1231,
+    "cityName": "桐乡市",
+    "image": "",
+    "locationCode": "330483",
+    "pinyin": "tongxiang",
+    "postCode": "314500",
+    "provinceId": 33
+  },
+  {
+    "cityId": 1233,
+    "cityName": "海盐县",
+    "image": "",
+    "locationCode": "330424",
+    "pinyin": "haiyan",
+    "postCode": "314300",
+    "provinceId": 33
+  },
+  {
+    "cityId": 1236,
+    "cityName": "德清县",
+    "image": "",
+    "locationCode": "330521",
+    "pinyin": "deqing",
+    "postCode": "313200",
+    "provinceId": 33
+  },
+  {
+    "cityId": 1238,
+    "cityName": "安吉县",
+    "image": "",
+    "locationCode": "330523",
+    "pinyin": "anji",
+    "postCode": "313300",
+    "provinceId": 33
+  },
+  {
+    "cityId": 1242,
+    "cityName": "诸暨市",
+    "image": "",
+    "locationCode": "330681",
+    "pinyin": "zhuji",
+    "postCode": "311800",
+    "provinceId": 33
+  },
+  {
+    "cityId": 1243,
+    "cityName": "嵊州市",
+    "image": "",
+    "locationCode": "330683",
+    "pinyin": "shengzhou",
+    "postCode": "312400",
+    "provinceId": 33
+  },
+  {
+    "cityId": 1248,
+    "cityName": "义乌市",
+    "image": "",
+    "locationCode": "330782",
+    "pinyin": "yiwu",
+    "postCode": "322000",
+    "provinceId": 33
+  },
+  {
+    "cityId": 90,
+    "cityName": "杭州市",
+    "image": "http://atour-east.qiniu.yaduo.com/city/hangzhou.png",
+    "locationCode": "330100",
+    "pinyin": "hangzhou",
+    "postCode": "310000",
+    "provinceId": 33
+  },
+  {
+    "cityId": 91,
+    "cityName": "宁波市",
+    "image": "",
+    "locationCode": "330200",
+    "pinyin": "ningbo",
+    "postCode": "315000",
+    "provinceId": 33
+  },
+  {
+    "cityId": 92,
+    "cityName": "温州市",
+    "image": "",
+    "locationCode": "330300",
+    "pinyin": "wenzhou",
+    "postCode": "325000",
+    "provinceId": 33
+  },
+  {
+    "cityId": 93,
+    "cityName": "嘉兴市",
+    "image": "",
+    "locationCode": "330400",
+    "pinyin": "jiaxing",
+    "postCode": "314000",
+    "provinceId": 33
+  },
+  {
+    "cityId": 94,
+    "cityName": "湖州市",
+    "image": "",
+    "locationCode": "330500",
+    "pinyin": "huzhou",
+    "postCode": "313000",
+    "provinceId": 33
+  },
+  {
+    "cityId": 95,
+    "cityName": "绍兴市",
+    "image": "",
+    "locationCode": "330600",
+    "pinyin": "shaoxing",
+    "postCode": "312000",
+    "provinceId": 33
+  },
+  {
+    "cityId": 96,
+    "cityName": "金华市",
+    "image": "",
+    "locationCode": "330700",
+    "pinyin": "jinhua",
+    "postCode": "321000",
+    "provinceId": 33
+  },
+  {
+    "cityId": 97,
+    "cityName": "衢州市",
+    "image": "",
+    "locationCode": "330800",
+    "pinyin": "quzhou",
+    "postCode": "324000",
+    "provinceId": 33
+  },
+  {
+    "cityId": 98,
+    "cityName": "舟山市",
+    "image": "",
+    "locationCode": "330900",
+    "pinyin": "zhoushan",
+    "postCode": "316000",
+    "provinceId": 33
+  },
+  {
+    "cityId": 99,
+    "cityName": "台州市",
+    "image": "",
+    "locationCode": "331000",
+    "pinyin": "taizhou",
+    "postCode": "318000",
+    "provinceId": 33
+  },
+  {
+    "cityId": 100,
+    "cityName": "丽水市",
+    "image": "",
+    "locationCode": "331100",
+    "pinyin": "lishui",
+    "postCode": "323000",
+    "provinceId": 33
+  },
+  {
+    "cityId": 101,
+    "cityName": "合肥市",
+    "image": "",
+    "locationCode": "340100",
+    "pinyin": "hefei",
+    "postCode": "230000",
+    "provinceId": 34
+  },
+  {
+    "cityId": 102,
+    "cityName": "芜湖市",
+    "image": "",
+    "locationCode": "340200",
+    "pinyin": "wuhu",
+    "postCode": "241000",
+    "provinceId": 34
+  },
+  {
+    "cityId": 103,
+    "cityName": "蚌埠市",
+    "image": "",
+    "locationCode": "340300",
+    "pinyin": "bengbu",
+    "postCode": "233000",
+    "provinceId": 34
+  },
+  {
+    "cityId": 104,
+    "cityName": "淮南市",
+    "image": "",
+    "locationCode": "340400",
+    "pinyin": "huainan",
+    "postCode": "232000",
+    "provinceId": 34
+  },
+  {
+    "cityId": 105,
+    "cityName": "马鞍山市",
+    "image": "",
+    "locationCode": "340500",
+    "pinyin": "maanshan",
+    "postCode": "243000",
+    "provinceId": 34
+  },
+  {
+    "cityId": 106,
+    "cityName": "淮北市",
+    "image": "",
+    "locationCode": "340600",
+    "pinyin": "huaibei",
+    "postCode": "235000",
+    "provinceId": 34
+  },
+  {
+    "cityId": 107,
+    "cityName": "铜陵市",
+    "image": "",
+    "locationCode": "340700",
+    "pinyin": "tongling",
+    "postCode": "244000",
+    "provinceId": 34
+  },
+  {
+    "cityId": 108,
+    "cityName": "安庆市",
+    "image": "",
+    "locationCode": "340800",
+    "pinyin": "anqing",
+    "postCode": "246000",
+    "provinceId": 34
+  },
+  {
+    "cityId": 109,
+    "cityName": "黄山市",
+    "image": "",
+    "locationCode": "341000",
+    "pinyin": "huangshan",
+    "postCode": "242700",
+    "provinceId": 34
+  },
+  {
+    "cityId": 110,
+    "cityName": "滁州市",
+    "image": "",
+    "locationCode": "341100",
+    "pinyin": "chuzhou",
+    "postCode": "239000",
+    "provinceId": 34
+  },
+  {
+    "cityId": 111,
+    "cityName": "阜阳市",
+    "image": "",
+    "locationCode": "341200",
+    "pinyin": "fuyang",
+    "postCode": "236100",
+    "provinceId": 34
+  },
+  {
+    "cityId": 112,
+    "cityName": "宿州市",
+    "image": "",
+    "locationCode": "341300",
+    "pinyin": "suzhou",
+    "postCode": "234100",
+    "provinceId": 34
+  },
+  {
+    "cityId": 114,
+    "cityName": "六安市",
+    "image": "",
+    "locationCode": "341500",
+    "pinyin": "liuan",
+    "postCode": "237000",
+    "provinceId": 34
+  },
+  {
+    "cityId": 116,
+    "cityName": "池州市",
+    "image": "",
+    "locationCode": "341700",
+    "pinyin": "chizhou",
+    "postCode": "247100",
+    "provinceId": 34
+  },
+  {
+    "cityId": 117,
+    "cityName": "宣城市",
+    "image": "",
+    "locationCode": "341800",
+    "pinyin": "xuancheng",
+    "postCode": "366000",
+    "provinceId": 34
+  },
+  {
+    "cityId": 1345,
+    "cityName": "天长市",
+    "image": "",
+    "locationCode": "341181",
+    "pinyin": "tianchang",
+    "postCode": "239300",
+    "provinceId": 34
+  },
+  {
+    "cityId": 1391,
+    "cityName": "福清市",
+    "image": "",
+    "locationCode": "350181",
+    "pinyin": "fuqing",
+    "postCode": "350300",
+    "provinceId": 35
+  },
+  {
+    "cityId": 118,
+    "cityName": "福州市",
+    "image": "",
+    "locationCode": "350100",
+    "pinyin": "fuzhou",
+    "postCode": "350000",
+    "provinceId": 35
+  },
+  {
+    "cityId": 119,
+    "cityName": "厦门市",
+    "image": "",
+    "locationCode": "350200",
+    "pinyin": "xiamen",
+    "postCode": "361000",
+    "provinceId": 35
+  },
+  {
+    "cityId": 120,
+    "cityName": "莆田市",
+    "image": "",
+    "locationCode": "350300",
+    "pinyin": "putian",
+    "postCode": "351100",
+    "provinceId": 35
+  },
+  {
+    "cityId": 121,
+    "cityName": "三明市",
+    "image": "",
+    "locationCode": "350400",
+    "pinyin": "sanming",
+    "postCode": "365000",
+    "provinceId": 35
+  },
+  {
+    "cityId": 122,
+    "cityName": "泉州市",
+    "image": "",
+    "locationCode": "350500",
+    "pinyin": "quanzhou",
+    "postCode": "362000",
+    "provinceId": 35
+  },
+  {
+    "cityId": 123,
+    "cityName": "漳州市",
+    "image": "",
+    "locationCode": "350600",
+    "pinyin": "zhangzhou",
+    "postCode": "363000",
+    "provinceId": 35
+  },
+  {
+    "cityId": 124,
+    "cityName": "南平市",
+    "image": "",
+    "locationCode": "350700",
+    "pinyin": "nanping",
+    "postCode": "353000",
+    "provinceId": 35
+  },
+  {
+    "cityId": 125,
+    "cityName": "龙岩市",
+    "image": "",
+    "locationCode": "350800",
+    "pinyin": "longyan",
+    "postCode": "364000",
+    "provinceId": 35
+  },
+  {
+    "cityId": 126,
+    "cityName": "宁德市",
+    "image": "",
+    "locationCode": "350900",
+    "pinyin": "ningde",
+    "postCode": "352100",
+    "provinceId": 35
+  },
+  {
+    "cityId": 127,
+    "cityName": "南昌市",
+    "image": "",
+    "locationCode": "360100",
+    "pinyin": "nanchang",
+    "postCode": "330000",
+    "provinceId": 36
+  },
+  {
+    "cityId": 128,
+    "cityName": "景德镇市",
+    "image": "",
+    "locationCode": "360200",
+    "pinyin": "jingdezhen",
+    "postCode": "333000",
+    "provinceId": 36
+  },
+  {
+    "cityId": 129,
+    "cityName": "萍乡市",
+    "image": "",
+    "locationCode": "360300",
+    "pinyin": "pingxiang",
+    "postCode": "337000",
+    "provinceId": 36
+  },
+  {
+    "cityId": 130,
+    "cityName": "九江市",
+    "image": "",
+    "locationCode": "360400",
+    "pinyin": "jiujiang",
+    "postCode": "332000",
+    "provinceId": 36
+  },
+  {
+    "cityId": 131,
+    "cityName": "新余市",
+    "image": "",
+    "locationCode": "360500",
+    "pinyin": "xinyu",
+    "postCode": "338000",
+    "provinceId": 36
+  },
+  {
+    "cityId": 133,
+    "cityName": "赣州市",
+    "image": "",
+    "locationCode": "360700",
+    "pinyin": "ganzhou",
+    "postCode": "341000",
+    "provinceId": 36
+  },
+  {
+    "cityId": 135,
+    "cityName": "宜春市",
+    "image": "",
+    "locationCode": "360900",
+    "pinyin": "yichun",
+    "postCode": "336000",
+    "provinceId": 36
+  },
+  {
+    "cityId": 136,
+    "cityName": "抚州市",
+    "image": "",
+    "locationCode": "361000",
+    "pinyin": "fuzhou",
+    "postCode": "332900",
+    "provinceId": 36
+  },
+  {
+    "cityId": 137,
+    "cityName": "上饶市",
+    "image": "",
+    "locationCode": "361100",
+    "pinyin": "shangrao",
+    "postCode": "334000",
+    "provinceId": 36
+  },
+  {
+    "cityId": 138,
+    "cityName": "济南市",
+    "image": "",
+    "locationCode": "370100",
+    "pinyin": "jinan",
+    "postCode": "250000",
+    "provinceId": 37
+  },
+  {
+    "cityId": 139,
+    "cityName": "青岛市",
+    "image": "",
+    "locationCode": "370200",
+    "pinyin": "qingdao",
+    "postCode": "266000",
+    "provinceId": 37
+  },
+  {
+    "cityId": 140,
+    "cityName": "淄博市",
+    "image": "",
+    "locationCode": "370300",
+    "pinyin": "zibo",
+    "postCode": "255000",
+    "provinceId": 37
+  },
+  {
+    "cityId": 141,
+    "cityName": "枣庄市",
+    "image": "",
+    "locationCode": "370400",
+    "pinyin": "zaozhuang",
+    "postCode": "277100",
+    "provinceId": 37
+  },
+  {
+    "cityId": 142,
+    "cityName": "东营市",
+    "image": "",
+    "locationCode": "370500",
+    "pinyin": "dongying",
+    "postCode": "257000",
+    "provinceId": 37
+  },
+  {
+    "cityId": 143,
+    "cityName": "烟台市",
+    "image": "",
+    "locationCode": "370600",
+    "pinyin": "yantai",
+    "postCode": "264000",
+    "provinceId": 37
+  },
+  {
+    "cityId": 144,
+    "cityName": "潍坊市",
+    "image": "",
+    "locationCode": "370700",
+    "pinyin": "weifang",
+    "postCode": "261000",
+    "provinceId": 37
+  },
+  {
+    "cityId": 145,
+    "cityName": "济宁市",
+    "image": "",
+    "locationCode": "370800",
+    "pinyin": "jining",
+    "postCode": "272100",
+    "provinceId": 37
+  },
+  {
+    "cityId": 146,
+    "cityName": "泰安市",
+    "image": "",
+    "locationCode": "370900",
+    "pinyin": "taian",
+    "postCode": "271000",
+    "provinceId": 37
+  },
+  {
+    "cityId": 147,
+    "cityName": "威海市",
+    "image": "",
+    "locationCode": "371000",
+    "pinyin": "weihai",
+    "postCode": "265700",
+    "provinceId": 37
+  },
+  {
+    "cityId": 148,
+    "cityName": "日照市",
+    "image": "",
+    "locationCode": "371100",
+    "pinyin": "rizhao",
+    "postCode": "276800",
+    "provinceId": 37
+  },
+  {
+    "cityId": 150,
+    "cityName": "临沂市",
+    "image": "",
+    "locationCode": "371300",
+    "pinyin": "linyi",
+    "postCode": "276000",
+    "provinceId": 37
+  },
+  {
+    "cityId": 151,
+    "cityName": "德州市",
+    "image": "",
+    "locationCode": "371400",
+    "pinyin": "dezhou",
+    "postCode": "253000",
+    "provinceId": 37
+  },
+  {
+    "cityId": 152,
+    "cityName": "聊城市",
+    "image": "",
+    "locationCode": "371500",
+    "pinyin": "liaocheng",
+    "postCode": "252000",
+    "provinceId": 37
+  },
+  {
+    "cityId": 153,
+    "cityName": "滨州市",
+    "image": "",
+    "locationCode": "371600",
+    "pinyin": "binzhou",
+    "postCode": "256600",
+    "provinceId": 37
+  },
+  {
+    "cityId": 154,
+    "cityName": "菏泽市",
+    "image": "",
+    "locationCode": "371700",
+    "pinyin": "heze",
+    "postCode": "255000",
+    "provinceId": 37
+  },
+  {
+    "cityId": 155,
+    "cityName": "郑州市",
+    "image": "",
+    "locationCode": "410100",
+    "pinyin": "zhengzhou",
+    "postCode": "450000",
+    "provinceId": 41
+  },
+  {
+    "cityId": 156,
+    "cityName": "开封市",
+    "image": "",
+    "locationCode": "410200",
+    "pinyin": "kaifeng",
+    "postCode": "475000",
+    "provinceId": 41
+  },
+  {
+    "cityId": 157,
+    "cityName": "洛阳市",
+    "image": "",
+    "locationCode": "410300",
+    "pinyin": "luoyang",
+    "postCode": "471000",
+    "provinceId": 41
+  },
+  {
+    "cityId": 159,
+    "cityName": "安阳市",
+    "image": "",
+    "locationCode": "410500",
+    "pinyin": "anyang",
+    "postCode": "454900",
+    "provinceId": 41
+  },
+  {
+    "cityId": 161,
+    "cityName": "新乡市",
+    "image": "",
+    "locationCode": "410700",
+    "pinyin": "xinxiang",
+    "postCode": "453000",
+    "provinceId": 41
+  },
+  {
+    "cityId": 163,
+    "cityName": "濮阳市",
+    "image": "",
+    "locationCode": "410900",
+    "pinyin": "puyang",
+    "postCode": "457000",
+    "provinceId": 41
+  },
+  {
+    "cityId": 164,
+    "cityName": "许昌市",
+    "image": "",
+    "locationCode": "411000",
+    "pinyin": "xuchuang",
+    "postCode": "461000",
+    "provinceId": 41
+  },
+  {
+    "cityId": 167,
+    "cityName": "南阳市",
+    "image": "",
+    "locationCode": "411300",
+    "pinyin": "nanyang",
+    "postCode": "473000",
+    "provinceId": 41
+  },
+  {
+    "cityId": 168,
+    "cityName": "商丘市",
+    "image": "",
+    "locationCode": "411400",
+    "pinyin": "shangqiu",
+    "postCode": "476000",
+    "provinceId": 41
+  },
+  {
+    "cityId": 169,
+    "cityName": "信阳市",
+    "image": "",
+    "locationCode": "411500",
+    "pinyin": "xinyang",
+    "postCode": "464000",
+    "provinceId": 41
+  },
+  {
+    "cityId": 172,
+    "cityName": "武汉市",
+    "image": "",
+    "locationCode": "420100",
+    "pinyin": "wuhan",
+    "postCode": "430000",
+    "provinceId": 42
+  },
+  {
+    "cityId": 173,
+    "cityName": "黄石市",
+    "image": "",
+    "locationCode": "420200",
+    "pinyin": "huangshi",
+    "postCode": "435000",
+    "provinceId": 42
+  },
+  {
+    "cityId": 174,
+    "cityName": "十堰市",
+    "image": "",
+    "locationCode": "420300",
+    "pinyin": "shiyan",
+    "postCode": "442000",
+    "provinceId": 42
+  },
+  {
+    "cityId": 175,
+    "cityName": "宜昌市",
+    "image": "",
+    "locationCode": "420500",
+    "pinyin": "yichang",
+    "postCode": "443000",
+    "provinceId": 42
+  },
+  {
+    "cityId": 176,
+    "cityName": "襄阳市",
+    "image": "",
+    "locationCode": "420600",
+    "pinyin": "xiangyang",
+    "postCode": "441000",
+    "provinceId": 42
+  },
+  {
+    "cityId": 180,
+    "cityName": "荆州市",
+    "image": "",
+    "locationCode": "421000",
+    "pinyin": "jingzhou",
+    "postCode": "434000",
+    "provinceId": 42
+  },
+  {
+    "cityId": 181,
+    "cityName": "黄冈市",
+    "image": "",
+    "locationCode": "421100",
+    "pinyin": "huanggang",
+    "postCode": "438000",
+    "provinceId": 42
+  },
+  {
+    "cityId": 1964,
+    "cityName": "仙桃市",
+    "image": "",
+    "locationCode": "429004",
+    "pinyin": "xiantao",
+    "postCode": "433000",
+    "provinceId": 42
+  },
+  {
+    "cityId": 1974,
+    "cityName": "浏阳市",
+    "image": "",
+    "locationCode": "430181",
+    "pinyin": "liuyang",
+    "postCode": "410300",
+    "provinceId": 43
+  },
+  {
+    "cityId": 185,
+    "cityName": "长沙市",
+    "image": "",
+    "locationCode": "430100",
+    "pinyin": "changsha",
+    "postCode": "410000",
+    "provinceId": 43
+  },
+  {
+    "cityId": 186,
+    "cityName": "株洲市",
+    "image": "",
+    "locationCode": "430200",
+    "pinyin": "zhuzhou",
+    "postCode": "412000",
+    "provinceId": 43
+  },
+  {
+    "cityId": 188,
+    "cityName": "衡阳市",
+    "image": "",
+    "locationCode": "430400",
+    "pinyin": "hengyang",
+    "postCode": "421000",
+    "provinceId": 43
+  },
+  {
+    "cityId": 192,
+    "cityName": "张家界市",
+    "image": "",
+    "locationCode": "430800",
+    "pinyin": "zhangjiajie",
+    "postCode": "427000",
+    "provinceId": 43
+  },
+  {
+    "cityId": 194,
+    "cityName": "郴州市",
+    "image": "",
+    "locationCode": "431000",
+    "pinyin": "chenzhou",
+    "postCode": "423000",
+    "provinceId": 43
+  },
+  {
+    "cityId": 196,
+    "cityName": "怀化市",
+    "image": "",
+    "locationCode": "431200",
+    "pinyin": "huaihua",
+    "postCode": "418000",
+    "provinceId": 43
+  },
+  {
+    "cityId": 198,
+    "cityName": "湘西土家族苗族自治州",
+    "image": "",
+    "locationCode": "433100",
+    "pinyin": "xiangxi",
+    "postCode": "416000",
+    "provinceId": 43
+  },
+  {
+    "cityId": 199,
+    "cityName": "广州市",
+    "image": "http://atour-east.qiniu.yaduo.com/city/guangzhou.png",
+    "locationCode": "440100",
+    "pinyin": "guangzhou",
+    "postCode": "510000",
+    "provinceId": 44
+  },
+  {
+    "cityId": 200,
+    "cityName": "韶关市",
+    "image": "",
+    "locationCode": "440200",
+    "pinyin": "shaoguan",
+    "postCode": "521000",
+    "provinceId": 44
+  },
+  {
+    "cityId": 201,
+    "cityName": "深圳市",
+    "image": "http://atour-east.qiniu.yaduo.com/city/shenzhen.png",
+    "locationCode": "440300",
+    "pinyin": "shenzhen",
+    "postCode": "518000",
+    "provinceId": 44
+  },
+  {
+    "cityId": 202,
+    "cityName": "珠海市",
+    "image": "",
+    "locationCode": "440400",
+    "pinyin": "zhuhai",
+    "postCode": "519000",
+    "provinceId": 44
+  },
+  {
+    "cityId": 203,
+    "cityName": "汕头市",
+    "image": "",
+    "locationCode": "440500",
+    "pinyin": "shantou",
+    "postCode": "515000",
+    "provinceId": 44
+  },
+  {
+    "cityId": 204,
+    "cityName": "佛山市",
+    "image": "",
+    "locationCode": "440600",
+    "pinyin": "foshan",
+    "postCode": "528000",
+    "provinceId": 44
+  },
+  {
+    "cityId": 205,
+    "cityName": "江门市",
+    "image": "",
+    "locationCode": "440700",
+    "pinyin": "jiangmen",
+    "postCode": "529000",
+    "provinceId": 44
+  },
+  {
+    "cityId": 206,
+    "cityName": "湛江市",
+    "image": "",
+    "locationCode": "440800",
+    "pinyin": "zhanjiang",
+    "postCode": "524000",
+    "provinceId": 44
+  },
+  {
+    "cityId": 207,
+    "cityName": "茂名市",
+    "image": "",
+    "locationCode": "440900",
+    "pinyin": "maoming",
+    "postCode": "525000",
+    "provinceId": 44
+  },
+  {
+    "cityId": 208,
+    "cityName": "肇庆市",
+    "image": "",
+    "locationCode": "441200",
+    "pinyin": "zhaoqing",
+    "postCode": "526000",
+    "provinceId": 44
+  },
+  {
+    "cityId": 209,
+    "cityName": "惠州市",
+    "image": "",
+    "locationCode": "441300",
+    "pinyin": "huizhou",
+    "postCode": "516000",
+    "provinceId": 44
+  },
+  {
+    "cityId": 210,
+    "cityName": "梅州市",
+    "image": "",
+    "locationCode": "441400",
+    "pinyin": "meizhou",
+    "postCode": "514000",
+    "provinceId": 44
+  },
+  {
+    "cityId": 211,
+    "cityName": "汕尾市",
+    "image": "",
+    "locationCode": "441500",
+    "pinyin": "shanwei",
+    "postCode": "516600",
+    "provinceId": 44
+  },
+  {
+    "cityId": 213,
+    "cityName": "阳江市",
+    "image": "",
+    "locationCode": "441700",
+    "pinyin": "yangjiang",
+    "postCode": "529500",
+    "provinceId": 44
+  },
+  {
+    "cityId": 214,
+    "cityName": "清远市",
+    "image": "",
+    "locationCode": "441800",
+    "pinyin": "qingyuan",
+    "postCode": "511500",
+    "provinceId": 44
+  },
+  {
+    "cityId": 215,
+    "cityName": "东莞市",
+    "image": "",
+    "locationCode": "441900",
+    "pinyin": "dongguan",
+    "postCode": "511700",
+    "provinceId": 44
+  },
+  {
+    "cityId": 216,
+    "cityName": "中山市",
+    "image": "",
+    "locationCode": "442000",
+    "pinyin": "zhongshan",
+    "postCode": "528400",
+    "provinceId": 44
+  },
+  {
+    "cityId": 217,
+    "cityName": "潮州市",
+    "image": "",
+    "locationCode": "445100",
+    "pinyin": "chaozhou",
+    "postCode": "515600",
+    "provinceId": 44
+  },
+  {
+    "cityId": 218,
+    "cityName": "揭阳市",
+    "image": "",
+    "locationCode": "445200",
+    "pinyin": "jieyang",
+    "postCode": "522000",
+    "provinceId": 44
+  },
+  {
+    "cityId": 219,
+    "cityName": "云浮市",
+    "image": "",
+    "locationCode": "445300",
+    "pinyin": "yunfu",
+    "postCode": "527300",
+    "provinceId": 44
+  },
+  {
+    "cityId": 2203,
+    "cityName": "普宁市",
+    "image": "",
+    "locationCode": "445281",
+    "pinyin": "puning",
+    "postCode": "515300",
+    "provinceId": 44
+  },
+  {
+    "cityId": 220,
+    "cityName": "南宁市",
+    "image": "",
+    "locationCode": "450100",
+    "pinyin": "nanning",
+    "postCode": "530000",
+    "provinceId": 45
+  },
+  {
+    "cityId": 222,
+    "cityName": "桂林市",
+    "image": "",
+    "locationCode": "450300",
+    "pinyin": "guilin",
+    "postCode": "541000",
+    "provinceId": 45
+  },
+  {
+    "cityId": 224,
+    "cityName": "北海市",
+    "image": "",
+    "locationCode": "450500",
+    "pinyin": "beihai",
+    "postCode": "536000",
+    "provinceId": 45
+  },
+  {
+    "cityId": 225,
+    "cityName": "防城港市",
+    "image": "",
+    "locationCode": "450600",
+    "pinyin": "fangchenggang",
+    "postCode": "538000",
+    "provinceId": 45
+  },
+  {
+    "cityId": 234,
+    "cityName": "海口市",
+    "image": "",
+    "locationCode": "460100",
+    "pinyin": "haikou",
+    "postCode": "570000",
+    "provinceId": 46
+  },
+  {
+    "cityId": 235,
+    "cityName": "三亚市",
+    "image": "",
+    "locationCode": "460200",
+    "pinyin": "sanya",
+    "postCode": "572000",
+    "provinceId": 46
+  },
+  {
+    "cityId": 2333,
+    "cityName": "琼海市",
+    "image": "",
+    "locationCode": "469002",
+    "pinyin": "qionghai",
+    "postCode": "571400",
+    "provinceId": 46
+  },
+  {
+    "cityId": 2336,
+    "cityName": "东方市",
+    "image": "",
+    "locationCode": "469007",
+    "pinyin": "dongfang",
+    "postCode": "572600",
+    "provinceId": 46
+  },
+  {
+    "cityId": 236,
+    "cityName": "重庆市",
+    "image": "",
+    "locationCode": "500000",
+    "pinyin": "chongqing",
+    "postCode": "400000",
+    "provinceId": 50
+  },
+  {
+    "cityId": 238,
+    "cityName": "成都市",
+    "image": "http://atour-east.qiniu.yaduo.com/city/chengdu.png",
+    "locationCode": "510100",
+    "pinyin": "chengdu",
+    "postCode": "610000",
+    "provinceId": 51
+  },
+  {
+    "cityId": 239,
+    "cityName": "自贡市",
+    "image": "",
+    "locationCode": "510300",
+    "pinyin": "zigong",
+    "postCode": "643000",
+    "provinceId": 51
+  },
+  {
+    "cityId": 240,
+    "cityName": "攀枝花市",
+    "image": "",
+    "locationCode": "510400",
+    "pinyin": "panzhihua",
+    "postCode": "617000",
+    "provinceId": 51
+  },
+  {
+    "cityId": 241,
+    "cityName": "泸州市",
+    "image": "",
+    "locationCode": "510500",
+    "pinyin": "luzhou",
+    "postCode": "646100",
+    "provinceId": 51
+  },
+  {
+    "cityId": 242,
+    "cityName": "德阳市",
+    "image": "",
+    "locationCode": "510600",
+    "pinyin": "deyang",
+    "postCode": "618000",
+    "provinceId": 51
+  },
+  {
+    "cityId": 243,
+    "cityName": "绵阳市",
+    "image": "",
+    "locationCode": "510700",
+    "pinyin": "mianyang",
+    "postCode": "621000",
+    "provinceId": 51
+  },
+  {
+    "cityId": 246,
+    "cityName": "内江市",
+    "image": "",
+    "locationCode": "511000",
+    "pinyin": "neijiang",
+    "postCode": "641000",
+    "provinceId": 51
+  },
+  {
+    "cityId": 247,
+    "cityName": "乐山市",
+    "image": "",
+    "locationCode": "511100",
+    "pinyin": "leshan",
+    "postCode": "614000",
+    "provinceId": 51
+  },
+  {
+    "cityId": 249,
+    "cityName": "眉山市",
+    "image": "",
+    "locationCode": "511400",
+    "pinyin": "meishan",
+    "postCode": "612100",
+    "provinceId": 51
+  },
+  {
+    "cityId": 250,
+    "cityName": "宜宾市",
+    "image": "",
+    "locationCode": "511500",
+    "pinyin": "yibin",
+    "postCode": "644000",
+    "provinceId": 51
+  },
+  {
+    "cityId": 252,
+    "cityName": "达州市",
+    "image": "",
+    "locationCode": "511700",
+    "pinyin": "dazhou",
+    "postCode": "635000",
+    "provinceId": 51
+  },
+  {
+    "cityId": 253,
+    "cityName": "雅安市",
+    "image": "",
+    "locationCode": "511800",
+    "pinyin": "yaan",
+    "postCode": "625000",
+    "provinceId": 51
+  },
+  {
+    "cityId": 2524,
+    "cityName": "九寨沟县",
+    "image": "",
+    "locationCode": "513225",
+    "pinyin": "jiuzhaigou",
+    "postCode": "623400",
+    "provinceId": 51
+  },
+  {
+    "cityId": 2532,
+    "cityName": "康定市",
+    "image": "",
+    "locationCode": "513301",
+    "pinyin": "kangding",
+    "postCode": "626000",
+    "provinceId": 51
+  },
+  {
+    "cityId": 2550,
+    "cityName": "西昌市",
+    "image": "",
+    "locationCode": "513401",
+    "pinyin": "xichang",
+    "postCode": "615000",
+    "provinceId": 51
+  },
+  {
+    "cityId": 2621,
+    "cityName": "兴义市",
+    "image": "",
+    "locationCode": "522301",
+    "pinyin": "xingyi",
+    "postCode": "562400",
+    "provinceId": 52
+  },
+  {
+    "cityId": 2629,
+    "cityName": "凯里市",
+    "image": "",
+    "locationCode": "522601",
+    "pinyin": "kaili",
+    "postCode": "556000",
+    "provinceId": 52
+  },
+  {
+    "cityId": 259,
+    "cityName": "贵阳市",
+    "image": "",
+    "locationCode": "520100",
+    "pinyin": "guiyang",
+    "postCode": "55000",
+    "provinceId": 52
+  },
+  {
+    "cityId": 260,
+    "cityName": "六盘水市",
+    "image": "",
+    "locationCode": "520200",
+    "pinyin": "liupanshui",
+    "postCode": "553000",
+    "provinceId": 52
+  },
+  {
+    "cityId": 261,
+    "cityName": "遵义市",
+    "image": "",
+    "locationCode": "520300",
+    "pinyin": "zunyi",
+    "postCode": "563000",
+    "provinceId": 52
+  },
+  {
+    "cityId": 262,
+    "cityName": "安顺市",
+    "image": "",
+    "locationCode": "520400",
+    "pinyin": "anshun",
+    "postCode": "561000",
+    "provinceId": 52
+  },
+  {
+    "cityId": 265,
+    "cityName": "毕节市",
+    "image": "",
+    "locationCode": "520500",
+    "pinyin": "bijie",
+    "postCode": "551700",
+    "provinceId": 52
+  },
+  {
+    "cityId": 267,
+    "cityName": "黔南布依族苗族自治州",
+    "image": "",
+    "locationCode": "522700",
+    "pinyin": "qiannan",
+    "postCode": "550100",
+    "provinceId": 52
+  },
+  {
+    "cityId": 268,
+    "cityName": "昆明市",
+    "image": "",
+    "locationCode": "530100",
+    "pinyin": "kunming",
+    "postCode": "650000",
+    "provinceId": 53
+  },
+  {
+    "cityId": 269,
+    "cityName": "曲靖市",
+    "image": "",
+    "locationCode": "530300",
+    "pinyin": "qujing",
+    "postCode": "655000",
+    "provinceId": 53
+  },
+  {
+    "cityId": 270,
+    "cityName": "玉溪市",
+    "image": "",
+    "locationCode": "530400",
+    "pinyin": "yuxi",
+    "postCode": "653100",
+    "provinceId": 53
+  },
+  {
+    "cityId": 271,
+    "cityName": "保山市",
+    "image": "",
+    "locationCode": "530500",
+    "pinyin": "baoshan",
+    "postCode": "678000",
+    "provinceId": 53
+  },
+  {
+    "cityId": 272,
+    "cityName": "昭通市",
+    "image": "",
+    "locationCode": "530600",
+    "pinyin": "zhaotong",
+    "postCode": "657000",
+    "provinceId": 53
+  },
+  {
+    "cityId": 273,
+    "cityName": "丽江市",
+    "image": "",
+    "locationCode": "530700",
+    "pinyin": "lijiang",
+    "postCode": "674100",
+    "provinceId": 53
+  },
+  {
+    "cityId": 276,
+    "cityName": "楚雄彝族自治州",
+    "image": "",
+    "locationCode": "532300",
+    "pinyin": "chuxiong",
+    "postCode": "675000",
+    "provinceId": 53
+  },
+  {
+    "cityId": 278,
+    "cityName": "文山壮族苗族自治州",
+    "image": "",
+    "locationCode": "532600",
+    "pinyin": "wenshan",
+    "postCode": "663000",
+    "provinceId": 53
+  },
+  {
+    "cityId": 279,
+    "cityName": "西双版纳傣族自治州",
+    "image": "",
+    "locationCode": "532800",
+    "pinyin": "xishuangbanna",
+    "postCode": "666200",
+    "provinceId": 53
+  },
+  {
+    "cityId": 283,
+    "cityName": "迪庆藏族自治州",
+    "image": "",
+    "locationCode": "533400",
+    "pinyin": "diqing",
+    "postCode": "674400",
+    "provinceId": 53
+  },
+  {
+    "cityId": 2738,
+    "cityName": "蒙自市",
+    "image": "",
+    "locationCode": "532503",
+    "pinyin": "mengzi",
+    "postCode": "661101",
+    "provinceId": 53
+  },
+  {
+    "cityId": 2741,
+    "cityName": "弥勒市",
+    "image": "",
+    "locationCode": "532504",
+    "pinyin": "mile",
+    "postCode": "652300",
+    "provinceId": 53
+  },
+  {
+    "cityId": 2762,
+    "cityName": "大理市",
+    "image": "",
+    "locationCode": "532901",
+    "pinyin": "dali",
+    "postCode": "671000",
+    "provinceId": 53
+  },
+  {
+    "cityId": 2774,
+    "cityName": "芒市",
+    "image": "",
+    "locationCode": "533103",
+    "pinyin": "mangshi",
+    "postCode": "678400",
+    "provinceId": 53
+  },
+  {
+    "cityId": 2775,
+    "cityName": "瑞丽市",
+    "image": "",
+    "locationCode": "533102",
+    "pinyin": "ruili",
+    "postCode": "678600",
+    "provinceId": 53
+  },
+  {
+    "cityId": 284,
+    "cityName": "拉萨市",
+    "image": "",
+    "locationCode": "540100",
+    "pinyin": "lasa",
+    "postCode": "850000",
+    "provinceId": 54
+  },
+  {
+    "cityId": 286,
+    "cityName": "山南市",
+    "image": "",
+    "locationCode": "540500",
+    "pinyin": "shannan",
+    "postCode": "856000",
+    "provinceId": 54
+  },
+  {
+    "cityId": 287,
+    "cityName": "日喀则市",
+    "image": "",
+    "locationCode": "540200",
+    "pinyin": "rikaze",
+    "postCode": "857000",
+    "provinceId": 54
+  },
+  {
+    "cityId": 290,
+    "cityName": "林芝市",
+    "image": "",
+    "locationCode": "540400",
+    "pinyin": "linzhi",
+    "postCode": "860100",
+    "provinceId": 54
+  },
+  {
+    "cityId": 291,
+    "cityName": "西安市",
+    "image": "http://atour-east.qiniu.yaduo.com/city/xian.png",
+    "locationCode": "610100",
+    "pinyin": "xian",
+    "postCode": "710000",
+    "provinceId": 61
+  },
+  {
+    "cityId": 293,
+    "cityName": "宝鸡市",
+    "image": "",
+    "locationCode": "610300",
+    "pinyin": "baoji",
+    "postCode": "721000",
+    "provinceId": 61
+  },
+  {
+    "cityId": 296,
+    "cityName": "延安市",
+    "image": "",
+    "locationCode": "610600",
+    "pinyin": "yanan",
+    "postCode": "716000",
+    "provinceId": 61
+  },
+  {
+    "cityId": 298,
+    "cityName": "榆林市",
+    "image": "",
+    "locationCode": "610800",
+    "pinyin": "yulin",
+    "postCode": "719000",
+    "provinceId": 61
+  },
+  {
+    "cityId": 301,
+    "cityName": "兰州市",
+    "image": "",
+    "locationCode": "620100",
+    "pinyin": "lanzhou",
+    "postCode": "730000",
+    "provinceId": 62
+  },
+  {
+    "cityId": 307,
+    "cityName": "张掖市",
+    "image": "",
+    "locationCode": "620700",
+    "pinyin": "zhangye",
+    "postCode": "734000",
+    "provinceId": 62
+  },
+  {
+    "cityId": 309,
+    "cityName": "酒泉市",
+    "image": "",
+    "locationCode": "620900",
+    "pinyin": "jiuquan",
+    "postCode": "735000",
+    "provinceId": 62
+  },
+  {
+    "cityId": 315,
+    "cityName": "西宁市",
+    "image": "",
+    "locationCode": "630100",
+    "pinyin": "xining",
+    "postCode": "810000",
+    "provinceId": 63
+  },
+  {
+    "cityId": 3097,
+    "cityName": "格尔木市",
+    "image": "",
+    "locationCode": "632801",
+    "pinyin": "geermu",
+    "postCode": "816000",
+    "provinceId": 63
+  },
+  {
+    "cityId": 323,
+    "cityName": "银川市",
+    "image": "",
+    "locationCode": "640100",
+    "pinyin": "yinchuan",
+    "postCode": "750000",
+    "provinceId": 64
+  },
+  {
+    "cityId": 326,
+    "cityName": "固原市",
+    "image": "",
+    "locationCode": "640400",
+    "pinyin": "guyuan",
+    "postCode": "756000",
+    "provinceId": 64
+  },
+  {
+    "cityId": 327,
+    "cityName": "中卫市",
+    "image": "",
+    "locationCode": "640500",
+    "pinyin": "zhongwei",
+    "postCode": "751700",
+    "provinceId": 64
+  },
+  {
+    "cityId": 328,
+    "cityName": "乌鲁木齐市",
+    "image": "",
+    "locationCode": "650100",
+    "pinyin": "wulumuqi",
+    "postCode": "830000",
+    "provinceId": 65
+  },
+  {
+    "cityId": 329,
+    "cityName": "克拉玛依市",
+    "image": "",
+    "locationCode": "650200",
+    "pinyin": "kelamayi",
+    "postCode": "834000",
+    "provinceId": 65
+  },
+  {
+    "cityId": 330,
+    "cityName": "吐鲁番市",
+    "image": "",
+    "locationCode": "650400",
+    "pinyin": "tulufan",
+    "postCode": "838000",
+    "provinceId": 65
+  },
+  {
+    "cityId": 331,
+    "cityName": "哈密市",
+    "image": "",
+    "locationCode": "650500",
+    "pinyin": "hami",
+    "postCode": "839000",
+    "provinceId": 65
+  },
+  {
+    "cityId": 333,
+    "cityName": "博尔塔拉蒙古自治州",
+    "image": "",
+    "locationCode": "652700",
+    "pinyin": "boertala",
+    "postCode": "833400",
+    "provinceId": 65
+  },
+  {
+    "cityId": 337,
+    "cityName": "喀什地区",
+    "image": "",
+    "locationCode": "653100",
+    "pinyin": "kashi",
+    "postCode": "844000",
+    "provinceId": 65
+  },
+  {
+    "cityId": 339,
+    "cityName": "伊犁哈萨克自治州",
+    "image": "",
+    "locationCode": "654000",
+    "pinyin": "yili",
+    "postCode": "833200",
+    "provinceId": 65
+  },
+  {
+    "cityId": 366,
+    "cityName": "石河子市",
+    "image": "",
+    "locationCode": "659001",
+    "pinyin": "shihezi",
+    "postCode": "832000",
+    "provinceId": 65
+  },
+  {
+    "cityId": 3143,
+    "cityName": "阿克苏市",
+    "image": "",
+    "locationCode": "652901",
+    "pinyin": "akesu",
+    "postCode": "843000",
+    "provinceId": 65
+  },
+  {
+    "cityId": 3145,
+    "cityName": "库车市",
+    "image": "",
+    "locationCode": "652923",
+    "pinyin": "kuche",
+    "postCode": "842000",
+    "provinceId": 65
+  },
+  {
+    "cityId": 3164,
+    "cityName": "和田市",
+    "image": "",
+    "locationCode": "653201",
+    "pinyin": "hetian",
+    "postCode": "848000",
+    "provinceId": 65
+  },
+  {
+    "cityId": 3183,
+    "cityName": "库尔勒市",
+    "image": "",
+    "locationCode": "652801",
+    "pinyin": "kuerle",
+    "postCode": "841000",
+    "provinceId": 65
+  },
+  {
+    "cityId": 3214,
+    "cityName": "阿勒泰市",
+    "image": "",
+    "locationCode": "654301",
+    "pinyin": "aletai",
+    "postCode": "836500",
+    "provinceId": 65
+  }
+]

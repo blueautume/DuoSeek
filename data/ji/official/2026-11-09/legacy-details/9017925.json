@@ -1,0 +1,25 @@
+{
+  "hotelId": "9017925",
+  "success": true,
+  "hotel": {
+    "hotelId": "9017925",
+    "hotelName": "全季成都宽窄巷子中心酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "十二桥路七号(地铁2号线通惠门站E口，地铁4号线宽窄巷子站D口)(二号线通惠门地铁站E口前行150米，地铁4号线D口直线距离400米)",
+    "lat": 30.6635,
+    "lon": 104.046,
+    "phones": [
+      "028-81585888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

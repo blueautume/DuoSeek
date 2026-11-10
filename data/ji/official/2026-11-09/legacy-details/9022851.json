@@ -1,0 +1,23 @@
+{
+  "hotelId": "9022851",
+  "success": true,
+  "hotel": {
+    "hotelId": "9022851",
+    "hotelName": "全季-安徽黄山黄山北大门店项目",
+    "hotelStyle": 2,
+    "cityId": "3410",
+    "cityName": "黄山",
+    "hotelAddress": "北海南路鼎盛-裕轩花园B幢601号1层、5/6/7层",
+    "lat": 30.288535,
+    "lon": 118.136415,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

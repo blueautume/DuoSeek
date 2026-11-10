@@ -1,0 +1,99 @@
+{
+  "city": {
+    "cityId": "152900",
+    "cityName": "阿拉善盟",
+    "cityNameCn": "阿拉善盟",
+    "cityType": "cities",
+    "disPlayName": "阿拉善盟",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "内蒙古自治区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "hotels": [
+    {
+      "hotelId": "9032049",
+      "hotelName": "全季阿拉善盟贺兰路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "152900",
+      "cityName": "阿拉善盟",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "巴彦浩特镇学苑社区华都宾馆综合商业楼1层部分、2层部分、3-5层(内蒙古阿拉善从容集团有限责任公司南门对面)",
+      "hotelAddressShort": "巴彦浩特镇学苑社区华都宾馆综合商业楼1层部分、2层部分、3-5层",
+      "lat": 38.828607,
+      "lon": 105.717491,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 7, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9038630",
+      "hotelName": "全季阿拉善盟额济纳胡杨林酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "152900",
+      "cityName": "阿拉善盟",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "达来呼布镇额济纳旗一完小校区南胡杨街2号1栋103号1层局部、2-4层(内蒙古自治区阿拉善盟额济纳旗达来呼布镇胡杨街2号1栋103)",
+      "hotelAddressShort": "达来呼布镇额济纳旗一完小校区南胡杨街2号1栋103号1层局部、2-4层",
+      "lat": 41.962947,
+      "lon": 101.069087,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 7, 2026 12:00:00 AM"
+    },
+    {
+      "hotelId": "9014359",
+      "hotelName": "全季阿拉善盟行政公署酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "152900",
+      "cityName": "阿拉善盟",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "巴彦浩特镇额鲁特大街14号（方大银行隔壁）(1、距离军分区50米；\n2、距离阿拉善博物馆300米；\n3、距离中国工商银行，蒙商银行200米；)",
+      "hotelAddressShort": "巴彦浩特镇额鲁特大街14号（方大银行隔壁）",
+      "lat": 38.848474,
+      "lon": 105.717754,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Aug 18, 2022 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3,
+      "newUniqueRows": 3,
+      "wrongBrandIds": [],
+      "tryToFind": false,
+      "tryDistance": 0
+    }
+  ],
+  "reportedTotal": 3,
+  "reportedTotals": [
+    3
+  ],
+  "uniqueHotelCount": 3,
+  "pageCount": 1,
+  "elapsedSeconds": 4.04
+}

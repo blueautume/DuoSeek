@@ -1,0 +1,23 @@
+{
+  "hotelId": "9022511",
+  "success": true,
+  "hotel": {
+    "hotelId": "9022511",
+    "hotelName": "全季-四川甘孜康定全季新都桥项目",
+    "hotelStyle": 2,
+    "cityId": "5133",
+    "cityName": "甘孜州",
+    "hotelAddress": "新都桥镇（新都桥风情小镇）20栋1楼部分、2-6楼全部",
+    "lat": 30.03273,
+    "lon": 101.5139,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

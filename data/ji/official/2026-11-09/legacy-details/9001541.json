@@ -1,0 +1,25 @@
+{
+  "hotelId": "9001541",
+  "success": true,
+  "hotel": {
+    "hotelId": "9001541",
+    "hotelName": "全季北京总部基地酒店",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "丰台区科学城中核路10号1幢1-6层(北京市丰台区科学城中核路10号1幢1-6层)",
+    "lat": 39.8315,
+    "lon": 116.281,
+    "phones": [
+      "010-83690305"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

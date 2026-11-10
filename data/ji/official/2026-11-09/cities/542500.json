@@ -1,0 +1,59 @@
+{
+  "city": {
+    "cityId": "542500",
+    "cityName": "阿里地区",
+    "cityNameCn": "阿里地区",
+    "cityType": "cities",
+    "disPlayName": "阿里地区",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "西藏自治区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "hotels": [
+    {
+      "hotelId": "9025035",
+      "hotelName": "全季阿里改则县酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "542500",
+      "cityName": "阿里地区",
+      "province": "",
+      "hotelCityArea": "阿里地区",
+      "hotelAddress": "改则镇鲁仁路东段(麻小度青花椒鱼隔壁)",
+      "hotelAddressShort": "改则镇鲁仁路东段",
+      "lat": 32.301443,
+      "lon": 84.067046,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 24, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1,
+      "newUniqueRows": 1,
+      "wrongBrandIds": [],
+      "tryToFind": false,
+      "tryDistance": 0
+    }
+  ],
+  "reportedTotal": 1,
+  "reportedTotals": [
+    1
+  ],
+  "uniqueHotelCount": 1,
+  "pageCount": 1,
+  "elapsedSeconds": 3.91
+}

@@ -1,0 +1,48 @@
+[
+  {
+    "label": "documented_frontend_refresh",
+    "total": 277,
+    "pageTotal": 28,
+    "hotelCount": 10,
+    "ids": [
+      "9008762",
+      "9014143",
+      "9014783",
+      "9015303",
+      "9015379",
+      "9021366",
+      "9022364",
+      "9023147",
+      "9023917",
+      "9025785"
+    ],
+    "scope": {
+      "searchCityId": "3101",
+      "searchCityName": "上海",
+      "selectionEchoVerified": true
+    }
+  },
+  {
+    "label": "same_session_page7",
+    "total": 277,
+    "pageTotal": 28,
+    "hotelCount": 10,
+    "ids": [
+      "2018039",
+      "9011824",
+      "9009126",
+      "8915995",
+      "9010001",
+      "2017997",
+      "2016154",
+      "2005405",
+      "2004334",
+      "8000596"
+    ],
+    "scope": {
+      "searchCityId": "3101",
+      "searchCityName": "上海",
+      "selectionEchoVerified": true
+    }
+  }
+]

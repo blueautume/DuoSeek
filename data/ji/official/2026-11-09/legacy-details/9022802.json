@@ -1,0 +1,23 @@
+{
+  "hotelId": "9022802",
+  "success": true,
+  "hotel": {
+    "hotelId": "9022802",
+    "hotelName": "全季-云南西双版纳景洪凯旋景园项目",
+    "hotelStyle": 2,
+    "cityId": "5328",
+    "cityName": "西双版纳",
+    "hotelAddress": "宣慰大道107号A区4栋1层部分，2-9层全部",
+    "lat": 22.002778,
+    "lon": 100.781578,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

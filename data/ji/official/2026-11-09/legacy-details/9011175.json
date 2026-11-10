@@ -1,0 +1,25 @@
+{
+  "hotelId": "9011175",
+  "success": true,
+  "hotel": {
+    "hotelId": "9011175",
+    "hotelName": "全季蚌埠火车站酒店",
+    "hotelStyle": 2,
+    "cityId": "3403",
+    "cityName": "蚌埠",
+    "hotelAddress": "交通路199号(蚌埠市龙子湖区交通路199号东鼎名人府邸1-3号楼1-5层1号)",
+    "lat": 32.9488,
+    "lon": 117.377,
+    "phones": [
+      "0552-3829999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

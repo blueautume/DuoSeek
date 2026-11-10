@@ -1,0 +1,25 @@
+{
+  "hotelId": "9002691",
+  "success": true,
+  "hotel": {
+    "hotelId": "9002691",
+    "hotelName": "全季上海浦东机场祝桥酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "秋亭路136弄127号(镇秋亭路136弄127号)",
+    "lat": 31.098891,
+    "lon": 121.766033,
+    "phones": [
+      "021-20986811"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

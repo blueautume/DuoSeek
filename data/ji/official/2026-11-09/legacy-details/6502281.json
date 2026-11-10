@@ -1,0 +1,25 @@
+{
+  "hotelId": "6502281",
+  "success": true,
+  "hotel": {
+    "hotelId": "6502281",
+    "hotelName": "全季昆明前兴路大商汇酒店",
+    "hotelStyle": 2,
+    "cityId": "5301",
+    "cityName": "昆明",
+    "hotelAddress": "西山区前兴路289号2号楼（儿童医院对面）(儿童医院对面)",
+    "lat": 24.9901,
+    "lon": 102.706,
+    "phones": [
+      "0871-68119979"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "2017025",
+  "success": true,
+  "hotel": {
+    "hotelId": "2017025",
+    "hotelName": "全季上海虹桥国展中心徐泾北城酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "青浦区徐乐路99弄(距离地铁17号线1000米步行10分钟，奥特莱斯2公里开车5分钟)(虹桥枢纽周边)",
+    "lat": 31.169,
+    "lon": 121.244,
+    "phones": [
+      "021-39888000"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "6505001",
+  "success": true,
+  "hotel": {
+    "hotelId": "6505001",
+    "hotelName": "全季昆明南站涌鑫哈佛中心酒店",
+    "hotelStyle": 2,
+    "cityId": "5301",
+    "cityName": "昆明",
+    "hotelAddress": "呈贡区涌鑫哈佛中心7-2栋一楼(韶光街与谊康南路交汇处，沐春园小区对面。酒店距离地铁1号线、4号线联大街站600米（步行约5分钟），距离昆明高铁南站仅4公里，酒店周边环绕着云南师范大学呈贡校区、昆明理工大学呈贡校区、云南艺术学院、云南交通职业技术学院呈贡校区、法国IPAG高等商学院、云南民族大学呈贡校区。)",
+    "lat": 24.857,
+    "lon": 102.84,
+    "phones": [
+      "0871-68513598"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

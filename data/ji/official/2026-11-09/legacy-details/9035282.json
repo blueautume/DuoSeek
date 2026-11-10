@@ -1,0 +1,23 @@
+{
+  "hotelId": "9035282",
+  "success": false,
+  "hotel": {
+    "hotelId": "9035282",
+    "hotelName": "全季上海虹桥机场国家会展中心酒店",
+    "hotelStyle": 2,
+    "cityId": null,
+    "cityName": "上海",
+    "hotelAddress": "虹桥机场2号航站楼北出发层9号门向西50米处(虹桥T2航站楼3F北出发层9号门西50米可进入酒店接待厅区域，可乘坐申虹国际大厦电梯至5楼大堂)",
+    "lat": 31.194236,
+    "lon": 121.324094,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

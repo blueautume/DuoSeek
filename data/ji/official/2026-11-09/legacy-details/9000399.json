@@ -1,0 +1,25 @@
+{
+  "hotelId": "9000399",
+  "success": true,
+  "hotel": {
+    "hotelId": "9000399",
+    "hotelName": "全季六安金寨梅山湖路酒店",
+    "hotelStyle": 2,
+    "cityId": "341524",
+    "cityName": "金寨县(六安)",
+    "hotelAddress": "金寨县梅山镇江店梅山湖路334号(莲花路与梅山湖路交口向北300米 美自然大厦)",
+    "lat": 31.7273,
+    "lon": 115.942,
+    "phones": [
+      "0564-7760999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

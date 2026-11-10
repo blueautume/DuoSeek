@@ -1,0 +1,25 @@
+{
+  "hotelId": "1000153",
+  "success": true,
+  "hotel": {
+    "hotelId": "1000153",
+    "hotelName": "全季北京798艺术区酒店",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "北京市朝阳区大山子彩虹路6号",
+    "lat": 39.991164,
+    "lon": 116.497411,
+    "phones": [
+      "010-64388058"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

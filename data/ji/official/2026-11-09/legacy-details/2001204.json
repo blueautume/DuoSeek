@@ -1,0 +1,25 @@
+{
+  "hotelId": "2001204",
+  "success": true,
+  "hotel": {
+    "hotelId": "2001204",
+    "hotelName": "全季上海陆家嘴八佰伴酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "张杨路818号(地铁2、4、6、9号线世纪大道站12号口前行200米近崂山路路口)",
+    "lat": 31.2287,
+    "lon": 121.522,
+    "phones": [
+      "021-58355555"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

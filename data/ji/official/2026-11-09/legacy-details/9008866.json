@@ -1,0 +1,23 @@
+{
+  "hotelId": "9008866",
+  "success": true,
+  "hotel": {
+    "hotelId": "9008866",
+    "hotelName": "全季东营广饶酒店",
+    "hotelStyle": 2,
+    "cityId": "370523",
+    "cityName": "广饶(东营)",
+    "hotelAddress": "广饶县迎宾路迎宾路以北，民安路以东，正安路以西CBD领寓",
+    "lat": 37.058749,
+    "lon": 118.419197,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

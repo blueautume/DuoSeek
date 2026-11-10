@@ -1,0 +1,69 @@
+{
+  "city": {
+    "cityId": "511500",
+    "cityName": "宜宾",
+    "cityNameCn": "宜宾",
+    "cityType": "cities",
+    "disPlayName": "宜宾",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "四川省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "5115",
+    "cityName": "宜宾",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9029493",
+      "hotelName": "全季宜宾五粮液生态园XIN立方酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9024895",
+      "hotelName": "全季宜宾临港中央酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9010824",
+      "hotelName": "全季宜宾西站站前广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "6440061",
+      "hotelName": "全季宜宾西站万象天地酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 4,
+      "reportedPageTotal": 1,
+      "returnedRows": 4,
+      "searchCityId": "5115",
+      "searchCityName": "宜宾",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 4,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    4
+  ],
+  "uniqueHotelCount": 4
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "0100206",
+  "success": true,
+  "hotel": {
+    "hotelId": "0100206",
+    "hotelName": "全季呼和浩特会展中心酒店",
+    "hotelStyle": 2,
+    "cityId": "1501",
+    "cityName": "呼和浩特",
+    "hotelAddress": "腾飞南路亿利傲东国际花园北侧商务楼(酒店位于呼和浩特市赛罕区腾飞南路亿利傲东国际花园小区北侧亿利傲东商务楼；东临近内蒙古自治区政府、内蒙古自治区发改委、内蒙古自治区财政厅、内蒙古自治区电力集团；西临近中海金游城； 距白塔机场10公里，车程约20分钟；距呼和浩特火车东站9公里，车程约20分钟；)",
+    "lat": 40.8096,
+    "lon": 111.761,
+    "phones": [
+      "0471-3392666"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

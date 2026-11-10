@@ -1,0 +1,25 @@
+{
+  "hotelId": "9018754",
+  "success": true,
+  "hotel": {
+    "hotelId": "9018754",
+    "hotelName": "全季内江资中一品天下酒店",
+    "hotelStyle": 2,
+    "cityId": "511025",
+    "cityName": null,
+    "hotelAddress": "四川省内江市水南镇资州大道南二段188号(酒店位置在一品天下会客厅广场停车场入口处，好又多超市左侧。)",
+    "lat": 29.757157,
+    "lon": 104.857249,
+    "phones": [
+      "0832-0832-5981888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

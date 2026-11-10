@@ -1,0 +1,25 @@
+{
+  "hotelId": "9017479",
+  "success": true,
+  "hotel": {
+    "hotelId": "9017479",
+    "hotelName": "全季北京五棵松阜石路酒店",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "玉海园五里22号配套商业楼（玉兴园）(北京市海淀区玉海园5里22号配套商业楼)",
+    "lat": 39.9229,
+    "lon": 116.26,
+    "phones": [
+      "010-88227799"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

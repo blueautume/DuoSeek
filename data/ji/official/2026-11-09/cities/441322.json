@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "441322",
+    "cityName": "博罗县",
+    "cityNameCn": "博罗县",
+    "cityType": "cities",
+    "disPlayName": "博罗县(惠州)",
+    "domestic": true,
+    "parentCity": "惠州",
+    "provinceName": "广东省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 11.03
+}

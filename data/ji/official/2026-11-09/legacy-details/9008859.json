@@ -1,0 +1,25 @@
+{
+  "hotelId": "9008859",
+  "success": true,
+  "hotel": {
+    "hotelId": "9008859",
+    "hotelName": "全季成都新都工业区大港路酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "青白大道99号(成都市青白江区青白江大道99号15栋)",
+    "lat": 30.8116,
+    "lon": 104.257,
+    "phones": [
+      "028-65236789"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

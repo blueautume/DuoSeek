@@ -1,0 +1,25 @@
+{
+  "hotelId": "9015428",
+  "success": true,
+  "hotel": {
+    "hotelId": "9015428",
+    "hotelName": "全季滁州明光体育馆酒店",
+    "hotelStyle": 2,
+    "cityId": "3411",
+    "cityName": "滁州",
+    "hotelAddress": "汇金广场嘉山路138-1-1号(明光市体育馆北面100米)(体育路与嘉山大道交叉口，体育馆北面100米。)",
+    "lat": 32.790652,
+    "lon": 118.003488,
+    "phones": [
+      "0550-2276555"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

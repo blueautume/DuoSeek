@@ -1,0 +1,25 @@
+{
+  "hotelId": "9010378",
+  "success": true,
+  "hotel": {
+    "hotelId": "9010378",
+    "hotelName": "全季上海东靖路地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "张杨北路1933弄1号(上海市浦东新区张杨北路1933弄1号)",
+    "lat": 31.2901,
+    "lon": 121.588,
+    "phones": [
+      "021-50931115"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

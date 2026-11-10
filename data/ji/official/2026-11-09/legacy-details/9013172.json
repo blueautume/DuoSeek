@@ -1,0 +1,25 @@
+{
+  "hotelId": "9013172",
+  "success": true,
+  "hotel": {
+    "hotelId": "9013172",
+    "hotelName": "全季合肥火车南站包河工业园酒店（原华夏国际茶博城店）",
+    "hotelStyle": 2,
+    "cityId": "3401",
+    "cityName": "合肥",
+    "hotelAddress": "北京路107号南翔商务中心4幢(北京路与黄河路交口西北角（酒店大门朝黄河路）)",
+    "lat": 31.767126,
+    "lon": 117.329576,
+    "phones": [
+      "0551-63686777"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

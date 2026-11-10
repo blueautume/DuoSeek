@@ -1,0 +1,23 @@
+{
+  "hotelId": "9028910",
+  "success": false,
+  "hotel": {
+    "hotelId": "9028910",
+    "hotelName": "全季北京中关村软件园西北旺地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": null,
+    "cityName": "北京",
+    "hotelAddress": "亮甲店东路9号院1号楼1-7层（中关村壹号、中关村软件园、永丰产业园，西北旺地铁站）(紧邻北医三院、海淀妇幼；10min即达中关村软件园。)",
+    "lat": 40.050716,
+    "lon": 116.245459,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

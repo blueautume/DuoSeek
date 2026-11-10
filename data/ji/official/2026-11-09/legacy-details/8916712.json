@@ -1,0 +1,25 @@
+{
+  "hotelId": "8916712",
+  "success": true,
+  "hotel": {
+    "hotelId": "8916712",
+    "hotelName": "全季亳州市政府酒店",
+    "hotelStyle": 2,
+    "cityId": "3416",
+    "cityName": "亳州",
+    "hotelAddress": "芍花路89号路北(亳州火车站站前广场朝西500米)",
+    "lat": 33.8481,
+    "lon": 115.793,
+    "phones": [
+      "0558-8116666"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

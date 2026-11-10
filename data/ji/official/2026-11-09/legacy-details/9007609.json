@@ -1,0 +1,25 @@
+{
+  "hotelId": "9007609",
+  "success": true,
+  "hotel": {
+    "hotelId": "9007609",
+    "hotelName": "全季北京西站南路酒店",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "北京市丰台区莲花池南里26号(北京市丰台区莲花池南里26号（中铁国资大厦东门）)",
+    "lat": 39.890322,
+    "lon": 116.320486,
+    "phones": [
+      "010-51892679"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

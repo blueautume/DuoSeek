@@ -1,0 +1,99 @@
+{
+  "city": {
+    "cityId": "150100",
+    "cityName": "呼和浩特",
+    "cityNameCn": "呼和浩特",
+    "cityType": "cities",
+    "disPlayName": "呼和浩特",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "内蒙古自治区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "1501",
+    "cityName": "呼和浩特",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9015082",
+      "hotelName": "全季呼和浩特国际会展中心东站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9021345",
+      "hotelName": "全季呼和浩特大召寺酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9040940",
+      "hotelName": "全季呼和浩特摩尔城展览馆地铁站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "0100206",
+      "hotelName": "全季呼和浩特会展中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9008342",
+      "hotelName": "全季呼和浩特金桥开发区酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9000611",
+      "hotelName": "全季呼和浩特新华广场将军衙署酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9008133",
+      "hotelName": "全季呼和浩特赛罕万达广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9012856",
+      "hotelName": "全季呼和浩特金桥广场酒店（原金桥日报社酒店）",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "0100513",
+      "hotelName": "全季呼和浩特市政府东站酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 9,
+      "reportedPageTotal": 1,
+      "returnedRows": 9,
+      "searchCityId": "1501",
+      "searchCityName": "呼和浩特",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 9,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    9
+  ],
+  "uniqueHotelCount": 9
+}

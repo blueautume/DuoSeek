@@ -1,0 +1,25 @@
+{
+  "hotelId": "9005954",
+  "success": true,
+  "hotel": {
+    "hotelId": "9005954",
+    "hotelName": "全季乌兰察布维多利广场酒店",
+    "hotelStyle": 2,
+    "cityId": "1509",
+    "cityName": "乌兰察布",
+    "hotelAddress": "幸福路与民建大街交叉口西南50米",
+    "lat": 41.0373,
+    "lon": 113.125,
+    "phones": [
+      "0474-8207777"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

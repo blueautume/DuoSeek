@@ -1,0 +1,25 @@
+{
+  "hotelId": "2000026",
+  "success": true,
+  "hotel": {
+    "hotelId": "2000026",
+    "hotelName": "全季上海外滩金陵东路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "河南南路33号豫园地铁站(10/14号线:1号口/5号口）对面(10号线豫园站1号口/14号线豫园站5号口出即到)",
+    "lat": 31.22931,
+    "lon": 121.487359,
+    "phones": [
+      "021-61919978"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

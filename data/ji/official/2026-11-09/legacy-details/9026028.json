@@ -1,0 +1,23 @@
+{
+  "hotelId": "9026028",
+  "success": false,
+  "hotel": {
+    "hotelId": "9026028",
+    "hotelName": "全季阿勒泰体育公园克兰河酒店",
+    "hotelStyle": 2,
+    "cityId": "654300",
+    "cityName": "阿勒泰地区",
+    "hotelAddress": "红墩路东侧，望湖街南侧圣祥雪都汇二号楼一层部分，四至七层全部(雪都不夜城东600米，圣祥雪都汇旁边，翡翠湾小区对面)",
+    "lat": 47.811405,
+    "lon": 88.136478,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

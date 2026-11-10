@@ -1,0 +1,25 @@
+{
+  "hotelId": "3000412",
+  "success": true,
+  "hotel": {
+    "hotelId": "3000412",
+    "hotelName": "全季天津津湾广场酒店",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "天津市和平区解放北路2号(解放北路与张自忠路交口、解放桥旁)",
+    "lat": 39.131825,
+    "lon": 117.206461,
+    "phones": [
+      "022-59182666"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,46 @@
+{
+  "city": {
+    "cityId": "640400",
+    "cityName": "固原",
+    "cityNameCn": "固原",
+    "cityType": "cities",
+    "disPlayName": "固原",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "宁夏回族自治区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "640400",
+    "cityName": "固原",
+    "method": "modern_official_city_id",
+    "nameAmbiguous": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": false,
+  "hotels": [],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 0,
+      "reportedPageTotal": 0,
+      "returnedRows": 0,
+      "searchCityId": "640400",
+      "searchCityName": "固原",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 0,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    0
+  ],
+  "uniqueHotelCount": 0,
+  "coverageNote": "Explicit zero was re-read, but this modern city ID is absent from the legacy city selector; zero alone does not prove no hotels"
+}

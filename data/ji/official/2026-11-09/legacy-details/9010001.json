@@ -1,0 +1,25 @@
+{
+  "hotelId": "9010001",
+  "success": true,
+  "hotel": {
+    "hotelId": "9010001",
+    "hotelName": "全季上海宝安公路地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "宝杨路3360号(宝杨路与梅林路交叉口)",
+    "lat": 31.372569,
+    "lon": 121.433274,
+    "phones": [
+      "021-56391899"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,23 @@
+{
+  "hotelId": "9021842",
+  "success": true,
+  "hotel": {
+    "hotelId": "9021842",
+    "hotelName": "全季上海浦江五官科医院酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "浦江镇浦瑞路268号1层部分、2-3层全部",
+    "lat": 31.073019,
+    "lon": 121.49226,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

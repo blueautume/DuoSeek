@@ -1,0 +1,25 @@
+{
+  "hotelId": "6100723",
+  "success": true,
+  "hotel": {
+    "hotelId": "6100723",
+    "hotelName": "全季成都宽窄巷子西酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "清江东路186号(距离大庆路140米，靠近地铁草堂北站C出口)",
+    "lat": 30.6689,
+    "lon": 104.031,
+    "phones": [
+      "028-67672888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,23 @@
+{
+  "hotelId": "9022503",
+  "success": true,
+  "hotel": {
+    "hotelId": "9022503",
+    "hotelName": "全季-安徽宿州灵璧新国线项目",
+    "hotelStyle": 2,
+    "cityId": "341323",
+    "cityName": "灵璧",
+    "hotelAddress": "滨河大桥南，省道201东侧新国线汽车站1层部分，2-6层",
+    "lat": 33.523266,
+    "lon": 117.53281,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

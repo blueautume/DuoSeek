@@ -1,0 +1,25 @@
+{
+  "hotelId": "2306011",
+  "success": true,
+  "hotel": {
+    "hotelId": "2306011",
+    "hotelName": "全季合肥经开区大学城酒店",
+    "hotelStyle": 2,
+    "cityId": "3401",
+    "cityName": "合肥",
+    "hotelAddress": "肥西县金寨南路69号(金寨南路与汤口路交口)",
+    "lat": 31.7496,
+    "lon": 117.195,
+    "phones": [
+      "0551-62915559"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

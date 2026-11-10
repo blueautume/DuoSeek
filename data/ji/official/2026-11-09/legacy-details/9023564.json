@@ -1,0 +1,23 @@
+{
+  "hotelId": "9023564",
+  "success": true,
+  "hotel": {
+    "hotelId": "9023564",
+    "hotelName": "全季-安徽黄山屯溪老街全季项目",
+    "hotelStyle": 2,
+    "cityId": "3410",
+    "cityName": "黄山",
+    "hotelAddress": "下马路32号1-5层",
+    "lat": 29.707633,
+    "lon": 118.308595,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

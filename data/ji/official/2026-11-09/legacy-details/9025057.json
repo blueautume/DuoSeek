@@ -1,0 +1,23 @@
+{
+  "hotelId": "9025057",
+  "success": true,
+  "hotel": {
+    "hotelId": "9025057",
+    "hotelName": "全季-山东德州德城贵宾楼全季加盟项目",
+    "hotelStyle": 2,
+    "cityId": "3714",
+    "cityName": "德州",
+    "hotelAddress": "东风东路1236号交投集团东附属楼一层至四层",
+    "lat": 37.435643,
+    "lon": 116.353624,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

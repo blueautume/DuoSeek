@@ -1,0 +1,25 @@
+{
+  "hotelId": "8916077",
+  "success": true,
+  "hotel": {
+    "hotelId": "8916077",
+    "hotelName": "全季上海东明路地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "东明路1108号(地铁13号线，6号线东明路站1号出口步行300m)",
+    "lat": 31.1757,
+    "lon": 121.51,
+    "phones": [
+      "021-58589998"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

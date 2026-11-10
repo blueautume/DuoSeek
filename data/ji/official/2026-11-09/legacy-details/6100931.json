@@ -1,0 +1,25 @@
+{
+  "hotelId": "6100931",
+  "success": true,
+  "hotel": {
+    "hotelId": "6100931",
+    "hotelName": "全季成都武侯祠永丰路酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "永丰路14号(3号线衣冠庙A口沿永丰路直行200米即达，8号线永丰站A口沿永丰路直行300米即达)",
+    "lat": 30.6317,
+    "lon": 104.05,
+    "phones": [
+      "028-86259333"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

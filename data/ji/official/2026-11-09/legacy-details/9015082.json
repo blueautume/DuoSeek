@@ -1,0 +1,23 @@
+{
+  "hotelId": "9015082",
+  "success": true,
+  "hotel": {
+    "hotelId": "9015082",
+    "hotelName": "呼和浩特会展中心新店",
+    "hotelStyle": 2,
+    "cityId": "1501",
+    "cityName": "呼和浩特",
+    "hotelAddress": "呼铁中朵中心B座一层BC109、BC1010、BC1011以及15-21层全部",
+    "lat": 40.826504,
+    "lon": 111.758888,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,23 @@
+{
+  "hotelId": "9016400",
+  "success": true,
+  "hotel": {
+    "hotelId": "9016400",
+    "hotelName": "全季-亳州谯城区建投集团加盟项目",
+    "hotelStyle": 2,
+    "cityId": "3416",
+    "cityName": "亳州",
+    "hotelAddress": "老君大道东侧建投东方名府S1#综合楼一层101、102、103铺及11-18层",
+    "lat": 33.81458,
+    "lon": 115.812616,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

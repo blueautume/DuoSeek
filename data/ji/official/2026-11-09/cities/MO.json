@@ -1,0 +1,38 @@
+{
+  "city": {
+    "cityId": "MO",
+    "cityName": "澳门",
+    "cityNameCn": "澳门",
+    "cityType": "cities",
+    "disPlayName": "澳门",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "澳门特别行政区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "hotels": [],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 0,
+      "returnedRows": 0,
+      "newUniqueRows": 0,
+      "wrongBrandIds": [],
+      "tryToFind": false,
+      "tryDistance": 0
+    }
+  ],
+  "reportedTotal": 0,
+  "reportedTotals": [
+    0
+  ],
+  "uniqueHotelCount": 0,
+  "pageCount": 1,
+  "elapsedSeconds": 2.96
+}

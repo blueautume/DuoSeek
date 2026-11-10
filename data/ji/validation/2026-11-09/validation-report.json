@@ -1,0 +1,100 @@
+{
+  "date": "2026-11-09",
+  "result": "feasible_for_city_paginated_collection",
+  "nationalCollectionPerformed": false,
+  "sourceWebsite": "https://hrewards.huazhu.com/hotel",
+  "officialApiBase": "https://hweb-hotel.huazhu.com/hotels",
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "cities": [
+    {
+      "city": "上海",
+      "officialReportedTotal": 277,
+      "sampleRows": 40,
+      "samplePages": [
+        1,
+        2
+      ],
+      "pageOverlap": 0
+    },
+    {
+      "city": "北京",
+      "officialReportedTotal": 204,
+      "sampleRows": 40,
+      "samplePages": [
+        1,
+        2
+      ],
+      "pageOverlap": 0
+    },
+    {
+      "city": "成都",
+      "officialReportedTotal": 117,
+      "sampleRows": 40,
+      "samplePages": [
+        1,
+        2
+      ],
+      "pageOverlap": 0
+    }
+  ],
+  "summary": {
+    "testedCities": 3,
+    "listPages": 6,
+    "sampleHotels": 120,
+    "uniqueIds": 120,
+    "detailSamples": 6,
+    "detailPhonesPresent": 6,
+    "detailCoordinatesMatchList": 6,
+    "missingSampleCoordinates": 0
+  },
+  "requiredOutputFields": [
+    "id",
+    "name",
+    "province",
+    "city",
+    "district",
+    "address",
+    "phone",
+    "longitude",
+    "latitude"
+  ],
+  "validatedCapabilities": {
+    "anonymousPublicRequests": true,
+    "brandFilter": {
+      "hotelStyle": 2
+    },
+    "cityIndexAvailable": true,
+    "cityIndexRows": 2418,
+    "paginationWithoutOverlap": true,
+    "coordinatesAvailableOnList": true,
+    "phoneAvailableOnDetail": true,
+    "provinceAvailableFromOfficialCityIndex": true
+  },
+  "fieldMapping": {
+    "id": "list.hotelId",
+    "name": "list.hotelName",
+    "province": "cityIndex.provinceName (list.province is empty in all 120 samples)",
+    "city": "list.cityName",
+    "district": "list.hotelCityArea",
+    "address": "list.hotelAddress",
+    "phone": "detail.phones, joined by semicolon",
+    "longitude": "list.lon",
+    "latitude": "list.lat"
+  },
+  "limitations": [
+    "只验证3个城市前2页共120条及6家详情，不代表全国已采齐，也不能据此保证全国电话、坐标100%无缺失",
+    "全国搜索单次试读为空，验证成功的路径是官方城市目录逐城分页",
+    "旧版成都总数116、新版117；正式采集固定新版接口并按其totalCount核验",
+    "旧版列表明确包含筹备/即将开放预订项目，须定义营业范围并保留状态审计",
+    "官网列表province字段为空，可通过官方城市目录补齐；本次未确认新版接口的坐标系声明"
+  ],
+  "evidenceFiles": [
+    "new-api-validation.json",
+    "legacy-validation.json",
+    "sample-hotels.json"
+  ],
+  "primaryHotelDatasetChanged": false
+}

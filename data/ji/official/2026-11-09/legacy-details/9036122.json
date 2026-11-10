@@ -1,0 +1,23 @@
+{
+  "hotelId": "9036122",
+  "success": false,
+  "hotel": {
+    "hotelId": "9036122",
+    "hotelName": "全季长白山西站酒店",
+    "hotelStyle": 2,
+    "cityId": "220600",
+    "cityName": "白山",
+    "hotelAddress": "松江河大街与道路三交汇处(长白山西高铁站东南500米；华龙盛世城东南100米)",
+    "lat": 42.185325,
+    "lon": 127.482475,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "532924",
+    "cityName": "宾川县",
+    "cityNameCn": "宾川县",
+    "cityType": "cities",
+    "disPlayName": "宾川县(大理白族自治州)",
+    "domestic": true,
+    "parentCity": "大理白族自治州",
+    "provinceName": "云南省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "HTTP 418: ",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 12.4
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "9004169",
+  "success": true,
+  "hotel": {
+    "hotelId": "9004169",
+    "hotelName": "全季天津北辰区政府南仓道酒店",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "天穆镇高峰路东侧悦盛商业广场5幢",
+    "lat": 39.2097,
+    "lon": 117.159,
+    "phones": [
+      "022-58123666"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

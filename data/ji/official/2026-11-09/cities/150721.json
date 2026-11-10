@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "150721",
+    "cityName": "阿荣旗",
+    "cityNameCn": "阿荣旗",
+    "cityType": "cities",
+    "disPlayName": "阿荣旗(呼伦贝尔)",
+    "domestic": true,
+    "parentCity": "呼伦贝尔",
+    "provinceName": "内蒙古自治区",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "success": false,
+  "hotels": [],
+  "pages": [],
+  "error": "invalid literal for int() with base 10: ''",
+  "uniqueHotelCount": 0,
+  "elapsedSeconds": 2.27
+}

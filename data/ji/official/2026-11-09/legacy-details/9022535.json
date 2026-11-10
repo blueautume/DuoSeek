@@ -1,0 +1,23 @@
+{
+  "hotelId": "9022535",
+  "success": true,
+  "hotel": {
+    "hotelId": "9022535",
+    "hotelName": "全季-四川甘孜康定新都桥摄影天堂项目",
+    "hotelStyle": 2,
+    "cityId": "5133",
+    "cityName": "甘孜州",
+    "hotelAddress": "新都桥镇新一村、1-4楼全部",
+    "lat": 30.045318,
+    "lon": 101.483693,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

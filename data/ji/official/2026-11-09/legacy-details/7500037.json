@@ -1,0 +1,25 @@
+{
+  "hotelId": "7500037",
+  "success": true,
+  "hotel": {
+    "hotelId": "7500037",
+    "hotelName": "全季银川光耀中心酒店",
+    "hotelStyle": 2,
+    "cityId": "6401",
+    "cityName": "银川",
+    "hotelAddress": "宁夏回族自治区银川市兴庆区宝湖东路交永安巷光耀上城二期7号综合楼(宁夏回族自治区银川市兴庆区宝湖东路交永安巷什字南50米处)",
+    "lat": 38.4439,
+    "lon": 106.274,
+    "phones": [
+      "0951-8566777"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

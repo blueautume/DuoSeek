@@ -1,0 +1,25 @@
+{
+  "hotelId": "9000276",
+  "success": true,
+  "hotel": {
+    "hotelId": "9000276",
+    "hotelName": "全季安庆岳西温泉大道酒店",
+    "hotelStyle": 2,
+    "cityId": "340828",
+    "cityName": "岳西县",
+    "hotelAddress": "安庆市岳西县天堂镇叶畈村组(天悦湾温泉对面利霞农庄内)",
+    "lat": 30.8751,
+    "lon": 116.346,
+    "phones": [
+      "0556-8806888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

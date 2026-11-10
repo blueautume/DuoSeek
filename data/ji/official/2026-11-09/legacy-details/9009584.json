@@ -1,0 +1,25 @@
+{
+  "hotelId": "9009584",
+  "success": true,
+  "hotel": {
+    "hotelId": "9009584",
+    "hotelName": "全季南充蓬安酒店",
+    "hotelStyle": 2,
+    "cityId": "511323",
+    "cityName": "蓬安县",
+    "hotelAddress": "抚琴大道二段188号1幢(恒丰国际3号停车场入口处)",
+    "lat": 31.0158,
+    "lon": 106.426,
+    "phones": [
+      "0817-8611999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

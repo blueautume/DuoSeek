@@ -1,0 +1,25 @@
+{
+  "hotelId": "9006231",
+  "success": true,
+  "hotel": {
+    "hotelId": "9006231",
+    "hotelName": "全季昆明经开区春漫大道酒店",
+    "hotelStyle": 2,
+    "cityId": "5301",
+    "cityName": "昆明",
+    "hotelAddress": "经开区春漫大道东信中心城1栋(新经开区管委会旁)",
+    "lat": 24.9487,
+    "lon": 102.839,
+    "phones": [
+      "0871-68513568"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

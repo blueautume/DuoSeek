@@ -1,0 +1,59 @@
+{
+  "city": {
+    "cityId": "410522",
+    "cityName": "安阳县",
+    "cityNameCn": "安阳县",
+    "cityType": "cities",
+    "disPlayName": "安阳县(安阳)",
+    "domestic": true,
+    "parentCity": "安阳",
+    "provinceName": "河南省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "hotels": [
+    {
+      "hotelId": "9009134",
+      "hotelName": "全季安阳东站文明大道酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "410500",
+      "cityName": "安阳",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "文明大道安鑫苑小区10号楼(安阳市文明大道与辛安路交叉口向西50米)",
+      "hotelAddressShort": "文明大道安鑫苑小区10号楼",
+      "lat": 36.090215,
+      "lon": 114.43741,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Mar 28, 2022 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1,
+      "newUniqueRows": 1,
+      "wrongBrandIds": [],
+      "tryToFind": false,
+      "tryDistance": 0
+    }
+  ],
+  "reportedTotal": 1,
+  "reportedTotals": [
+    1
+  ],
+  "uniqueHotelCount": 1,
+  "pageCount": 1,
+  "elapsedSeconds": 3.14
+}

@@ -1,0 +1,23 @@
+{
+  "hotelId": "9023001",
+  "success": true,
+  "hotel": {
+    "hotelId": "9023001",
+    "hotelName": "全季阜阳太和万达广场酒店",
+    "hotelStyle": 2,
+    "cityId": "341222",
+    "cityName": "太和县",
+    "hotelAddress": "城关镇国泰路西侧、和安路南侧九翔瑞景城S3号楼1层局部，2层部分、3-5层整体",
+    "lat": 33.19082,
+    "lon": 115.612325,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

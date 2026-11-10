@@ -1,0 +1,25 @@
+{
+  "hotelId": "6120001",
+  "success": true,
+  "hotel": {
+    "hotelId": "6120001",
+    "hotelName": "全季成都武侯新城酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "武兴四路11号",
+    "lat": 30.626906,
+    "lon": 103.978346,
+    "phones": [
+      "028-86899222"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

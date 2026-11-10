@@ -1,0 +1,25 @@
+{
+  "hotelId": "6430001",
+  "success": true,
+  "hotel": {
+    "hotelId": "6430001",
+    "hotelName": "全季自贡酒店",
+    "hotelStyle": 2,
+    "cityId": "5103",
+    "cityName": "自贡",
+    "hotelAddress": "汇兴路515号(汇东理工学院旁)",
+    "lat": 29.3347,
+    "lon": 104.768,
+    "phones": [
+      "0813-8235555"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

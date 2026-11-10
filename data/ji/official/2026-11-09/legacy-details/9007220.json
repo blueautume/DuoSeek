@@ -1,0 +1,25 @@
+{
+  "hotelId": "9007220",
+  "success": true,
+  "hotel": {
+    "hotelId": "9007220",
+    "hotelName": "全季上海莘庄七莘路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "莘东路521号(酒店入口在莘东路和莘北路交汇处）(莘东路与莘北路交叉口处)",
+    "lat": 31.1142,
+    "lon": 121.374,
+    "phones": [
+      "021-64980555"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "2004334",
+  "success": true,
+  "hotel": {
+    "hotelId": "2004334",
+    "hotelName": "全季上海五角场市光路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "上海市杨浦区市光路635号(近8号线市光路地铁站3号口5分钟路程)",
+    "lat": 31.3212,
+    "lon": 121.525,
+    "phones": [
+      "021-58936999"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

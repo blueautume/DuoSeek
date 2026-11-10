@@ -1,0 +1,25 @@
+{
+  "hotelId": "2000236",
+  "success": true,
+  "hotel": {
+    "hotelId": "2000236",
+    "hotelName": "全季上海局门路酒店",
+    "hotelStyle": 2,
+    "cityId": "3101",
+    "cityName": "上海",
+    "hotelAddress": "局门路541-3(靠近局门路瞿溪路交叉路口)",
+    "lat": 31.2014,
+    "lon": 121.483,
+    "phones": [
+      "021-63877778"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

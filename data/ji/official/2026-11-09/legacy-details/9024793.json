@@ -1,0 +1,23 @@
+{
+  "hotelId": "9024793",
+  "success": true,
+  "hotel": {
+    "hotelId": "9024793",
+    "hotelName": "全季-安徽芜湖undefined建工大厦项目项目",
+    "hotelStyle": 2,
+    "cityId": "3402",
+    "cityName": "芜湖",
+    "hotelAddress": "无城镇无城路与王福路交叉口禾生建工大厦A座1、2层部分，楼上3-6层全部",
+    "lat": 31.299492,
+    "lon": 117.933177,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

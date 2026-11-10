@@ -1,0 +1,25 @@
+{
+  "hotelId": "9008979",
+  "success": true,
+  "hotel": {
+    "hotelId": "9008979",
+    "hotelName": "全季成都春熙路步行街酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "青年路23号(九龙广场斜对面、太平洋电影城）(开车导航暑袜南街29号，从太平洋电影院停车场入口可到达酒店停车场和大堂，步行导航青年路23号可到达酒店大堂。)",
+    "lat": 30.656557,
+    "lon": 104.073452,
+    "phones": [
+      "028-85066667"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "hotelId": "9001155",
+  "success": true,
+  "hotel": {
+    "hotelId": "9001155",
+    "hotelName": "全季北京顺义燕京桥酒店",
+    "hotelStyle": 2,
+    "cityId": "1101",
+    "cityName": "北京",
+    "hotelAddress": "北京市顺义区顺通路6号",
+    "lat": 40.1148,
+    "lon": 116.66,
+    "phones": [
+      "010-89456658"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

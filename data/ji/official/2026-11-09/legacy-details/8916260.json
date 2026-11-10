@@ -1,0 +1,25 @@
+{
+  "hotelId": "8916260",
+  "success": true,
+  "hotel": {
+    "hotelId": "8916260",
+    "hotelName": "全季成都牛市口酒店",
+    "hotelStyle": 2,
+    "cityId": "5101",
+    "cityName": "成都",
+    "hotelAddress": "大田坎街15-8号(3-7楼，地铁2号线牛市口站C口步行仅8分钟，距离春熙路步行街、IFS广场、远洋太古里购物中心乘地铁3个站（开车8分钟），距离成都东站只需地铁3个站（开车12分钟）交通非常便利。)",
+    "lat": 30.6415,
+    "lon": 104.104,
+    "phones": [
+      "028-64441166"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

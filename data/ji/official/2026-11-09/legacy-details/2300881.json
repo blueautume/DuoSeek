@@ -1,0 +1,25 @@
+{
+  "hotelId": "2300881",
+  "success": true,
+  "hotel": {
+    "hotelId": "2300881",
+    "hotelName": "全季合肥安农大地铁站酒店",
+    "hotelStyle": 2,
+    "cityId": "3401",
+    "cityName": "合肥",
+    "hotelAddress": "蜀山区长江西路与长丰路交界环球金融广场C座(地铁2号线安农大站4号出口往北100米)(蜀山区长江西路与长丰路交界环球金融广场C座(地铁2号线安农大站4号出口往北100米))",
+    "lat": 31.8592,
+    "lon": 117.265,
+    "phones": [
+      "0551-65166988"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

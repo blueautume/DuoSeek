@@ -1,0 +1,23 @@
+{
+  "hotelId": "9014359",
+  "success": true,
+  "hotel": {
+    "hotelId": "9014359",
+    "hotelName": "全季阿拉善左旗额鲁特大街酒店",
+    "hotelStyle": 2,
+    "cityId": "1529",
+    "cityName": "阿拉善盟",
+    "hotelAddress": "内蒙古自治区阿拉善盟左旗巴彦浩特镇额鲁特大街14号(东临阿拉善盟国家税务局，西接方大银行，北朝阿拉善盟军分区，南靠赫力警苑小区，交通便利。)",
+    "lat": 38.848474,
+    "lon": 105.717754,
+    "phones": [
+      "0483-8586888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "error": null
+}

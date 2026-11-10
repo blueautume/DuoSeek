@@ -1,0 +1,25 @@
+{
+  "hotelId": "9001314",
+  "success": true,
+  "hotel": {
+    "hotelId": "9001314",
+    "hotelName": "全季长春光谷大街酒店",
+    "hotelStyle": 2,
+    "cityId": "2201",
+    "cityName": "长春",
+    "hotelAddress": "长春市高新区光谷大街928号",
+    "lat": 43.833806,
+    "lon": 125.252795,
+    "phones": [
+      "0431-87879777"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

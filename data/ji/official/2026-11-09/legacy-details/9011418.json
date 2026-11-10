@@ -1,0 +1,23 @@
+{
+  "hotelId": "9011418",
+  "success": true,
+  "hotel": {
+    "hotelId": "9011418",
+    "hotelName": "昆明长水机场宾馆全季",
+    "hotelStyle": 2,
+    "cityId": "5301",
+    "cityName": "昆明",
+    "hotelAddress": "机场东路机场宾馆B栋",
+    "lat": 25.096999,
+    "lon": 102.927107,
+    "phones": [],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

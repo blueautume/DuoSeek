@@ -1,0 +1,23 @@
+{
+  "hotelId": "9039865",
+  "success": false,
+  "hotel": {
+    "hotelId": "9039865",
+    "hotelName": "全季成都金融城双子塔酒店",
+    "hotelStyle": 2,
+    "cityId": null,
+    "cityName": "成都",
+    "hotelAddress": "府城大道西段399号3号楼2单元1层局部、10-20楼整层(四川省成都市武侯区府城大道西段399号3号楼2单元1层局部、10-20楼整层)",
+    "lat": 30.58699,
+    "lon": 104.056263,
+    "phones": null,
+    "hotelStatus": null
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": true,
+  "error": "This hotel's detail page requires login; no login or bypass attempted"
+}

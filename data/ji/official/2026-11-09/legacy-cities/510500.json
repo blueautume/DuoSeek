@@ -1,0 +1,69 @@
+{
+  "city": {
+    "cityId": "510500",
+    "cityName": "泸州",
+    "cityNameCn": "泸州",
+    "cityType": "cities",
+    "disPlayName": "泸州",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "四川省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "5105",
+    "cityName": "泸州",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": true,
+  "coverageVerified": true,
+  "hotels": [
+    {
+      "hotelId": "9027583",
+      "hotelName": "全季泸州爱琴海购物中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9033143",
+      "hotelName": "全季合江美荔城酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": "即将开放预订"
+    },
+    {
+      "hotelId": "9025334",
+      "hotelName": "全季泸州万象汇金融中心酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    },
+    {
+      "hotelId": "9007667",
+      "hotelName": "全季泸州步步高广场酒店",
+      "hotelStyle": 2,
+      "sourceStatusText": null
+    }
+  ],
+  "pages": [
+    {
+      "requestedPage": 1,
+      "reportedTotal": 4,
+      "reportedPageTotal": 1,
+      "returnedRows": 4,
+      "searchCityId": "5105",
+      "searchCityName": "泸州",
+      "selectionEchoVerified": true
+    }
+  ],
+  "reportedTotal": 4,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "reportedTotals": [
+    4
+  ],
+  "uniqueHotelCount": 4
+}

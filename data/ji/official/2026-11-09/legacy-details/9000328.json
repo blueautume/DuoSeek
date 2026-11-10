@@ -1,0 +1,25 @@
+{
+  "hotelId": "9000328",
+  "success": true,
+  "hotel": {
+    "hotelId": "9000328",
+    "hotelName": "全季蚌埠高新区迎宾大道酒店",
+    "hotelStyle": 2,
+    "cityId": "3403",
+    "cityName": "蚌埠",
+    "hotelAddress": "柳工大道2号(酒店位于蚌埠市高新区迎宾大道与柳工大道交叉口皖酒大厦1-10层、16层)",
+    "lat": 32.8874,
+    "lon": 117.323,
+    "phones": [
+      "0552-3020888"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

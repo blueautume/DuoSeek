@@ -1,0 +1,31 @@
+{
+  "city": {
+    "cityId": "220300",
+    "cityName": "四平",
+    "cityNameCn": "四平",
+    "cityType": "cities",
+    "disPlayName": "四平",
+    "domestic": true,
+    "parentCity": "",
+    "provinceName": "吉林省",
+    "nationName": "中国",
+    "overseas": false
+  },
+  "legacyQuery": {
+    "cityId": "2203",
+    "cityName": "四平",
+    "method": "unique_official_legacy_name"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-10",
+    "checkOutDate": "2026-11-11"
+  },
+  "success": false,
+  "coverageVerified": false,
+  "hotels": [],
+  "pages": [],
+  "reportedTotal": null,
+  "initializationVersion": "documented-list-async-and-bounded-refresh-v2",
+  "brandEvidence": "Requested HotelStyleList=2; final brand identity requires detail BrandCode verification",
+  "error": "HTTP 000: curl: (28) Connection timed out after 654715 milliseconds\n"
+}

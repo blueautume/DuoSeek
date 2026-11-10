@@ -1,0 +1,25 @@
+{
+  "hotelId": "9014022",
+  "success": true,
+  "hotel": {
+    "hotelId": "9014022",
+    "hotelName": "全季阜阳西站吾悦广场酒店",
+    "hotelStyle": 2,
+    "cityId": "3412",
+    "cityName": "阜阳",
+    "hotelAddress": "淮河路北侧、中清河西路西侧清河宋街S15",
+    "lat": 32.8755,
+    "lon": 115.804,
+    "phones": [
+      "0558-3297777"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}

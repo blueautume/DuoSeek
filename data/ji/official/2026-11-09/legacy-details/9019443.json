@@ -1,0 +1,25 @@
+{
+  "hotelId": "9019443",
+  "success": true,
+  "hotel": {
+    "hotelId": "9019443",
+    "hotelName": "全季天津蓟州文昌街酒店",
+    "hotelStyle": 2,
+    "cityId": "1201",
+    "cityName": "天津",
+    "hotelAddress": "天津市蓟州区渔阳镇中昌北路与兴华大街交口东北角（原东方商厦院内）(天津市蓟州区渔阳镇中昌北路与兴华大街交口东北角（原东方商厦院内）)",
+    "lat": 40.0447,
+    "lon": 117.42,
+    "phones": [
+      "022-59126666"
+    ],
+    "hotelStatus": "Bookable"
+  },
+  "queryDates": {
+    "checkInDate": "2026-11-09",
+    "checkOutDate": "2026-11-10"
+  },
+  "queryDatesAreSourceContextOnly": true,
+  "requiresLogin": false,
+  "error": null
+}
