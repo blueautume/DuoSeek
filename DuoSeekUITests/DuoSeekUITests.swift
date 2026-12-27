@@ -65,6 +65,26 @@ final class DuoSeekUITests: XCTestCase {
     assertSearchControlsAreReachable()
   }
 
+  func testAtourBookingOffersThreeRoutesAndCancelKeepsSelectedHotel() {
+    openFixtureHotel()
+    tapWhenHittable(element("bookHotel"))
+    let miniProgram = app.buttons["微信小程序"]
+    XCTAssertTrue(waitUntil(miniProgram) { $0.exists && $0.isHittable })
+    XCTAssertTrue(app.buttons["亚朵 App"].isHittable)
+    XCTAssertTrue(app.buttons["打开门店网页"].isHittable)
+    attachScreenshot(named: "亚朵门店预订方式")
+    // A popover dismisses on an outside tap and omits the explicit cancel action.
+    let cancel = app.buttons["取消"]
+    if cancel.exists {
+      tapWhenHittable(cancel)
+    } else {
+      app.coordinate(withNormalizedOffset: CGVector(dx: 0.08, dy: 0.15)).tap()
+    }
+    XCTAssertTrue(waitUntil(miniProgram) { !$0.exists })
+    XCTAssertEqual(element("hotelPanelTitle").label, hotelName)
+    XCTAssertTrue(element("bookHotel").isHittable)
+  }
+
   func testRepeatedZoomControlsRemainUsableAfterHotelSelection() {
     openFixtureHotel()
     tapWhenHittable(app.buttons["closeHotelDetails"])

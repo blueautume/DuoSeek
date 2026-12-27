@@ -102,13 +102,21 @@ struct Hotel: Codable, Identifiable, Hashable {
 
 /// Built at the moment of the tap so a sheet left open overnight uses fresh dates.
 struct HotelBooking {
+  enum Route { case app, weChat, web }
+
   let webURL: URL
   let appURL: URL?
+  let weChatURL: URL?
 
-  private struct AtourStay: Encodable {
-    let chainId: Int
-    let checkInDate: String
-    let checkOutDate: String
+  private struct AtourHotelDetail: Encodable {
+    let page = "hotelDetail"
+    let data: Stay
+
+    struct Stay: Encodable {
+      let chainId: Int
+      let beginDate: String
+      let endDate: String
+    }
   }
 
   init(hotel: Hotel, now: Date = Date()) {
@@ -122,6 +130,7 @@ struct HotelBooking {
     else {
       webURL = home
       appURL = nil
+      weChatURL = nil
       return
     }
 
@@ -132,6 +141,7 @@ struct HotelBooking {
     let end = formatter.string(from: now.addingTimeInterval(86_400))
     let detail = home.appending(path: "detail")
     if isJi {
+      weChatURL = nil
       // Hotel IDs in Huazhu links are strings, including any leading zeroes.
       webURL = detail.appending(queryItems: [
         URLQueryItem(name: "checkInDate", value: start),
@@ -146,19 +156,30 @@ struct HotelBooking {
       ])
     } else {
       webURL = detail.appending(queryItems: [URLQueryItem(name: "id", value: id)])
-      // Atour's public mobile site sends the stay itself as Base64 JSON.
-      let stay = AtourStay(chainId: number, checkInDate: start, checkOutDate: end)
-      appURL = (try? JSONEncoder().encode(stay)).map { data in
-        URL(string: "atourlife://hoteldetails")!.appending(queryItems: [
-          URLQueryItem(name: "param", value: data.base64EncodedString())
-        ])
+      // WeChat takes the entire mini-program query as one URL-encoded value.
+      weChatURL = URL(string: "weixin://dl/business/")!.appending(queryItems: [
+        URLQueryItem(name: "appid", value: "wx42c1491feb6d12a1"),
+        URLQueryItem(name: "path", value: "subpacks/NormalModule/HotelDetails/HotelDetails"),
+        URLQueryItem(name: "query", value: "chainId=\(id)"),
+      ])
+      // Atour's iPhone launcher encodes the page payload without the in-app bridge's callId.
+      let page = AtourHotelDetail(data: .init(chainId: number, beginDate: start, endDate: end))
+      // Match the launcher's literal Base64 padding. URLQueryItem would turn "=" into "%3D".
+      appURL = (try? JSONEncoder().encode(page)).flatMap { data in
+        URL(string: "atourlife://page/jumpToWhere?param=\(data.base64EncodedString())")
       }
     }
   }
 
   @MainActor
-  func open(webOnly: Bool = false, using openURL: (URL) async -> Bool) async -> Bool {
-    if !webOnly, let appURL, await openURL(appURL) { return true }
+  func open(_ route: Route, using openURL: (URL) async -> Bool) async -> Bool {
+    let preferred: URL? = switch route {
+    case .app: appURL
+    case .weChat: weChatURL
+    case .web: nil
+    }
+    // iOS can tell us whether it handed off the URL, not what the other app displayed.
+    if let preferred, await openURL(preferred) { return true }
     return await openURL(webURL)
   }
 }

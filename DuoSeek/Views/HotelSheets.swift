@@ -9,6 +9,7 @@ struct HotelDetailView: View {
   let onContentHeight: (CGFloat) -> Void
   @Environment(\.dynamicTypeSize) private var dynamicTypeSize
   @State private var copied = false
+  @State private var showBookingOptions = false
   @State private var bookingFailed = false
 
   private var distance: String? {
@@ -36,7 +37,13 @@ struct HotelDetailView: View {
         }
         .mapPrimaryButton()
         .accessibilityIdentifier("navigateToHotel")
-        Button { openBooking() } label: {
+        Button {
+          if hotel.brand == .ji {
+            openBooking(.app)
+          } else {
+            showBookingOptions = true
+          }
+        } label: {
           Label(hotel.brand == .ji ? "华住会预订" : "亚朵预订", systemImage: "bed.double.fill")
             .frame(maxWidth: .infinity, minHeight: 42)
         }
@@ -45,10 +52,16 @@ struct HotelDetailView: View {
         .tint(hotel.brand.color)
         .accessibilityLabel(hotel.bookingLabel)
         .accessibilityIdentifier("bookHotel")
-        .contextMenu {
-          Button("打开门店网页", systemImage: "safari") { openBooking(webOnly: true) }
+        .confirmationDialog(hotel.name, isPresented: $showBookingOptions, titleVisibility: .visible) {
+          Button("微信小程序") { openBooking(.weChat) }
+          Button("亚朵 App") { openBooking(.app) }
+          Button("打开门店网页") { openBooking(.web) }
+          Button("取消", role: .cancel) {}
         }
-        .accessibilityAction(named: "打开门店网页") { openBooking(webOnly: true) }
+        .contextMenu {
+          Button("打开门店网页", systemImage: "safari") { openBooking(.web) }
+        }
+        .accessibilityAction(named: "打开门店网页") { openBooking(.web) }
       }
       .font(.headline)
     } content: {
@@ -107,10 +120,10 @@ struct HotelDetailView: View {
     }
   }
 
-  private func openBooking(webOnly: Bool = false) {
+  private func openBooking(_ route: HotelBooking.Route) {
     let destination = HotelBooking(hotel: hotel)
     Task { @MainActor in
-      bookingFailed = !(await destination.open(webOnly: webOnly) { url in
+      bookingFailed = !(await destination.open(route) { url in
         await UIApplication.shared.open(url)
       })
     }
