@@ -50,13 +50,13 @@ private struct MacMapCommands: Commands {
   var body: some Commands {
     CommandMenu("地图") {
       Group {
-        Button("搜索地点或地址") { actions?.search() }.keyboardShortcut("f")
+        Button("搜索地点、酒店或地址") { actions?.search() }.keyboardShortcut("f")
         Divider()
         Button("放大") { actions?.zoomIn() }.keyboardShortcut("=")
         Button("缩小") { actions?.zoomOut() }.keyboardShortcut("-")
         Button("显示所有酒店") { actions?.showAll() }.keyboardShortcut("0")
         Button("我的位置") { actions?.locate() }.keyboardShortcut("l", modifiers: [.command, .shift])
-        Button("附近亚朵") { actions?.nearby() }.keyboardShortcut("n", modifiers: [.command, .shift])
+        Button("附近酒店") { actions?.nearby() }.keyboardShortcut("n", modifiers: [.command, .shift])
         Divider()
         Button("显示／隐藏详细信息") { actions?.toggleInspector() }.keyboardShortcut("i")
       }

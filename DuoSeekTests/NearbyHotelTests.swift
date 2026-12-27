@@ -70,6 +70,24 @@ final class NearbyHotelTests: XCTestCase {
   }
 
   @MainActor
+  func testNearbyJiFilterShowsTheSelectedBrandAroundItsRealLocation() throws {
+    let suite = "DuoSeekNearbyTests.\(UUID().uuidString)"
+    let defaults = try XCTUnwrap(UserDefaults(suiteName: suite))
+    defer { defaults.removePersistentDomain(forName: suite) }
+    let store = HotelStore(defaults: defaults)
+    XCTAssertTrue(store.availableBrands.contains(.ji))
+    let anchor = try XCTUnwrap(store.hotels.first { $0.id == "ji:2000516" })
+    store.filter.brands = [.ji]
+    let jiOnly = store.nearbyHotels(to: anchor.coordinate)
+    XCTAssertEqual(jiOnly.first?.id, anchor.id)
+    XCTAssertTrue(jiOnly.allSatisfy { $0.hotel.brand == .ji })
+    store.filter.brands.insert(.atour)
+    let both = store.nearbyHotels(to: anchor.coordinate)
+    XCTAssertEqual(Set(both.map { $0.hotel.brand }), [.ji, .atour])
+    XCTAssertEqual(both.filter { $0.hotel.brand == .ji }, jiOnly)
+  }
+
+  @MainActor
   func testBundledNearbyListRespectsSelectedBrandsAndKeepsReferenceHotel() throws {
     let suite = "DuoSeekNearbyTests.\(UUID().uuidString)"
     let defaults = try XCTUnwrap(UserDefaults(suiteName: suite))

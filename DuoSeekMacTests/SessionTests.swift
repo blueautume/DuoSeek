@@ -66,6 +66,31 @@ final class SessionTests: XCTestCase {
     }
   }
 
+  func testJISearchAndNearbyResultsRespectSelectedBrands() throws {
+    try withStore { store, _ in
+      let session = MacExploreSession(store: store)
+      session.query = "全季 上海"
+      XCTAssertTrue(session.isHotelQuery)
+      session.brands = [.ji]
+      let results = session.hotelSearchResults
+      let anchor = try XCTUnwrap(results.first)
+      XCTAssertTrue(results.allSatisfy { $0.brand == .ji })
+      XCTAssertLessThanOrEqual(results.count, 30)
+      session.selectPlace(
+        PlaceResult(
+          name: anchor.name, address: anchor.address, latitude: anchor.latitude,
+          longitude: anchor.longitude, category: "酒店"))
+      session.showNearbyHotels()
+      let nearby = session.nearbyHotels
+      XCTAssertEqual(session.sidebarTitle, "附近酒店")
+      XCTAssertEqual(nearby.first?.id, anchor.id)
+      XCTAssertTrue(nearby.allSatisfy { $0.hotel.brand == .ji })
+      session.brands = [.atour]
+      XCTAssertFalse(session.filteredHotels.contains { $0.id == anchor.id })
+      XCTAssertTrue(session.nearbyHotels.allSatisfy { $0.hotel.brand == .atour })
+    }
+  }
+
   func testFavoriteChangesAppearAcrossWindowsAndPersistAcrossStores() throws {
     try withStore { store, defaults in
       let first = MacExploreSession(store: store)

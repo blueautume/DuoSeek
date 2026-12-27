@@ -23,7 +23,7 @@
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>NSLocationWhenInUseUsageDescription</key>
-	<string>点击“我的位置”后，寻朵会使用你的位置，在地图上查看附近的亚朵酒店。</string>
+	<string>点击“我的位置”后，寻朵会使用你的位置，在地图上查看附近的亚朵和全季酒店。</string>
 	<key>UILaunchScreen</key>
 	<dict/>
 	<key>UIApplicationSceneManifest</key>

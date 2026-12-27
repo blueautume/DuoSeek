@@ -97,15 +97,21 @@ final class MapClusteringTests: XCTestCase {
       contentRect: NSRect(x: 120, y: 120, width: 960, height: 640),
       styleMask: [.titled, .closable, .resizable], backing: .buffered, defer: false)
     window.isReleasedWhenClosed = false
+    // Render in the active space without taking keyboard or pointer focus.
+    window.collectionBehavior = [.moveToActiveSpace, .fullScreenAuxiliary]
+    window.canHide = false
+    window.ignoresMouseEvents = true
     let host = NSHostingView(rootView: content(hotels: hotels, selectedID: nil))
     host.frame = NSRect(x: 0, y: 0, width: 960, height: 640)
     window.contentView = host
-    window.makeKeyAndOrderFront(nil)
+    window.orderFront(nil)
     host.layoutSubtreeIfNeeded()
     let ready = await waitForMap {
-      self.descendants(of: host).contains { $0 is MKMapView }
+      self.descendants(of: host).contains {
+        $0 is MKMapView && $0.window === window && !$0.bounds.isEmpty
+      }
     }
-    XCTAssertTrue(ready)
+    XCTAssertTrue(ready, "MapKit must be attached and laid out before changing the camera")
     let map = try XCTUnwrap(descendants(of: host).compactMap { $0 as? MKMapView }.first)
     let coordinator = try XCTUnwrap(map.delegate as? MacHotelMapView.Coordinator)
     return (window, map, coordinator)
@@ -128,14 +134,18 @@ final class MapClusteringTests: XCTestCase {
         count + ((view.annotation as? MKClusterAnnotation)?.memberAnnotations.count ?? 0)
       } >= minimumCoverage
     }
-    XCTAssertTrue(regrouped, "At least 80% of hotels must regroup: \(context)")
+    XCTAssertTrue(
+      regrouped,
+      "At least 80% of hotels must regroup: \(context), region \(map.region), "
+        + "annotations \(map.annotations.count), visible views \(visibleViews(in: map).count), "
+        + "window visible \(map.window?.occlusionState.contains(.visible) == true)")
     let known = Set(hotels.map { "\($0.latitude),\($0.longitude)" })
     var represented = Set<String>()
     for view in visibleViews(in: map) {
       guard let cluster = view.annotation as? MKClusterAnnotation else { continue }
       XCTAssertGreaterThan(cluster.memberAnnotations.count, 1, context)
       XCTAssertNotNil(view.image, context)
-      XCTAssertEqual(view.accessibilityLabel(), "\(cluster.memberAnnotations.count) 家亚朵酒店", context)
+      XCTAssertEqual(view.accessibilityLabel(), "\(cluster.memberAnnotations.count) 家酒店", context)
       for member in cluster.memberAnnotations {
         let key = "\(member.coordinate.latitude),\(member.coordinate.longitude)"
         XCTAssertTrue(known.contains(key), context)
@@ -162,7 +172,14 @@ final class MapClusteringTests: XCTestCase {
   }
 
   private func visibleViews(in map: MKMapView) -> [MKAnnotationView] {
-    descendants(of: map).compactMap { $0 as? MKAnnotationView }.filter {
+    // AppKit defers display for occluded test windows. Flush pending layout
+    // before inspecting the real annotation views after each camera change.
+    if let window = map.window, !window.occlusionState.contains(.visible) {
+      map.needsLayout = true
+      map.layoutSubtreeIfNeeded()
+      window.displayIfNeeded()
+    }
+    return descendants(of: map).compactMap { $0 as? MKAnnotationView }.filter {
       !$0.isHidden && $0.alphaValue > 0.01
         && map.bounds.intersects($0.convert($0.bounds, to: map))
     }

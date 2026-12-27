@@ -57,18 +57,22 @@ struct HotelDetailView: View {
         VStack(alignment: .leading, spacing: 8) {
           Text("电话").font(.subheadline).foregroundStyle(.secondary)
           Link(phone, destination: url)
-          if hotel.phoneSource == "confirmed_local_match" {
+          if hotel.hasHistoricalPhone {
             Text("历史门店资料中的号码，尚未经本次官方目录复核。")
               .font(.caption).foregroundStyle(.secondary)
           }
         }
       }
       Divider()
-      Link(destination: URL(string: "https://mobile.yaduo.com/atour/hotel")!) {
-        Label("前往亚朵官方查询与预订", systemImage: "safari")
+      Link(destination: hotel.bookingURL) {
+        Label(hotel.bookingLabel, systemImage: "safari")
       }
       .font(.subheadline)
-      Text("门店目录更新于 \(store.snapshotDate)。营业和预订状态以官方渠道为准。")
+      if hotel.listingSource == "detail_only" {
+        Text("采集时仅官网详情页可查，出发前请确认营业状态。")
+          .font(.caption).foregroundStyle(.secondary)
+      }
+      Text("门店目录更新于 \(store.snapshotDate(for: hotel))。营业和预订状态以官方渠道为准。")
         .font(.caption).foregroundStyle(.secondary)
     }
   }
@@ -160,7 +164,7 @@ struct PlaceDetailView: View {
 
   private var nearbyAction: some View {
     Button(action: onNearby) {
-      Label("附近亚朵", systemImage: "bed.double.fill")
+      Label("附近酒店", systemImage: "bed.double.fill")
         .font(.headline).lineLimit(dynamicTypeSize.isAccessibilitySize ? nil : 1)
         .fixedSize(horizontal: false, vertical: true)
         .frame(maxWidth: .infinity, minHeight: 52)
@@ -268,7 +272,7 @@ struct NearbyHotelsView: View {
 
   private var title: some View {
     VStack(alignment: .leading, spacing: 4) {
-      Text("附近亚朵").font(.title2.bold()).lineLimit(usesScrollingLayout ? nil : 1)
+      Text("附近酒店").font(.title2.bold()).lineLimit(usesScrollingLayout ? nil : 1)
         .accessibilityIdentifier("nearbyPanelTitle")
       Text(place.name).font(.subheadline).foregroundStyle(.secondary)
         .lineLimit(usesScrollingLayout ? nil : 1)
@@ -309,7 +313,7 @@ struct NearbyHotelsView: View {
     LazyVStack(spacing: 0) {
       if hotels.isEmpty {
         ContentUnavailableView(
-          "这个范围内暂无亚朵", systemImage: "bed.double",
+          "这个范围内暂无酒店", systemImage: "bed.double",
           description: Text("试试扩大范围，或在筛选中选择更多品牌。")
         )
         .padding(.top, 10)
@@ -589,11 +593,25 @@ struct AboutView: View {
         Section("门店目录") {
           LabeledContent("收录门店", value: "\(store.hotels.count.formatted()) 家")
           LabeledContent("目的地", value: "\(store.cities.count) 个")
-          LabeledContent("数据日期", value: store.snapshotDate)
           if let catalog = store.catalog {
             Text(catalog.coverage).font(.footnote).foregroundStyle(.secondary)
-            if let url = URL(string: catalog.sourceURL) {
-              Link("数据来源：\(catalog.sourceName)", destination: url)
+            if let sources = catalog.sources, !sources.isEmpty {
+              ForEach(sources) { source in
+                if let url = URL(string: source.sourceURL) {
+                  Link(destination: url) {
+                    VStack(alignment: .leading, spacing: 4) {
+                      Label(source.sourceName, systemImage: "safari")
+                      Text("\(source.hotelCount.formatted()) 家 · \(source.fetchedAt.prefix(10))")
+                        .font(.subheadline).foregroundStyle(.secondary)
+                    }
+                  }
+                }
+              }
+            } else {
+              LabeledContent("数据日期", value: store.snapshotDate)
+              if let url = URL(string: catalog.sourceURL) {
+                Link(catalog.sourceName, destination: url)
+              }
             }
           }
         }
@@ -604,7 +622,7 @@ struct AboutView: View {
         }
         .font(.subheadline)
         Section {
-          Text("寻朵是独立的门店地图工具，与亚朵集团无隶属关系。营业、价格及预订信息请以官方渠道为准。")
+          Text("寻朵是独立的门店地图工具，与亚朵集团、华住集团均无隶属关系。营业、价格及预订信息请以官方渠道为准。")
             .font(.footnote).foregroundStyle(.secondary)
         }
       }

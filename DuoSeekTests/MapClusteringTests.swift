@@ -165,7 +165,7 @@ final class MapClusteringTests: XCTestCase {
         let cluster = try XCTUnwrap(view.annotation as? MKClusterAnnotation)
         XCTAssertGreaterThan(cluster.memberAnnotations.count, 1)
         XCTAssertNotNil(view.image, "Numeric cluster image must render")
-        XCTAssertEqual(view.accessibilityLabel, "\(cluster.memberAnnotations.count) 家亚朵酒店")
+        XCTAssertEqual(view.accessibilityLabel, "\(cluster.memberAnnotations.count) 家酒店")
         for member in cluster.memberAnnotations {
           let key = "\(member.coordinate.latitude),\(member.coordinate.longitude)"
           XCTAssertTrue(knownCoordinates.contains(key), "Clusters must count real catalogue hotels")

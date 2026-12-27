@@ -23,11 +23,12 @@ struct MapSearchPanel: View {
   private var hotelMatches: [Hotel] {
     guard !query.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else { return [] }
     let filter = HotelFilter(query: query, brands: store.filter.brands)
-    return Array(store.hotels.filter { filter.matches($0, favorites: store.favorites) }.prefix(8))
+    let favorites = store.favorites
+    return Array(store.hotels.lazy.filter { filter.matches($0, favorites: favorites) }.prefix(8))
   }
 
   private var isHotelQuery: Bool {
-    ["亚朵", "轻居", "萨和", "嘉邸"].contains { query.localizedStandardContains($0) }
+    HotelBrand.isHotelQuery(query)
   }
 
   var body: some View {
@@ -71,7 +72,8 @@ struct MapSearchPanel: View {
   }
 
   private var searchResultsContent: some View {
-    LazyVStack(alignment: .leading, spacing: 18) {
+    let matches = hotelMatches
+    return LazyVStack(alignment: .leading, spacing: 18) {
       if query.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
         emptySearch
       } else {
@@ -82,7 +84,7 @@ struct MapSearchPanel: View {
           }
           .padding(.vertical, 12)
         }
-        if isHotelQuery { localHotelResults }
+        if isHotelQuery { localHotelResults(matches) }
         if !search.results.isEmpty {
           sectionTitle("地点")
           ForEach(search.results) { place in
@@ -111,7 +113,7 @@ struct MapSearchPanel: View {
             Divider()
           }
         }
-        if !isHotelQuery { localHotelResults }
+        if !isHotelQuery { localHotelResults(matches) }
         if let error = search.errorMessage {
           VStack(alignment: .leading, spacing: 12) {
             Text(error).font(.subheadline).foregroundStyle(.secondary)
@@ -122,7 +124,7 @@ struct MapSearchPanel: View {
           }
           .padding(.vertical, 12)
         } else if !search.isSearching && search.results.isEmpty && search.suggestions.isEmpty
-          && hotelMatches.isEmpty
+          && matches.isEmpty
         {
           Text("输入学校、车站、商圈或详细地址，再点击键盘上的搜索。")
             .font(.subheadline).foregroundStyle(.secondary).padding(.vertical, 16)
@@ -136,7 +138,7 @@ struct MapSearchPanel: View {
   private var searchField: some View {
     HStack(spacing: 10) {
       Image(systemName: "magnifyingglass").foregroundStyle(.secondary)
-      TextField("搜索地点或地址", text: $query)
+      TextField("搜索地点、酒店或地址", text: $query)
         .focused($focused).submitLabel(.search).autocorrectionDisabled()
         .accessibilityIdentifier("placeSearch")
         .onSubmit {
@@ -183,16 +185,17 @@ struct MapSearchPanel: View {
     }
   }
 
-  @ViewBuilder private var localHotelResults: some View {
-    if !hotelMatches.isEmpty {
-      sectionTitle("亚朵酒店")
-      ForEach(hotelMatches) { hotel in
+  @ViewBuilder private func localHotelResults(_ hotels: [Hotel]) -> some View {
+    if !hotels.isEmpty {
+      sectionTitle("酒店")
+      ForEach(hotels) { hotel in
         Button {
           focused = false
           onSelectHotel(hotel)
         } label: {
           SearchResultLabel(
-            title: hotel.name, subtitle: hotel.address, symbol: "bed.double.circle.fill")
+            title: hotel.name, subtitle: hotel.address, symbol: "bed.double.circle.fill",
+            color: hotel.brand.color)
         }
         .accessibilityIdentifier("hotelSearchResult_\(hotel.id)")
         Divider()
@@ -223,7 +226,7 @@ struct MapSearchPanel: View {
         onMapArea()
       } label: {
         SearchResultLabel(
-          title: "地图附近的亚朵", subtitle: "以当前位置或地图中心为起点", symbol: "bed.double.circle.fill")
+          title: "地图附近的酒店", subtitle: "以当前位置或地图中心为起点", symbol: "bed.double.circle.fill")
       }
       .accessibilityIdentifier("mapAreaAtour")
       Button {
@@ -235,7 +238,7 @@ struct MapSearchPanel: View {
       }
       .accessibilityIdentifier("savedHotels")
       Divider()
-      Text("先找到想去的地点，再看看周围有哪些亚朵。")
+      Text("搜索目的地，查看附近的亚朵和全季酒店。")
         .font(.subheadline).foregroundStyle(.secondary)
       Button("关于酒店目录") {
         focused = false
@@ -301,10 +304,11 @@ struct SearchResultLabel: View {
   let title: String
   let subtitle: String
   let symbol: String
+  var color: Color = .blue
 
   var body: some View {
     HStack(alignment: .center, spacing: 14) {
-      Image(systemName: symbol).font(.system(size: 32)).foregroundStyle(.blue)
+      Image(systemName: symbol).font(.system(size: 32)).foregroundStyle(color)
         .frame(width: 40).accessibilityHidden(true)
       VStack(alignment: .leading, spacing: 5) {
         Text(title).font(.body.weight(.medium)).foregroundStyle(.primary).lineLimit(2)

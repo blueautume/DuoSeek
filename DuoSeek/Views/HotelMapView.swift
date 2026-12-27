@@ -403,7 +403,7 @@ private final class PlaceMarkerView: MKMarkerAnnotationView {
     canShowCallout = false
     animatesWhenAdded = false
     accessibilityLabel = place.name
-    accessibilityHint = "查看地点信息和附近亚朵"
+    accessibilityHint = "查看地点信息和附近酒店"
   }
 }
 
@@ -485,7 +485,7 @@ private final class HotelClusterView: MKAnnotationView {
         withAttributes: attributes)
     }
     centerOffset = .zero
-    accessibilityLabel = "\(count) 家亚朵酒店"
+    accessibilityLabel = "\(count) 家酒店"
     accessibilityHint = "轻点放大地图"
   }
 }

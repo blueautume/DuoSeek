@@ -92,7 +92,7 @@ struct MacExploreView: View {
       HStack(spacing: 10) {
         HStack(spacing: 8) {
           Image(systemName: "magnifyingglass").foregroundStyle(.secondary)
-          TextField("搜索地点或地址", text: $session.query)
+          TextField("搜索地点、酒店或地址", text: $session.query)
             .textFieldStyle(.plain).focused($searchFocused)
             .onSubmit {
               searchFocused = false
@@ -148,7 +148,7 @@ struct MacExploreView: View {
           Button {
             session.showMapAreaHotels()
           } label: {
-            Label("地图附近的亚朵", systemImage: "bed.double")
+            Label("地图附近的酒店", systemImage: "bed.double")
           }
           .accessibilityIdentifier("macMapAreaAtour")
           Button {
@@ -158,7 +158,7 @@ struct MacExploreView: View {
           }
         }
         Section {
-          Text("先搜索想去的学校、车站或地址，再查看附近的亚朵。")
+          Text("先搜索想去的学校、车站或地址，再查看附近的酒店。")
             .font(.callout).foregroundStyle(.secondary).padding(.vertical, 8)
         }
       }
@@ -168,13 +168,14 @@ struct MacExploreView: View {
   }
 
   @ViewBuilder private var searchSections: some View {
+    let hotels = session.hotelSearchResults
     if session.search.isSearching {
       HStack(spacing: 8) {
         ProgressView().controlSize(.small)
         Text("正在搜索地点…")
       }
     }
-    if session.isHotelQuery { localHotelSection }
+    if session.isHotelQuery { localHotelSection(hotels) }
     if !session.search.results.isEmpty {
       Section("地点") { ForEach(session.search.results) { place in placeRow(place) } }
     } else if !session.search.suggestions.isEmpty {
@@ -191,26 +192,27 @@ struct MacExploreView: View {
         }
       }
     }
-    if !session.isHotelQuery { localHotelSection }
+    if !session.isHotelQuery { localHotelSection(hotels) }
     if let error = session.search.errorMessage {
       Text(error).font(.callout).foregroundStyle(.secondary)
       Button("重新搜索", action: session.submitSearch)
     } else if !session.search.isSearching && session.search.results.isEmpty
-      && session.search.suggestions.isEmpty && session.hotelSearchResults.isEmpty
+      && session.search.suggestions.isEmpty && hotels.isEmpty
     {
       Text("输入地点名称后按 Return 搜索。").foregroundStyle(.secondary)
     }
   }
 
-  @ViewBuilder private var localHotelSection: some View {
-    if !session.hotelSearchResults.isEmpty {
-      Section("亚朵酒店") {
-        ForEach(session.hotelSearchResults) { hotel in hotelRow(hotel, searchResult: true) }
+  @ViewBuilder private func localHotelSection(_ hotels: [Hotel]) -> some View {
+    if !hotels.isEmpty {
+      Section("酒店") {
+        ForEach(hotels) { hotel in hotelRow(hotel, searchResult: true) }
       }
     }
   }
 
   @ViewBuilder private var nearbySection: some View {
+    let hotels = session.nearbyHotels
     Section {
       if let place = session.selectedPlace {
         Text(place.name).font(.headline).lineLimit(2)
@@ -221,15 +223,15 @@ struct MacExploreView: View {
         Text("20公里").tag(20_000.0)
       }
       .pickerStyle(.segmented).labelsHidden().accessibilityIdentifier("macNearbyRadius")
-      Text("\(session.nearbyHotels.count) 家 · 直线距离，由近到远")
+      Text("\(hotels.count) 家 · 直线距离，由近到远")
         .font(.caption).foregroundStyle(.secondary)
     }
     Section {
-      if session.nearbyHotels.isEmpty {
+      if hotels.isEmpty {
         Text("此范围内暂无门店，试试扩大范围或选择更多品牌。")
           .foregroundStyle(.secondary).padding(.vertical, 10)
       }
-      ForEach(session.nearbyHotels) { item in
+      ForEach(hotels) { item in
         hotelRow(item.hotel, distance: item.formattedDistance)
       }
     }

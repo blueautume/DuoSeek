@@ -51,7 +51,7 @@ final class MacExploreSession {
   deinit { searchTask?.cancel() }
 
   var filteredHotels: [Hotel] {
-    store.hotels.filter { brands.isEmpty || brands.contains($0.brand) }
+    brands.isEmpty ? store.hotels : store.hotels.filter { brands.contains($0.brand) }
   }
 
   var savedHotels: [Hotel] { filteredHotels.filter { store.favorites.contains($0.id) } }
@@ -62,14 +62,15 @@ final class MacExploreSession {
   }
 
   var isHotelQuery: Bool {
-    ["亚朵", "轻居", "萨和", "嘉邸"].contains { query.localizedStandardContains($0) }
+    HotelBrand.isHotelQuery(query)
   }
 
   var hotelSearchResults: [Hotel] {
     guard !query.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else { return [] }
     let filter = HotelFilter(query: query, brands: brands)
+    let favorites = store.favorites
     return Array(
-      filteredHotels.filter { filter.matches($0, favorites: store.favorites) }.prefix(30))
+      store.hotels.lazy.filter { filter.matches($0, favorites: favorites) }.prefix(30))
   }
 
   var nearbyHotels: [NearbyHotel] {
@@ -79,7 +80,7 @@ final class MacExploreSession {
 
   var sidebarTitle: String {
     if browseMode == .saved { return "收藏的酒店" }
-    if showingNearby { return "附近亚朵" }
+    if showingNearby { return "附近酒店" }
     if !query.isEmpty { return "搜索结果" }
     return "寻朵"
   }

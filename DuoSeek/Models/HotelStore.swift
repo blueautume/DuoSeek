@@ -23,7 +23,11 @@ final class HotelStore {
   }
 
   var hotels: [Hotel] { catalog?.hotels ?? [] }
-  var filteredHotels: [Hotel] { hotels.filter { filter.matches($0, favorites: favorites) } }
+  var filteredHotels: [Hotel] {
+    guard hasFilters else { return hotels }
+    let filter = self.filter, favorites = self.favorites
+    return hotels.filter { filter.matches($0, favorites: favorites) }
+  }
   var availableBrands: [HotelBrand] {
     HotelBrand.allCases.filter { brand in hotels.contains { $0.brand == brand } }
   }
@@ -34,6 +38,14 @@ final class HotelStore {
   }
   var hasFilters: Bool { filter != HotelFilter() }
   var snapshotDate: String { String(catalog?.fetchedAt.prefix(10) ?? "") }
+
+  func snapshotDate(for hotel: Hotel) -> String {
+    let sourceID = hotel.brand == .ji ? "ji" : "atour"
+    guard let source = catalog?.sources?.first(where: { $0.id == sourceID }) else {
+      return snapshotDate
+    }
+    return String(source.fetchedAt.prefix(10))
+  }
 
   var visibleHotels: [Hotel] {
     let center = CLLocation(latitude: region.center.latitude, longitude: region.center.longitude)

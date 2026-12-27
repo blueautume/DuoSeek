@@ -24,7 +24,7 @@ final class DuoSeekUITests: XCTestCase {
   func testLaunchUsesCompactSearchPanelWithoutOldPromotionalChrome() {
     let map = app.descendants(matching: .any).matching(identifier: "hotelMap").firstMatch
     XCTAssertTrue(map.waitForExistence(timeout: 5))
-    XCTAssertTrue(map.label.contains("2291") || map.label.contains("2,291"))
+    XCTAssertTrue(map.label.contains("6346") || map.label.contains("6,346"))
     XCTAssertTrue(app.buttons["brandFilter"].isHittable)
     XCTAssertEqual(app.buttons["brandFilter"].value as? String, "全部品牌")
     XCTAssertFalse(app.buttons["cityPicker"].exists)
@@ -40,8 +40,27 @@ final class DuoSeekUITests: XCTestCase {
     XCTAssertTrue(waitUntil(app.buttons["brandFilter"]) { ($0.value as? String) == "已选 2 个品牌" })
     selectMenuItem("亚朵 S")
     XCTAssertTrue(waitUntil(app.buttons["brandFilter"]) { ($0.value as? String) == "已选 1 个品牌" })
+    selectMenuItem("全季酒店")
+    XCTAssertTrue(waitUntil(app.buttons["brandFilter"]) { ($0.value as? String) == "已选 2 个品牌" })
     selectMenuItem("全部品牌")
     XCTAssertTrue(waitUntil(app.buttons["brandFilter"]) { ($0.value as? String) == "全部品牌" })
+  }
+
+  func testJiLocalSearchOpensHotelWithHuazhuBookingLink() {
+    let name = "全季湖州南浔酒店"
+    let search = app.textFields["placeSearch"]
+    tapWhenHittable(search)
+    search.typeText(name)
+    tapWhenHittable(app.buttons["hotelSearchResult_ji:3130093"])
+    XCTAssertTrue(waitUntil(element("hotelPanelTitle")) { $0.exists && $0.label == name })
+    tapWhenHittable(app.buttons["expandDetails"])
+    let details = app.scrollViews["hotelDetails"]
+    let booking = details.descendants(matching: .any).matching(
+      NSPredicate(format: "label == %@", "前往华住会查询与预订")
+    ).firstMatch
+    scrollTo(booking, in: details)
+    XCTAssertTrue(waitUntil(booking) { $0.exists && $0.isHittable })
+    attachScreenshot(named: "全季酒店详情及华住会预订入口")
   }
 
   func testRepeatedZoomControlsRemainUsableAfterHotelSelection() {
@@ -77,6 +96,8 @@ final class DuoSeekUITests: XCTestCase {
     app.terminate()
     app.launch()
     openFixtureHotel()
+    XCTAssertTrue(waitUntil(element("hotelPanelTitle")) { $0.exists && $0.label == self.hotelName })
+    waitForStableFrame(app.buttons["expandDetails"])
     tapWhenHittable(app.buttons["expandDetails"])
     let restored = app.buttons["detailFavorite"]
     XCTAssertTrue(waitUntil(restored) { $0.exists && $0.isHittable && $0.label.contains("已收藏") })
@@ -537,7 +558,7 @@ final class DuoSeekLivePlaceSearchUITests: XCTestCase {
     XCTAssertNotNil(
       firstHotel.label.range(of: "[0-9]+(?:[.,][0-9]+)?\\s*(?:公里|米)", options: .regularExpression))
     let screenshot = XCTAttachment(screenshot: app.screenshot())
-    screenshot.name = "学校附近亚朵与直线距离"
+    screenshot.name = "学校附近酒店与直线距离"
     screenshot.lifetime = .keepAlways
     add(screenshot)
     firstHotel.tap()

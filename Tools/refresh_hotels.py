@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Package the reviewed official directory, or refresh every public official city.
+"""Package Atour and JI snapshots. --fetch refreshes only the Atour input.
 
 No account, token, map API key, or third-party Python packages are required.
 The existing source data is never overwritten. The app bundle is replaced only
@@ -26,6 +26,9 @@ ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "DuoSeek/Resources/hotels.json"
 BASE = "https://api2.yaduo.com/atourlife/"
 SOURCE_URL = "https://mobile.yaduo.com/atour/hotel"
+JI_SOURCE_URL = "https://hrewards.huazhu.com/hotel"
+JI_SNAPSHOT = "2026-12-27"
+JI_SHA256 = "2b3421afc9e1cf39e36942730ab7e2fbf08e830efa59123d607d21be5749a3f4"
 COMMON = {"channelId": 3000001, "appVer": "3.31.0", "platType": 3}
 COORDINATE_EVIDENCE_URL = (
     "https://oss-front-code-prod-c.yaduo.com/fe-wechat/prod/20261015164103/"
@@ -193,6 +196,42 @@ def reviewed_snapshot():
     return official, cities, {"fetchedAt": report["completedAt"], "queriedCityCount": len(cities), "queryDates": report["queryDates"]}
 
 
+def reviewed_ji(atour_hotels):
+    folder = ROOT / "data/ji/processed" / JI_SNAPSHOT
+    source = folder / "hotels.json"
+    if sha256(source.read_bytes()).hexdigest() != JI_SHA256:
+        raise ValueError("JI input changed since review; verify the new snapshot before packaging")
+    rows, report = read(source), read(folder / "report.json")
+    primary = report["destinations"]["primary"]
+    if (report["snapshot"] != JI_SNAPSHOT or report["hotelStyle"] != 2
+            or report["coordinateSystem"] != "WGS-84" or report["rejectedRows"] or report["conflicts"]
+            or primary["incomplete"] or primary["unqueried"] or not rows
+            or len(rows) != report["summary"]["uniqueHotels"]):
+        raise ValueError("Incomplete or inconsistent JI snapshot")
+    # Reuse the Atour city spelling only when province and name agree. County
+    # and prefecture-level destinations are intentionally left distinct.
+    cities = {(h["province"], h["city"]) for h in atour_hotels}
+    hotels = []
+    for row in rows:
+        if row["brand"] != "ji" or row["id"] != "ji:" + row["hotelId"] or row["isOpening"] is not True:
+            raise ValueError(f"Invalid JI listing {row['id']}")
+        # The JI export already has WGS-84 coordinates. Never transform twice.
+        hotel = {key: row[key] for key in (
+            "id", "name", "brand", "province", "city", "district", "address", "latitude", "longitude",
+            "sourceLatitude", "sourceLongitude", "phone", "phoneSource", "listingSource",
+        )}
+        province, city = hotel["province"], hotel["city"]
+        if (province, city) not in cities and (province, city + "市") in cities:
+            hotel["city"] += "市"
+        hotels.append(hotel)
+    stats = read(ROOT / "data/ji/official" / JI_SNAPSHOT / "requests.json")
+    return hotels, {
+        "id": "ji", "sourceName": "华住会全季酒店目录", "sourceURL": JI_SOURCE_URL,
+        "fetchedAt": stats["lastRequestAt"], "hotelCount": len(hotels), "queryDates": report["queryDates"],
+        "queriedCityCount": len(report["queries"]),
+    }
+
+
 def package(official, cities, report):
     previous = {row["id"]: row for row in read(ROOT / "data/processed/hotels.json")}
     provenance = read(ROOT / "data/processed/cleaning-report.json")
@@ -233,22 +272,33 @@ def package(official, cities, report):
     hotels.sort(key=lambda hotel: int(hotel["id"]))
     if not hotels or len(hotels) != len({hotel["id"] for hotel in hotels}):
         raise ValueError("Empty bundle or duplicate official chain IDs")
-    if OUTPUT.exists() and len(hotels) < len(read(OUTPUT)["hotels"]) * .9:
-        raise ValueError("Official directory shrank by >10%; inspect refresh evidence before replacing the bundle")
+    atour_source = {
+        "id": "atour", "sourceName": "亚朵官方移动预订目录", "sourceURL": SOURCE_URL,
+        "fetchedAt": report["fetchedAt"], "hotelCount": len(hotels), "queryDates": report["queryDates"],
+        "queriedCityCount": report["queriedCityCount"], "coordinateEvidenceURL": COORDINATE_EVIDENCE_URL,
+    }
+    ji_hotels, ji_source = reviewed_ji(hotels)
+    sources = [atour_source, ji_source]
+    if OUTPUT.exists():
+        prior = Counter("ji" if h["brand"] == "ji" else "atour" for h in read(OUTPUT)["hotels"])
+        for source in sources:
+            if source["hotelCount"] < prior[source["id"]] * .9:
+                raise ValueError(f"{source['id']} directory shrank by >10%; inspect before replacing the bundle")
+    hotels.extend(ji_hotels)
     return {
-        "schemaVersion": 1, "sourceName": "亚朵官方移动预订目录", "sourceURL": SOURCE_URL,
-        "fetchedAt": report["fetchedAt"], "coverage": "官方移动预订接口当次可列出的中国大陆酒店，含部分满房门店；未上架或暂停展示门店可能未收录。",
+        "schemaVersion": 2, "sourceName": "亚朵与华住会官方酒店目录", "sourceURL": SOURCE_URL,
+        "fetchedAt": max(s["fetchedAt"] for s in sources), "sources": sources,
+        "coverage": "收录中国大陆亚朵旗下品牌及全季酒店，包含部分满房门店。未上架或暂停展示的门店可能未收录。",
         "coordinateSystem": "WGS-84", "sourceCoordinateSystem": "GCJ-02",
-        "queriedCityCount": report["queriedCityCount"], "queryDates": report["queryDates"],
+        "queriedCityCount": sum(s["queriedCityCount"] for s in sources),
         "hotelCount": len(hotels), "expectedHotelCount": len(hotels),
         "cityCount": len({hotel["city"] for hotel in hotels}),
-        "coordinateEvidenceURL": COORDINATE_EVIDENCE_URL,
         "brandCounts": dict(Counter(hotel["brand"] for hotel in hotels)),
         "notes": [
-            "门店以官方 chainId 去重；原始数据、核对结果与电话来源保留在 data/。",
-            "品牌按官方酒店名称识别，不代表独立核验的品牌授权信息。",
+            "亚朵保留原 chainId，全季采用 ji: 加华住原始 hotelId。两份目录的日期与来源分别见 sources。",
+            "亚朵旗下品牌按名称识别，全季按华住品牌代码 2 识别。",
             "官网未显式声明坐标系；官方前端直接用返回坐标绘制高德 AMap Marker，故推断为 GCJ-02。应用坐标通过近似算法迭代转换为 WGS-84，同时保留原始坐标，精度以实际地址为准。",
-            "phoneSource=confirmed_local_match 的电话来自历史高德地点数据的一对一确认匹配，未由本次官网重新验证。",
+            "confirmed_local_match 和 historical_partial_match 均为历史电话，本次未重新验证。",
         ],
         "hotels": hotels,
     }
@@ -266,16 +316,37 @@ def validate_bundle(bundle):
         raise ValueError("Bundled brand counts do not match metadata")
     if len({row["city"] for row in hotels}) != bundle["cityCount"]:
         raise ValueError("Bundled city count does not match metadata")
-    brands = {"atour", "atourS", "atourX", "light", "nature", "savhe", "other"}
+    counts = Counter("ji" if h["brand"] == "ji" else "atour" for h in hotels)
+    sources = bundle["sources"]
+    if (len(sources) != 2 or set(counts) != {"atour", "ji"}
+            or {s["id"]: s["hotelCount"] for s in sources} != counts
+            or {s["id"]: s["sourceURL"] for s in sources} != {"atour": SOURCE_URL, "ji": JI_SOURCE_URL}
+            or any(not clean(s["sourceName"]) or not datetime.fromisoformat(s["fetchedAt"]).tzinfo for s in sources)
+            or sum(s["queriedCityCount"] for s in sources) != bundle["queriedCityCount"]
+            or max(s["fetchedAt"] for s in sources) != bundle["fetchedAt"]):
+        raise ValueError("Incomplete or inconsistent catalog sources")
+    brands = {"atour", "atourS", "atourX", "light", "nature", "savhe", "other", "ji"}
     for row in hotels:
         if row["brand"] not in brands:
             raise ValueError(f"Unknown brand for {row['id']}")
         for key in ("id", "name", "city", "province", "address"):
             if not isinstance(row[key], str) or not row[key].strip():
                 raise ValueError(f"Missing bundled {key}")
+        ji = row["brand"] == "ji"
+        if row["id"].startswith("ji:") != ji or (ji and len(row["id"]) <= 3):
+            raise ValueError(f"Invalid hotel ID namespace for {row['id']}")
+        if ji and row.get("listingSource") not in ("list", "detail_only"):
+            raise ValueError(f"Missing JI listing provenance for {row['id']}")
+        phone_sources = ({"historical_partial_match", "huazhu_official_detail", "huazhu_same_day_pilot"}
+                         if ji else {"confirmed_local_match", "official_directory"})
+        if (row["phone"] is None and row["phoneSource"] is not None) or (
+                row["phone"] is not None and (not clean(row["phone"]) or row["phoneSource"] not in phone_sources)):
+            raise ValueError(f"Invalid phone provenance for {row['id']}")
         coords = [row[key] for key in ("latitude", "longitude", "sourceLatitude", "sourceLongitude")]
         if not all(type(value) in (int, float) and math.isfinite(value) for value in coords):
             raise ValueError(f"Invalid bundled coordinate for {row['id']}")
+        if not (18 <= row["latitude"] <= 54 and 73 <= row["longitude"] <= 136):
+            raise ValueError(f"Unexpected mainland coordinate for {row['id']}")
         roundtrip = wgs84_to_gcj02(row["latitude"], row["longitude"])
         if max(abs(roundtrip[0] - row["sourceLatitude"]), abs(roundtrip[1] - row["sourceLongitude"])) > 1e-7:
             raise ValueError(f"Bundled coordinate round trip failed for {row['id']}")
@@ -283,7 +354,7 @@ def validate_bundle(bundle):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--fetch", action="store_true", help="Query every current official city before packaging (several minutes)")
+    parser.add_argument("--fetch", action="store_true", help="Refresh all Atour cities and keep the reviewed JI snapshot")
     parser.add_argument("--check", action="store_true", help="Validate the existing bundle without writing or network requests")
     arguments = parser.parse_args()
     if arguments.check:

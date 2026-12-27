@@ -9,7 +9,8 @@ final class HotelCatalogTests: XCTestCase {
     let catalog = try JSONDecoder().decode(HotelCatalog.self, from: data)
     let metadata = try JSONDecoder().decode(CatalogCount.self, from: data)
 
-    XCTAssertGreaterThan(metadata.expectedHotelCount, 2_000)
+    XCTAssertEqual(catalog.hotels.filter { $0.brand == .ji }.count, 4_055)
+    XCTAssertEqual(catalog.hotels.filter { $0.brand != .ji }.count, 2_291)
     XCTAssertEqual(catalog.hotels.count, metadata.expectedHotelCount)
     XCTAssertEqual(Set(catalog.hotels.map(\.id)).count, catalog.hotels.count)
     XCTAssertFalse(catalog.sourceName.isEmpty)
@@ -22,6 +23,7 @@ final class HotelCatalogTests: XCTestCase {
     let catalog = try JSONDecoder().decode(HotelCatalog.self, from: bundledCatalogData())
     for hotel in catalog.hotels {
       XCTAssertFalse(hotel.id.isEmpty, hotel.name)
+      XCTAssertEqual(hotel.id.hasPrefix("ji:"), hotel.brand == .ji, hotel.name)
       XCTAssertFalse(hotel.name.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty, hotel.id)
       XCTAssertFalse(hotel.city.isEmpty, hotel.name)
       XCTAssertFalse(hotel.address.isEmpty, hotel.name)
@@ -34,6 +36,33 @@ final class HotelCatalogTests: XCTestCase {
           "Unrecognized brand for \(hotel.name)")
       }
     }
+  }
+
+  func testJiSearchUsesBrandAndLocationAndKeepsOfficialBookingID() throws {
+    let catalog = try JSONDecoder().decode(HotelCatalog.self, from: bundledCatalogData())
+    let query = "全季酒店 上海 虹桥中山西路"
+    XCTAssertTrue(HotelBrand.isHotelQuery(query))
+    XCTAssertEqual(
+      ids(matching: HotelFilter(query: query, brands: [.ji]), in: catalog.hotels),
+      ["ji:2000516"])
+    XCTAssertTrue(
+      ids(matching: HotelFilter(query: query, brands: [.atour]), in: catalog.hotels).isEmpty)
+    var combined = HotelFilter(query: "上海全季虹桥中山西路")
+    XCTAssertEqual(ids(matching: combined, in: catalog.hotels), ["ji:2000516"])
+    combined.query = "JI Hotel 上海 虹桥中山西路"
+    XCTAssertEqual(ids(matching: combined, in: catalog.hotels), ["ji:2000516"])
+
+    let ji = try XCTUnwrap(catalog.hotels.first { $0.id == "ji:0100206" })
+    let url = try XCTUnwrap(URLComponents(url: ji.bookingURL, resolvingAgainstBaseURL: false))
+    XCTAssertEqual(url.scheme, "https")
+    XCTAssertEqual(url.host, "hrewards.huazhu.com")
+    XCTAssertEqual(url.path, "/hotel/detail")
+    XCTAssertEqual(url.queryItems?.first { $0.name == "hotelId" }?.value, "0100206")
+    XCTAssertTrue(ji.hasHistoricalPhone)
+    let current = try XCTUnwrap(catalog.hotels.first { $0.id == "ji:2000516" })
+    XCTAssertNotNil(current.telephoneURL)
+    XCTAssertFalse(current.hasHistoricalPhone)
+    XCTAssertEqual(Self.fixtures[0].bookingURL.host, "mobile.yaduo.com")
   }
 
   func testChineseQuerySearchesNameAddressAndAdministrativeArea() {
@@ -133,6 +162,26 @@ final class HotelCatalogTests: XCTestCase {
 
 @MainActor
 final class HotelFavoritesTests: XCTestCase {
+  func testExistingAtourFavoriteAndJiWithSameSourceIDRemainIndependent() throws {
+    let suite = "DuoSeekTests.\(UUID().uuidString)"
+    let defaults = try XCTUnwrap(UserDefaults(suiteName: suite))
+    defer { defaults.removePersistentDomain(forName: suite) }
+    defaults.set(["6505001"], forKey: "savedHotelIDs")
+    let store = HotelStore(defaults: defaults)
+    let atour = try XCTUnwrap(store.hotels.first { $0.id == "6505001" })
+    let ji = try XCTUnwrap(store.hotels.first { $0.id == "ji:6505001" })
+    XCTAssertEqual(atour.brand, .atour)
+    XCTAssertEqual(ji.brand, .ji)
+    XCTAssertEqual(store.snapshotDate(for: atour), "2026-11-09")
+    XCTAssertEqual(store.snapshotDate(for: ji), "2026-12-27")
+    store.filter.favoritesOnly = true
+    XCTAssertEqual(store.filteredHotels.map(\.id), [atour.id])
+    store.toggleFavorite(ji)
+    XCTAssertEqual(Set(store.filteredHotels.map(\.id)), [atour.id, ji.id])
+    store.toggleFavorite(atour)
+    XCTAssertEqual(HotelStore(defaults: defaults).favorites, [ji.id])
+  }
+
   func testFavoritesPersistAcrossStoreInstancesAndCanBeRemoved() throws {
     let suiteName = "DuoSeekTests.\(UUID().uuidString)"
     let defaults = try XCTUnwrap(UserDefaults(suiteName: suiteName))

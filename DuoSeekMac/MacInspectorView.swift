@@ -38,7 +38,7 @@ struct MacInspectorView: View {
       title(place.name, subtitle: place.category ?? "地点", symbol: "mappin.circle.fill")
 
       Button(action: session.showNearbyHotels) {
-        Label("附近亚朵", systemImage: "bed.double.fill")
+        Label("附近酒店", systemImage: "bed.double.fill")
           .frame(maxWidth: .infinity)
       }
       .buttonStyle(.borderedProminent)
@@ -125,7 +125,7 @@ struct MacInspectorView: View {
           VStack(alignment: .leading, spacing: 10) {
             Link(phone, destination: phoneURL)
               .textSelection(.enabled)
-            if hotel.phoneSource == "confirmed_local_match" {
+            if hotel.hasHistoricalPhone {
               Text("号码来自历史门店资料，尚未经本次官方目录复核。")
                 .font(.caption).foregroundStyle(.secondary)
             }
@@ -137,12 +137,16 @@ struct MacInspectorView: View {
         }
       }
 
-      Link(destination: URL(string: "https://mobile.yaduo.com/atour/hotel")!) {
-        Label("前往亚朵官方查询与预订", systemImage: "safari")
+      Link(destination: hotel.bookingURL) {
+        Label(hotel.bookingLabel, systemImage: "safari")
       }
       .font(.subheadline)
+      if hotel.listingSource == "detail_only" {
+        Text("采集时仅官网详情页可查，出发前请确认营业状态。")
+          .font(.caption).foregroundStyle(.secondary)
+      }
 
-      Text("门店目录更新于 \(session.store.snapshotDate)。营业和预订状态以官方渠道为准。")
+      Text("门店目录更新于 \(session.store.snapshotDate(for: hotel))。营业和预订状态以官方渠道为准。")
         .font(.caption).foregroundStyle(.secondary)
     }
   }
@@ -199,12 +203,26 @@ struct MacSettingsView: View {
     Form {
       Section("酒店目录") {
         LabeledContent("收录门店", value: "\(store.hotels.count.formatted()) 家")
-        LabeledContent("数据日期", value: store.snapshotDate)
         if let catalog = store.catalog {
-          Text(catalog.coverage).font(.footnote).foregroundStyle(.secondary)
-          if let url = URL(string: catalog.sourceURL) {
-            Link(catalog.sourceName, destination: url)
+          if let sources = catalog.sources, !sources.isEmpty {
+            ForEach(sources, id: \.sourceURL) { source in
+              LabeledContent {
+                Text("\(source.hotelCount.formatted()) 家 · \(String(source.fetchedAt.prefix(10)))")
+              } label: {
+                if let url = URL(string: source.sourceURL) {
+                  Link(source.sourceName, destination: url)
+                } else {
+                  Text(source.sourceName)
+                }
+              }
+            }
+          } else {
+            LabeledContent("数据日期", value: store.snapshotDate)
+            if let url = URL(string: catalog.sourceURL) {
+              Link(catalog.sourceName, destination: url)
+            }
           }
+          Text(catalog.coverage).font(.footnote).foregroundStyle(.secondary)
         }
         if let error = store.loadError {
           Text(error).foregroundStyle(.secondary)
@@ -221,7 +239,7 @@ struct MacSettingsView: View {
       }
 
       Section {
-        Text("寻朵（DuoSeek）是独立的酒店地图工具，与亚朵集团无隶属关系。门店目录可离线浏览，地点搜索、地图底图与导航需要网络。")
+        Text("寻朵（DuoSeek）是独立的酒店地图工具，与亚朵集团、华住集团均无隶属关系。门店目录可离线浏览，地点搜索、地图底图与导航需要网络。")
           .font(.footnote).foregroundStyle(.secondary)
       }
     }

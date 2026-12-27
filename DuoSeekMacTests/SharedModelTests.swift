@@ -11,7 +11,13 @@ final class SharedModelTests: XCTestCase {
     let catalog = try JSONDecoder().decode(HotelCatalog.self, from: data)
     let metadata = try JSONDecoder().decode(CatalogMetadata.self, from: data)
 
-    XCTAssertGreaterThan(metadata.expectedHotelCount, 2_000)
+    XCTAssertGreaterThan(metadata.expectedHotelCount, 6_000)
+    let jiHotels = catalog.hotels.filter { $0.brand == .ji }
+    XCTAssertGreaterThan(jiHotels.count, 4_000)
+    XCTAssertTrue(jiHotels.allSatisfy { $0.id.hasPrefix("ji:") })
+    let sources = try XCTUnwrap(catalog.sources)
+    XCTAssertEqual(sources.count, 2)
+    XCTAssertEqual(sources.reduce(0) { $0 + $1.hotelCount }, catalog.hotels.count)
     XCTAssertEqual(catalog.hotels.count, metadata.expectedHotelCount)
     XCTAssertEqual(Set(catalog.hotels.map(\.id)).count, catalog.hotels.count)
     XCTAssertEqual(catalog.coordinateSystem, "WGS-84")

@@ -437,6 +437,6 @@ private final class MacHotelClusterView: MKAnnotationView {
         withAttributes: attributes)
       return true
     }
-    setAccessibilityLabel("\(count) 家亚朵酒店")
+    setAccessibilityLabel("\(count) 家酒店")
   }
 }

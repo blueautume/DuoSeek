@@ -1,4 +1,4 @@
 "CFBundleDisplayName" = "DuoSeek";
 "CFBundleName" = "DuoSeek";
-"NSLocationUsageDescription" = "When you click My Location, DuoSeek uses your location to show nearby Atour hotels on the map.";
-"NSLocationWhenInUseUsageDescription" = "When you click My Location, DuoSeek uses your location to show nearby Atour hotels on the map.";
+"NSLocationUsageDescription" = "When you click My Location, DuoSeek uses your location to show nearby Atour and JI hotels on the map.";
+"NSLocationWhenInUseUsageDescription" = "When you click My Location, DuoSeek uses your location to show nearby Atour and JI hotels on the map.";

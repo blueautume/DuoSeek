@@ -2,13 +2,20 @@ import CoreLocation
 import SwiftUI
 
 enum HotelBrand: String, Codable, CaseIterable, Identifiable {
-  case atour, atourS, atourX, light, nature, savhe, other
+  case atour, ji, atourS, atourX, light, nature, savhe, other
 
   var id: String { rawValue }
+
+  static func isHotelQuery(_ query: String) -> Bool {
+    ["亚朵", "全季", "JI Hotel", "轻居", "萨和", "见野", "嘉邸"].contains {
+      query.localizedStandardContains($0)
+    }
+  }
 
   var name: String {
     switch self {
     case .atour: "亚朵酒店"
+    case .ji: "全季酒店"
     case .atourS: "亚朵 S"
     case .atourX: "亚朵 X"
     case .light: "轻居"
@@ -21,6 +28,7 @@ enum HotelBrand: String, Codable, CaseIterable, Identifiable {
   var shortName: String {
     switch self {
     case .atour: "亚朵"
+    case .ji: "全季"
     case .atourS: "S"
     case .atourX: "X"
     case .light: "轻居"
@@ -33,6 +41,7 @@ enum HotelBrand: String, Codable, CaseIterable, Identifiable {
   var color: Color {
     switch self {
     case .atour: Theme.forest
+    case .ji: Color(red: 0.64, green: 0.38, blue: 0.07)
     case .atourS: Color(red: 0.47, green: 0.34, blue: 0.19)
     case .atourX: Color(red: 0.29, green: 0.37, blue: 0.47)
     case .light: Color(red: 0.63, green: 0.39, blue: 0.26)
@@ -55,6 +64,31 @@ struct Hotel: Codable, Identifiable, Hashable {
   let district: String?
   let phone: String?
   var phoneSource: String? = nil
+  var listingSource: String? = nil
+
+  var hasHistoricalPhone: Bool {
+    phoneSource == "confirmed_local_match" || phoneSource == "historical_partial_match"
+  }
+
+  var bookingLabel: String {
+    brand == .ji ? "前往华住会查询与预订" : "前往亚朵官方查询与预订"
+  }
+
+  var bookingURL: URL {
+    guard brand == .ji else { return URL(string: "https://mobile.yaduo.com/atour/hotel")! }
+    let home = URL(string: "https://hrewards.huazhu.com/hotel")!
+    guard id.hasPrefix("ji:"), id.count > 3 else { return home }
+    // Huazhu's room search expects local stay dates and the unmodified string ID.
+    let formatter = ISO8601DateFormatter()
+    formatter.timeZone = TimeZone(identifier: "Asia/Shanghai")
+    formatter.formatOptions = [.withFullDate]
+    let today = Date()
+    return home.appending(path: "detail").appending(queryItems: [
+      URLQueryItem(name: "checkInDate", value: formatter.string(from: today)),
+      URLQueryItem(name: "checkOutDate", value: formatter.string(from: today.addingTimeInterval(86_400))),
+      URLQueryItem(name: "hotelId", value: String(id.dropFirst(3))),
+    ])
+  }
 
   var coordinate: CLLocationCoordinate2D {
     CLLocationCoordinate2D(latitude: latitude, longitude: longitude)
@@ -81,6 +115,15 @@ struct Hotel: Codable, Identifiable, Hashable {
 }
 
 struct HotelCatalog: Decodable {
+  struct Source: Decodable, Identifiable {
+    let id: String
+    let sourceName: String
+    let sourceURL: String
+    let fetchedAt: String
+    let hotelCount: Int
+  }
+
+  let sources: [Source]?
   let sourceName: String
   let sourceURL: String
   let fetchedAt: String
@@ -90,7 +133,10 @@ struct HotelCatalog: Decodable {
 }
 
 struct HotelFilter: Equatable {
-  var query = ""
+  var query: String {
+    didSet { terms = Self.searchTerms(query) }
+  }
+  private var terms: [String]
   var city: String?
   var brand: HotelBrand?
   var favoritesOnly = false
@@ -98,15 +144,34 @@ struct HotelFilter: Equatable {
   /// retained for compatibility and is intersected when both are supplied.
   var brands: Set<HotelBrand> = []
 
+  init(query: String = "", city: String? = nil, brand: HotelBrand? = nil,
+       favoritesOnly: Bool = false, brands: Set<HotelBrand> = []) {
+    self.query = query
+    self.terms = Self.searchTerms(query)
+    self.city = city
+    self.brand = brand
+    self.favoritesOnly = favoritesOnly
+    self.brands = brands
+  }
+
+  private static func searchTerms(_ query: String) -> [String] {
+    // Accept both “上海全季” and the official “全季上海…” word order.
+    query.replacingOccurrences(of: "JI Hotel", with: "全季", options: .caseInsensitive)
+      .replacingOccurrences(of: "全季酒店", with: "全季")
+      .replacingOccurrences(of: "全季", with: " 全季 ")
+      .split(whereSeparator: \.isWhitespace).map(String.init)
+  }
+
   func matches(_ hotel: Hotel, favorites: Set<String>) -> Bool {
     if let city, hotel.city != city { return false }
     if let brand, hotel.brand != brand { return false }
     if !brands.isEmpty && !brands.contains(hotel.brand) { return false }
     if favoritesOnly && !favorites.contains(hotel.id) { return false }
-    let terms = query.split(whereSeparator: \.isWhitespace)
+    if terms.isEmpty { return true }
+    if terms.contains("全季") && hotel.brand != .ji { return false }
     let text =
       "\(hotel.name) \(hotel.city) \(hotel.province ?? "") \(hotel.district ?? "") \(hotel.address) \(hotel.brand.name)"
-    return terms.allSatisfy { text.localizedStandardContains(String($0)) }
+    return terms.allSatisfy { text.localizedStandardContains($0) }
   }
 }
 
