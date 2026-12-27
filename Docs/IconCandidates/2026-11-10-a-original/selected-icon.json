@@ -1,0 +1,11 @@
+{
+  "selected": "02",
+  "name": "折纸 A",
+  "source": "02-origami-a.png",
+  "selectedDate": "2026-11-10",
+  "appliedTargets": [
+    "DuoSeek (iOS / iPadOS)",
+    "DuoSeekMac (macOS)"
+  ],
+  "sourceSHA256": "e8844ad1154601479a41089c5f686aa78970b12a075e629ec39c781506c0e53e"
+}

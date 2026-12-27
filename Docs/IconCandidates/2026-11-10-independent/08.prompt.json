@@ -1,0 +1,8 @@
+{
+  "id": 8,
+  "title": "邻近双点",
+  "file": "08-nearby-pins.png",
+  "mode": "built-in image_gen__imagegen",
+  "reference_images": [],
+  "prompt": "Use case: logo-brand.\nAsset type: a premium original iOS and macOS app-icon master for 寻朵 DuoSeek, an independent third-party nearby-hotel map finder with no affiliation to any hotel brand.\nPrimary request: TWO bold compact map-marker forms in a balanced slight diagonal pair. One larger deep teal rounded map pin, one slightly smaller muted-apricot rounded map pin. Distinct circular cutouts and a carefully designed overlap express a destination plus a nearby hotel. The two pins together make one bespoke unified compact emblem.\nStyle: sophisticated editorial flat geometric graphic, crisp precise smooth shapes, restrained minimal soft shadow only. Very pale warm cream background, full bleed. Main combined silhouette approximately70% square. Readable and memorable at32px, broad clean forms with generous negative space.\nComposition: one centered original icon, large teal pin toward upper-left and smaller apricot pin slightly lower-right, both point down, enough overlap to feel connected while each remains clearly a map pin.\nConstraints: completely ORIGINAL independent identity. No Atour/ATOUR mark, no A shape, no inverted-V emblem, no smile arc, no letters, no face, no chain-link logo, no heart, no known-brand imitation. No reference image is provided.\nOutput: one opaque1024x1024 full-bleed square master, sharp square outer corners, background reaches every edge. No external rounded mask, no mockup, no text, no labels, no watermark, no collage."
+}

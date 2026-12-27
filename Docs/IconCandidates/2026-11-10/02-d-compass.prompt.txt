@@ -1,0 +1,8 @@
+Use case: logo-brand.
+Asset type: opaque full-bleed square app-icon master, 1024×1024.
+Primary request: create a distinctive polished app icon for DuoSeek, an independent hotel map finder, candidate 02 "D Compass".
+Subject: one bold bespoke circular ivory uppercase D monogram with generous stroke weight. Its inner counter contains a single clear ice-blue compass/navigation arrow pointing north-east; the arrow and D form a coherent integrated mark. The D must be instantly legible. Use the letter D only, no other lettering.
+Style: sharp premium minimalist geometric branding, precise curves, flat graphic with exceptionally subtle soft light for polish.
+Composition: very large centered dominant mark around 68–72% of the square, ample edge breathing room, outstanding legibility at 32px.
+Palette: deep navy to restrained royal-blue field, ivory D (#F6F2E8), ice-blue arrow (#9AE0FF).
+Constraints: fully opaque background fills the complete square to all four edges; square outer corners, no rounded app-icon frame baked in. No mockup, no device, no scene, no border, no watermark, no wordmark, no official Atour branding, no extra compass ticks, no small details, no contact sheet. Deliver one single icon only.

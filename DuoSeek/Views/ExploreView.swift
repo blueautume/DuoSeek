@@ -9,10 +9,46 @@ enum MapPanelRoute: Equatable {
 enum MapPanelDetent {
   static let compact = PresentationDetent.height(92)
   static let detail = PresentationDetent.height(290)
-  static let all: Set<PresentationDetent> = [compact, detail, .medium, .large]
+  static let nearbyHeight: CGFloat = 220
+  static let nearby = PresentationDetent.height(nearbyHeight)
+
+  static func minimumHeight(for route: MapPanelRoute, searchHeight: CGFloat = 92) -> CGFloat {
+    switch route {
+    case .search: searchHeight
+    case .nearby: nearbyHeight
+    case .place, .hotel, .favorites: 290
+    }
+  }
+
+  static func minimum(for route: MapPanelRoute, searchHeight: CGFloat = 92) -> PresentationDetent {
+    .height(minimumHeight(for: route, searchHeight: searchHeight))
+  }
+
+  static func supported(
+    for route: MapPanelRoute, searchHeight: CGFloat = 92, includesMedium: Bool = true
+  ) -> Set<PresentationDetent> {
+    var heights: Set<PresentationDetent>
+    switch route {
+    case .search: heights = [.height(searchHeight), detail, .large]
+    case .nearby: heights = [nearby, .large]
+    case .place, .hotel, .favorites: heights = [detail, .large]
+    }
+    if includesMedium { heights.insert(.medium) }
+    return heights
+  }
+}
+
+private struct MapPanelMeasurement {
+  let route: MapPanelRoute
+  let detent: PresentationDetent
+  let viewportHeight: CGFloat
+  let height: CGFloat
 }
 
 struct ExploreView: View {
+  @Environment(\.verticalSizeClass) private var verticalSizeClass
+  @Environment(\.dynamicTypeSize) private var dynamicTypeSize
+  @ScaledMetric(relativeTo: .body) private var searchLineHeight: CGFloat = 22
   @State private var store = HotelStore()
   @State private var location = LocationService()
   @State private var search = PlaceSearchService()
@@ -20,7 +56,10 @@ struct ExploreView: View {
   @State private var panelPresented = false
   @State private var route = MapPanelRoute.search
   @State private var hotelReturnRoute = MapPanelRoute.search
+  @State private var hotelReturnDetent = MapPanelDetent.compact
   @State private var detent = MapPanelDetent.compact
+  @State private var viewportHeight: CGFloat = 0
+  @State private var panelMeasurement: MapPanelMeasurement?
   @State private var query = ""
   @State private var selectedPlace: PlaceResult?
   @State private var recentPlaces: [PlaceResult] = []
@@ -28,9 +67,40 @@ struct ExploreView: View {
   @State private var searchTask: Task<Void, Never>?
   @State private var showingAbout = false
 
+  private var searchFieldHeight: CGFloat { max(50, searchLineHeight + 28) }
+  private var searchCompactHeight: CGFloat { max(92, searchFieldHeight + 42) }
+  private var searchCompactDetent: PresentationDetent { .height(searchCompactHeight) }
+
+  private var requiresFullHeight: Bool {
+    verticalSizeClass == .compact || dynamicTypeSize.isAccessibilitySize
+      || (viewportHeight > 0 && viewportHeight < 400)
+  }
+
+  private var panelDetents: Set<PresentationDetent> {
+    if requiresFullHeight { return [.large] }
+    let minimumHeight = MapPanelDetent.minimumHeight(for: route, searchHeight: searchCompactHeight)
+    // A system medium height can be shorter than our content minimum on small screens.
+    let includesMedium = viewportHeight > 0 && viewportHeight / 2 >= minimumHeight + 16
+    return MapPanelDetent.supported(
+      for: route, searchHeight: searchCompactHeight, includesMedium: includesMedium)
+  }
+
+  // Routing and rotation can change the supported heights in the same update.
+  // Keep the sheet binding valid before SwiftUI evaluates its presentation.
+  private var visibleDetent: PresentationDetent {
+    if panelDetents.contains(detent) { return detent }
+    let minimum = MapPanelDetent.minimum(for: route, searchHeight: searchCompactHeight)
+    return panelDetents.contains(minimum) ? minimum : .large
+  }
+
+  private var panelDetentSelection: Binding<PresentationDetent> {
+    Binding(get: { visibleDetent }, set: { detent = $0 })
+  }
+
   var body: some View {
     GeometryReader { geometry in
-      let bottom = mapBottomInset(height: geometry.size.height)
+      let bottom = mapBottomInset(
+        height: geometry.size.height, safeAreaBottom: geometry.safeAreaInsets.bottom)
       ZStack(alignment: .bottomTrailing) {
         HotelMapView(
           hotels: store.filteredHotels, selectedHotelID: store.selectedHotelID,
@@ -42,7 +112,7 @@ struct ExploreView: View {
         )
         .ignoresSafeArea()
 
-        if detent != .large {
+        if visibleDetent != .large {
           VStack(spacing: 1) {
             mapButton("plus", label: "放大地图") { command = MapCommand(action: .zoomIn) }
             Divider().frame(width: 24)
@@ -56,6 +126,7 @@ struct ExploreView: View {
           .padding(.bottom, min(bottom + 8, geometry.size.height - 200))
         }
       }
+      .onChange(of: geometry.size.height, initial: true) { _, height in viewportHeight = height }
     }
     .onAppear {
       panelPresented = true
@@ -72,7 +143,17 @@ struct ExploreView: View {
     .sheet(isPresented: $panelPresented) {
       panelContent
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
-        .presentationDetents(MapPanelDetent.all, selection: $detent)
+        .background {
+          GeometryReader { geometry in
+            Color.clear.onChange(of: geometry.size.height, initial: true) { _, height in
+              panelMeasurement = MapPanelMeasurement(
+                route: route, detent: visibleDetent, viewportHeight: viewportHeight, height: height)
+            }
+          }
+        }
+        .accessibilityElement(children: .contain)
+        .accessibilityIdentifier("mapPanelContent")
+        .presentationDetents(panelDetents, selection: panelDetentSelection)
         .presentationBackground { NativeMapSheetBackground() }
         .presentationCornerRadius(32)
         .presentationDragIndicator(.visible)
@@ -103,8 +184,9 @@ struct ExploreView: View {
     case .search:
       MapSearchPanel(
         query: $query, search: search, store: store, recentPlaces: recentPlaces,
-        isExpanded: detent != MapPanelDetent.compact,
-        onExpand: { detent = .large }, onCollapse: { detent = MapPanelDetent.compact },
+        isExpanded: visibleDetent != searchCompactDetent,
+        fieldHeight: searchFieldHeight, canCollapse: !requiresFullHeight,
+        onExpand: { detent = .large }, onCollapse: { detent = searchCompactDetent },
         onSearch: submitSearch, onSelectPlace: selectPlace, onSuggestion: resolve,
         onSelectHotel: selectHotel, onMapArea: showMapAreaHotels,
         onFavorites: {
@@ -130,6 +212,7 @@ struct ExploreView: View {
       if let place = selectedPlace {
         NearbyHotelsView(
           place: place, store: store, radius: $radius,
+          isCompact: visibleDetent == MapPanelDetent.nearby,
           onBack: reopenPlace, onClose: closePlace, onSelectHotel: selectHotel
         )
       }
@@ -154,11 +237,28 @@ struct ExploreView: View {
     .accessibilityLabel(label)
   }
 
-  private func mapBottomInset(height: CGFloat) -> CGFloat {
-    if detent == MapPanelDetent.compact { return 150 }
-    if detent == .large { return max(150, height * 0.8) }
-    if detent == .medium { return max(180, height * 0.5 + 44) }
-    return min(340, height * 0.55)
+  private func mapBottomInset(height: CGFloat, safeAreaBottom: CGFloat) -> CGFloat {
+    let fallback: CGFloat
+    if visibleDetent == .large {
+      fallback = height * 0.8
+    } else if visibleDetent == .medium {
+      fallback = height / 2
+    } else if visibleDetent == MapPanelDetent.detail {
+      fallback = 290
+    } else if visibleDetent == MapPanelDetent.nearby {
+      fallback = MapPanelDetent.nearbyHeight
+    } else {
+      fallback = searchCompactHeight
+    }
+    // Selection commands must use the destination panel, not a measurement
+    // left over from the previous route or orientation.
+    let measuredHeight = panelMeasurement.flatMap { measurement -> CGFloat? in
+      guard measurement.route == route, measurement.detent == visibleDetent,
+        measurement.viewportHeight == viewportHeight, measurement.height > 0
+      else { return nil }
+      return measurement.height
+    }
+    return (measuredHeight ?? fallback) + safeAreaBottom + 24
   }
 
   private func submitSearch() {
@@ -190,7 +290,11 @@ struct ExploreView: View {
   }
 
   private func selectHotel(_ hotel: Hotel) {
-    if case .hotel = route {} else { hotelReturnRoute = route }
+    if case .hotel = route {
+    } else {
+      hotelReturnRoute = route
+      hotelReturnDetent = route == .search ? searchCompactDetent : visibleDetent
+    }
     searchTask?.cancel()
     store.selectedHotelID = hotel.id
     route = .hotel(hotel)
@@ -211,22 +315,19 @@ struct ExploreView: View {
     query = ""
     search.clear()
     route = .search
-    detent = MapPanelDetent.compact
+    detent = searchCompactDetent
   }
 
   private func closeHotel() {
     store.selectedHotelID = nil
     route = hotelReturnRoute
+    detent = hotelReturnDetent
     if route == .nearby || route == .favorites {
-      detent = .medium
       if route == .nearby { focusNearbyArea() }
     } else if route == .place {
-      detent = MapPanelDetent.detail
       if let place = selectedPlace {
         command = MapCommand(action: .center(place.coordinate, span: 0.045))
       }
-    } else {
-      detent = MapPanelDetent.compact
     }
   }
 

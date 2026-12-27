@@ -1,0 +1,8 @@
+Use case: logo-brand.
+Asset type: opaque full-bleed square app-icon master, 1024×1024.
+Primary request: create a distinctive polished app icon for 寻朵 / DuoSeek, an independent hotel map finder, candidate 03 "Hospitality Door".
+Subject: exactly one sculptural terracotta archway doorway, a compact bold symbol rather than a real building. A thick warm terracotta arch frames a luminous saffron-colored interior opening, inviting and warm. Single coherent silhouette. The lower opening remains clearly door-shaped and open.
+Style: premium boutique-hospitality brand icon, restrained sculptural clay-like dimensional form with smooth surfaces, subtle depth, soft ambient shadows, minimal and sophisticated.
+Composition: large central doorway occupying about 65–70% of the square height, generous empty space, instantly readable at 32px. No full room, no stairs, no setting.
+Palette: pale warm-sand full-bleed background (#F1E5D0), rich terracotta arch (#B96443), luminous saffron interior (#F4BE58), warm cream highlights.
+Constraints: background fills all four edges, fully opaque, square outer corners with no rounded app-icon frame baked in. No text, no letters, no hotel wordmark, no official Atour branding, no border, no watermark, no mockup, no device, no photorealistic architecture scene, no plants or furniture, no extra objects, no contact sheet. Deliver one single icon only.

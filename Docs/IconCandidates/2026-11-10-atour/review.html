@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>寻朵 · 亚朵关联版 10 套图标</title>
+<style>
+  :root{color-scheme:light;--bg:#f5f3ed;--card:#fffefa;--ink:#203c34;--muted:#697970;--line:#e2e6df}
+  *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;transition:background .2s,color .2s}
+  body.dark{color-scheme:dark;--bg:#17221f;--card:#22332d;--ink:#eff5ee;--muted:#b0c0b7;--line:#3a4c43}
+  header,main,footer{max-width:1440px;margin:auto;padding:32px}header{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:48px;padding-bottom:16px}
+  .eyebrow{font-size:12px;letter-spacing:.14em;font-weight:700;color:var(--muted)}h1{font-size:clamp(26px,4vw,42px);margin:12px 0;font-weight:650;letter-spacing:-.04em}p{line-height:1.7;color:var(--muted);margin:0}
+  button{font:inherit;cursor:pointer}#theme{border:1px solid var(--line);border-radius:30px;padding:10px 18px;background:var(--card);color:var(--ink);white-space:nowrap}
+  main{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;padding-top:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px;cursor:pointer;text-align:left;color:var(--ink);transition:transform .15s,box-shadow .15s}
+  .card:hover{transform:translateY(-4px);box-shadow:0 14px 32px #152f2512}.card:focus-visible,button:focus-visible{outline:3px solid #e4a54c;outline-offset:4px}
+  .icon{width:100%;aspect-ratio:1;object-fit:cover;border-radius:23%;display:block}.meta{display:flex;align-items:center;gap:9px;margin:18px 0 8px}.num{font-size:12px;font-weight:700;opacity:.6;font-variant-numeric:tabular-nums}h2{font-size:18px;margin:0;font-weight:600;letter-spacing:-.02em}.desc{font-size:12px;line-height:1.7;min-height:40px;color:var(--muted)}
+  .sizes{display:flex;align-items:center;gap:12px;border-top:1px solid var(--line);margin-top:14px;padding-top:14px}.sizes img{border-radius:23%}.sizes span{font-size:11px;color:var(--muted);margin-left:auto}
+  footer{padding-top:0;font-size:12px;color:var(--muted)}dialog{border:1px solid var(--line);border-radius:24px;background:var(--card);color:var(--ink);padding:28px;width:min(600px,92vw)}dialog::backdrop{background:#10211bd9;backdrop-filter:blur(9px)}dialog .hero{width:min(360px,100%);aspect-ratio:1;border-radius:23%;display:block;margin:20px auto 24px}dialog h2{font-size:24px}dialog p{margin:10px 0}dialog .close{float:right;border:0;background:var(--bg);color:var(--ink);border-radius:50%;width:34px;height:34px;font-size:22px}dialog a{color:var(--ink);display:inline-block;margin-top:12px;text-underline-offset:5px}
+  @media(max-width:1150px){main{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:700px){main{grid-template-columns:repeat(2,minmax(0,1fr));padding:20px;gap:12px}header,footer{padding:28px 20px}header{align-items:flex-start}.card{padding:14px;border-radius:18px}h2{font-size:16px}.meta{gap:6px}.desc{min-height:42px}.sizes{gap:8px}.sizes span{display:none}}
+</style>
+<header>
+  <div><div class="eyebrow">DUOSEEK / ATOUR-INSPIRED ICONS</div><h1>寻朵 · 亚朵关联版 10 套图标</h1><p>本轮已停止作为发布候选：包含亚朵核心识别图形。请查看独立工具版方案。</p></div>
+  <button id="theme" type="button">深色背景</button>
+</header>
+<main id="grid"></main>
+<footer>2026.11.10 · 亚朵关联版 · <a href="https://apps.apple.com/cn/app/id1113883381" target="_blank" rel="noopener" style="color:inherit">参考：亚朵官方 App 图标</a> · 原始 PNG 保存在同一文件夹中</footer>
+<dialog id="detail"><button class="close" aria-label="关闭">×</button><h2 id="detail-title"></h2><p id="detail-desc"></p><img class="hero" id="detail-image" alt=""><a id="original" target="_blank" rel="noopener">打开原始 PNG ↗</a></dialog>
+<script>
+  const concepts=[
+    ['01','微笑定位','亚朵微笑 A 与地图针直接结合。','01-smile-pin.png'],
+    ['02','放大镜寻 A','用放大镜表达搜索亚朵。','02-search-a.png'],
+    ['03','寻路成 A','路线构成 A，保留微笑弧线。','03-route-a.png'],
+    ['04','地图寻 A','折叠地图上的亚朵微笑标记。','04-map-a.png'],
+    ['05','门廊微笑','A 形门廊与温暖旅宿的结合。','05-smile-door.png'],
+    ['06','附近寻 A','围绕微笑 A 查找周边酒店。','06-nearby-a.png'],
+    ['07','花朵藏 A','寻朵的花形里保留亚朵微笑 A。','07-flower-a.png'],
+    ['08','导航向 A','方向箭头与微笑 A 融为一体。','08-navigation-a.png'],
+    ['09','方印微笑','方形印记里保留熟悉的微笑 A。','09-smile-stamp.png'],
+    ['10','玻璃落点','玉色玻璃定位针与微笑 A。','10-glass-pin.png']
+  ];
+  const grid=document.querySelector('#grid'),dialog=document.querySelector('#detail');
+  concepts.forEach(([id,name,desc,file])=>{const card=document.createElement('button');card.className='card';card.type='button';card.setAttribute('aria-label',`${id} ${name}，查看大图`);card.innerHTML=`<img class="icon" src="${file}" alt="${name}"><div class="meta"><span class="num">${id}</span><h2>${name}</h2></div><p class="desc">${desc}</p><div class="sizes" aria-label="小尺寸预览"><img src="${file}" width="48" height="48" alt="48 像素预览"><img src="${file}" width="32" height="32" alt="32 像素预览"><span>48 / 32 px</span></div>`;card.onclick=()=>{document.querySelector('#detail-title').textContent=`${id} · ${name}`;document.querySelector('#detail-desc').textContent=desc;document.querySelector('#detail-image').src=file;document.querySelector('#detail-image').alt=name;document.querySelector('#original').href=file;dialog.showModal()};grid.append(card)});
+  document.querySelector('#theme').onclick=()=>{document.body.classList.toggle('dark');document.querySelector('#theme').textContent=document.body.classList.contains('dark')?'浅色背景':'深色背景'};
+  document.querySelector('.close').onclick=()=>dialog.close();dialog.addEventListener('click',event=>{if(event.target===dialog){const r=dialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)dialog.close()}});
+</script>
+</html>

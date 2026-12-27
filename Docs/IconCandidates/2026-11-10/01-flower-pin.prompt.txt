@@ -1,0 +1,8 @@
+Use case: logo-brand.
+Asset type: opaque full-bleed square app-icon master, 1024×1024.
+Primary request: create a distinctive polished app icon for 寻朵 / DuoSeek, an independent hotel map finder, candidate 01 "Flower Pin".
+Subject: exactly one large bespoke geometric symbol: four soft rounded ivory petals fuse into a single flower whose lower contour ends in a clear, gently downward-pointing map-pin tip. One tiny warm-yellow circular center. The flower-pin must read instantly as a single coherent silhouette, not a separate flower placed inside a standard pin.
+Style: refined modern flat geometric vector-like graphic, precise soft curves, premium restraint.
+Composition: centered dominant symbol occupying roughly 68–72% of the square, generous clean breathing room, strong legibility at 32 px.
+Palette: rich forest-green background (#28574A), warm ivory petals (#F7F2E4), tiny warm yellow center (#EFC65C).
+Constraints: background fills the complete square to all four edges; fully opaque; square outer corners, no rounded app-icon frame baked in. No text, no letters, no logo wordmark, no official Atour branding, no border, no watermark, no mockup, no device, no scene, no tiny decorative details, no contact sheet. Deliver one single icon only.

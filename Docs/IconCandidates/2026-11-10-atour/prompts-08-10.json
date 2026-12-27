@@ -1,0 +1,24 @@
+{
+  "tool": "built-in image_gen__imagegen",
+  "reference": "references/atour-app-store.jpg",
+  "candidates": [
+    {
+      "id": 8,
+      "title": "导航向A",
+      "file": "08-navigation-a.png",
+      "prompt": "Use case: logo-brand.\nAsset: a premium iOS and macOS app-icon master for 寻朵 DuoSeek, a hotel-map finder.\nInput image role: identity reference for the exact Atour smiling-A symbol. Reproduce the recognizable symbol from reference: one broad rounded inverted V with softly rounded peak and leg ends, and a separate U-shaped upward-smiling curved stroke inside it in place of a crossbar. It must read as this distinctive smiling A, NOT a conventional A with straight crossbar. Omit the ATOUR wordmark entirely.\nDirection 08: Navigation A. Very clean flat warm-ivory full background, a dark forest-green smiling A carefully integrated into a northeast navigation-arrow geometry, one tiny pale-gold destination-tip accent. Make the A remain dominant and accurate: the arrow suggestion should come from one subtle directional wedge extending from upper-right part, not from replacing the A or the smile. No circle or map-pin container. A unified strong symbol, large broad rounded strokes, original smile fully legible.\nComposition: centered single symbol approx70% canvas, balanced negative space, readable at32px. Premium flat graphic, precise edges, no outlines, no busy details.\nOutput: one full-bleed opaque square1024x1024, sharp square outercorners; no external rounded mask.\nAvoid: ATOUR letters or any text, straight A crossbar, faces or extra eyes, labels, watermark, mockup, collage, phone, elaborate depth, thin line art."
+    },
+    {
+      "id": 9,
+      "title": "方印微笑",
+      "file": "09-smile-stamp.png",
+      "prompt": "Use case: logo-brand.\nAsset: premium iOS/macOS icon master for 寻朵 DuoSeek, hotel-map finder.\nInput image role: identity reference for exact Atour smiling-A symbol. Faithfully retain its broad rounded inverted V contour, soft rounded peak/legends, and the separate upward-smiling curved U stroke inside instead of a crossbar. This must visibly be the reference smiling-A, not a normal letter A. Omit ATOUR wordmark entirely.\nDirection09: Smile stamp. Warm ivory full background with a large centered dark moss-green rounded-square stamp graphic occupying about68% of canvas, generous ivory margin around it. ONE small offset cut-corner/bookmark-tab detail at the badge's upper-right suggests a saved map place. Cream smiling-A from reference centered very large within dark badge, clean original proportions and simple highcontrast. Restrained tactile ink/editorial texture, sophisticated flat design, not aged/grungy. Broad strokes very readable32px.\nComposition: one bold unified badge graphic only. Actual output is a sharp-corner1024x1024 opaque square with ivory to all four edges; rounded badge is internal design with clear margin, NOT an external app-mask.\nAvoid: typography, labels, words, ATOUR wordmark, conventional A crossbar, eyes, watermarks, device mockup, extra map symbol, collage, tiny details, heavy distressing."
+    },
+    {
+      "id": 10,
+      "title": "玻璃落点",
+      "file": "10-glass-pin.png",
+      "prompt": "Use case: logo-brand.\nAsset: premium iOS/macOS icon master for 寻朵 DuoSeek, hotel-map finder.\nInput image role: exact identity reference for Atour smiling-A. Preserve its recognizable broad rounded inverted V, soft rounded apex and legs, plus the separate upward-curving smiling U stroke inside in place of an A crossbar. The cream emblem must accurately resemble reference, not a conventional A. No ATOUR wordmark.\nDirection10: Glass destination. Deep forest-green full background. One large centered translucent jade frosted-glass map pin with broad rounded top and smooth downward point, restrained satin dimensional depth and soft luminous rim. Inside the pin a darker forest-green face carries the cream original smiling-A from reference, centeredlarge and fully readable at32px. One coherent icon, quiet luxury, tasteful subtle glass depth, direct hotel-map meaning. Broad forms only, no small ornaments or scene.\nComposition: pin approximately75% of canvas height, smiling-A prominent inside broad upper face, consistent generous outside margin. Frontal near-flat perspective, elegant symmetric silhouette, controlled studio light, no exaggerated shadows.\nOutput: opaque1024x1024 full-bleed square with sharp outer square corners, not a rounded app mockup, deep green reaches all edges.\nAvoid: any words or typography, conventional straight A crossbar, tiny face, eyes, extra circles, collage, phone, product pedestal, watermarks, detailed map, busy reflections or rainbows, transparent background."
+    }
+  ]
+}

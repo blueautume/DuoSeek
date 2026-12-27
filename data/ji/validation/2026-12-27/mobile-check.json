@@ -1,0 +1,81 @@
+[
+  {
+    "city": "湖州",
+    "url": "https://m.huazhu.com/huazhu-HUZHOU",
+    "allHotelLinks": 68,
+    "jiIdsByNamePrefix": [
+      "3130093",
+      "3131121",
+      "3132992",
+      "3133001",
+      "8916365",
+      "9000048",
+      "9000634",
+      "9002957",
+      "9003625",
+      "9004768",
+      "9009939",
+      "9011541",
+      "9024919",
+      "9027457",
+      "9027468",
+      "9028092",
+      "9028364",
+      "9028526",
+      "9029130",
+      "9029440",
+      "9030924",
+      "9034788"
+    ],
+    "primaryAllPagesVerified": true,
+    "matchedSampleIds": 22,
+    "identicalToSample": true
+  },
+  {
+    "city": "安吉县",
+    "url": "https://m.huazhu.com/huazhu-ANJIHUZHOU",
+    "allHotelLinks": 11,
+    "jiIdsByNamePrefix": [
+      "3133001",
+      "9028526",
+      "9029130"
+    ],
+    "primaryAllPagesVerified": true,
+    "matchedSampleIds": 3,
+    "identicalToSample": true
+  },
+  {
+    "city": "上海",
+    "url": "https://m.huazhu.com/huazhu-SHANGHAI",
+    "allHotelLinks": 100,
+    "jiIdsByNamePrefix": [
+      "9008762",
+      "9014143",
+      "9014783",
+      "9015303",
+      "9015379",
+      "9021366",
+      "9022364",
+      "9023147",
+      "9023917",
+      "9025785",
+      "9027281",
+      "9027292",
+      "9027453",
+      "9027644",
+      "9027940",
+      "9028246",
+      "9028248",
+      "9028663",
+      "9029187",
+      "9029411",
+      "9029727",
+      "9030379",
+      "9030500",
+      "9030678"
+    ],
+    "primaryAllPagesVerified": false,
+    "matchedSampleIds": 5,
+    "identicalToSample": false
+  }
+]

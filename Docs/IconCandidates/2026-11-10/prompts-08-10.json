@@ -1,0 +1,23 @@
+{
+  "tool": "built-in image_gen__imagegen",
+  "candidates": [
+    {
+      "id": 8,
+      "name": "纸翼方向",
+      "file": "08-paper-arrow.png",
+      "prompt": "Use case: logo-brand.\nAsset type: premium iOS/macOS app icon master for 寻朵 DuoSeek, an independent hotel map finder.\nPrimary request: one sculptural ivory folded-paper navigation arrow pointing diagonally northeast, centered large on a vivid warm coral-orange full-bleed square background. A single bold arrow, with elegant satin-paper folds and a restrained soft shadow. Clean playful contemporary design, tactile but simple, unmistakable navigation silhouette at 32 pixels. Symbol occupies approximately 70 percent of canvas.\nComposition: a single icon only, 1024x1024 pixels, opaque full square with background reaching every edge. Keep the outer square corners sharp: operating system will apply the mask.\nStyle: premium app icon, sculptural minimalism, subtle soft studio illumination, clean edges.\nText: none.\nAvoid: letters, typography, labels, watermark, phone mockup, multiple icons, collage, outer border, rounded outer corners, official hotel brand marks, tiny decorative elements."
+    },
+    {
+      "id": 9,
+      "name": "花形钥匙",
+      "file": "09-flower-key.png",
+      "prompt": "Use case: logo-brand.\nAsset type: premium iOS/macOS app icon master for 寻朵 DuoSeek, an independent hotel map finder.\nPrimary request: a single thick cobalt-blue hotel key laid on a gentle diagonal from upper-left head to lower-right teeth. The key head is a simple four-petal flower with a round hole in its center. A short thick key stem ends in exactly two broad clean teeth. Unmistakable key-plus-flower silhouette, no other objects. Pale cool-ivory full-bleed square background.\nStyle: premium minimal flat vector-like graphic, refined bespoke geometry, solid cobalt silhouette, crisp smooth edges, no outlines. Restrained gentle dimensional embossing optional, mostly flat graphic.\nComposition: one single centered icon occupies approximately 70 percent of canvas, ample clean negative space, balanced proportions, easily recognizable at 32 pixels. Opaque 1024x1024 full square, background touches all edges, sharp outer square corners.\nText: none.\nAvoid: letters, logos, typography, labels, watermark, device mockup, collage, extra symbols, rounded outer corners, official hotel branding, fine details."
+    },
+    {
+      "id": 10,
+      "name": "山水落点",
+      "file": "10-landscape.png",
+      "prompt": "Use case: logo-brand.\nAsset type: premium iOS/macOS app icon master for 寻朵 DuoSeek, an independent hotel map finder.\nPrimary request: an abstract quiet landscape mark, two broad flowing teal-and-jade terrain ribbons stacked under a single warm pale-gold circular sun that doubles as a destination dot. Deep petrol-teal full-bleed square background. Restrained contemporary Japanese editorial feeling, calm exploration, a distinctive clear silhouette, only a few large forms, no fine contour lines.\nComposition: center the isolated emblem, approximately 70 percent of canvas, ample negative space around it, beautifully balanced sun and two terrain bands. Flat graphic color planes, precision smooth curves, high contrast, subtle tonal sophistication, strong small-size readability.\nOutput: one single opaque square 1024x1024 app-icon master. The background extends to all edges and outer square corners remain sharp. No border or mockup.\nText: none.\nAvoid: labels, letters, typography, watermark, official hotel marks, phone, collage, multiple icons, rounded outer corners, detailed landscape scene, thin topographic lines, tiny decorative stars."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "generator": "built-in image_gen__imagegen",
+  "mode": "new original image, no reference images",
+  "candidates": [
+    {
+      "id": "04",
+      "name": "路线A",
+      "file": "04-route-a.png",
+      "prompt": "Use case: logo-brand. Asset type: original 1024x1024 square app icon for an independent hotel and destination finder. Create a distinctive uppercase letter A made from thick angular dark teal-green route ribbons on a full-bleed warm ivory background. The A is unmistakably conventional and solid/blocky: broad filled diagonal legs, sharp slightly truncated apex, one clearly connected STRAIGHT horizontal crossbar, triangular enclosed counter above the crossbar. The route ribbons have a few bold angular stepped bends; one route end extends a short distance from the lower right leg and ends at one small muted gold destination dot. Treat the ribbon as a broad filled graphic shape, not thin strokes; the gold dot is secondary. Main letter occupies 68–73 percent of square. Use dark forest teal #20584D, warm ivory, a restrained sage facet, and one small warm-gold dot. Flat minimalist graphic design, strong deliberate geometry, quiet refined hospitality, memorable standalone silhouette that reads as uppercase A at 32px. Completely original design. No detached curved element, no smile arc, no faces, no thin open inverted-V outline, no rounded arch apex, no road lane markings, no other letters or words, no logo wordmark, no official branding, no labels, no collage, no device, no mockup, no watermark. Opaque background to every edge, no rounded outer tile corners."
+    },
+    {
+      "id": "05",
+      "name": "门廊A",
+      "file": "05-portal-a.png",
+      "prompt": "Use case: logo-brand. Asset type: original premium 1024x1024 app icon for an independent hotel/destination finder. Create one sculptural SOLID IVORY uppercase A-shaped architectural block on a full deep teal-forest-green square background (#20584D family). Crucial structure: a short flat TRUNCATED top, two very broad solid sloping legs, a clearly integrated thick perfectly horizontal crossbeam, one enclosed triangular counter ABOVE the crossbeam, and one rectangular vertical doorway cutout BELOW the crossbeam. It must read immediately as a conventional uppercase A, like a substantial modern architectural monolith. Broad FILLED block construction, NOT thin outlines, NOT an open arch, NOT an inverted V, no rounded apex. Very subtle shallow dimensional depth with warm ivory front, restrained pale-gold/sage side planes and soft light, without complex scene or realistic building details. Calm refined hospitality, quiet minimalist composition, A centered and occupies 68 percent of square. One coherent original letterform with precise geometry and softened edge finish but angular top/counter. No curved middle stroke, no smile, no detached arcs, no face, no other letters, no words, no brand marks, no official branding, no labels, no collage, no device, no mockup, no watermark. Opaque full-bleed square background covers all edges with no pre-rounded outer corners."
+    },
+    {
+      "id": "06",
+      "name": "叶形A",
+      "file": "06-leaf-a.png",
+      "prompt": "Use case: logo-brand. Asset type: original 1024x1024 square app icon for an independent hotel and destination finder. Create a distinctive uppercase A formed by two broad asymmetric leaf-like FILLED legs, centered on a full warm ivory background. It must unmistakably read as a conventional uppercase A: pointed angular apex where the solid legs meet; clearly integrated STRAIGHT HORIZONTAL green stem crossbar; enclosed triangular counter above the crossbar; open space below. The main left leg is deep teal forest green (#20584D), broad and slightly botanical along its OUTER edge; the right leg has one soft sage facet, with solid dark-green tip joining at an angular apex. Let the organic outside edge of one leg hint at a leaf, while the overall letter structure and counter remain geometric, clean and deliberate. Main letter 68–72 percent of square, no detached small leaves. Refined calm minimal hospitality identity; broad simple flat color surfaces with extremely restrained soft depth. Great uppercase A recognition at 32px. Completely original monogram. No thin outline, no open inverted V, no rounded arch apex, no disconnected crossbar, no curved center stroke, no smile arc, no face, no other lettering, no wordmark, no official branding, no extra symbols, no mockup, no device, no collage, no watermark. Fully opaque square background to all edges, no pre-rounded outer corners."
+    }
+  ]
+}

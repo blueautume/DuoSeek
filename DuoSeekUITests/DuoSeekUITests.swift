@@ -44,6 +44,20 @@ final class DuoSeekUITests: XCTestCase {
     XCTAssertTrue(waitUntil(app.buttons["brandFilter"]) { ($0.value as? String) == "全部品牌" })
   }
 
+  func testRepeatedZoomControlsRemainUsableAfterHotelSelection() {
+    openFixtureHotel()
+    tapWhenHittable(app.buttons["closeHotelDetails"])
+    let zoomOut = app.buttons["缩小地图"]
+    let zoomIn = app.buttons["放大地图"]
+    for _ in 0..<9 { tapWhenHittable(zoomOut) }
+    for _ in 0..<3 { tapWhenHittable(zoomIn) }
+    for _ in 0..<3 { tapWhenHittable(zoomOut) }
+    XCTAssertTrue(zoomIn.isHittable)
+    XCTAssertTrue(zoomOut.isHittable)
+    XCTAssertTrue(app.textFields["placeSearch"].isHittable)
+    attachScreenshot(named: "选择酒店并反复缩放后的数量聚合")
+  }
+
   func testLocalHotelSearchOpensLowDetailsAndFavoritesSurviveRelaunch() {
     openFixtureHotel()
     XCTAssertTrue(app.buttons["navigateToHotel"].waitForExistence(timeout: 5))
@@ -75,6 +89,10 @@ final class DuoSeekUITests: XCTestCase {
   func testSearchAndBrandFilterRemainReachableAfterRotation() {
     XCUIDevice.shared.orientation = .landscapeLeft
     assertSearchControlsAreReachable()
+    let panel = element("mapPanelContent")
+    assertFullHeight(panel)
+    assertFullyVisible(app.textFields["placeSearch"], inside: panel)
+    assertFullyVisible(app.buttons["brandFilter"], inside: panel)
     tapWhenHittable(app.textFields["placeSearch"])
     app.textFields["placeSearch"].typeText(hotelName)
     let localHotel = app.buttons["hotelSearchResult_\(hotelID)"]
@@ -85,12 +103,296 @@ final class DuoSeekUITests: XCTestCase {
     XCTAssertTrue(localHotel.waitForExistence(timeout: 5))
   }
 
+  func testNearbyPanelKeepsHeaderAndRadiusVisibleAtLowestDetent() {
+    tapWhenHittable(app.textFields["placeSearch"])
+    // This entry uses the current map centre and bundled catalogue, without a place search.
+    tapWhenHittable(app.buttons["mapAreaAtour"])
+    let panel = element("mapPanelContent")
+    let header = element("nearbyPanelHeader")
+    XCTAssertTrue(waitUntil(header) { $0.exists && $0.frame.height > 0 })
+    let expandedTop = panel.frame.minY
+
+    dragSheetToLowestDetent(from: header)
+    XCTAssertTrue(
+      waitUntil(panel) { $0.exists && $0.frame.minY > expandedTop + 12 },
+      "The gesture must actually lower the nearby panel")
+
+    for control in [
+      header, element("nearbyPanelTitle"), app.buttons["backToPlaceDetails"],
+      app.buttons["brandFilter"], app.buttons["closeNearbyHotels"], element("nearbyRadius"),
+    ] {
+      assertFullyVisible(control, inside: panel)
+    }
+    let widestRadius = element("nearbyRadius").buttons["20公里"]
+    tapWhenHittable(widestRadius)
+    XCTAssertTrue(waitUntil(widestRadius) { $0.isSelected })
+    attachScreenshot(named: "附近列表下拉后完整标题与范围筛选")
+
+    tapWhenHittable(app.buttons["closeNearbyHotels"])
+    assertSearchControlsAreReachable()
+    XCTAssertFalse(app.scrollViews["placeSearchResults"].exists)
+  }
+
+  func testHotelDetailsKeepNavigationAndCloseVisibleAfterCollapsing() {
+    openFixtureHotel()
+    let panel = element("mapPanelContent")
+    let lowHeight = panel.frame.height
+    tapWhenHittable(app.buttons["expandDetails"])
+    XCTAssertTrue(waitUntil(panel) { $0.frame.height > lowHeight + 40 })
+    let expandedTop = panel.frame.minY
+
+    dragSheetToLowestDetent(from: element("hotelPanelHeader"))
+    XCTAssertTrue(
+      waitUntil(panel) { $0.exists && $0.frame.minY > expandedTop + 12 },
+      "The gesture must actually lower the hotel details")
+    assertFullyVisible(app.buttons["navigateToHotel"], inside: panel)
+    assertFullyVisible(app.buttons["closeHotelDetails"], inside: panel)
+    attachScreenshot(named: "酒店详情下拉后导航与关闭可见")
+
+    tapWhenHittable(app.buttons["closeHotelDetails"])
+    assertSearchControlsAreReachable()
+    XCTAssertFalse(app.scrollViews["placeSearchResults"].exists)
+  }
+
+  func testPlaceDetailsKeepTitleAndActionsVisibleAtLowestDetent() {
+    openSearchShortcut("mapAreaAtour")
+    tapWhenHittable(app.buttons["backToPlaceDetails"])
+    let panel = element("mapPanelContent")
+    let lowHeight = panel.frame.height
+    tapWhenHittable(app.buttons["expandDetails"])
+    XCTAssertTrue(waitUntil(panel) { $0.frame.height > lowHeight + 40 })
+    let expandedTop = panel.frame.minY
+
+    dragSheetToLowestDetent(from: element("placePanelHeader"))
+    XCTAssertTrue(waitUntil(panel) { $0.frame.minY > expandedTop + 12 })
+    assertPlaceControlsAreVisible(inside: panel)
+    attachScreenshot(named: "地点详情最低位完整标题与操作")
+
+    tapWhenHittable(app.buttons["nearbyAtour"])
+    tapWhenHittable(app.buttons["backToPlaceDetails"])
+    assertPlaceControlsAreVisible(inside: panel)
+    tapWhenHittable(app.buttons["closePlaceDetails"])
+    assertSearchControlsAreReachable()
+    XCTAssertFalse(app.scrollViews["placeSearchResults"].exists)
+  }
+
+  func testEmptyFavoritesKeepHeaderAndCloseVisibleAtLowestDetent() throws {
+    openSearchShortcut("savedHotels")
+    let list = app.scrollViews["savedHotelsList"]
+    XCTAssertTrue(list.waitForExistence(timeout: 5))
+    let savedRow = list.buttons.matching(
+      NSPredicate(format: "identifier BEGINSWITH %@", "hotelRow_")
+    ).firstMatch
+    try XCTSkipIf(savedRow.exists, "Preserve existing favorites; this check needs an empty list")
+    let panel = element("mapPanelContent")
+    let expandedTop = panel.frame.minY
+    dragSheetToLowestDetent(from: element("savedPanelHeader"))
+    XCTAssertTrue(waitUntil(panel) { $0.frame.minY > expandedTop + 12 })
+    assertSavedHeaderIsVisible(inside: panel)
+    assertFullyVisible(app.staticTexts["还没有收藏的酒店"], inside: panel)
+    attachScreenshot(named: "空收藏最低位标题与关闭")
+
+    tapWhenHittable(app.buttons["closeSavedHotels"])
+    assertSearchControlsAreReachable()
+    XCTAssertFalse(app.scrollViews["placeSearchResults"].exists)
+  }
+
+  func testPopulatedFavoritesCanOpenHotelAndReturnAfterCollapsing() {
+    openFixtureHotel()
+    let favorite = app.buttons["detailFavorite"]
+    XCTAssertTrue(waitUntil(favorite) { $0.exists && $0.isHittable })
+    let wasFavorite = favorite.label.contains("已收藏")
+    if !wasFavorite { tapWhenHittable(favorite) }
+    XCTAssertTrue(waitUntil(favorite) { $0.label.contains("已收藏") })
+    tapWhenHittable(app.buttons["closeHotelDetails"])
+
+    openSearchShortcut("savedHotels")
+    let panel = element("mapPanelContent")
+    let expandedTop = panel.frame.minY
+    dragSheetToLowestDetent(from: element("savedPanelHeader"))
+    XCTAssertTrue(waitUntil(panel) { $0.frame.minY > expandedTop + 12 })
+    assertSavedHeaderIsVisible(inside: panel)
+    let row = app.scrollViews["savedHotelsList"].buttons["hotelRow_\(hotelID)"]
+    scrollTo(row, in: app.scrollViews["savedHotelsList"])
+    tapWhenHittable(row)
+    assertFullyVisible(app.buttons["closeHotelDetails"], inside: panel)
+    // Restore this fixture's original saved state without clearing other saved hotels.
+    if !wasFavorite {
+      tapWhenHittable(app.buttons["detailFavorite"])
+      XCTAssertTrue(waitUntil(app.buttons["detailFavorite"]) { !$0.label.contains("已收藏") })
+    }
+    tapWhenHittable(app.buttons["closeHotelDetails"])
+    assertSavedHeaderIsVisible(inside: panel)
+    attachScreenshot(named: "酒店详情返回收藏列表")
+    tapWhenHittable(app.buttons["closeSavedHotels"])
+    assertSearchControlsAreReachable()
+    XCTAssertFalse(app.scrollViews["placeSearchResults"].exists)
+  }
+
+  func testAboutUsesFullHeightAndDoneRestoresParentSearch() {
+    openSearchShortcut("aboutDirectory")
+    let content = element("aboutContent")
+    XCTAssertTrue(content.waitForExistence(timeout: 5))
+    assertFullHeight(content)
+    assertFullyVisible(app.buttons["aboutDone"], inside: content)
+    XCTAssertTrue(app.navigationBars["关于寻朵"].exists)
+    attachScreenshot(named: "关于目录全高与完成按钮")
+
+    tapWhenHittable(app.buttons["aboutDone"])
+    XCTAssertTrue(waitUntil(content) { !$0.exists })
+    let panel = element("mapPanelContent")
+    assertSearchControlsAreReachable()
+    assertFullyVisible(app.textFields["placeSearch"], inside: panel)
+    let collapse = app.buttons["collapseSearch"]
+    scrollTo(collapse, in: app.scrollViews["placeSearchResults"])
+    tapWhenHittable(collapse)
+    XCTAssertTrue(waitUntil(app.scrollViews["placeSearchResults"]) { !$0.exists })
+    assertSearchControlsAreReachable()
+  }
+
+  func testAccessibilityTextUsesFullHeightForSearchNearbyAndPlaceDetails() {
+    app.terminate()
+    app.launchArguments += [
+      "-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL",
+    ]
+    app.launch()
+    assertSearchControlsAreReachable()
+    let panel = element("mapPanelContent")
+    assertFullHeight(panel)
+    assertFullyVisible(app.textFields["placeSearch"], inside: panel)
+    assertFullyVisible(app.buttons["brandFilter"], inside: panel)
+    XCTAssertFalse(app.buttons["collapseSearch"].exists)
+
+    openSearchShortcut("mapAreaAtour")
+    assertFullHeight(panel)
+    dragSheetToLowestDetent(from: element("nearbyPanelHeader"))
+    assertFullHeight(panel)
+    for control in [
+      element("nearbyPanelTitle"), app.buttons["backToPlaceDetails"], app.buttons["brandFilter"],
+      app.buttons["closeNearbyHotels"], element("nearbyRadius"),
+    ] {
+      assertFullyVisible(control, inside: panel)
+    }
+    attachScreenshot(named: "辅助功能最大文字附近列表全高回退")
+
+    tapWhenHittable(app.buttons["backToPlaceDetails"])
+    assertFullHeight(panel)
+    assertPlaceControlsAreVisible(inside: panel)
+    tapWhenHittable(app.buttons["closePlaceDetails"])
+    assertFullHeight(panel)
+    assertFullyVisible(app.textFields["placeSearch"], inside: panel)
+    assertFullyVisible(app.buttons["brandFilter"], inside: panel)
+  }
+
+  func testLandscapeHotelDetailsStayFullHeightAfterDragging() {
+    openFixtureHotel()
+    XCUIDevice.shared.orientation = .landscapeLeft
+    let panel = element("mapPanelContent")
+    XCTAssertTrue(waitUntil(panel) { _ in self.app.frame.width > self.app.frame.height })
+    assertFullHeight(panel)
+    dragSheetToLowestDetent(from: element("hotelPanelHeader"))
+    assertFullHeight(panel)
+    for control in [
+      element("hotelPanelTitle"), app.buttons["navigateToHotel"], app.buttons["closeHotelDetails"],
+    ] {
+      assertFullyVisible(control, inside: panel)
+    }
+    attachScreenshot(named: "横屏酒店详情全高回退")
+
+    tapWhenHittable(app.buttons["closeHotelDetails"])
+    XCTAssertTrue(waitUntil(app.buttons["closeHotelDetails"]) { !$0.exists })
+    assertFullHeight(panel)
+    assertFullyVisible(app.textFields["placeSearch"], inside: panel)
+    assertFullyVisible(app.buttons["brandFilter"], inside: panel)
+  }
+
+  func testAccessibilityLandscapeSearchKeepsKeyboardDismissalVisible() {
+    app.terminate()
+    app.launchArguments += [
+      "-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL",
+    ]
+    app.launch()
+    XCUIDevice.shared.orientation = .landscapeLeft
+    let panel = element("mapPanelContent")
+    XCTAssertTrue(waitUntil(panel) { _ in self.app.frame.width > self.app.frame.height })
+    assertFullHeight(panel)
+
+    let search = app.textFields["placeSearch"]
+    tapWhenHittable(search)
+    let keyboard = app.keyboards.firstMatch
+    XCTAssertTrue(keyboard.waitForExistence(timeout: 5))
+    // The prefix matches the bundled catalogue; no online search result is needed.
+    search.typeText("上海徐家汇")
+    let dismissKeyboard = app.buttons["dismissSearchKeyboard"]
+    assertFullyVisible(dismissKeyboard, inside: panel)
+    XCTAssertTrue(
+      waitUntil(dismissKeyboard) {
+        $0.exists && $0.isHittable && $0.frame.maxY <= keyboard.frame.minY + 1
+      },
+      "The entire keyboard-dismiss button must remain above the software keyboard")
+    attachScreenshot(named: "辅助功能最大文字横屏键盘收起按钮固定可见")
+
+    tapWhenHittable(dismissKeyboard)
+    XCTAssertTrue(waitUntil(keyboard) { !$0.exists })
+    assertFullHeight(panel)
+    assertFullyVisible(search, inside: panel)
+    assertFullyVisible(app.buttons["brandFilter"], inside: panel)
+    XCTAssertEqual(search.value as? String, "上海徐家汇")
+  }
+
   private func openFixtureHotel() {
     let search = app.textFields["placeSearch"]
     tapWhenHittable(search)
     // Local catalogue matches are available while typing, with no network prerequisite.
     search.typeText(hotelName)
     tapWhenHittable(app.buttons["hotelSearchResult_\(hotelID)"])
+  }
+
+  private func openSearchShortcut(_ identifier: String) {
+    tapWhenHittable(app.textFields["placeSearch"])
+    let clear = app.buttons["清除搜索"]
+    if clear.exists { tapWhenHittable(clear) }
+    let dismissKeyboard = app.buttons["dismissSearchKeyboard"]
+    if dismissKeyboard.exists {
+      tapWhenHittable(dismissKeyboard)
+      XCTAssertTrue(waitUntil(app.keyboards.firstMatch) { !$0.exists })
+    }
+    let shortcut = app.buttons[identifier]
+    scrollTo(shortcut, in: app.scrollViews["placeSearchResults"])
+    tapWhenHittable(shortcut)
+  }
+
+  private func scrollTo(_ target: XCUIElement, in scrollView: XCUIElement) {
+    for _ in 0..<5 {
+      if target.exists && target.isHittable { return }
+      scrollView.swipeUp()
+    }
+  }
+
+  private func assertPlaceControlsAreVisible(inside panel: XCUIElement) {
+    for control in [
+      element("placePanelTitle"), app.buttons["nearbyAtour"], app.buttons["navigateToPlace"],
+      app.buttons["closePlaceDetails"],
+    ] {
+      assertFullyVisible(control, inside: panel)
+    }
+  }
+
+  private func assertSavedHeaderIsVisible(inside panel: XCUIElement) {
+    for control in [
+      element("savedPanelTitle"), app.buttons["closeSavedHotels"],
+    ] {
+      assertFullyVisible(control, inside: panel)
+    }
+  }
+
+  private func assertFullHeight(
+    _ panel: XCUIElement, file: StaticString = #filePath, line: UInt = #line
+  ) {
+    XCTAssertTrue(
+      waitUntil(panel) { $0.exists && $0.frame.height > self.app.frame.height * 0.7 },
+      "Expected full-height fallback: panel \(panel.frame), screen \(app.frame)",
+      file: file, line: line)
   }
 
   private func selectMenuItem(_ title: String) {
@@ -106,6 +408,54 @@ final class DuoSeekUITests: XCTestCase {
         waitUntil(element) { $0.exists && $0.isHittable },
         "Control unavailable: \(element.identifier)", file: file, line: line)
     }
+  }
+
+  private func element(_ identifier: String) -> XCUIElement {
+    app.descendants(matching: .any).matching(identifier: identifier).firstMatch
+  }
+
+  private func dragSheetToLowestDetent(from header: XCUIElement) {
+    XCTAssertTrue(
+      waitUntil(header) { $0.exists && $0.isHittable && self.app.frame.contains($0.frame) })
+    waitForStableFrame(header)
+    // The pinned header resizes the sheet. Starting above it can pull down Notification Center.
+    let start = header.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
+    let origin = app.coordinate(withNormalizedOffset: .zero)
+    let end = origin.withOffset(
+      CGVector(dx: app.frame.width / 2, dy: app.frame.height - 36))
+    start.press(forDuration: 0.1, thenDragTo: end)
+    waitForStableFrame(element("mapPanelContent"))
+  }
+
+  private func waitForStableFrame(_ element: XCUIElement) {
+    var previousFrame = CGRect.null
+    var unchangedSince = Date()
+    XCTAssertTrue(
+      waitUntil(element) {
+        guard $0.exists && $0.frame.width > 0 && $0.frame.height > 0 else { return false }
+        let frame = $0.frame
+        if frame != previousFrame {
+          previousFrame = frame
+          unchangedSince = Date()
+          return false
+        }
+        return Date().timeIntervalSince(unchangedSince) >= 0.35
+      },
+      "Layout did not settle for \(element.identifier)")
+  }
+
+  private func assertFullyVisible(
+    _ element: XCUIElement, inside panel: XCUIElement,
+    file: StaticString = #filePath, line: UInt = #line
+  ) {
+    XCTAssertTrue(
+      waitUntil(element) {
+        let visiblePanel = panel.frame.intersection(self.app.frame).insetBy(dx: -1, dy: -1)
+        return $0.exists && $0.isHittable && $0.frame.width > 0 && $0.frame.height > 0
+          && visiblePanel.contains($0.frame)
+      },
+      "Clipped or unreachable \(element.identifier): \(element.frame), panel: \(panel.frame)",
+      file: file, line: line)
   }
 
   private func tapWhenHittable(
@@ -126,7 +476,8 @@ final class DuoSeekUITests: XCTestCase {
   }
 
   private func attachScreenshot(named name: String) {
-    let attachment = XCTAttachment(screenshot: app.screenshot())
+    waitForStableFrame(app)
+    let attachment = XCTAttachment(screenshot: XCUIScreen.main.screenshot())
     attachment.name = name
     attachment.lifetime = .keepAlways
     add(attachment)

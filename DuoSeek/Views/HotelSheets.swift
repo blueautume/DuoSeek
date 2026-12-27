@@ -17,81 +17,82 @@ struct HotelDetailView: View {
   }
 
   var body: some View {
-    ScrollView {
-      VStack(alignment: .leading, spacing: 22) {
-        MapPlaceHeader(
-          name: hotel.name, subtitle: "\(hotel.brand.name) · \(hotel.city)",
-          shareText: hotel.shareText,
-          closeID: "closeHotelDetails", onClose: onClose
+    MapDetailPanel(
+      name: hotel.name, subtitle: "\(hotel.brand.name) · \(hotel.city)",
+      shareText: hotel.shareText, compactTitle: "酒店详情",
+      headerID: "hotelPanelHeader", titleID: "hotelPanelTitle", contentID: "hotelDetails",
+      closeID: "closeHotelDetails", onClose: onClose
+    ) {
+      primaryActions
+    } content: {
+      if let distance, let origin {
+        Label(
+          "距\(origin.name) \(distance) · 直线距离",
+          systemImage: "point.topleft.down.to.point.bottomright.curvepath"
         )
-        HStack(spacing: 12) {
-          Button {
-            openDirections(name: hotel.name, coordinate: hotel.coordinate)
-          } label: {
-            Label("导航", systemImage: "arrow.triangle.turn.up.right.diamond.fill")
-              .font(.headline).frame(maxWidth: .infinity, minHeight: 52)
-          }
-          .mapPrimaryButton()
-          .accessibilityIdentifier("navigateToHotel")
-          Button {
-            store.toggleFavorite(hotel)
-          } label: {
-            Image(systemName: store.favorites.contains(hotel.id) ? "heart.fill" : "heart")
-              .font(.title3).frame(width: 54, height: 52)
-          }
-          .mapSecondaryButton()
-          .accessibilityLabel(store.favorites.contains(hotel.id) ? "已收藏" : "收藏酒店")
-          .accessibilityIdentifier("detailFavorite")
+        .font(.subheadline).foregroundStyle(.secondary)
+      }
+      Button(action: onExpand) {
+        HStack {
+          Text("查看更多信息")
+          Spacer()
+          Image(systemName: "chevron.up").font(.caption.weight(.semibold))
         }
-        if let distance, let origin {
-          Label(
-            "距\(origin.name) \(distance) · 直线距离",
-            systemImage: "point.topleft.down.to.point.bottomright.curvepath"
-          )
-          .font(.subheadline).foregroundStyle(.secondary)
-        }
-        Button(action: onExpand) {
-          HStack {
-            Text("查看更多信息")
-            Spacer()
-            Image(systemName: "chevron.up").font(.caption.weight(.semibold))
-          }
-          .font(.subheadline.weight(.medium))
-        }
-        .accessibilityIdentifier("expandDetails")
-        Divider()
-        Text("详细信息").font(.title2.bold())
-        VStack(alignment: .leading, spacing: 10) {
-          Text("地址").font(.subheadline).foregroundStyle(.secondary)
-          Text(hotel.address).font(.body).textSelection(.enabled)
-          Button(copied ? "已复制地址" : "复制地址") {
-            UIPasteboard.general.string = hotel.address
-            copied = true
-          }
-          .font(.subheadline)
-        }
-        if let phone = hotel.phone, let url = hotel.telephoneURL {
-          Divider()
-          VStack(alignment: .leading, spacing: 8) {
-            Text("电话").font(.subheadline).foregroundStyle(.secondary)
-            Link(phone, destination: url)
-            if hotel.phoneSource == "confirmed_local_match" {
-              Text("历史门店资料中的号码，尚未经本次官方目录复核。")
-                .font(.caption).foregroundStyle(.secondary)
-            }
-          }
-        }
-        Divider()
-        Link(destination: URL(string: "https://mobile.yaduo.com/atour/hotel")!) {
-          Label("前往亚朵官方查询与预订", systemImage: "safari")
+        .font(.subheadline.weight(.medium))
+      }
+      .accessibilityIdentifier("expandDetails")
+      Divider()
+      Text("详细信息").font(.title2.bold())
+      VStack(alignment: .leading, spacing: 10) {
+        Text("地址").font(.subheadline).foregroundStyle(.secondary)
+        Text(hotel.address).font(.body).textSelection(.enabled)
+        Button(copied ? "已复制地址" : "复制地址") {
+          UIPasteboard.general.string = hotel.address
+          copied = true
         }
         .font(.subheadline)
-        Text("门店目录更新于 \(store.snapshotDate)。营业和预订状态以官方渠道为准。")
-          .font(.caption).foregroundStyle(.secondary)
       }
-      .padding(.horizontal, 22).padding(.top, 28).padding(.bottom, 30)
+      if let phone = hotel.phone, let url = hotel.telephoneURL {
+        Divider()
+        VStack(alignment: .leading, spacing: 8) {
+          Text("电话").font(.subheadline).foregroundStyle(.secondary)
+          Link(phone, destination: url)
+          if hotel.phoneSource == "confirmed_local_match" {
+            Text("历史门店资料中的号码，尚未经本次官方目录复核。")
+              .font(.caption).foregroundStyle(.secondary)
+          }
+        }
+      }
+      Divider()
+      Link(destination: URL(string: "https://mobile.yaduo.com/atour/hotel")!) {
+        Label("前往亚朵官方查询与预订", systemImage: "safari")
+      }
+      .font(.subheadline)
+      Text("门店目录更新于 \(store.snapshotDate)。营业和预订状态以官方渠道为准。")
+        .font(.caption).foregroundStyle(.secondary)
     }
-    .accessibilityIdentifier("hotelDetails")
+  }
+
+  private var primaryActions: some View {
+    HStack(spacing: 12) {
+      Button {
+        openDirections(name: hotel.name, coordinate: hotel.coordinate)
+      } label: {
+        Label("导航", systemImage: "arrow.triangle.turn.up.right.diamond.fill")
+          .font(.headline).lineLimit(1).frame(maxWidth: .infinity, minHeight: 52)
+      }
+      .mapPrimaryButton()
+      .accessibilityIdentifier("navigateToHotel")
+      Button {
+        store.toggleFavorite(hotel)
+      } label: {
+        Image(systemName: store.favorites.contains(hotel.id) ? "heart.fill" : "heart")
+          .font(.system(size: 22)).frame(width: 54, height: 52)
+      }
+      .mapSecondaryButton()
+      .accessibilityLabel(store.favorites.contains(hotel.id) ? "已收藏" : "收藏酒店")
+      .accessibilityIdentifier("detailFavorite")
+    }
   }
 }
 
@@ -103,61 +104,86 @@ struct PlaceDetailView: View {
   let onExpand: () -> Void
   let onNearby: () -> Void
   @State private var copied = false
+  @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
   var body: some View {
-    ScrollView {
-      VStack(alignment: .leading, spacing: 22) {
-        MapPlaceHeader(
-          name: place.name, subtitle: place.category ?? "地点", shareText: place.shareText,
-          closeID: "closePlaceDetails", onClose: onClose
-        )
-        HStack(spacing: 12) {
-          Button(action: onNearby) {
-            Label("附近亚朵", systemImage: "bed.double.fill")
-              .font(.headline).frame(maxWidth: .infinity, minHeight: 52)
-          }
-          .mapPrimaryButton()
-          .accessibilityIdentifier("nearbyAtour")
-          Button {
-            openDirections(name: place.name, coordinate: place.coordinate)
-          } label: {
-            Image(systemName: "arrow.triangle.turn.up.right.diamond.fill")
-              .font(.title3).frame(width: 54, height: 52)
-          }
-          .mapSecondaryButton()
-          .accessibilityLabel("导航到\(place.name)")
+    MapDetailPanel(
+      name: place.name, subtitle: place.category ?? "地点", shareText: place.shareText,
+      compactTitle: "地点详情", headerID: "placePanelHeader", titleID: "placePanelTitle",
+      contentID: "placeDetails", closeID: "closePlaceDetails", onClose: onClose
+    ) {
+      primaryActions
+    } content: {
+      Text("\(Int(radius / 1_000))公里内 \(nearbyCount) 家 · 按直线距离查看")
+        .font(.subheadline).foregroundStyle(.secondary)
+      Button(action: onExpand) {
+        HStack {
+          Text("查看更多信息")
+          Spacer()
+          Image(systemName: "chevron.up").font(.caption.weight(.semibold))
         }
-        Text("\(Int(radius / 1_000))公里内 \(nearbyCount) 家 · 按直线距离查看")
-          .font(.subheadline).foregroundStyle(.secondary)
-        Button(action: onExpand) {
-          HStack {
-            Text("查看更多信息")
-            Spacer()
-            Image(systemName: "chevron.up").font(.caption.weight(.semibold))
-          }
-          .font(.subheadline.weight(.medium))
-        }
-        .accessibilityIdentifier("expandDetails")
-        Divider()
-        Text("详细信息").font(.title2.bold())
-        VStack(alignment: .leading, spacing: 10) {
-          Text("地址").font(.subheadline).foregroundStyle(.secondary)
-          Text(place.address.isEmpty ? "该地点未提供详细地址" : place.address).textSelection(.enabled)
-          if !place.address.isEmpty {
-            Button(copied ? "已复制地址" : "复制地址") {
-              UIPasteboard.general.string = place.address
-              copied = true
-            }
-            .font(.subheadline)
-          }
-        }
-        Divider()
-        Link(destination: place.mapURL) { Label("在 Apple 地图中查看", systemImage: "map") }
-          .font(.subheadline)
+        .font(.subheadline.weight(.medium))
       }
-      .padding(.horizontal, 22).padding(.top, 28).padding(.bottom, 30)
+      .accessibilityIdentifier("expandDetails")
+      Divider()
+      Text("详细信息").font(.title2.bold())
+      VStack(alignment: .leading, spacing: 10) {
+        Text("地址").font(.subheadline).foregroundStyle(.secondary)
+        Text(place.address.isEmpty ? "该地点未提供详细地址" : place.address).textSelection(.enabled)
+        if !place.address.isEmpty {
+          Button(copied ? "已复制地址" : "复制地址") {
+            UIPasteboard.general.string = place.address
+            copied = true
+          }
+          .font(.subheadline)
+        }
+      }
+      Divider()
+      Link(destination: place.mapURL) { Label("在 Apple 地图中查看", systemImage: "map") }
+        .font(.subheadline)
     }
-    .accessibilityIdentifier("placeDetails")
+  }
+
+  @ViewBuilder private var primaryActions: some View {
+    if dynamicTypeSize.isAccessibilitySize {
+      VStack(spacing: 12) {
+        nearbyAction
+        navigationAction
+      }
+    } else {
+      HStack(spacing: 12) {
+        nearbyAction
+        navigationAction
+      }
+    }
+  }
+
+  private var nearbyAction: some View {
+    Button(action: onNearby) {
+      Label("附近亚朵", systemImage: "bed.double.fill")
+        .font(.headline).lineLimit(dynamicTypeSize.isAccessibilitySize ? nil : 1)
+        .fixedSize(horizontal: false, vertical: true)
+        .frame(maxWidth: .infinity, minHeight: 52)
+    }
+    .mapPrimaryButton()
+    .accessibilityIdentifier("nearbyAtour")
+  }
+
+  private var navigationAction: some View {
+    Button {
+      openDirections(name: place.name, coordinate: place.coordinate)
+    } label: {
+      if dynamicTypeSize.isAccessibilitySize {
+        Label("导航", systemImage: "arrow.triangle.turn.up.right.diamond.fill")
+          .font(.headline).frame(maxWidth: .infinity, minHeight: 52)
+      } else {
+        Image(systemName: "arrow.triangle.turn.up.right.diamond.fill")
+          .font(.system(size: 22)).frame(width: 54, height: 52)
+      }
+    }
+    .mapSecondaryButton()
+    .accessibilityLabel("导航到\(place.name)")
+    .accessibilityIdentifier("navigateToPlace")
   }
 }
 
@@ -165,63 +191,137 @@ struct NearbyHotelsView: View {
   let place: PlaceResult
   let store: HotelStore
   @Binding var radius: Double
+  let isCompact: Bool
   let onBack: () -> Void
   let onClose: () -> Void
   let onSelectHotel: (Hotel) -> Void
+  @Environment(\.verticalSizeClass) private var verticalSizeClass
+  @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
   private var hotels: [NearbyHotel] { store.nearbyHotels(to: place.coordinate, radius: radius) }
+  private var usesScrollingLayout: Bool {
+    verticalSizeClass == .compact || dynamicTypeSize.isAccessibilitySize
+  }
 
   var body: some View {
     VStack(spacing: 16) {
-      HStack(alignment: .center, spacing: 14) {
-        Button(action: onBack) {
-          Image(systemName: "chevron.left").font(.headline).frame(width: 40, height: 40)
-        }
-        .mapSecondaryButton().accessibilityLabel("返回地点详情")
-        VStack(alignment: .leading, spacing: 4) {
-          Text("附近亚朵").font(.title2.bold())
-          Text(place.name).font(.subheadline).foregroundStyle(.secondary).lineLimit(1)
-        }
-        Spacer(minLength: 0)
-        BrandFilterMenu(store: store)
-        MapCloseButton(id: "closeNearbyHotels", action: onClose)
-      }
-      .padding(.top, 25)
-      Picker("查找范围", selection: $radius) {
-        Text("5公里").tag(5_000.0)
-        Text("10公里").tag(10_000.0)
-        Text("20公里").tag(20_000.0)
-      }
-      .pickerStyle(.segmented)
-      .accessibilityIdentifier("nearbyRadius")
-      HStack {
-        Text("\(hotels.count) 家酒店")
-        Spacer()
-        Text("直线距离 · 由近到远")
-      }
-      .font(.caption).foregroundStyle(.secondary)
-      ScrollView {
-        LazyVStack(spacing: 0) {
-          if hotels.isEmpty {
-            ContentUnavailableView(
-              "这个范围内暂无亚朵", systemImage: "bed.double",
-              description: Text("试试扩大范围，或在筛选中选择更多品牌。")
-            )
-            .padding(.top, 10)
-          } else {
-            ForEach(hotels) { item in
-              NearbyHotelRow(
-                hotel: item.hotel, distance: item.formattedDistance,
-                onSelect: { onSelectHotel(item.hotel) })
-              Divider().padding(.leading, 53)
-            }
+      header.layoutPriority(1)
+      if usesScrollingLayout {
+        ScrollView {
+          VStack(spacing: 16) {
+            title
+            radiusPicker
+            summary
+            hotelRows
           }
+          .padding(.bottom, 28)
         }
-        .padding(.bottom, 28)
+        .accessibilityIdentifier("nearbyHotelsList")
+      } else {
+        radiusPicker
+        summary
+        if isCompact {
+          Spacer(minLength: 0)
+        } else {
+          ScrollView {
+            hotelRows.padding(.bottom, 28)
+          }
+          .accessibilityIdentifier("nearbyHotelsList")
+        }
       }
-      .accessibilityIdentifier("nearbyHotelsList")
     }
     .padding(.horizontal, 20)
+  }
+
+  private var header: some View {
+    Group {
+      if usesScrollingLayout {
+        HStack {
+          backButton
+          Spacer()
+          BrandFilterMenu(store: store)
+          MapCloseButton(id: "closeNearbyHotels", action: onClose)
+        }
+      } else {
+        HStack(alignment: .center, spacing: 14) {
+          backButton
+          title
+          BrandFilterMenu(store: store)
+          MapCloseButton(id: "closeNearbyHotels", action: onClose)
+        }
+      }
+    }
+    .padding(.top, 25)
+    .accessibilityElement(children: .contain)
+    .accessibilityIdentifier("nearbyPanelHeader")
+  }
+
+  private var backButton: some View {
+    Button(action: onBack) {
+      Image(systemName: "chevron.left").font(.system(size: 18, weight: .semibold))
+        .frame(width: 40, height: 40)
+    }
+    .mapSecondaryButton()
+    .accessibilityLabel("返回地点详情")
+    .accessibilityIdentifier("backToPlaceDetails")
+  }
+
+  private var title: some View {
+    VStack(alignment: .leading, spacing: 4) {
+      Text("附近亚朵").font(.title2.bold()).lineLimit(usesScrollingLayout ? nil : 1)
+        .accessibilityIdentifier("nearbyPanelTitle")
+      Text(place.name).font(.subheadline).foregroundStyle(.secondary)
+        .lineLimit(usesScrollingLayout ? nil : 1)
+    }
+    .frame(maxWidth: .infinity, alignment: .leading)
+  }
+
+  private var radiusPicker: some View {
+    Picker("查找范围", selection: $radius) {
+      Text("5公里").tag(5_000.0)
+      Text("10公里").tag(10_000.0)
+      Text("20公里").tag(20_000.0)
+    }
+    .pickerStyle(.segmented)
+    .accessibilityIdentifier("nearbyRadius")
+  }
+
+  private var summary: some View {
+    Group {
+      if dynamicTypeSize.isAccessibilitySize {
+        VStack(alignment: .leading, spacing: 6) {
+          Text("\(hotels.count) 家酒店")
+          Text("直线距离 · 由近到远")
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+      } else {
+        HStack {
+          Text("\(hotels.count) 家酒店")
+          Spacer()
+          Text("直线距离 · 由近到远")
+        }
+      }
+    }
+    .font(.caption).foregroundStyle(.secondary)
+  }
+
+  private var hotelRows: some View {
+    LazyVStack(spacing: 0) {
+      if hotels.isEmpty {
+        ContentUnavailableView(
+          "这个范围内暂无亚朵", systemImage: "bed.double",
+          description: Text("试试扩大范围，或在筛选中选择更多品牌。")
+        )
+        .padding(.top, 10)
+      } else {
+        ForEach(hotels) { item in
+          NearbyHotelRow(
+            hotel: item.hotel, distance: item.formattedDistance,
+            onSelect: { onSelectHotel(item.hotel) })
+          Divider().padding(.leading, 53)
+        }
+      }
+    }
   }
 }
 
@@ -233,12 +333,17 @@ struct SavedHotelsView: View {
 
   var body: some View {
     VStack(spacing: 18) {
-      HStack {
-        Text("收藏的酒店").font(.title2.bold())
-        Spacer()
+      HStack(alignment: .top, spacing: 12) {
+        Text("收藏的酒店").font(.title2.bold()).lineLimit(2)
+          .fixedSize(horizontal: false, vertical: true)
+          .frame(maxWidth: .infinity, alignment: .leading)
+          .accessibilityIdentifier("savedPanelTitle")
         MapCloseButton(id: "closeSavedHotels", action: onClose)
       }
       .padding(.top, 25)
+      .layoutPriority(1)
+      .accessibilityElement(children: .contain)
+      .accessibilityIdentifier("savedPanelHeader")
       ScrollView {
         LazyVStack(spacing: 0) {
           if hotels.isEmpty {
@@ -250,7 +355,9 @@ struct SavedHotelsView: View {
             Divider()
           }
         }
+        .padding(.bottom, 28)
       }
+      .accessibilityIdentifier("savedHotelsList")
     }
     .padding(.horizontal, 22)
   }
@@ -260,26 +367,110 @@ struct NearbyHotelRow: View {
   let hotel: Hotel
   let distance: String?
   let onSelect: () -> Void
+  @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
   var body: some View {
     Button(action: onSelect) {
-      HStack(spacing: 13) {
-        Image(systemName: "bed.double.fill").foregroundStyle(hotel.brand.color)
-          .font(.title3).frame(width: 40, height: 46)
-        VStack(alignment: .leading, spacing: 6) {
-          Text(hotel.name).font(.body.weight(.semibold)).foregroundStyle(.primary).lineLimit(2)
-          Text(hotel.address).font(.caption).foregroundStyle(.secondary).lineLimit(2)
-          Text(hotel.brand.name).font(.caption).foregroundStyle(hotel.brand.color)
-        }
-        Spacer(minLength: 5)
-        if let distance {
-          Text(distance).font(.subheadline.weight(.medium)).monospacedDigit().foregroundStyle(.blue)
+      Group {
+        if dynamicTypeSize.isAccessibilitySize {
+          VStack(alignment: .leading, spacing: 10) {
+            HStack(alignment: .top, spacing: 13) {
+              icon
+              description
+            }
+            distanceLabel
+          }
+        } else {
+          HStack(spacing: 13) {
+            icon
+            description
+            Spacer(minLength: 5)
+            distanceLabel
+          }
         }
       }
+      .frame(maxWidth: .infinity, alignment: .leading)
       .multilineTextAlignment(.leading).padding(.vertical, 15).contentShape(Rectangle())
     }
     .buttonStyle(.plain)
     .accessibilityIdentifier("hotelRow_\(hotel.id)")
+  }
+
+  private var icon: some View {
+    Image(systemName: "bed.double.fill").foregroundStyle(hotel.brand.color)
+      .font(.system(size: 22)).frame(width: 40, height: 46)
+  }
+
+  private var description: some View {
+    VStack(alignment: .leading, spacing: 6) {
+      Text(hotel.name).font(.body.weight(.semibold)).foregroundStyle(.primary)
+        .lineLimit(dynamicTypeSize.isAccessibilitySize ? nil : 2)
+      Text(hotel.address).font(.caption).foregroundStyle(.secondary)
+        .lineLimit(dynamicTypeSize.isAccessibilitySize ? nil : 2)
+      Text(hotel.brand.name).font(.caption).foregroundStyle(hotel.brand.color)
+    }
+  }
+
+  @ViewBuilder private var distanceLabel: some View {
+    if let distance {
+      Text(distance).font(.subheadline.weight(.medium)).monospacedDigit().foregroundStyle(.blue)
+    }
+  }
+}
+
+private struct MapDetailPanel<Actions: View, Content: View>: View {
+  let name: String
+  let subtitle: String
+  let shareText: String
+  let compactTitle: String
+  let headerID: String
+  let titleID: String
+  let contentID: String
+  let closeID: String
+  let onClose: () -> Void
+  @ViewBuilder let actions: () -> Actions
+  @ViewBuilder let content: () -> Content
+  @Environment(\.verticalSizeClass) private var verticalSizeClass
+  @Environment(\.dynamicTypeSize) private var dynamicTypeSize
+
+  private var scrollsActions: Bool {
+    verticalSizeClass == .compact || dynamicTypeSize.isAccessibilitySize
+  }
+
+  var body: some View {
+    VStack(spacing: 0) {
+      MapPlaceHeader(
+        name: name, subtitle: subtitle, shareText: shareText,
+        compactTitle: compactTitle, showsFullTitle: !scrollsActions,
+        headerID: headerID, titleID: titleID, closeID: closeID, onClose: onClose
+      )
+      .padding(.horizontal, 22).padding(.top, 25).padding(.bottom, 16)
+      .layoutPriority(1)
+
+      if !scrollsActions {
+        actions()
+          .padding(.horizontal, 22).padding(.bottom, 18)
+          .layoutPriority(1)
+      }
+
+      ScrollView {
+        VStack(alignment: .leading, spacing: 22) {
+          if scrollsActions {
+            VStack(alignment: .leading, spacing: 6) {
+              Text(name).font(.title3.bold())
+                .fixedSize(horizontal: false, vertical: true)
+                .accessibilityIdentifier(titleID)
+              Text(subtitle).font(.subheadline).foregroundStyle(.secondary)
+            }
+            actions()
+          }
+          content()
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .padding(.horizontal, 22).padding(.bottom, 30)
+      }
+      .accessibilityIdentifier(contentID)
+    }
   }
 }
 
@@ -287,23 +478,35 @@ private struct MapPlaceHeader: View {
   let name: String
   let subtitle: String
   let shareText: String
+  let compactTitle: String
+  let showsFullTitle: Bool
+  let headerID: String
+  let titleID: String
   let closeID: String
   let onClose: () -> Void
 
   var body: some View {
     HStack(alignment: .top, spacing: 12) {
       ShareLink(item: shareText) {
-        Image(systemName: "square.and.arrow.up").font(.title3).frame(width: 42, height: 42)
+        Image(systemName: "square.and.arrow.up").font(.system(size: 20))
+          .frame(width: 42, height: 42)
       }
       .mapSecondaryButton().accessibilityLabel("分享地点")
       VStack(spacing: 6) {
-        Text(name).font(.title3.weight(.bold)).multilineTextAlignment(.center).fixedSize(
-          horizontal: false, vertical: true)
-        Text(subtitle).font(.subheadline).foregroundStyle(.secondary)
+        Text(showsFullTitle ? name : compactTitle)
+          .font(showsFullTitle ? .title3.weight(.bold) : .system(size: 17, weight: .semibold))
+          .multilineTextAlignment(.center).lineLimit(showsFullTitle ? 2 : 1)
+          .fixedSize(horizontal: false, vertical: true)
+          .accessibilityIdentifier(showsFullTitle ? titleID : "\(titleID)Toolbar")
+        if showsFullTitle {
+          Text(subtitle).font(.subheadline).foregroundStyle(.secondary).lineLimit(1)
+        }
       }
       .frame(maxWidth: .infinity)
       MapCloseButton(id: closeID, action: onClose)
     }
+    .accessibilityElement(children: .contain)
+    .accessibilityIdentifier(headerID)
   }
 }
 
@@ -407,8 +610,16 @@ struct AboutView: View {
       }
       .navigationTitle("关于寻朵")
       .navigationBarTitleDisplayMode(.inline)
-      .toolbar { ToolbarItem(placement: .topBarTrailing) { Button("完成") { dismiss() } } }
+      .toolbar {
+        ToolbarItem(placement: .topBarTrailing) {
+          Button("完成") { dismiss() }.accessibilityIdentifier("aboutDone")
+        }
+      }
     }
+    .frame(maxWidth: .infinity, maxHeight: .infinity)
+    .accessibilityElement(children: .contain)
+    .accessibilityIdentifier("aboutContent")
+    .presentationDetents([.large])
     .presentationDragIndicator(.visible)
   }
 }

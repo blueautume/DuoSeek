@@ -370,7 +370,7 @@ private final class MacPlaceAnnotation: NSObject, MKAnnotation {
   init(place: PlaceResult) { self.place = place }
 }
 
-private final class MacHotelMarkerView: MKMarkerAnnotationView {
+final class MacHotelMarkerView: MKMarkerAnnotationView {
   static let reuseID = "MacAtourHotel"
   func configure(_ hotel: Hotel, selected: Bool) {
     clusteringIdentifier = selected ? nil : "MacAtourHotels"

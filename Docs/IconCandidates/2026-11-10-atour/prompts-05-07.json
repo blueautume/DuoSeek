@@ -1,0 +1,24 @@
+{
+  "generator": "built-in image_gen__imagegen",
+  "reference": "references/atour-app-store.jpg",
+  "candidates": [
+    {
+      "id": "05",
+      "name": "门廊微笑",
+      "file": "05-smile-door.png",
+      "prompt": "Use case: logo-brand. Asset type: premium 1024x1024 full-bleed square icon candidate for 寻朵 DuoSeek, an Atour hotel finder. Input image 1 is the identity reference: accurately retain its distinctive smiling A. The symbol is a thick rounded inverted V / roof-like A with rounded apex and NO horizontal crossbar; in its open interior there is one separate upward-curving smile, a shallow U whose ends turn upward, with rounded caps. The smile must resemble the reference exactly; it is essential to Atour recognition. Primary request: reinterpret this smiling A as a refined architectural doorway/portal, a sculptural thick warm-cream rounded A against a full dark-forest-green background. Very restrained shallow dimensional depth and a narrow warm pale-gold inner-edge highlight suggest a welcoming hotel entry, but the smiling A remains the only bold clear central icon. Keep the shape of the smiling A close to the reference, large and optically balanced, around 68 percent of square. Elegant calm hospitality. Omit the ATOUR wordmark completely. No room scene, no doors or window details, no extra symbol, no external rounded tile, no device, no mockup, no label, no watermark, no collage. Opaque square, green to all four edges, immediately recognizable at 32 px."
+    },
+    {
+      "id": "06",
+      "name": "附近寻A",
+      "file": "06-nearby-a.png",
+      "prompt": "Use case: logo-brand. Asset type: 1024x1024 full-bleed square app-icon candidate for 寻朵 DuoSeek, Atour nearby-hotel search. Input image 1 is the identity reference. Preserve its distinctive actual Atour smiling A as the dominant central mark: a rounded inverted V with a softly curved apex, thick cream stroke, no horizontal crossbar, and a separate shallow U-shaped smiling arc with upturned endpoints and rounded caps centered in its lower interior. This exact smiling A silhouette must remain instantly recognizable. Omit the ATOUR letters. Primary request: 'nearby A', a flat precise graphic icon, on full deep dark-moss-green background. Surround the large cream smiling A with exactly two thick broken circular radar rings in restrained sage green, their clean gaps opening toward the upper-right. Rings are secondary and frame the A without touching or crossing it. Large open space between the mark and rings, no busy detail. Outer emblem 76 percent of the square, A roughly 44 percent of square height. Bold broad geometric shapes, premium and calm, instantly legible at 32px. No tiny dashes, no radar sweep triangle, no dots, no extra text, no other symbols, no watermark, no mockup, no device, no collage. Full opacity, square background to every edge, no rounded outer tile."
+    },
+    {
+      "id": "07",
+      "name": "花朵藏A",
+      "file": "07-flower-a.png",
+      "prompt": "Use case: logo-brand. Asset type: 1024x1024 full-bleed square app-icon candidate for 寻朵 DuoSeek, an Atour hotel map finder. Input image 1 is the identity reference, especially its smiling A. Center one bold dark-forest-green four-petal flower / map marker on a warm-ivory square background. The four broad rounded petals make a unified softly geometric clover-like silhouette, the lower petal ends in a very slight downward point evoking a map destination. Inside the green flower, place a LARGE cream smiling A with the exact identity of the reference: thick rounded inverted-V strokes with a rounded apex and no horizontal crossbar; one separate shallow U-shaped smile with upturned ends and rounded caps sits inside the A. Preserve the reference proportions and characteristic smile, making Atour unmistakable. The smiling A dominates the flower center; the flower is a calm framing shape, not a detailed botanical illustration. Whole green emblem occupies about 73 percent of square, smiling A about 41 percent of square height. Flat graphic finish, beautiful precise broad shapes, strong small-size recognition, serene welcoming hospitality style. Omit the ATOUR wordmark and all text. No ordinary crossbar A, no extra tiny petal decoration, no leaf, no shadow, no watermark, no device, no mockup, no collage. Opaque warm-ivory background extends to every edge, square with no outer rounded corners."
+    }
+  ]
+}

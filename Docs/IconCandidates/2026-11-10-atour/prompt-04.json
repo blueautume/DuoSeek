@@ -1,0 +1,8 @@
+{
+  "generator": "built-in image_gen__imagegen",
+  "reference": "references/atour-app-store.jpg",
+  "id": "04",
+  "name": "地图寻A",
+  "file": "04-map-a.png",
+  "prompt": "Use case: logo-brand. Asset type: 1024x1024 full-bleed square app icon for 寻朵 DuoSeek, an Atour hotel map finder. Input image 1 is the identity reference for the actual Atour smiling A: thick rounded inverted V with rounded apex, NO horizontal crossbar, and a separate shallow U-shaped smile with upward endpoints and rounded caps inside. Preserve this exact recognizable mark. Main request: 'map seeking A'. Full pale-sage-green square background. One minimal large folded paper map, only three broad ivory and sage panels, viewed nearly front-on with slight isometric fold and restrained soft 3D paper depth. Center on the map one substantial dark-moss-green map pin, bold rounded teardrop silhouette. Inside the pin place the reference smiling A in warm cream, large and legible: inverted V and separate curved smile, no generic crossbar A. Pin is the dominant central object, about 56 percent of icon height; map is secondary framing, about 76 percent of width. Few broad clean planes, strong attractive proportions, refined calm travel utility, instantly clear at 32px. No roads, no buildings, no tiny marks, no extra symbols, no ATOUR wordmark, no letters or words, no label, no watermark, no collage, no mockup, no device. One finished icon only. Background fills every edge, fully opaque square, no outer baked rounded corners."
+}

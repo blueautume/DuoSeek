@@ -54,6 +54,8 @@ struct HotelMapView: UIViewRepresentable {
     map.register(
       HotelMarkerView.self, forAnnotationViewWithReuseIdentifier: HotelMarkerView.reuseID)
     map.register(
+      HotelMarkerView.self, forAnnotationViewWithReuseIdentifier: HotelMarkerView.selectedReuseID)
+    map.register(
       HotelClusterView.self, forAnnotationViewWithReuseIdentifier: HotelClusterView.reuseID)
     map.register(
       PlaceMarkerView.self, forAnnotationViewWithReuseIdentifier: PlaceMarkerView.reuseID)
@@ -99,7 +101,6 @@ struct HotelMapView: UIViewRepresentable {
     var lastCommandID: UUID?
     private var annotationsByID: [String: HotelAnnotation] = [:]
     private var placeAnnotation: PlaceAnnotation?
-    private var lastSelectedID: String?
     private var isSynchronizingSelection = false
 
     init(_ parent: HotelMapView) {
@@ -107,27 +108,33 @@ struct HotelMapView: UIViewRepresentable {
     }
 
     func updateAnnotations(in map: MKMapView) {
+      isSynchronizingSelection = true
+      defer { isSynchronizingSelection = false }
+
       let incomingIDs = Set(parent.hotels.map(\.id))
       let removedIDs = Set(annotationsByID.keys).subtracting(incomingIDs)
-      let removed = removedIDs.compactMap { annotationsByID.removeValue(forKey: $0) }
-      if !removed.isEmpty { map.removeAnnotations(removed) }
+      var removals = removedIDs.compactMap { annotationsByID.removeValue(forKey: $0) }
 
       var additions: [HotelAnnotation] = []
       for hotel in parent.hotels {
+        let isSelected = hotel.id == parent.selectedHotelID
         if let existing = annotationsByID[hotel.id] {
-          // A refreshed catalogue may change an address or coordinate.
-          if existing.hotel != hotel {
-            map.removeAnnotation(existing)
-            let replacement = HotelAnnotation(hotel: hotel)
+          // Changing an attached view's clustering identifier can invalidate
+          // MapKit's cluster bookkeeping during camera animations. Replace the
+          // annotation instead; its selection role and reuse pool never change.
+          if existing.hotel != hotel || existing.isSelected != isSelected {
+            removals.append(existing)
+            let replacement = HotelAnnotation(hotel: hotel, isSelected: isSelected)
             annotationsByID[hotel.id] = replacement
             additions.append(replacement)
           }
         } else {
-          let annotation = HotelAnnotation(hotel: hotel)
+          let annotation = HotelAnnotation(hotel: hotel, isSelected: isSelected)
           annotationsByID[hotel.id] = annotation
           additions.append(annotation)
         }
       }
+      if !removals.isEmpty { map.removeAnnotations(removals) }
       if !additions.isEmpty { map.addAnnotations(additions) }
     }
 
@@ -138,11 +145,8 @@ struct HotelMapView: UIViewRepresentable {
       if let placeAnnotation { map.addAnnotation(placeAnnotation) }
     }
 
-    func updateSelection(in map: MKMapView, retry: Bool = false) {
-      let changed = parent.selectedHotelID != lastSelectedID
-      guard changed || retry else { return }
-      let previousID = lastSelectedID
-      lastSelectedID = parent.selectedHotelID
+    func updateSelection(in map: MKMapView) {
+      guard !isSynchronizingSelection else { return }
       isSynchronizingSelection = true
       defer { isSynchronizingSelection = false }
 
@@ -153,22 +157,9 @@ struct HotelMapView: UIViewRepresentable {
           map.deselectAnnotation(selected, animated: false)
         }
       }
-      if changed {
-        // A clustered member has no view to reconfigure. Reinsert just the
-        // affected annotations so MapKit reevaluates their clustering rules.
-        let changedIDs = Set([previousID, parent.selectedHotelID].compactMap { $0 })
-        let changedAnnotations = changedIDs.compactMap { annotationsByID[$0] }
-        for annotation in changedAnnotations {
-          (map.view(for: annotation) as? HotelMarkerView)?.configure(
-            annotation.hotel, selected: annotation.hotel.id == parent.selectedHotelID
-          )
-        }
-        map.removeAnnotations(changedAnnotations)
-        map.addAnnotations(changedAnnotations)
-      }
       if let id = parent.selectedHotelID, let annotation = annotationsByID[id] {
         let isAlreadySelected = map.selectedAnnotations.contains {
-          ($0 as? HotelAnnotation)?.hotel.id == id
+          ($0 as? HotelAnnotation) === annotation
         }
         if !isAlreadySelected { map.selectAnnotation(annotation, animated: false) }
       }
@@ -248,9 +239,11 @@ struct HotelMapView: UIViewRepresentable {
       guard let annotation = annotation as? HotelAnnotation else { return nil }
       let view =
         mapView.dequeueReusableAnnotationView(
-          withIdentifier: HotelMarkerView.reuseID, for: annotation
+          withIdentifier: annotation.isSelected
+            ? HotelMarkerView.selectedReuseID : HotelMarkerView.reuseID,
+          for: annotation
         ) as! HotelMarkerView
-      view.configure(annotation.hotel, selected: annotation.hotel.id == parent.selectedHotelID)
+      view.configure(annotation.hotel)
       return view
     }
 
@@ -286,7 +279,7 @@ struct HotelMapView: UIViewRepresentable {
     }
 
     func mapView(_ mapView: MKMapView, regionDidChangeAnimated animated: Bool) {
-      updateSelection(in: mapView, retry: true)
+      updateSelection(in: mapView)
       let region = mapView.region
       DispatchQueue.main.async { [weak self] in self?.parent.onRegionChange(region) }
     }
@@ -372,11 +365,15 @@ private final class MapSummaryAccessibilityElement: UIAccessibilityElement {
 
 private final class HotelAnnotation: NSObject, MKAnnotation {
   let hotel: Hotel
+  let isSelected: Bool
   var coordinate: CLLocationCoordinate2D { hotel.coordinate }
   var title: String? { hotel.name }
   var subtitle: String? { hotel.address }
 
-  init(hotel: Hotel) { self.hotel = hotel }
+  init(hotel: Hotel, isSelected: Bool) {
+    self.hotel = hotel
+    self.isSelected = isSelected
+  }
 }
 
 /// A searched location stays independent of the hotel clustering collection.
@@ -410,13 +407,36 @@ private final class PlaceMarkerView: MKMarkerAnnotationView {
   }
 }
 
-private final class HotelMarkerView: MKMarkerAnnotationView {
+final class HotelMarkerView: MKMarkerAnnotationView {
   static let reuseID = "AtourHotelMarker"
+  static let selectedReuseID = "SelectedAtourHotelMarker"
 
-  func configure(_ hotel: Hotel, selected: Bool) {
+  override init(annotation: MKAnnotation?, reuseIdentifier: String?) {
+    super.init(annotation: annotation, reuseIdentifier: reuseIdentifier)
+    configureRole()
+  }
+
+  required init?(coder: NSCoder) {
+    super.init(coder: coder)
+    configureRole()
+  }
+
+  override func prepareForReuse() {
+    super.prepareForReuse()
+    // MKMarkerAnnotationView clears clustering and priority during reuse.
+    // Restore this pool's fixed role before MapKit attaches the next annotation;
+    // selection must never change the role of an already displayed marker.
+    configureRole()
+  }
+
+  private func configureRole() {
+    let selected = reuseIdentifier == Self.selectedReuseID
     clusteringIdentifier = selected ? nil : "AtourHotels"
-    collisionMode = .circle
+    collisionMode = selected ? .none : .circle
     displayPriority = selected ? .required : .defaultLow
+  }
+
+  func configure(_ hotel: Hotel) {
     markerTintColor = UIColor(hotel.brand.color)
     glyphTintColor = .white
     glyphText = hotel.brand.shortName

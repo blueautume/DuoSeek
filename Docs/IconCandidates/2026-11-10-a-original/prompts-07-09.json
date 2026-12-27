@@ -1,0 +1,24 @@
+{
+  "mode": "built-in image_gen__imagegen",
+  "reference_images": [],
+  "candidates": [
+    {
+      "id": 7,
+      "title": "负形A",
+      "file": "07-negative-a.png",
+      "prompt": "Use case: logo-brand.\nAsset: premium original app icon master for a third-party hotel-map helper, calm minimal green and ivory style.\nDirection07 Negative A: a large dark forest-teal geometric rounded-square badge on a warm ivory full background. Within this badge, cut out a chunky unmistakable uppercase capital A in ivory negative space. The A is a FILLED BLOCK LETTER with two thick angular legs, sharp truncated apex, triangular upper counter, a clearly integrated perfectly STRAIGHT HORIZONTAL CROSSBAR closing the counter. Squared/chamfered leg terminals, no curved detached stroke. One chamfered badge corner with a small jade facet provides distinctive geometric identity.\nPalette: forest teal #20584D, sage jade facet, warm ivory #F5EFDF. Flat exact geometry, contemporary minimal app mark, strong small-size readability. Badge about72% canvas; capital A large within badge.\nConstraints: independent original identity. Do not imitate any hotel brand logo. NO detached curved smile, NO rounded inverted V outline, NO smile arc, NO ATOUR wordmark, NO Chinese words. The capital A must be clearly a broad closed-counter block A with straight crossbar.\nOutput: one centered icon only, opaque1024square full-bleed ivory background, sharp outer canvas corners. No mockup, label, watermark, collage, device, thin details, external rounded mask."
+    },
+    {
+      "id": 8,
+      "title": "双层A",
+      "file": "08-layered-a.png",
+      "prompt": "Use case: logo-brand.\nAsset: original premium app icon master for an independent hotel-map helper, calm green/ivory design.\nDirection08 Layered A: TWO offset SOLID broad uppercase capital-A slabs, ivory front and sage green back, on a deep forest-teal full background. Both A letters have integrated STRAIGHT HORIZONTAL CROSSBARS closing a crisp triangular upper counter, angular broad legs, SHARP or truncated apex, squared or chamfered terminals. Offset sage back A slightly upward and rightward like stacked map layers. The front ivory A is dominant, immediately legible, approximately68% canvas height. Restrained shallow extruded depth or flat layered geometry, no heavy shadows or clutter.\nPalette: deep teal #20584D, sage, warm ivory #F5EFDF. Contemporary minimal bespoke block-letter construction, compact clear silhouette, readable32px.\nConstraints: original independent identity, not copying any brand. NO open rounded inverted V outline, NO separate smile arc, NO curved crossbar, NO detached inner stroke, NO ATOUR/Chinese brand words, no circular outline. Capital A is unmistakable and straight-barred.\nOutput: one centered icon only, opaque1024square full-bleed deep teal background with sharp outer canvas corners. No text other than A, no labels/mockup/watermark/collage/device/externalroundedmask."
+    },
+    {
+      "id": 9,
+      "title": "字印A",
+      "file": "09-serif-a.png",
+      "prompt": "Use case: logo-brand.\nAsset: premium original app icon master for an independent third-party hotel-map helper.\nDirection09 Serif A: a single bespoke SLAB-SERIF UPPERCASE A in warm ivory on a calm muted teal-green full background. Strong sharp pointed apex, bold broad angular legs, very wide squared slab-serif feet, clear STRAIGHT HORIZONTAL CROSSBAR integrated across both legs, crisp fully closed triangular upper counter. Solid filled letter, beautifully proportioned contemporary editorial monogram, confident and quiet. Not an outline. Main letter approximately70% canvas height and 70% width. Restrained paper tactility only, minimal flat graphic, crisp edges, readable32px.\nPalette: forest teal #20584D softened slightly, warm ivory #F5EFDF. No other objects or decorations.\nConstraints: completely independent original letter design. NO rounded inverted V outline, NO smile, NO detached curved crossbar, NO rounded terminals, NO ATOUR/Chinese words or other brand reference. The A must be instantly recognizable as a sharp serif A with straight integrated bar.\nOutput: one centered icon only, opaque1024square fullbleed background, sharp outer square corners. No label/watermark/mockup/device/collage/externalroundedmask, no stamp text or fake Chinese."
+    }
+  ]
+}

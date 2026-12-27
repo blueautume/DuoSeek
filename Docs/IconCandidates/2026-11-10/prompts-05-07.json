@@ -1,0 +1,23 @@
+{
+  "generator": "built-in image_gen__imagegen",
+  "candidates": [
+    {
+      "id": "05",
+      "name": "月夜一窗",
+      "file": "05-moon-window.png",
+      "prompt": "Use case: logo-brand. Asset type: premium iOS/macOS app icon master for 寻朵 DuoSeek, an independent hotel map finder. Primary request: one bold, memorable 'moonlit window' icon. A deep midnight-indigo square background fills all edges. Center one large upright rounded architectural window, glowing softly in pale amber; the opening contains a simple midnight-blue crescent moon floating above a single quiet horizontal horizon. Refined hospitality feeling, calm and inviting. Render as a sculptural minimalist graphic with very subtle luminous depth, thick broad forms, precise geometry, rich dark background, no busy scene or building details. Centered symbol occupies 70 percent of square, strong readable silhouette at 32 pixels. Output 1024x1024 opaque full-bleed square, no outer rounded corners, no external drop shadow, no text, no logo lettering, no labels, no device, no mockup, no watermark, no collage. Single finished app icon only."
+    },
+    {
+      "id": "06",
+      "name": "寻字印章",
+      "file": "06-seal.png",
+      "prompt": "Use case: logo-brand. Asset type: 1024x1024 app-icon master for the independent Chinese hotel map finder 寻朵 / DuoSeek. Create one contemporary Chinese seal app icon. A full-bleed rich burnt-vermilion square background. In the center, render ONLY the exact single simplified Chinese character '寻' (Unicode U+5BFB), in thick, beautifully crafted off-white rounded contemporary seal-inspired lettering. The glyph must remain plainly correct and readable as 寻, with the 彐-like upper portion and 寸-like lower portion, balanced and bold, not archaic unreadable script or a fictional glyph. Make the character large, centered, about 68 percent of width and height. A very restrained ink/paper texture only, mostly flat color and precise balanced edges, premium modern graphic design, welcoming Chinese travel utility feeling. One single off-white character against vermilion, no enclosing seal border, no extra strokes, no other Chinese or English letters, no words, no labels, no watermark, no official Atour marks, no collage, no mockup, no device. Opaque square image with background to all four edges, no rounded outer corners or transparency. Strong readable silhouette at 32px."
+    },
+    {
+      "id": "07",
+      "name": "附近雷达",
+      "file": "07-nearby-radar.png",
+      "prompt": "Use case: logo-brand. Asset type: premium opaque 1024x1024 iOS/macOS app-icon master for 寻朵 / DuoSeek, independent nearby-hotel map explorer. Create one exceptionally clean minimalist 'nearby radar' symbol: a warm coral circular location dot at the center, surrounded by exactly two large thick mint-green circular radar arcs. Each ring has one clean deliberate opening toward the upper-right, with rounded end caps, creating an inviting sense of searching nearby. Rings slightly offset in their openings, optically balanced and centered as one bold emblem. Full-bleed deep forest/emerald green square background, very broad precise geometric forms, mostly flat graphic color, beautiful crisp edges, restrained premium finish. Main symbol about 70 percent of square. App icon must read immediately at 32 px. No tiny marks, no hairlines, no compass lettering, no radar sweep wedge, no location pin, no buildings, no extra symbols, no text, no labels, no watermark, no collage, no mockup, no device, no Atour marks. Background covers all four edges, square with no baked rounded outer corners and no transparency."
+    }
+  ]
+}

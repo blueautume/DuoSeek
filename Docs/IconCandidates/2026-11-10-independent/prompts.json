@@ -1,0 +1,109 @@
+{
+  "tool": "built-in ImageGen",
+  "officialLogoUsedAsReference": false,
+  "records": [
+    {
+      "file": "01-flower-pin.png",
+      "reusedFrom": "2026-11-10",
+      "generation": {
+        "id": "01",
+        "image": "01-flower-pin.png",
+        "prompt": "Use case: logo-brand.\nAsset type: opaque full-bleed square app-icon master, 1024×1024.\nPrimary request: create a distinctive polished app icon for 寻朵 / DuoSeek, an independent hotel map finder, candidate 01 \"Flower Pin\".\nSubject: exactly one large bespoke geometric symbol: four soft rounded ivory petals fuse into a single flower whose lower contour ends in a clear, gently downward-pointing map-pin tip. One tiny warm-yellow circular center. The flower-pin must read instantly as a single coherent silhouette, not a separate flower placed inside a standard pin.\nStyle: refined modern flat geometric vector-like graphic, precise soft curves, premium restraint.\nComposition: centered dominant symbol occupying roughly 68–72% of the square, generous clean breathing room, strong legibility at 32 px.\nPalette: rich forest-green background (#28574A), warm ivory petals (#F7F2E4), tiny warm yellow center (#EFC65C).\nConstraints: background fills the complete square to all four edges; fully opaque; square outer corners, no rounded app-icon frame baked in. No text, no letters, no logo wordmark, no official Atour branding, no border, no watermark, no mockup, no device, no scene, no tiny decorative details, no contact sheet. Deliver one single icon only."
+      }
+    },
+    {
+      "file": "04-folded-map.png",
+      "reusedFrom": "2026-11-10",
+      "generation": {
+        "id": "04",
+        "image": "04-folded-map.png",
+        "prompt": "Use case: logo-brand.\nAsset type: opaque full-bleed square app-icon master, 1024×1024.\nPrimary request: create a distinctive polished app icon for 寻朵 / DuoSeek, an independent hotel map finder, candidate 04 \"Folded Map\".\nSubject: one large friendly folded map constructed from exactly three broad clean planes of sage green and warm ivory, with one bold orange circular destination dot on its central area. Just two or three broad map routes at most, integrated into the planes, absolutely no small cartographic details. A simple accordion-fold shape with a strong readable outline.\nStyle: elegant minimal paper object, subtle isometric fold depth, softly beveled paper edges, gentle directional shadows, graphic not photoreal, approachable and premium.\nComposition: centered map occupying about 70–76% of the square width, generous scale, a strong destination dot, instant legibility at 32px.\nPalette: muted pale-mint background (#DDEBE1), sage planes (#89A995), ivory planes (#F6F1E5), burnt orange destination dot (#E5783E).\nConstraints: opaque background fills all four edges; square outer corners, no rounded app-icon frame baked in. No text, no letters, no labels, no official Atour branding, no border, no watermark, no mockup, no device, no real landscape scene, no tiny streets, no location pin, no extra objects, no contact sheet. Deliver one single icon only."
+      }
+    },
+    {
+      "file": "06-seal.png",
+      "reusedFrom": "2026-11-10",
+      "generation": {
+        "id": "06",
+        "name": "寻字印章",
+        "file": "06-seal.png",
+        "prompt": "Use case: logo-brand. Asset type: 1024x1024 app-icon master for the independent Chinese hotel map finder 寻朵 / DuoSeek. Create one contemporary Chinese seal app icon. A full-bleed rich burnt-vermilion square background. In the center, render ONLY the exact single simplified Chinese character '寻' (Unicode U+5BFB), in thick, beautifully crafted off-white rounded contemporary seal-inspired lettering. The glyph must remain plainly correct and readable as 寻, with the 彐-like upper portion and 寸-like lower portion, balanced and bold, not archaic unreadable script or a fictional glyph. Make the character large, centered, about 68 percent of width and height. A very restrained ink/paper texture only, mostly flat color and precise balanced edges, premium modern graphic design, welcoming Chinese travel utility feeling. One single off-white character against vermilion, no enclosing seal border, no extra strokes, no other Chinese or English letters, no words, no labels, no watermark, no official Atour marks, no collage, no mockup, no device. Opaque square image with background to all four edges, no rounded outer corners or transparency. Strong readable silhouette at 32px."
+      }
+    },
+    {
+      "file": "07-nearby-radar.png",
+      "reusedFrom": "2026-11-10",
+      "generation": {
+        "id": "07",
+        "name": "附近雷达",
+        "file": "07-nearby-radar.png",
+        "prompt": "Use case: logo-brand. Asset type: premium opaque 1024x1024 iOS/macOS app-icon master for 寻朵 / DuoSeek, independent nearby-hotel map explorer. Create one exceptionally clean minimalist 'nearby radar' symbol: a warm coral circular location dot at the center, surrounded by exactly two large thick mint-green circular radar arcs. Each ring has one clean deliberate opening toward the upper-right, with rounded end caps, creating an inviting sense of searching nearby. Rings slightly offset in their openings, optically balanced and centered as one bold emblem. Full-bleed deep forest/emerald green square background, very broad precise geometric forms, mostly flat graphic color, beautiful crisp edges, restrained premium finish. Main symbol about 70 percent of square. App icon must read immediately at 32 px. No tiny marks, no hairlines, no compass lettering, no radar sweep wedge, no location pin, no buildings, no extra symbols, no text, no labels, no watermark, no collage, no mockup, no device, no Atour marks. Background covers all four edges, square with no baked rounded outer corners and no transparency."
+      }
+    },
+    {
+      "file": "09-flower-key.png",
+      "reusedFrom": "2026-11-10",
+      "generation": {
+        "id": 9,
+        "name": "花形钥匙",
+        "file": "09-flower-key.png",
+        "prompt": "Use case: logo-brand.\nAsset type: premium iOS/macOS app icon master for 寻朵 DuoSeek, an independent hotel map finder.\nPrimary request: a single thick cobalt-blue hotel key laid on a gentle diagonal from upper-left head to lower-right teeth. The key head is a simple four-petal flower with a round hole in its center. A short thick key stem ends in exactly two broad clean teeth. Unmistakable key-plus-flower silhouette, no other objects. Pale cool-ivory full-bleed square background.\nStyle: premium minimal flat vector-like graphic, refined bespoke geometry, solid cobalt silhouette, crisp smooth edges, no outlines. Restrained gentle dimensional embossing optional, mostly flat graphic.\nComposition: one single centered icon occupies approximately 70 percent of canvas, ample clean negative space, balanced proportions, easily recognizable at 32 pixels. Opaque 1024x1024 full square, background touches all edges, sharp outer square corners.\nText: none.\nAvoid: letters, logos, typography, labels, watermark, device mockup, collage, extra symbols, rounded outer corners, official hotel branding, fine details."
+      }
+    },
+    {
+      "file": "10-landscape.png",
+      "reusedFrom": "2026-11-10",
+      "generation": {
+        "id": 10,
+        "name": "山水落点",
+        "file": "10-landscape.png",
+        "prompt": "Use case: logo-brand.\nAsset type: premium iOS/macOS app icon master for 寻朵 DuoSeek, an independent hotel map finder.\nPrimary request: an abstract quiet landscape mark, two broad flowing teal-and-jade terrain ribbons stacked under a single warm pale-gold circular sun that doubles as a destination dot. Deep petrol-teal full-bleed square background. Restrained contemporary Japanese editorial feeling, calm exploration, a distinctive clear silhouette, only a few large forms, no fine contour lines.\nComposition: center the isolated emblem, approximately 70 percent of canvas, ample negative space around it, beautifully balanced sun and two terrain bands. Flat graphic color planes, precision smooth curves, high contrast, subtle tonal sophistication, strong small-size readability.\nOutput: one single opaque square 1024x1024 app-icon master. The background extends to all edges and outer square corners remain sharp. No border or mockup.\nText: none.\nAvoid: labels, letters, typography, watermark, official hotel marks, phone, collage, multiple icons, rounded outer corners, detailed landscape scene, thin topographic lines, tiny decorative stars."
+      }
+    },
+    {
+      "sourcePromptFile": "prompts-02-03.json",
+      "generation": [
+        {
+          "id": "02",
+          "path": "/Users/lihao/code/Xcode/朵朵/Docs/IconCandidates/2026-11-10-independent/02-duoseek-d.png",
+          "source": "/Users/lihao/.codex/generated_images/01a1c5ca-2570-7f52-bb2b-d262d042b0d9/exec-8e1bf3ef-2916-410d-a971-64830f180115.png",
+          "prompt": "Use case: logo-brand.\nAsset type: one opaque full-bleed square app-icon master, requested 1024×1024, candidate 02 \"D字落点\".\nPrimary request: create an original, visually independent icon for DuoSeek, a third-party hotel map-finding helper.\nSubject: a bespoke bold uppercase D monogram, formed from a softly rounded strong vertical stroke and one broad curved outer band. The inner counter contains one small warm-apricot circular destination dot, well separated from the D. The result must clearly read as D at a glance and as a calm practical search/travel tool.\nStyle: polished minimalist flat geometric brand graphic. Precise soft curves, strong stable proportions, generous negative space, clean solid color fills.\nComposition: one centered dominant D around 68–72% of the square height with a substantial open inner counter; a single destination dot inside. Balanced icon with exceptional legibility at 32px.\nPalette: deep petrol-blue D (#155A6A), pale ice-blue full-square background (#E3F0F5), warm apricot dot (#E9AA70).\nConstraints: independently invented silhouette, no Atour logo or brand-derived shapes, no A-shaped mark, no rounded inverted-V, no smile arc, no face, no ATOUR lettering. D is the only letter permitted. No other text or labels, no watermark, no border, no mockup, no device, no collage/contact sheet, no extra objects. Entire background opaque and reaches all four square edges; square outer corners, do not bake in a rounded-square app-icon frame. Deliver one finished icon only.",
+          "tool": "built-in ImageGen",
+          "references": [],
+          "export": "sips resize to 1024×1024"
+        },
+        {
+          "id": "03",
+          "path": "/Users/lihao/code/Xcode/朵朵/Docs/IconCandidates/2026-11-10-independent/03-leaf-compass.png",
+          "source": "/Users/lihao/.codex/generated_images/01a1c5ca-2570-7f52-bb2b-d262d042b0d9/exec-67f495c0-83d2-434b-b40f-3832cda289ba.png",
+          "prompt": "Use case: logo-brand.\nAsset type: one opaque full-bleed square app-icon master, requested 1024×1024, candidate 03 \"叶形方向\".\nPrimary request: create an original, visually independent app icon for a third-party hotel map-finding helper called DuoSeek.\nSubject: one original compact directional emblem made from exactly two bold asymmetrical thick leaf silhouettes: a larger elongated deep-teal leaf points diagonally toward upper right, while a smaller dark-sage rounded leaf offsets it toward lower left, separated by a simple clean strip of cream negative space. Together they read as an organic compass/destination gesture rather than a sprig or conventional plant. Include one small pale-gold triangular directional accent near the upper-right tip, visually subordinate. The two leaf forms have intentionally different widths and curvatures, with smooth filled surfaces and no internal veins or thin stems.\nStyle: premium minimalist flat geometric brand graphic, confident original silhouette, precise soft curves, thick shapes clear at 32px. Calm natural travel-tool character.\nComposition: one centered integrated emblem occupying roughly 68–72% of the square, generous breathing space, a balanced diagonal directional gesture.\nPalette: warm cream full-square background (#F6F0E2), deep teal main leaf (#17636B), dark sage secondary leaf (#638A79), one pale-gold accent (#E3BB70).\nConstraints: independently invented mark, no Atour reference, no A shape, no A-shaped arrangement, no apex or rounded inverted-V, no face, no smile or smile arc, no letters or text, no ATOUR lettering, no other brands. No border, watermark, mockup, device, collage, contact sheet, shadows cast from 3D objects, extra objects, tiny leaf details, or thin stems. Opaque background reaches all four edges; square outer corners, no outer rounded-square app-icon frame baked in. Deliver one finished icon only.",
+          "tool": "built-in ImageGen",
+          "references": [],
+          "export": "sips resize to 1024×1024"
+        }
+      ]
+    },
+    {
+      "sourcePromptFile": "05.prompt.json",
+      "generation": {
+        "generator": "built-in image_gen__imagegen",
+        "mode": "new image, no reference images",
+        "id": "05",
+        "name": "旅宿之窗",
+        "file": "05-hotel-window.png",
+        "prompt": "Use case: logo-brand. Asset type: original app icon master for 寻朵 DuoSeek, an independent hotel and destination finder. Create one distinctive welcoming HOTEL WINDOW symbol with a destination dot, with a wholly independent identity. Full-bleed warm-cream square background. Center one bold softly squared teal/turquoise window frame: two thick upright parallel sides and a perfectly straight horizontal flat top; square overall proportions and softly rounded corners, NOT an arch, NOT a triangle, NOT an A. Use asymmetry thoughtfully: one thick horizontal sill projects a little beyond one side, giving the frame its own playful recognizable character. Inside the window, one large warm-orange circular destination dot / light sits slightly off center. Keep the composition simple, coherent and architectural; only the window frame and its single dot, with generous negative space. Calm human hospitality, friendly and refined. Flat graphic design with very subtle soft paper extrusion depth, precise broad shapes, strong immediately readable silhouette at 32px. Main symbol occupies 65–72 percent of square. Output 1024x1024 opaque full-bleed square, background to every edge, no pre-rounded outer corners. No letter A, no inverted-V, no curved smile arc, no lettering, no name, no brand logo, no copied known brand, no detailed building, no label, no mockup, no device, no watermark, no collage. One finished original app icon only."
+      }
+    },
+    {
+      "sourcePromptFile": "08.prompt.json",
+      "generation": {
+        "id": 8,
+        "title": "邻近双点",
+        "file": "08-nearby-pins.png",
+        "mode": "built-in image_gen__imagegen",
+        "reference_images": [],
+        "prompt": "Use case: logo-brand.\nAsset type: a premium original iOS and macOS app-icon master for 寻朵 DuoSeek, an independent third-party nearby-hotel map finder with no affiliation to any hotel brand.\nPrimary request: TWO bold compact map-marker forms in a balanced slight diagonal pair. One larger deep teal rounded map pin, one slightly smaller muted-apricot rounded map pin. Distinct circular cutouts and a carefully designed overlap express a destination plus a nearby hotel. The two pins together make one bespoke unified compact emblem.\nStyle: sophisticated editorial flat geometric graphic, crisp precise smooth shapes, restrained minimal soft shadow only. Very pale warm cream background, full bleed. Main combined silhouette approximately70% square. Readable and memorable at32px, broad clean forms with generous negative space.\nComposition: one centered original icon, large teal pin toward upper-left and smaller apricot pin slightly lower-right, both point down, enough overlap to feel connected while each remains clearly a map pin.\nConstraints: completely ORIGINAL independent identity. No Atour/ATOUR mark, no A shape, no inverted-V emblem, no smile arc, no letters, no face, no chain-link logo, no heart, no known-brand imitation. No reference image is provided.\nOutput: one opaque1024x1024 full-bleed square master, sharp square outer corners, background reaches every edge. No external rounded mask, no mockup, no text, no labels, no watermark, no collage."
+      }
+    }
+  ]
+}
