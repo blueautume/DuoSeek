@@ -58,7 +58,13 @@ struct HotelMapView: UIViewRepresentable {
     map.register(
       HotelClusterView.self, forAnnotationViewWithReuseIdentifier: HotelClusterView.reuseID)
     map.register(
+      HotelClusterView.self, forAnnotationViewWithReuseIdentifier: HotelClusterView.groupReuseID)
+    map.register(
       PlaceMarkerView.self, forAnnotationViewWithReuseIdentifier: PlaceMarkerView.reuseID)
+    map.onSizeChange = { [weak coordinator = context.coordinator, weak map] in
+      guard let map else { return }
+      coordinator?.hotelLayer.cameraMoved(in: map)
+    }
     map.setRegion(Self.nationalRegion, animated: false)
     return map
   }
@@ -89,6 +95,8 @@ struct HotelMapView: UIViewRepresentable {
 
   static func dismantleUIView(_ map: MKMapView, coordinator: Coordinator) {
     map.delegate = nil
+    (map as? ContentInsetMapView)?.onSizeChange = nil
+    coordinator.hotelLayer.reset()
   }
 
   private static let nationalRegion = MKCoordinateRegion(
@@ -99,7 +107,7 @@ struct HotelMapView: UIViewRepresentable {
   final class Coordinator: NSObject, MKMapViewDelegate {
     var parent: HotelMapView
     var lastCommandID: UUID?
-    private var annotationsByID: [String: HotelAnnotation] = [:]
+    let hotelLayer = HotelMapLayer()
     private var placeAnnotation: PlaceAnnotation?
     private var isSynchronizingSelection = false
 
@@ -111,31 +119,7 @@ struct HotelMapView: UIViewRepresentable {
       isSynchronizingSelection = true
       defer { isSynchronizingSelection = false }
 
-      let incomingIDs = Set(parent.hotels.map(\.id))
-      let removedIDs = Set(annotationsByID.keys).subtracting(incomingIDs)
-      var removals = removedIDs.compactMap { annotationsByID.removeValue(forKey: $0) }
-
-      var additions: [HotelAnnotation] = []
-      for hotel in parent.hotels {
-        let isSelected = hotel.id == parent.selectedHotelID
-        if let existing = annotationsByID[hotel.id] {
-          // Changing an attached view's clustering identifier can invalidate
-          // MapKit's cluster bookkeeping during camera animations. Replace the
-          // annotation instead; its selection role and reuse pool never change.
-          if existing.hotel != hotel || existing.isSelected != isSelected {
-            removals.append(existing)
-            let replacement = HotelAnnotation(hotel: hotel, isSelected: isSelected)
-            annotationsByID[hotel.id] = replacement
-            additions.append(replacement)
-          }
-        } else {
-          let annotation = HotelAnnotation(hotel: hotel, isSelected: isSelected)
-          annotationsByID[hotel.id] = annotation
-          additions.append(annotation)
-        }
-      }
-      if !removals.isEmpty { map.removeAnnotations(removals) }
-      if !additions.isEmpty { map.addAnnotations(additions) }
+      hotelLayer.update(hotels: parent.hotels, selectedID: parent.selectedHotelID, in: map)
     }
 
     func updatePlaceAnnotation(in map: MKMapView) {
@@ -151,15 +135,14 @@ struct HotelMapView: UIViewRepresentable {
       defer { isSynchronizingSelection = false }
 
       for selected in map.selectedAnnotations {
-        if let hotel = selected as? HotelAnnotation,
-          hotel.hotel.id != parent.selectedHotelID
+        if let pin = selected as? HotelMapPin, pin !== hotelLayer.selectedAnnotation
         {
           map.deselectAnnotation(selected, animated: false)
         }
       }
-      if let id = parent.selectedHotelID, let annotation = annotationsByID[id] {
+      if let annotation = hotelLayer.selectedAnnotation {
         let isAlreadySelected = map.selectedAnnotations.contains {
-          ($0 as? HotelAnnotation) === annotation
+          ($0 as? HotelMapPin) === annotation
         }
         if !isAlreadySelected { map.selectAnnotation(annotation, animated: false) }
       }
@@ -233,23 +216,30 @@ struct HotelMapView: UIViewRepresentable {
           mapView.dequeueReusableAnnotationView(
             withIdentifier: HotelClusterView.reuseID, for: cluster
           ) as! HotelClusterView
-        view.configure(cluster)
+        view.configure(count: HotelMapPin.summary(of: cluster).count)
         return view
       }
-      guard let annotation = annotation as? HotelAnnotation else { return nil }
+      guard let annotation = annotation as? HotelMapPin else { return nil }
+      guard let hotel = annotation.hotel else {
+        let view = mapView.dequeueReusableAnnotationView(
+          withIdentifier: HotelClusterView.groupReuseID, for: annotation
+        ) as! HotelClusterView
+        view.configure(count: annotation.count)
+        return view
+      }
       let view =
         mapView.dequeueReusableAnnotationView(
           withIdentifier: annotation.isSelected
             ? HotelMarkerView.selectedReuseID : HotelMarkerView.reuseID,
           for: annotation
         ) as! HotelMarkerView
-      view.configure(annotation.hotel)
+      view.configure(hotel)
       return view
     }
 
     func mapView(_ mapView: MKMapView, didSelect view: MKAnnotationView) {
+      guard !isSynchronizingSelection else { return }
       if let place = view.annotation as? PlaceAnnotation {
-        guard !isSynchronizingSelection else { return }
         // Keep the location tappable when switching between its details and
         // the nearby-hotel list; the blue marker itself remains on the map.
         mapView.deselectAnnotation(place, animated: false)
@@ -257,28 +247,38 @@ struct HotelMapView: UIViewRepresentable {
         return
       }
       if let cluster = view.annotation as? MKClusterAnnotation {
-        mapView.deselectAnnotation(cluster, animated: false)
-        (mapView as? ContentInsetMapView)?.applyContentInsets()
-        let points = cluster.memberAnnotations.map { MKMapPoint($0.coordinate) }
-        let rect = points.reduce(MKMapRect.null) { rect, point in
-          rect.union(MKMapRect(x: point.x, y: point.y, width: 1, height: 1))
-        }
-        // Co-located properties still need a useful zoom rather than a zero-size rect.
-        if rect.width < 500 && rect.height < 500 {
-          focus(on: cluster.coordinate, span: 0.008, in: mapView)
-        } else {
-          mapView.setVisibleMapRect(rect, edgePadding: .zero, animated: true)
-        }
+        showGroup(cluster, bounds: HotelMapPin.summary(of: cluster).bounds, in: mapView)
         return
       }
-      guard !isSynchronizingSelection,
-        let annotation = view.annotation as? HotelAnnotation
-      else { return }
-      let hotel = annotation.hotel
-      DispatchQueue.main.async { [weak self] in self?.parent.onSelect(hotel) }
+      guard let pin = view.annotation as? HotelMapPin else { return }
+      if let hotel = pin.hotel {
+        DispatchQueue.main.async { [weak self] in self?.parent.onSelect(hotel) }
+      } else {
+        showGroup(pin, bounds: pin.bounds, in: mapView)
+      }
+    }
+
+    private func showGroup(_ pin: MKAnnotation, bounds: MKMapRect, in map: MKMapView) {
+      map.deselectAnnotation(pin, animated: false)
+      (map as? ContentInsetMapView)?.applyContentInsets()
+      if bounds.width < 500 && bounds.height < 500 {
+        // Co-located properties should zoom in even from a street-level view.
+        let point = MKMapPoint(pin.coordinate)
+        let side = min(6_000, map.visibleMapRect.width / 2, map.visibleMapRect.height / 2)
+        let rect = MKMapRect(
+          x: point.x - side / 2, y: point.y - side / 2, width: side, height: side)
+        map.setVisibleMapRect(rect, edgePadding: .zero, animated: true)
+      } else {
+        map.setVisibleMapRect(bounds, edgePadding: .zero, animated: true)
+      }
+    }
+
+    func mapViewDidChangeVisibleRegion(_ mapView: MKMapView) {
+      hotelLayer.cameraMoved(in: mapView)
     }
 
     func mapView(_ mapView: MKMapView, regionDidChangeAnimated animated: Bool) {
+      hotelLayer.refresh(in: mapView)
       updateSelection(in: mapView)
       let region = mapView.region
       DispatchQueue.main.async { [weak self] in self?.parent.onRegionChange(region) }
@@ -324,8 +324,15 @@ private final class ContentInsetMapView: MKMapView {
     didSet { applyContentInsets() }
   }
 
+  var onSizeChange: (() -> Void)?
+  private var lastSize: CGSize = .zero
+
   override func layoutSubviews() {
     super.layoutSubviews()
+    if lastSize != bounds.size {
+      lastSize = bounds.size
+      onSizeChange?()
+    }
     applyContentInsets()
     summaryElement.accessibilityFrameInContainerSpace = bounds
   }
@@ -363,19 +370,6 @@ private final class MapSummaryAccessibilityElement: UIAccessibilityElement {
   }
 }
 
-private final class HotelAnnotation: NSObject, MKAnnotation {
-  let hotel: Hotel
-  let isSelected: Bool
-  var coordinate: CLLocationCoordinate2D { hotel.coordinate }
-  var title: String? { hotel.name }
-  var subtitle: String? { hotel.address }
-
-  init(hotel: Hotel, isSelected: Bool) {
-    self.hotel = hotel
-    self.isSelected = isSelected
-  }
-}
-
 /// A searched location stays independent of the hotel clustering collection.
 private final class PlaceAnnotation: NSObject, MKAnnotation {
   let place: PlaceResult
@@ -409,6 +403,7 @@ private final class PlaceMarkerView: MKMarkerAnnotationView {
 
 final class HotelMarkerView: MKMarkerAnnotationView {
   static let reuseID = "AtourHotelMarker"
+  static let groupID = "AtourHotels"
   static let selectedReuseID = "SelectedAtourHotelMarker"
 
   override init(annotation: MKAnnotation?, reuseIdentifier: String?) {
@@ -431,7 +426,7 @@ final class HotelMarkerView: MKMarkerAnnotationView {
 
   private func configureRole() {
     let selected = reuseIdentifier == Self.selectedReuseID
-    clusteringIdentifier = selected ? nil : "AtourHotels"
+    clusteringIdentifier = selected ? nil : Self.groupID
     collisionMode = selected ? .none : .circle
     displayPriority = selected ? .required : .defaultLow
   }
@@ -452,15 +447,30 @@ final class HotelMarkerView: MKMarkerAnnotationView {
 private final class HotelClusterView: MKAnnotationView {
   static let reuseID = "AtourHotelCluster"
 
-  func configure(_ cluster: MKClusterAnnotation) {
-    clusteringIdentifier = nil
+  static let groupReuseID = "HotelMapGroup"
+  private static let badges: NSCache<NSNumber, UIImage> = {
+    let cache = NSCache<NSNumber, UIImage>()
+    cache.countLimit = 128
+    cache.totalCostLimit = 8 * 1024 * 1024
+    return cache
+  }()
+
+  func configure(count: Int) {
+    clusteringIdentifier = reuseIdentifier == Self.groupReuseID ? HotelMarkerView.groupID : nil
     collisionMode = .circle
     displayPriority = .defaultHigh
     canShowCallout = false
-    let count = cluster.memberAnnotations.count
+    centerOffset = .zero
+    accessibilityLabel = "\(count) 家酒店"
+    accessibilityHint = "轻点放大地图"
+    let key = NSNumber(value: count)
+    if let badge = Self.badges.object(forKey: key) {
+      image = badge
+      return
+    }
     let diameter: CGFloat = count >= 100 ? 52 : count >= 10 ? 46 : 40
     let canvas = CGSize(width: diameter + 10, height: diameter + 10)
-    image = UIGraphicsImageRenderer(size: canvas).image { renderer in
+    let badge = UIGraphicsImageRenderer(size: canvas).image { renderer in
       let context = renderer.cgContext
       let circle = CGRect(x: 5, y: 3, width: diameter, height: diameter)
       context.setShadow(
@@ -484,8 +494,9 @@ private final class HotelClusterView: MKAnnotationView {
         at: CGPoint(x: circle.midX - size.width / 2, y: circle.midY - size.height / 2),
         withAttributes: attributes)
     }
-    centerOffset = .zero
-    accessibilityLabel = "\(count) 家酒店"
-    accessibilityHint = "轻点放大地图"
+    if let bitmap = badge.cgImage {
+      Self.badges.setObject(badge, forKey: key, cost: bitmap.bytesPerRow * bitmap.height)
+    }
+    image = badge
   }
 }

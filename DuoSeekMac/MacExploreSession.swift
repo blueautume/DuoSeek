@@ -28,7 +28,12 @@ final class MacExploreSession {
   let search = PlaceSearchService()
   let location = LocationService()
   var query = ""
-  var brands: Set<HotelBrand> = []
+  private let results = HotelResultsCache()
+  private var mapFilter = HotelFilter()
+  var brands: Set<HotelBrand> {
+    get { mapFilter.brands }
+    set { mapFilter.brands = newValue }
+  }
   var browseMode = MacBrowseMode.explore
   var selectedPlace: PlaceResult?
   var selection: MacSelection?
@@ -51,10 +56,13 @@ final class MacExploreSession {
   deinit { searchTask?.cancel() }
 
   var filteredHotels: [Hotel] {
-    brands.isEmpty ? store.hotels : store.hotels.filter { brands.contains($0.brand) }
+    results.hotels(in: store, matching: mapFilter)
   }
 
-  var savedHotels: [Hotel] { filteredHotels.filter { store.favorites.contains($0.id) } }
+  var savedHotels: [Hotel] {
+    let favorites = store.favorites
+    return favorites.isEmpty ? [] : filteredHotels.filter { favorites.contains($0.id) }
+  }
 
   var selectedHotelID: String? {
     if case .hotel(let hotel) = selection { return hotel.id }
@@ -75,7 +83,8 @@ final class MacExploreSession {
 
   var nearbyHotels: [NearbyHotel] {
     guard let selectedPlace else { return [] }
-    return NearbyHotel.find(in: filteredHotels, around: selectedPlace.coordinate, radius: radius)
+    return results.nearby(
+      in: store, matching: mapFilter, around: selectedPlace.coordinate, radius: radius)
   }
 
   var sidebarTitle: String {

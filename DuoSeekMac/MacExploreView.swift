@@ -17,8 +17,9 @@ struct MacExploreView: View {
       sidebar
         .navigationSplitViewColumnWidth(min: 260, ideal: 310, max: 380)
     } detail: {
+      let hotels = session.filteredHotels
       MacHotelMapView(
-        hotels: session.filteredHotels, selectedHotelID: session.selectedHotelID,
+        hotels: hotels, selectedHotelID: session.selectedHotelID,
         selectedPlace: session.selectedPlace, command: session.mapCommand,
         showsUserLocation: session.location.isAuthorized,
         onSelect: { session.selectHotel($0) },
@@ -30,7 +31,7 @@ struct MacExploreView: View {
       )
       .ignoresSafeArea(edges: .bottom)
       .overlay(alignment: .bottomLeading) {
-        Text("\(session.filteredHotels.count.formatted()) 家酒店")
+        Text("\(hotels.count.formatted()) 家酒店")
           .font(.caption).padding(.horizontal, 12).padding(.vertical, 7)
           .background(.regularMaterial, in: Capsule())
           .padding(.leading, 18).padding(.bottom, 38)
@@ -130,9 +131,10 @@ struct MacExploreView: View {
         Button("重新读取酒店目录", action: session.store.load)
       }
       if session.browseMode == .saved {
-        Section("\(session.savedHotels.count) 家收藏") {
-          if session.savedHotels.isEmpty { Text("在酒店详情中点爱心保存。").foregroundStyle(.secondary) }
-          ForEach(session.savedHotels) { hotel in hotelRow(hotel) }
+        let hotels = session.savedHotels
+        Section("\(hotels.count) 家收藏") {
+          if hotels.isEmpty { Text("在酒店详情中点爱心保存。").foregroundStyle(.secondary) }
+          ForEach(hotels) { hotel in hotelRow(hotel) }
         }
       } else if session.showingNearby {
         nearbySection

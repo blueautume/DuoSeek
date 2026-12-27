@@ -40,6 +40,36 @@ final class MapClusteringTests: XCTestCase {
     }
   }
 
+  func testNationalGroupsPreserveHotelTotalsAndZoomIntoTheirBounds() async throws {
+    let hotels = HotelStore().hotels
+    let (window, map, coordinator) = try await hostedMap(hotels: hotels)
+    defer { window.close() }
+    coordinator.perform(.fit(hotels), in: map)
+    let ready = await waitForMap {
+      let pins = map.annotations.compactMap { $0 as? HotelMapPin }
+      return pins.count < hotels.count / 4 && pins.reduce(0) { $0 + $1.count } == hotels.count
+    }
+    XCTAssertTrue(ready, "The complete catalog should fit in a compact set of nationwide pins")
+
+    let pins = map.annotations.compactMap { $0 as? HotelMapPin }.sorted { $0.count > $1.count }
+    let group = try XCTUnwrap(pins.first)
+    let neighbor = try XCTUnwrap(pins.dropFirst().first)
+    XCTAssertGreaterThan(group.count, 1)
+    let badge = try XCTUnwrap(coordinator.mapView(map, viewFor: group))
+    XCTAssertEqual(badge.clusteringIdentifier, MacHotelMarkerView.groupID)
+    XCTAssertEqual(badge.accessibilityLabel(), "\(group.count) 家酒店")
+
+    // MapKit can merge two groups, or a group and an individual hotel.
+    let cluster = MKClusterAnnotation(memberAnnotations: [group, neighbor])
+    let merged = try XCTUnwrap(coordinator.mapView(map, viewFor: cluster))
+    XCTAssertNil(merged.clusteringIdentifier)
+    XCTAssertEqual(merged.accessibilityLabel(), "\(group.count + neighbor.count) 家酒店")
+    let width = map.visibleMapRect.width
+    coordinator.mapView(map, didSelect: badge)
+    XCTAssertLessThan(map.visibleMapRect.width, width)
+    XCTAssertTrue(map.visibleMapRect.contains(group.bounds))
+  }
+
   func testHotelSelectionAndClearingKeepNumericClustersAndSelectedMarker() async throws {
     let hotels = try nearbyHotels()
     let (window, map, coordinator) = try await hostedMap(hotels: hotels)

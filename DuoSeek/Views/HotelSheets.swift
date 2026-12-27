@@ -202,12 +202,12 @@ struct NearbyHotelsView: View {
   @Environment(\.verticalSizeClass) private var verticalSizeClass
   @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
-  private var hotels: [NearbyHotel] { store.nearbyHotels(to: place.coordinate, radius: radius) }
   private var usesScrollingLayout: Bool {
     verticalSizeClass == .compact || dynamicTypeSize.isAccessibilitySize
   }
 
   var body: some View {
+    let hotels = store.nearbyHotels(to: place.coordinate, radius: radius)
     VStack(spacing: 16) {
       header.layoutPriority(1)
       if usesScrollingLayout {
@@ -215,20 +215,20 @@ struct NearbyHotelsView: View {
           VStack(spacing: 16) {
             title
             radiusPicker
-            summary
-            hotelRows
+            summary(count: hotels.count)
+            hotelRows(hotels)
           }
           .padding(.bottom, 28)
         }
         .accessibilityIdentifier("nearbyHotelsList")
       } else {
         radiusPicker
-        summary
+        summary(count: hotels.count)
         if isCompact {
           Spacer(minLength: 0)
         } else {
           ScrollView {
-            hotelRows.padding(.bottom, 28)
+            hotelRows(hotels).padding(.bottom, 28)
           }
           .accessibilityIdentifier("nearbyHotelsList")
         }
@@ -290,17 +290,17 @@ struct NearbyHotelsView: View {
     .accessibilityIdentifier("nearbyRadius")
   }
 
-  private var summary: some View {
+  private func summary(count: Int) -> some View {
     Group {
       if dynamicTypeSize.isAccessibilitySize {
         VStack(alignment: .leading, spacing: 6) {
-          Text("\(hotels.count) 家酒店")
+          Text("\(count) 家酒店")
           Text("直线距离 · 由近到远")
         }
         .frame(maxWidth: .infinity, alignment: .leading)
       } else {
         HStack {
-          Text("\(hotels.count) 家酒店")
+          Text("\(count) 家酒店")
           Spacer()
           Text("直线距离 · 由近到远")
         }
@@ -309,7 +309,7 @@ struct NearbyHotelsView: View {
     .font(.caption).foregroundStyle(.secondary)
   }
 
-  private var hotelRows: some View {
+  private func hotelRows(_ hotels: [NearbyHotel]) -> some View {
     LazyVStack(spacing: 0) {
       if hotels.isEmpty {
         ContentUnavailableView(
@@ -333,9 +333,10 @@ struct SavedHotelsView: View {
   let store: HotelStore
   let onClose: () -> Void
   let onSelectHotel: (Hotel) -> Void
-  private var hotels: [Hotel] { store.filteredHotels.filter { store.favorites.contains($0.id) } }
 
   var body: some View {
+    let favorites = store.favorites
+    let hotels: [Hotel] = favorites.isEmpty ? [] : store.filteredHotels.filter { favorites.contains($0.id) }
     VStack(spacing: 18) {
       HStack(alignment: .top, spacing: 12) {
         Text("收藏的酒店").font(.title2.bold()).lineLimit(2)

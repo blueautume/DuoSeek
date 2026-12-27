@@ -6,6 +6,8 @@ import SwiftUI
 @MainActor @Observable
 final class HotelStore {
   private(set) var catalog: HotelCatalog?
+  @ObservationIgnored fileprivate private(set) var catalogGeneration = 0
+  private(set) var availableBrands: [HotelBrand] = []
   private(set) var loadError: String?
   private(set) var favorites: Set<String>
   var filter = HotelFilter()
@@ -15,6 +17,7 @@ final class HotelStore {
     span: MKCoordinateSpan(latitudeDelta: 40, longitudeDelta: 55)
   )
   private let defaults: UserDefaults
+  private let results = HotelResultsCache()
 
   init(defaults: UserDefaults = .standard) {
     self.defaults = defaults
@@ -24,12 +27,7 @@ final class HotelStore {
 
   var hotels: [Hotel] { catalog?.hotels ?? [] }
   var filteredHotels: [Hotel] {
-    guard hasFilters else { return hotels }
-    let filter = self.filter, favorites = self.favorites
-    return hotels.filter { filter.matches($0, favorites: favorites) }
-  }
-  var availableBrands: [HotelBrand] {
-    HotelBrand.allCases.filter { brand in hotels.contains { $0.brand == brand } }
+    results.hotels(in: self, matching: filter)
   }
   var cities: [(name: String, count: Int)] {
     Dictionary(grouping: hotels, by: \.city)
@@ -71,7 +69,7 @@ final class HotelStore {
     to coordinate: CLLocationCoordinate2D,
     radius: CLLocationDistance = 10_000
   ) -> [NearbyHotel] {
-    NearbyHotel.find(in: filteredHotels, around: coordinate, radius: radius)
+    results.nearby(in: self, matching: filter, around: coordinate, radius: radius)
   }
 
   func toggleFavorite(_ hotel: Hotel) {
@@ -93,6 +91,9 @@ final class HotelStore {
       else {
         throw CatalogError.invalidCatalog
       }
+      let brands = Set(catalog.hotels.map(\.brand))
+      availableBrands = HotelBrand.allCases.filter(brands.contains)
+      catalogGeneration += 1
       self.catalog = catalog
       loadError = nil
     } catch {
@@ -101,6 +102,50 @@ final class HotelStore {
   }
 
   private enum CatalogError: Error { case missingResource, invalidCatalog }
+}
+
+/// One cache per map. Kept outside observation so reading the map or sidebar
+/// never triggers another SwiftUI update. Only the latest filter and area survive.
+@MainActor
+final class HotelResultsCache {
+  private var filtered: (
+    generation: Int, filter: HotelFilter, favorites: Set<String>, hotels: [Hotel]
+  )?
+  private var area: (
+    center: CLLocationCoordinate2D, radius: CLLocationDistance, hotels: [NearbyHotel]
+  )?
+
+  func hotels(in store: HotelStore, matching filter: HotelFilter) -> [Hotel] {
+    // Read the observed inputs even on a hit. A favorite change only affects
+    // the map when the active filter actually restricts it to favorites.
+    let source = store.hotels
+    let favorites: Set<String> = filter.favoritesOnly ? store.favorites : []
+    if let filtered, filtered.generation == store.catalogGeneration,
+      filtered.filter == filter, filtered.favorites == favorites
+    {
+      return filtered.hotels
+    }
+    let hotels = filter == HotelFilter()
+      ? source : source.filter { filter.matches($0, favorites: favorites) }
+    filtered = (store.catalogGeneration, filter, favorites, hotels)
+    area = nil
+    return hotels
+  }
+
+  func nearby(
+    in store: HotelStore, matching filter: HotelFilter,
+    around center: CLLocationCoordinate2D, radius: CLLocationDistance
+  ) -> [NearbyHotel] {
+    let source = hotels(in: store, matching: filter)
+    if let area, area.center.latitude == center.latitude,
+      area.center.longitude == center.longitude, area.radius == radius
+    {
+      return area.hotels
+    }
+    let hotels = NearbyHotel.find(in: source, around: center, radius: radius)
+    area = (center, radius, hotels)
+    return hotels
+  }
 }
 
 struct NearbyHotel: Identifiable, Hashable {
@@ -121,8 +166,12 @@ struct NearbyHotel: Identifiable, Hashable {
   ) -> [NearbyHotel] {
     guard CLLocationCoordinate2DIsValid(coordinate), radius.isFinite, radius > 0 else { return [] }
     let origin = CLLocation(latitude: coordinate.latitude, longitude: coordinate.longitude)
+    // One degree of latitude is over 110 km everywhere on WGS-84. A looser
+    // bound skips distant cities without changing exact distances at the edge.
+    let latitudeLimit = radius / 100_000
     return hotels.compactMap { hotel in
-      guard CLLocationCoordinate2DIsValid(hotel.coordinate) else { return nil }
+      guard abs(hotel.latitude - coordinate.latitude) <= latitudeLimit,
+        CLLocationCoordinate2DIsValid(hotel.coordinate) else { return nil }
       let distance = CLLocation(latitude: hotel.latitude, longitude: hotel.longitude).distance(
         from: origin)
       guard distance.isFinite, distance <= radius else { return nil }

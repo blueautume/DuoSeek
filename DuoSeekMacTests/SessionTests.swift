@@ -5,6 +5,35 @@ import XCTest
 
 @MainActor
 final class SessionTests: XCTestCase {
+  func testMapResultStorageStaysLocalToEachWindowAcrossCameraChanges() throws {
+    try withStore { store, _ in
+      let first = MacExploreSession(store: store)
+      let second = MacExploreSession(store: store)
+      first.brands = [.ji]
+      let initial = first.filteredHotels
+      let hotel = try XCTUnwrap(initial.first)
+      first.region.center = hotel.coordinate
+      first.showMapAreaHotels()
+      let nearby = first.nearbyHotels
+      XCTAssertFalse(nearby.isEmpty)
+
+      second.brands = [.atour]
+      XCTAssertTrue(second.filteredHotels.allSatisfy { $0.brand == .atour })
+      first.region.span.latitudeDelta = 0.01
+      first.selectHotel(hotel)
+      initial.withUnsafeBufferPointer { original in
+        first.filteredHotels.withUnsafeBufferPointer { current in
+          XCTAssertEqual(current.baseAddress, original.baseAddress)
+        }
+      }
+      nearby.withUnsafeBufferPointer { original in
+        first.nearbyHotels.withUnsafeBufferPointer { current in
+          XCTAssertEqual(current.baseAddress, original.baseAddress)
+        }
+      }
+    }
+  }
+
   func testWindowsShareCatalogButKeepSearchBrandsAndSelectionIndependent() throws {
     try withStore { store, _ in
       let first = MacExploreSession(store: store)
