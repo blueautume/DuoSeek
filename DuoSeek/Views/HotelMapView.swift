@@ -7,7 +7,7 @@ struct MapCommand: Identifiable {
   let action: Action
 
   enum Action {
-    case fit([Hotel])
+    case fit
     case center(CLLocationCoordinate2D, span: Double)
     case zoomIn
     case zoomOut
@@ -150,19 +150,19 @@ struct HotelMapView: UIViewRepresentable {
 
     func perform(_ action: MapCommand.Action, in map: MKMapView) {
       (map as? ContentInsetMapView)?.applyContentInsets()
-      // MapKit already uses layoutMargins for camera framing. Additional edge
-      // padding would shift the selected place twice, up toward the status bar.
+      // MapKit already accounts for the bottom sheet and controls via layoutMargins.
       switch action {
-      case .fit(let hotels):
-        guard !hotels.isEmpty else { return }
-        if hotels.count == 1, let hotel = hotels.first {
-          focus(on: hotel.coordinate, span: 0.025, in: map, animated: false)
+      case .fit:
+        let rect = hotelLayer.hotelBounds
+        guard !rect.isNull else { return }
+        if rect.width <= 1 && rect.height <= 1 {
+          // A single property or several sharing the same coordinates.
+          focus(on: rect.origin.coordinate, span: 0.025, in: map, animated: false)
         } else {
-          let rect = hotels.reduce(MKMapRect.null) { rect, hotel in
-            let point = MKMapPoint(hotel.coordinate)
-            return rect.union(MKMapRect(x: point.x, y: point.y, width: 1, height: 1))
-          }
-          map.setVisibleMapRect(rect, edgePadding: .zero, animated: false)
+          // Leave just the extra room needed for badges around the outermost points.
+          let top = max(12, map.safeAreaInsets.top + 44 - map.layoutMargins.top)
+          let padding = UIEdgeInsets(top: top, left: 12, bottom: 12, right: 16)
+          map.setVisibleMapRect(rect, edgePadding: padding, animated: false)
         }
       case .center(let coordinate, let span):
         let delta = min(max(span, 0.002), 100)

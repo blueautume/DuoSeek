@@ -25,12 +25,13 @@ final class ChainHotelTests: XCTestCase {
     }
   }
 
-  func testGroupSummaryOnlyListsSelectedBrandsInDisplayOrder() {
+  func testGroupSummaryCountsOnlySelectionsInTheGroup() {
     let group = HotelBrandGroup(group: .atour, brands: [.atour, .light, .atourS], count: 10)
     XCTAssertNil(group.selectionSummary([]))
     XCTAssertNil(group.selectionSummary([.ji]))
-    XCTAssertEqual(group.selectionSummary([.atourS, .light, .ji]), "已选 轻居、亚朵 S")
-    XCTAssertEqual(group.selectionSummary(Set(group.brands)), "已选全部")
+    XCTAssertEqual(group.selectionSummary([.light]), "已选1/3")
+    XCTAssertEqual(group.selectionSummary([.atourS, .light, .ji]), "已选2/3")
+    XCTAssertEqual(group.selectionSummary(Set(group.brands)), "已选3/3")
   }
 
   func testAtHouseUsesTheExistingIDAndIsSearchableByEitherName() throws {

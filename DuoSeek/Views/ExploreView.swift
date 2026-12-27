@@ -156,9 +156,10 @@ struct ExploreView: View {
     GeometryReader { geometry in
       let bottom = mapBottomInset(
         height: geometry.size.height, safeAreaBottom: geometry.safeAreaInsets.bottom)
+      let hotels = store.filteredHotels
       ZStack(alignment: .bottomTrailing) {
         HotelMapView(
-          hotels: store.filteredHotels, selectedHotelID: store.selectedHotelID,
+          hotels: hotels, selectedHotelID: store.selectedHotelID,
           command: command, showsUserLocation: location.isAuthorized,
           contentInsets: UIEdgeInsets(top: 64, left: 24, bottom: bottom, right: 84),
           onSelect: selectHotel, onRegionChange: { store.region = $0 },
@@ -168,17 +169,11 @@ struct ExploreView: View {
         .ignoresSafeArea()
 
         if visibleDetent != .large {
-          VStack(spacing: 1) {
-            mapButton("plus", label: "放大地图") { command = MapCommand(action: .zoomIn) }
-            Divider().frame(width: 24)
-            mapButton("minus", label: "缩小地图") { command = MapCommand(action: .zoomOut) }
-            Divider().frame(width: 24)
-            mapButton("location", label: "我的位置") { location.locate() }
-          }
-          .frame(width: 48)
-          .mapGlass(cornerRadius: 25)
-          .padding(.trailing, 18)
-          .padding(.bottom, min(bottom + 8, geometry.size.height - 200))
+          // Only the map extends under the bottom safe area.
+          let offset = bottom - geometry.safeAreaInsets.bottom
+          mapControls(hasHotels: !hotels.isEmpty, horizontal: geometry.size.height - offset < 204)
+            .padding(.trailing, 18)
+            .padding(.bottom, max(0, min(offset, geometry.size.height - 54)))
         }
       }
       .onChange(of: geometry.size.height, initial: true) { _, height in viewportHeight = height }
@@ -288,6 +283,26 @@ struct ExploreView: View {
       .transition(detailTransition)
       .zIndex(1)
     }
+  }
+
+  private func mapControls(hasHotels: Bool, horizontal: Bool) -> some View {
+    // A tall detail sheet on a short screen can leave room for only one row.
+    let layout = horizontal ? AnyLayout(HStackLayout(spacing: 1)) : AnyLayout(VStackLayout(spacing: 1))
+    let divider = Divider().frame(width: horizontal ? nil : 24, height: horizontal ? 24 : nil)
+    return layout {
+      mapButton("arrow.up.left.and.arrow.down.right", label: "显示全部筛选酒店") {
+        command = MapCommand(action: .fit)
+      }
+      .accessibilityIdentifier("fitFilteredHotels")
+      .disabled(!hasHotels)
+      divider
+      mapButton("plus", label: "放大地图") { command = MapCommand(action: .zoomIn) }
+      divider
+      mapButton("minus", label: "缩小地图") { command = MapCommand(action: .zoomOut) }
+      divider
+      mapButton("location", label: "我的位置") { location.locate() }
+    }
+    .mapGlass(cornerRadius: 25)
   }
 
   private func mapButton(_ image: String, label: String, action: @escaping () -> Void) -> some View

@@ -87,6 +87,35 @@ final class DuoSeekUITests: XCTestCase {
     XCTAssertTrue(waitUntil(map) { Self.hotelCount(on: $0) == total })
   }
 
+  func testFitFilteredHotelsPreservesAtourBrandSelection() {
+    let map = element("hotelMap")
+    XCTAssertTrue(waitUntil(map) { Self.hotelCount(on: $0) > 0 })
+    let total = Self.hotelCount(on: map)
+    let fit = app.buttons["fitFilteredHotels"]
+    let zoom = app.buttons["放大地图"]
+    XCTAssertTrue(waitUntil(fit) { $0.exists && $0.isHittable })
+    XCTAssertEqual(fit.label, "显示全部筛选酒店")
+    XCTAssertGreaterThan(fit.frame.midX, app.frame.midX)
+    XCTAssertEqual(fit.frame.midX, zoom.frame.midX, accuracy: 2)
+    XCTAssertLessThanOrEqual(fit.frame.maxY, zoom.frame.minY + 1)
+
+    openBrandFilter()
+    let group = app.buttons["brandGroup_atour"]
+    tapWhenHittable(group)
+    tapWhenHittable(app.buttons["brandOption_atour"])
+    tapWhenHittable(app.buttons["brandOption_atourS"])
+    XCTAssertTrue(waitUntil(group) { $0.value as? String == "已选2/7" })
+    attachScreenshot(named: "亚朵集团已选两个品牌")
+    applyBrandFilter(expecting: "已选 2 项")
+    XCTAssertTrue(waitUntil(map) { (1..<total).contains(Self.hotelCount(on: $0)) })
+    let filteredCount = Self.hotelCount(on: map)
+    tapWhenHittable(zoom)
+    tapWhenHittable(fit)
+    attachScreenshot(named: "全局显示筛选后的亚朵酒店")
+    XCTAssertEqual(app.buttons["brandFilter"].value as? String, "已选 2 项")
+    XCTAssertEqual(Self.hotelCount(on: map), filteredCount)
+  }
+
   func testBTHGroupCollapseRestoresFollowingGroupsWithoutMovingHeader() {
     openBrandFilter()
     let list = app.scrollViews["brandFilterList"]
@@ -158,7 +187,7 @@ final class DuoSeekUITests: XCTestCase {
     XCTAssertTrue(waitUntil(firstBrand) { $0.exists && $0.isHittable })
     tapWhenHittable(group)
     XCTAssertTrue(waitUntil(firstBrand) { !$0.exists || !$0.isHittable })
-    XCTAssertTrue(waitUntil(group) { $0.value as? String == "已选 A.T.HOUSE" })
+    XCTAssertTrue(waitUntil(group) { $0.value as? String == "已选1/7" })
     tapWhenHittable(group)
     XCTAssertTrue(waitUntil(firstBrand) { $0.exists && $0.isHittable })
     scrollTo(option, in: app.scrollViews["brandFilterList"])
@@ -184,7 +213,7 @@ final class DuoSeekUITests: XCTestCase {
     tapWhenHittable(app.buttons["clearBrandSearch"])
     let group = app.buttons["brandGroup_atour"]
     let reset = app.buttons["resetBrandFilter"]
-    XCTAssertTrue(waitUntil(group) { $0.exists && $0.value as? String == "已选全部" })
+    XCTAssertTrue(waitUntil(group) { $0.exists && $0.value as? String == "已选7/7" })
     XCTAssertTrue(waitUntil(reset) { $0.exists && $0.isHittable })
     XCTAssertGreaterThanOrEqual(reset.frame.minX, search.frame.maxX - 1)
     XCTAssertFalse(element("brandSelectionSummary").exists)
@@ -212,7 +241,7 @@ final class DuoSeekUITests: XCTestCase {
     XCTAssertTrue(radius.isSelected)
 
     openBrandFilter()
-    XCTAssertTrue(waitUntil(group) { $0.value as? String == "已选全部" })
+    XCTAssertTrue(waitUntil(group) { $0.value as? String == "已选7/7" })
     tapWhenHittable(allAtour)
     XCTAssertTrue(waitUntil(allAtour) { $0.label == "全选亚朵集团" })
     tapWhenHittable(allAtour)
