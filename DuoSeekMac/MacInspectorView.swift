@@ -6,6 +6,7 @@ import SwiftUI
 /// Desktop details stay in a resizable inspector rather than an iPhone sheet.
 struct MacInspectorView: View {
   let session: MacExploreSession
+  @Environment(\.openURL) private var openURL
   @State private var copiedAddress = false
 
   var body: some View {
@@ -65,20 +66,32 @@ struct MacInspectorView: View {
   }
 
   private func hotelDetails(_ hotel: Hotel) -> some View {
-    VStack(alignment: .leading, spacing: 20) {
+    let shared = hotel.isApproximate ? "\(hotel.shareText)\n位置约略，请核对门店地址。" : hotel.shareText
+    return VStack(alignment: .leading, spacing: 20) {
       title(
-        hotel.name, subtitle: "\(hotel.brand.name) · \(hotel.city)",
+        hotel.name, subtitle: "\(hotel.brand.group.name) · \(hotel.brand.name) · \(hotel.city)",
         symbol: "bed.double.circle.fill")
 
-      Button {
-        openDirections(name: hotel.name, coordinate: hotel.coordinate)
-      } label: {
-        Label("在地图中导航", systemImage: "arrow.triangle.turn.up.right.diamond")
-          .frame(maxWidth: .infinity)
+      if hotel.isApproximate {
+        Label("位置约略，距离仅供参考。请在地图中核对门店地址。", systemImage: "location.magnifyingglass")
+          .font(.callout).foregroundStyle(.secondary)
+          .fixedSize(horizontal: false, vertical: true)
+        Link(destination: hotel.mapURL) {
+          Label("在地图中搜索酒店", systemImage: "magnifyingglass")
+            .frame(maxWidth: .infinity)
+        }
+        .buttonStyle(.borderedProminent).controlSize(.large)
+        .accessibilityIdentifier("macSearchHotelOnMap")
+      } else {
+        Button {
+          openDirections(name: hotel.name, coordinate: hotel.coordinate)
+        } label: {
+          Label("在地图中导航", systemImage: "arrow.triangle.turn.up.right.diamond")
+            .frame(maxWidth: .infinity)
+        }
+        .buttonStyle(.borderedProminent).controlSize(.large)
+        .accessibilityIdentifier("macNavigateToHotel")
       }
-      .buttonStyle(.borderedProminent)
-      .controlSize(.large)
-      .accessibilityIdentifier("macNavigateToHotel")
 
       HStack(spacing: 10) {
         Button {
@@ -93,7 +106,7 @@ struct MacInspectorView: View {
         .buttonStyle(.bordered)
         .accessibilityIdentifier("macDetailFavorite")
 
-        ShareLink(item: hotel.shareText) {
+        ShareLink(item: shared) {
           Label("分享", systemImage: "square.and.arrow.up").frame(maxWidth: .infinity)
         }
         .buttonStyle(.bordered)
@@ -105,7 +118,7 @@ struct MacInspectorView: View {
         GroupBox {
           VStack(alignment: .leading, spacing: 8) {
             Text(origin.name).font(.subheadline).textSelection(.enabled)
-            LabeledContent("直线距离") {
+            LabeledContent(hotel.isApproximate ? "估算直线距离" : "直线距离") {
               Text(NearbyHotel(hotel: hotel, distance: meters).formattedDistance)
                 .monospacedDigit()
             }
@@ -137,10 +150,7 @@ struct MacInspectorView: View {
         }
       }
 
-      Link(destination: hotel.bookingURL) {
-        Label(hotel.bookingLabel, systemImage: "safari")
-      }
-      .font(.subheadline)
+      bookingLinks(hotel)
       if hotel.listingSource == "detail_only" {
         Text("采集时仅官网详情页可查，出发前请确认营业状态。")
           .font(.caption).foregroundStyle(.secondary)
@@ -148,6 +158,26 @@ struct MacInspectorView: View {
 
       Text("门店目录更新于 \(session.store.snapshotDate(for: hotel))。营业和预订状态以官方渠道为准。")
         .font(.caption).foregroundStyle(.secondary)
+    }
+  }
+
+  private func bookingLinks(_ hotel: Hotel) -> some View {
+    let destinations = hotel.bookingDestinations
+    return VStack(alignment: .leading, spacing: 10) {
+      if destinations.count > 1 { Text("官方预订渠道").font(.headline) }
+      ForEach(destinations, id: \.group) { destination in
+        Button {
+          // Rebuild dated links if a window stayed open past midnight.
+          if let current = hotel.bookingDestinations.first(where: { $0.group == destination.group }) {
+            openURL(current.webURL)
+          }
+        } label: {
+          let label = destinations.count > 1 ? "\(destination.group.name)官网" : hotel.bookingLabel
+          Label(label, systemImage: "safari")
+        }
+        .buttonStyle(.link)
+        .accessibilityIdentifier("macBookHotel_\(destination.group.rawValue)")
+      }
     }
   }
 
@@ -202,8 +232,8 @@ struct MacSettingsView: View {
   var body: some View {
     Form {
       Section("酒店目录") {
-        LabeledContent("收录门店", value: "\(store.hotels.count.formatted()) 家")
         if let catalog = store.catalog {
+          LabeledContent("收录门店", value: "\(store.hotels.count.formatted()) 家")
           if let sources = catalog.sources, !sources.isEmpty {
             ForEach(sources, id: \.sourceURL) { source in
               LabeledContent {
@@ -223,6 +253,8 @@ struct MacSettingsView: View {
             }
           }
           Text(catalog.coverage).font(.footnote).foregroundStyle(.secondary)
+        } else if store.loadError == nil {
+          ProgressView("正在加载酒店…").controlSize(.small)
         }
         if let error = store.loadError {
           Text(error).foregroundStyle(.secondary)
@@ -239,7 +271,7 @@ struct MacSettingsView: View {
       }
 
       Section {
-        Text("寻朵（DuoSeek）是独立的酒店地图工具，与亚朵集团、华住集团均无隶属关系。门店目录可离线浏览，地点搜索、地图底图与导航需要网络。")
+        Text("寻朵（DuoSeek）是独立的酒店地图工具，与所列集团及品牌均无隶属关系。门店目录可离线浏览，地点搜索、地图底图、导航及预订需要网络。营业状态与预订信息以各酒店官方渠道为准。")
           .font(.footnote).foregroundStyle(.secondary)
       }
     }

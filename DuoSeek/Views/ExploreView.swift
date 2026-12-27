@@ -50,7 +50,7 @@ struct ExploreView: View {
   @Environment(\.dynamicTypeSize) private var dynamicTypeSize
   @Environment(\.accessibilityReduceMotion) private var reduceMotion
   @ScaledMetric(relativeTo: .body) private var searchLineHeight: CGFloat = 22
-  @State private var store = HotelStore()
+  @State private var store = HotelStore(deferLoading: true)
   @State private var location = LocationService()
   @State private var search = PlaceSearchService()
   @State private var command: MapCommand?
@@ -183,6 +183,7 @@ struct ExploreView: View {
       }
       .onChange(of: geometry.size.height, initial: true) { _, height in viewportHeight = height }
     }
+    .task { await store.loadIfNeeded() }
     .onAppear {
       panelPresented = true
       location.onLocate = { coordinate in
@@ -211,12 +212,8 @@ struct ExploreView: View {
       .accessibilityElement(children: .contain)
       .accessibilityIdentifier("mapPanelContent")
       .presentationDetents(presentedDetents, selection: panelDetentSelection)
-      .presentationBackground { NativeMapSheetBackground() }
-      .presentationCornerRadius(32)
-      .presentationDragIndicator(.visible)
-      .presentationContentInteraction(.resizes)
       .presentationBackgroundInteraction(.enabled(upThrough: interactiveDetent))
-      .presentationCompactAdaptation(.none)
+      .mapPanelAppearance()
       .interactiveDismissDisabled()
       .sheet(isPresented: $showingAbout) { AboutView(store: store) }
       .alert(
@@ -421,3 +418,19 @@ struct ExploreView: View {
 }
 
 #Preview { ExploreView() }
+
+private extension View {
+  @ViewBuilder func mapPanelAppearance() -> some View {
+    if #available(iOS 18.0, *) {
+      self
+        .presentationBackground { NativeMapSheetBackground() }
+        .presentationCornerRadius(32)
+        .presentationDragIndicator(.visible)
+        .presentationContentInteraction(.resizes)
+        .presentationCompactAdaptation(.none)
+    } else {
+      // Keep the native sheet style on iOS 17 to avoid a first-layout loop.
+      self
+    }
+  }
+}

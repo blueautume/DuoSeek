@@ -10,10 +10,16 @@ struct HotelDetailView: View {
   let onContentHeight: (CGFloat) -> Void
   @Environment(\.colorScheme) private var colorScheme
   @Environment(\.dynamicTypeSize) private var dynamicTypeSize
+  @Environment(\.openURL) private var openURL
   @Environment(\.verticalSizeClass) private var verticalSizeClass
   @State private var copied = false
   @State private var showBookingOptions = false
-  @State private var bookingFailed = false
+  @State private var failedBooking: HotelBooking?
+
+  private var shareText: String {
+    guard hotel.isApproximate else { return hotel.shareText }
+    return "\(hotel.shareText)\n位置约略，请核对门店地址。"
+  }
 
   private var distance: String? {
     guard let origin else { return nil }
@@ -25,51 +31,36 @@ struct HotelDetailView: View {
   var body: some View {
     MapDetailPanel(
       name: hotel.name, subtitle: "\(hotel.brand.name) · \(hotel.city)",
-      shareText: hotel.shareText, compactTitle: "酒店详情",
+      shareText: shareText, compactTitle: "酒店详情",
       headerID: "hotelPanelHeader", titleID: "hotelPanelTitle", contentID: "hotelDetails",
       shareID: "shareHotel", closeID: "closeHotelDetails", onClose: onClose,
       onContentHeight: onContentHeight
     ) {
       DetailActionsLayout(stack: dynamicTypeSize.isAccessibilitySize) {
         Button {
-          openDirections(name: hotel.name, coordinate: hotel.coordinate)
+          if hotel.isApproximate {
+            openURL(hotel.mapURL)
+          } else {
+            openDirections(name: hotel.name, coordinate: hotel.coordinate)
+          }
         } label: {
-          Label("导航", systemImage: "arrow.triangle.turn.up.right.diamond.fill")
-            .detailActionLabel()
+          Label(
+            hotel.isApproximate ? "地图查找" : "导航",
+            systemImage: hotel.isApproximate ? "map" : "arrow.triangle.turn.up.right.diamond.fill"
+          ).detailActionLabel()
         }
         .mapPrimaryButton()
         .accessibilityIdentifier("navigateToHotel")
-        Button {
-          if hotel.brand == .ji {
-            openBooking(.app)
-          } else {
-            showBookingOptions = true
-          }
-        } label: {
-          Label(hotel.brand == .ji ? "华住会预订" : "亚朵预订", systemImage: "bed.double.fill")
-            .detailActionLabel()
-        }
-        .mapSecondaryButton()
-        .tint(colorScheme == .dark ? Color.primary : hotel.brand.color)
-        .accessibilityLabel(hotel.bookingLabel)
-        .accessibilityIdentifier("bookHotel")
-        .popover(isPresented: $showBookingOptions) {
-          let expanded = dynamicTypeSize.isAccessibilitySize || verticalSizeClass == .compact
-          AtourBookingOptions(hotelName: hotel.name, expanded: expanded) { route in
-            showBookingOptions = false
-            openBooking(route)
-          }
-          .presentationCompactAdaptation(expanded ? .sheet : .popover)
-          .presentationBackground(Color(uiColor: .secondarySystemGroupedBackground))
-        }
-        .contextMenu {
-          Button("打开门店网页", systemImage: "safari") { openBooking(.web) }
-        }
-        .accessibilityAction(named: "打开门店网页") { openBooking(.web) }
+        bookingButton
       }
     } content: {
       VStack(alignment: .leading, spacing: 12) {
-        if let distance, let origin {
+        if hotel.isApproximate {
+          Label("位置约略，距离仅供参考。请在地图中核对门店地址。", systemImage: "location.magnifyingglass")
+            .font(.subheadline).foregroundStyle(.primary.opacity(0.8))
+            .fixedSize(horizontal: false, vertical: true)
+            .accessibilityIdentifier("approximateHotelLocation")
+        } else if let distance, let origin {
           Text("距\(origin.name)直线 \(distance)")
             .font(.subheadline).foregroundStyle(.primary.opacity(0.8))
         }
@@ -117,31 +108,93 @@ struct HotelDetailView: View {
           .accessibilityIdentifier("hotelSnapshot")
       }
     }
-    .alert("暂时无法打开预订页面", isPresented: $bookingFailed) {
-      Button("复制门店链接") { UIPasteboard.general.url = hotel.bookingURL }
+    .alert(
+      "暂时无法打开预订页面",
+      isPresented: Binding(
+        get: { failedBooking != nil },
+        set: { if !$0 { failedBooking = nil } }
+      ),
+      presenting: failedBooking
+    ) { destination in
+      Button("复制门店链接") { UIPasteboard.general.url = destination.webURL }
       Button("取消", role: .cancel) {}
+    } message: { destination in
+      Text("可复制\(destination.group.name)的门店链接，在浏览器中打开。")
     }
   }
 
-  private func openBooking(_ route: HotelBooking.Route) {
-    let destination = HotelBooking(hotel: hotel)
+  private var bookingButton: some View {
+    let destinations = hotel.bookingDestinations
+    let multiple = destinations.count > 1
+    let title = switch hotel.brand.group {
+    case .atour: "亚朵预订"
+    case .hworld: "华住会预订"
+    default: "官方预订"
+    }
+    return Button {
+      showBookingOptions = true
+    } label: {
+      Label(multiple ? "官方预订" : title, systemImage: "bed.double.fill").detailActionLabel()
+    }
+    .mapSecondaryButton()
+    .tint(colorScheme == .dark ? Color.primary : hotel.brand.color)
+    .accessibilityLabel(multiple ? "选择官方预订渠道" : hotel.bookingLabel)
+    .accessibilityIdentifier("bookHotel")
+    .popover(isPresented: $showBookingOptions) {
+      let expanded = multiple || dynamicTypeSize.isAccessibilitySize || verticalSizeClass == .compact
+      HotelBookingOptions(
+        hotelName: hotel.name, destinations: destinations, expanded: expanded,
+        copyName: { copyHotelName(hotel.name) }
+      ) { route, index in
+        showBookingOptions = false
+        openBooking(route, at: index)
+      }
+      .presentationCompactAdaptation(expanded ? .sheet : .popover)
+      .presentationBackground(Color(uiColor: .secondarySystemGroupedBackground))
+    }
+    .contextMenu {
+      ForEach(destinations.indices, id: \.self) { index in
+        let group = destinations[index].group
+        Button(multiple ? "打开\(group.name)门店网页" : "打开门店网页", systemImage: "safari") {
+          openBooking(.web, at: index)
+        }
+      }
+      Button("复制店名", systemImage: "doc.on.doc") {
+        copyHotelName(hotel.name)
+      }
+    }
+    .accessibilityAction(named: "打开门店网页") { openBooking(.web) }
+  }
+
+  private func copyHotelName(_ name: String) {
+    UIPasteboard.general.setItems(
+      [[UTType.utf8PlainText.identifier: name]], options: [.localOnly: true])
+    copied = false
+  }
+
+  private func openBooking(_ route: HotelBooking.Route, at index: Int = 0) {
+    // Resolve the chosen channel at tap time so dated links survive an overnight selection.
+    let destinations = hotel.bookingDestinations
+    guard destinations.indices.contains(index) else { return }
+    let destination = destinations[index]
     Task { @MainActor in
-      bookingFailed = !(await destination.open(route, copyHotelName: { name in
-        UIPasteboard.general.setItems(
-          [[UTType.utf8PlainText.identifier: name]], options: [.localOnly: true])
-        copied = false
-      }) { url in
+      let opened = await destination.open(route, copyHotelName: copyHotelName) { url in
         await UIApplication.shared.open(url)
-      })
+      }
+      if !opened { failedBooking = destination }
     }
   }
 }
 
-private struct AtourBookingOptions: View {
+private struct HotelBookingOptions: View {
   let hotelName: String
+  let destinations: [HotelBooking]
   let expanded: Bool
-  let select: (HotelBooking.Route) -> Void
+  let copyName: () -> Void
+  let select: (HotelBooking.Route, Int) -> Void
+  @State private var copiedFor: Int?
   @Environment(\.dismiss) private var dismiss
+  @Environment(\.openURL) private var openURL
   @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
   var body: some View {
@@ -171,26 +224,72 @@ private struct AtourBookingOptions: View {
         .font(.headline).fixedSize(horizontal: false, vertical: true)
         .accessibilityAddTraits(.isHeader)
         .padding(.vertical, 16)
-      Divider()
-      Button {
-        select(.app)
-      } label: {
-        row("打开亚朵 App", icon: "doc.on.doc", hint: "自动复制店名，粘贴即可搜索")
-      }
-      .accessibilityIdentifier("openAtourApp")
-      Divider()
-      Button { select(.weChat) } label: {
-        row("微信小程序", icon: "message")
-      }
-      Divider()
-      Button { select(.web) } label: {
-        row("打开门店网页", icon: "safari")
+      ForEach(destinations.indices, id: \.self) { index in
+        let destination = destinations[index]
+        let group = destination.group
+        let multiple = destinations.count > 1
+        Divider()
+        if multiple {
+          Text(group.name)
+            .font(.subheadline.weight(.semibold)).foregroundStyle(.secondary)
+            .fixedSize(horizontal: false, vertical: true)
+            .accessibilityAddTraits(.isHeader)
+            .padding(.top, 16)
+        }
+        if group == .hworld && destination.appURL != nil {
+          Button { select(.app, index) } label: {
+            row("打开华住会 App", icon: "arrow.up.forward.app")
+          }
+          .accessibilityIdentifier("openHworldApp")
+          Divider()
+        }
+        if destination.weChatURL != nil {
+          Button { select(.weChat, index) } label: {
+            row("\(group.miniProgramName)微信小程序", icon: "message", hint: weChatHint(for: group))
+          }
+          .accessibilityIdentifier(group == .atour ? "微信小程序" : "openHotelWeChat_\(index)")
+        } else {
+          Button {
+            copyName()
+            copiedFor = index
+            // This launches WeChat itself. No undocumented mini-program path is assumed.
+            if let weChat = URL(string: "weixin://") {
+              openURL(weChat) { _ in }
+            }
+          } label: {
+            row(
+              copiedFor == index ? "已复制店名" : "复制店名并打开微信",
+              icon: copiedFor == index ? "checkmark" : "doc.on.doc",
+              hint: "在微信打开「\(group.miniProgramName)」小程序，粘贴店名搜索"
+            )
+          }
+          .accessibilityIdentifier("copyHotelName_\(index)")
+        }
+        if group == .atour && destination.appURL != nil {
+          Divider()
+          Button { select(.app, index) } label: {
+            row("打开亚朵 App", icon: "doc.on.doc", hint: "自动复制店名，粘贴即可搜索")
+          }
+          .accessibilityIdentifier("openAtourApp")
+        }
+        Divider()
+        Button { select(.web, index) } label: {
+          row(multiple ? "打开\(group.name)门店网页" : "打开门店网页", icon: "safari")
+        }
       }
     }
     .foregroundStyle(.primary)
     .buttonStyle(.plain)
     .padding(.horizontal, 20)
     .padding(.vertical, 6)
+  }
+
+  private func weChatHint(for group: HotelGroup) -> String? {
+    switch group {
+    case .jinjiang, .hworld: "若未定位到这家门店，可改用下方网页"
+    case .hilton: "先打开希尔顿官方页面，再按提示前往微信"
+    default: nil
+    }
   }
 
   private func row(_ title: String, icon: String, hint: String? = nil) -> some View {
@@ -510,6 +609,7 @@ struct NearbyHotelRow: View {
   let hotel: Hotel
   let distance: String?
   let onSelect: () -> Void
+  @Environment(\.colorScheme) private var colorScheme
   @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
   var body: some View {
@@ -550,13 +650,15 @@ struct NearbyHotelRow: View {
         .lineLimit(dynamicTypeSize.isAccessibilitySize ? nil : 2)
       Text(hotel.address).font(.caption).foregroundStyle(.secondary)
         .lineLimit(dynamicTypeSize.isAccessibilitySize ? nil : 2)
-      Text(hotel.brand.name).font(.caption).foregroundStyle(hotel.brand.color)
+      Text(hotel.isApproximate ? "\(hotel.brand.name) · 位置约略" : hotel.brand.name)
+        .font(.caption).foregroundStyle(colorScheme == .dark ? Color.primary.opacity(0.8) : hotel.brand.color)
     }
   }
 
   @ViewBuilder private var distanceLabel: some View {
     if let distance {
-      Text(distance).font(.subheadline.weight(.medium)).monospacedDigit().foregroundStyle(.blue)
+      Text(hotel.isApproximate ? "约\(distance)" : distance)
+        .font(.subheadline.weight(.medium)).monospacedDigit().foregroundStyle(.blue)
     }
   }
 }
@@ -804,13 +906,14 @@ struct AboutView: View {
           }
         }
         Section("使用说明") {
-          Label("缩放地图时，相邻门店会聚合显示；点击数字可展开。", systemImage: "circle.grid.2x2")
+          Label("缩放地图时，相邻门店会聚合显示。点击数字可展开。", systemImage: "circle.grid.2x2")
+          Label("标注“位置约略”的门店可能有定位偏差，出发前请核对地址。", systemImage: "map")
           Label("点击定位按钮后才会请求位置权限。", systemImage: "location")
           Label("门店目录可离线浏览，地图底图和导航需要网络。", systemImage: "wifi")
         }
         .font(.subheadline)
         Section {
-          Text("寻朵是独立的门店地图工具，与亚朵集团、华住集团均无隶属关系。营业、价格及预订信息请以官方渠道为准。")
+          Text("寻朵是独立的门店地图工具，与所收录的酒店集团均无隶属关系。营业及预订信息请以各集团官方渠道为准。")
             .font(.footnote).foregroundStyle(.secondary)
         }
       }

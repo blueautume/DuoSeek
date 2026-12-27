@@ -147,8 +147,10 @@ final class MapClusteringTests: XCTestCase {
       }
       XCTAssertTrue(movedOffscreen, "Pan must move hotels offscreen in cycle \(cycle)")
 
+      // MapKit can clamp the requested span after a large camera change on
+      // iOS 17. Keep the Shanghai sample in frame even when the span is clamped.
       map.setRegion(MKCoordinateRegion(
-        center: CLLocationCoordinate2D(latitude: 35.2, longitude: 104.5),
+        center: shanghai.coordinate,
         span: MKCoordinateSpan(latitudeDelta: 38, longitudeDelta: 52)), animated: false)
       let regrouped = await waitForMap {
         self.visibleAnnotationViews(in: map).reduce(0) { count, view in

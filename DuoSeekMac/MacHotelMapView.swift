@@ -376,12 +376,14 @@ final class MacHotelMarkerView: MKMarkerAnnotationView {
     displayPriority = selected ? .required : .defaultLow
     markerTintColor = NSColor(hotel.brand.color)
     glyphTintColor = .white
-    glyphText = hotel.brand.shortName
+    glyphText = hotel.isApproximate ? "约" : hotel.brand.shortName
     titleVisibility = .adaptive
     subtitleVisibility = .hidden
     canShowCallout = false
     animatesWhenAdded = false
-    setAccessibilityLabel(hotel.name)
+    let label = hotel.isApproximate ? "\(hotel.name) · 位置约略" : hotel.name
+    toolTip = label
+    setAccessibilityLabel(label)
   }
 }
 

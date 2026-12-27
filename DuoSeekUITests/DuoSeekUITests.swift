@@ -24,7 +24,7 @@ final class DuoSeekUITests: XCTestCase {
   func testLaunchUsesCompactSearchPanelWithoutOldPromotionalChrome() {
     let map = app.descendants(matching: .any).matching(identifier: "hotelMap").firstMatch
     XCTAssertTrue(map.waitForExistence(timeout: 5))
-    XCTAssertTrue(map.label.contains("6346") || map.label.contains("6,346"))
+    XCTAssertTrue(waitUntil(map) { Self.hotelCount(on: $0) == 40_129 })
     XCTAssertTrue(app.buttons["brandFilter"].isHittable)
     XCTAssertEqual(app.buttons["brandFilter"].value as? String, "全部品牌")
     XCTAssertFalse(app.buttons["cityPicker"].exists)
@@ -50,16 +50,146 @@ final class DuoSeekUITests: XCTestCase {
   }
 
   func testBrandMenuAcceptsMoreThanOneBrandAndCanReset() {
-    selectMenuItem("亚朵 S")
-    XCTAssertTrue(waitUntil(app.buttons["brandFilter"]) { ($0.value as? String) == "已选 1 个品牌" })
-    selectMenuItem("轻居")
-    XCTAssertTrue(waitUntil(app.buttons["brandFilter"]) { ($0.value as? String) == "已选 2 个品牌" })
-    selectMenuItem("亚朵 S")
-    XCTAssertTrue(waitUntil(app.buttons["brandFilter"]) { ($0.value as? String) == "已选 1 个品牌" })
-    selectMenuItem("全季酒店")
-    XCTAssertTrue(waitUntil(app.buttons["brandFilter"]) { ($0.value as? String) == "已选 2 个品牌" })
-    selectMenuItem("全部品牌")
-    XCTAssertTrue(waitUntil(app.buttons["brandFilter"]) { ($0.value as? String) == "全部品牌" })
+    let map = element("hotelMap")
+    XCTAssertTrue(waitUntil(map) { Self.hotelCount(on: $0) > 0 })
+    let total = Self.hotelCount(on: map)
+    openBrandFilter()
+    tapWhenHittable(app.buttons["brandGroup_atour"])
+    let atourS = app.buttons["brandOption_atourS"]
+    tapWhenHittable(atourS)
+    XCTAssertTrue(waitUntil(atourS) { $0.isSelected })
+    attachScreenshot(named: "集团展开与品牌多选")
+
+    let search = app.textFields["brandSearch"]
+    tapWhenHittable(search)
+    search.typeText("全季\n")
+    let ji = app.buttons["brandOption_ji"]
+    tapWhenHittable(ji)
+    XCTAssertTrue(waitUntil(ji) { $0.isSelected })
+    XCTAssertTrue(waitUntil(element("brandSelectionSummary")) { $0.label == "已选 2 个品牌" })
+    applyBrandFilter(expecting: "已选 2 个品牌")
+    XCTAssertTrue(
+      waitUntil(map) {
+        let count = Self.hotelCount(on: $0)
+        return count > 0 && count < total
+      })
+
+    openBrandFilter()
+    tapWhenHittable(app.buttons["brandGroup_atour"])
+    XCTAssertTrue(waitUntil(atourS) { $0.isSelected })
+    tapWhenHittable(atourS)
+    applyBrandFilter(expecting: "已选 1 个品牌")
+
+    openBrandFilter()
+    tapWhenHittable(app.buttons["resetBrandFilter"])
+    applyBrandFilter(expecting: "全部品牌")
+    XCTAssertTrue(waitUntil(map) { Self.hotelCount(on: $0) == total })
+  }
+
+  func testWholeGroupAndApproximateFilterPreserveNearbyRadiusAndRespectCancel() {
+    openSearchShortcut("mapAreaAtour")
+    let radius = element("nearbyRadius").buttons["20公里"]
+    tapWhenHittable(radius)
+    XCTAssertTrue(waitUntil(radius) { $0.isSelected })
+    openBrandFilter()
+    let search = app.textFields["brandSearch"]
+    tapWhenHittable(search)
+    search.typeText("亚朵集团\n")
+    let allAtour = app.buttons["selectBrandGroup_atour"]
+    tapWhenHittable(allAtour)
+    XCTAssertTrue(waitUntil(allAtour) { $0.label == "清空亚朵集团" })
+    tapWhenHittable(app.buttons["clearBrandSearch"])
+    tapWhenHittable(app.buttons["brandGroup_atour"])
+    XCTAssertTrue(waitUntil(app.buttons["brandOption_atour"]) { $0.isSelected })
+    XCTAssertTrue(waitUntil(app.buttons["brandOption_atourS"]) { $0.isSelected })
+    tapWhenHittable(app.buttons["brandGroup_atour"])
+    let summary = element("brandSelectionSummary")
+    XCTAssertTrue(waitUntil(summary) { $0.label.hasPrefix("已选") })
+    let selected = summary.label
+    let toggle = app.switches.matching(identifier: "hideApproximate").firstMatch
+    XCTAssertTrue(waitUntil(toggle) { $0.exists && $0.isHittable })
+    toggle.coordinate(withNormalizedOffset: CGVector(dx: 0.9, dy: 0.5)).tap()
+    XCTAssertTrue(waitUntil(toggle) { $0.value as? String == "1" })
+    applyBrandFilter(expecting: selected + "，已隐藏约略位置")
+    XCTAssertTrue(radius.isSelected)
+
+    openBrandFilter()
+    XCTAssertTrue(waitUntil(allAtour) { $0.label == "清空亚朵集团" })
+    tapWhenHittable(allAtour)
+    XCTAssertTrue(waitUntil(summary) { $0.label == "全部品牌" })
+    tapWhenHittable(app.buttons["cancelBrandFilter"])
+    XCTAssertTrue(
+      waitUntil(app.buttons["brandFilter"]) {
+        $0.isHittable && ($0.value as? String) == selected + "，已隐藏约略位置"
+      })
+    XCTAssertTrue(radius.isSelected)
+    tapWhenHittable(app.buttons["closeNearbyHotels"])
+    openBrandFilter()
+    tapWhenHittable(app.buttons["resetBrandFilter"])
+    XCTAssertTrue(waitUntil(toggle) { $0.value as? String == "0" })
+    applyBrandFilter(expecting: "全部品牌")
+  }
+
+  func testLocalHotelSearchRefreshesWhenBrandSelectionChanges() {
+    let name = "如家精选 上海虹桥路地铁站店"
+    let result = searchHotel(id: "bth:J21024", name: name)
+    XCTAssertTrue(result.waitForExistence(timeout: 8))
+    openBrandFilter()
+    let search = app.textFields["brandSearch"]
+    tapWhenHittable(search)
+    search.typeText("全季\n")
+    tapWhenHittable(app.buttons["brandOption_ji"])
+    applyBrandFilter(expecting: "已选 1 个品牌")
+    XCTAssertEqual(app.textFields["placeSearch"].value as? String, name)
+    XCTAssertTrue(waitUntil(result) { !$0.exists })
+    openBrandFilter()
+    tapWhenHittable(app.buttons["resetBrandFilter"])
+    applyBrandFilter(expecting: "全部品牌")
+    XCTAssertTrue(result.waitForExistence(timeout: 8))
+  }
+
+  func testSharedHotelAppearsOnlyOnceWhenBothGroupsAreSelected() {
+    openBrandFilter()
+    let search = app.textFields["brandSearch"]
+    tapWhenHittable(search)
+    search.typeText("铂尔曼\n")
+    tapWhenHittable(app.buttons["brandOption_hworld:铂尔曼"])
+    applyBrandFilter(expecting: "已选 1 个品牌")
+    let result = searchHotel(id: "accor:7564", name: "上海中星雅高铂尔曼酒店")
+    XCTAssertTrue(result.waitForExistence(timeout: 8))
+
+    openBrandFilter()
+    tapWhenHittable(search)
+    search.typeText("铂尔曼\n")
+    tapWhenHittable(app.buttons["brandOption_accor:铂尔曼"])
+    applyBrandFilter(expecting: "已选 2 个品牌")
+    let matches = app.buttons.matching(identifier: "hotelSearchResult_accor:7564")
+    XCTAssertTrue(matches.firstMatch.waitForExistence(timeout: 8))
+    XCTAssertEqual(matches.count, 1)
+  }
+
+  func testBrandFilterSupportsLargestTextAndRecoversFromEmptySearch() {
+    app.terminate()
+    app.launchArguments += [
+      "-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL",
+    ]
+    app.launch()
+    assertSearchControlsAreReachable()
+    openBrandFilter()
+    let search = app.textFields["brandSearch"]
+    tapWhenHittable(search)
+    search.typeText("没有这个品牌\n")
+    XCTAssertTrue(element("noMatchingBrands").waitForExistence(timeout: 8))
+    tapWhenHittable(app.buttons["clearBrandSearch"])
+    tapWhenHittable(search)
+    search.typeText("亚朵S\n")
+    let option = app.buttons["brandOption_atourS"]
+    XCTAssertTrue(option.waitForExistence(timeout: 8))
+    scrollTo(option, in: element("brandFilterList"))
+    tapWhenHittable(option)
+    XCTAssertTrue(waitUntil(option) { $0.isSelected })
+    attachScreenshot(named: "辅助功能大字品牌搜索")
+    applyBrandFilter(expecting: "已选 1 个品牌")
   }
 
   func testJiLocalSearchOpensHotelWithHuazhuBookingLink() {
@@ -68,6 +198,12 @@ final class DuoSeekUITests: XCTestCase {
     assertFullyVisible(element("hotelPhone"), inside: element("mapPanelContent"))
     XCTAssertTrue(element("hotelPhone").label.contains("0572-3015688"))
     attachScreenshot(named: "全季酒店详情及华住会预订入口")
+    tapWhenHittable(element("bookHotel"))
+    let mini = app.buttons["openHotelWeChat_0"]
+    XCTAssertTrue(waitUntil(mini) { $0.exists && $0.isHittable && $0.label.contains("华住会") })
+    XCTAssertTrue(app.buttons["openHworldApp"].isHittable)
+    XCTAssertTrue(app.buttons["打开门店网页"].isHittable)
+    attachScreenshot(named: "华住会三种预订方式")
   }
 
   func testLhasaHotelShowsFullInformationImmediatelyWithoutFavoriteOrExpandActions() {
@@ -121,6 +257,33 @@ final class DuoSeekUITests: XCTestCase {
     XCTAssertTrue(radius.isSelected)
     tapWhenHittable(app.buttons["closeNearbyHotels"])
     assertSearchControlsAreReachable()
+  }
+
+  func testJinjiangAndHiltonOfferBothOfficialChannelsAtSharedHotel() {
+    openHotel(id: "hilton:SHATZHX", name: "上海九亭虹桥国展希尔顿欢朋酒店")
+    tapWhenHittable(element("bookHotel"))
+    let hilton = app.buttons["openHotelWeChat_0"]
+    let jinjiang = app.buttons["openHotelWeChat_1"]
+    XCTAssertTrue(waitUntil(hilton) { $0.exists && $0.isHittable })
+    XCTAssertTrue(hilton.label.contains("希尔顿官方预订"))
+    XCTAssertTrue(jinjiang.label.contains("锦江荟"))
+    XCTAssertTrue(app.buttons["打开希尔顿门店网页"].exists)
+    XCTAssertTrue(app.buttons["打开锦江酒店门店网页"].exists)
+    attachScreenshot(named: "希尔顿与锦江两种微信预订入口")
+  }
+
+  func testIHGOffersMapSearchAndManualMiniProgramLookup() {
+    openHotel(id: "ihg:SHGPJ", name: "上海金桥中心智选假日酒店")
+    XCTAssertTrue(element("approximateHotelLocation").exists)
+    XCTAssertEqual(element("navigateToHotel").label, "地图查找")
+    tapWhenHittable(element("bookHotel"))
+    let copy = app.buttons["copyHotelName_0"]
+    XCTAssertTrue(waitUntil(copy) { $0.isHittable && $0.label.contains("洲际优悦会") })
+    XCTAssertTrue(app.buttons["打开门店网页"].exists)
+    XCTAssertFalse(app.buttons["openHotelWeChat_0"].exists)
+    tapWhenHittable(copy)
+    XCTAssertTrue(waitUntil(copy) { $0.label.contains("已复制店名") })
+    attachScreenshot(named: "智选假日微信搜索及官网入口")
   }
 
   func testAtourBookingOffersThreeRoutesAndCancelKeepsSelectedHotel() {
@@ -568,10 +731,21 @@ final class DuoSeekUITests: XCTestCase {
       file: file, line: line)
   }
 
-  private func selectMenuItem(_ title: String) {
-    let item = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", title)).firstMatch
-    if !item.exists || !item.isHittable { tapWhenHittable(app.buttons["brandFilter"]) }
-    tapWhenHittable(item)
+  private static func hotelCount(on map: XCUIElement) -> Int {
+    guard map.exists else { return 0 }
+    return Int(map.label.filter(\.isNumber)) ?? 0
+  }
+
+  private func openBrandFilter() {
+    tapWhenHittable(app.buttons["brandFilter"])
+    XCTAssertTrue(waitUntil(app.textFields["brandSearch"]) { $0.exists && $0.isHittable })
+  }
+
+  private func applyBrandFilter(expecting value: String) {
+    tapWhenHittable(app.buttons["applyBrandFilter"])
+    XCTAssertTrue(waitUntil(app.textFields["brandSearch"]) { !$0.exists })
+    XCTAssertTrue(
+      waitUntil(app.buttons["brandFilter"]) { $0.isHittable && $0.value as? String == value })
   }
 
   private func assertSearchControlsAreReachable(file: StaticString = #filePath, line: UInt = #line)

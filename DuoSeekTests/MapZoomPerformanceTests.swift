@@ -12,7 +12,7 @@ import XCTest
 final class MapZoomPerformanceTests: XCTestCase {
   func testFullCatalogZoomAndPan() async throws {
     let hotels = HotelStore().hotels
-    XCTAssertEqual(hotels.count, 6_346)
+    XCTAssertEqual(hotels.count, 40_129)
     let scene = try XCTUnwrap(UIApplication.shared.connectedScenes.compactMap {
       $0 as? UIWindowScene
     }.first)

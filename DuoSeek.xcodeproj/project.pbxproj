@@ -8,10 +8,12 @@
 
 /* Begin PBXBuildFile section */
 		C00000000000000000000050 /* Hotel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000010 /* Hotel.swift */; };
+		C00000000000000000000055 /* HotelGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000015 /* HotelGroup.swift */; };
 		C00000000000000000000051 /* HotelStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000011 /* HotelStore.swift */; };
 		C00000000000000000000054 /* HotelMapLayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000014 /* HotelMapLayer.swift */; };
 		C00000000000000000000052 /* PlaceSearchService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000012 /* PlaceSearchService.swift */; };
 		C00000000000000000000053 /* hotels.json in Resources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000013 /* hotels.json */; };
+		C00000000000000000000056 /* chain-hotels.json in Resources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000016 /* chain-hotels.json */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -38,10 +40,12 @@
 		C00000000000000000000002 /* DuoSeekMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DuoSeekMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		C00000000000000000000003 /* DuoSeekMacTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DuoSeekMacTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		C00000000000000000000010 /* Hotel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Hotel.swift; path = DuoSeek/Models/Hotel.swift; sourceTree = SOURCE_ROOT; };
+		C00000000000000000000015 /* HotelGroup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HotelGroup.swift; path = DuoSeek/Models/HotelGroup.swift; sourceTree = SOURCE_ROOT; };
 		C00000000000000000000011 /* HotelStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HotelStore.swift; path = DuoSeek/Models/HotelStore.swift; sourceTree = SOURCE_ROOT; };
 		C00000000000000000000014 /* HotelMapLayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HotelMapLayer.swift; path = DuoSeek/Models/HotelMapLayer.swift; sourceTree = SOURCE_ROOT; };
 		C00000000000000000000012 /* PlaceSearchService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PlaceSearchService.swift; path = DuoSeek/Models/PlaceSearchService.swift; sourceTree = SOURCE_ROOT; };
 		C00000000000000000000013 /* hotels.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = hotels.json; path = DuoSeek/Resources/hotels.json; sourceTree = SOURCE_ROOT; };
+		C00000000000000000000016 /* chain-hotels.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = chain-hotels.json; path = DuoSeek/Resources/chain-hotels.json; sourceTree = SOURCE_ROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -163,10 +167,12 @@
 			isa = PBXGroup;
 			children = (
 				C00000000000000000000010 /* Hotel.swift */,
+				C00000000000000000000015 /* HotelGroup.swift */,
 				C00000000000000000000011 /* HotelStore.swift */,
 				C00000000000000000000014 /* HotelMapLayer.swift */,
 				C00000000000000000000012 /* PlaceSearchService.swift */,
 				C00000000000000000000013 /* hotels.json */,
+				C00000000000000000000016 /* chain-hotels.json */,
 			);
 			name = "Shared Mac Sources";
 			sourceTree = "<group>";
@@ -368,6 +374,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				C00000000000000000000053 /* hotels.json in Resources */,
+				C00000000000000000000056 /* chain-hotels.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -407,6 +414,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				C00000000000000000000050 /* Hotel.swift in Sources */,
+				C00000000000000000000055 /* HotelGroup.swift in Sources */,
 				C00000000000000000000051 /* HotelStore.swift in Sources */,
 				C00000000000000000000054 /* HotelMapLayer.swift in Sources */,
 				C00000000000000000000052 /* PlaceSearchService.swift in Sources */,

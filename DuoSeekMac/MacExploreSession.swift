@@ -34,6 +34,10 @@ final class MacExploreSession {
     get { mapFilter.brands }
     set { mapFilter.brands = newValue }
   }
+  var hideApproximate: Bool {
+    get { mapFilter.hideApproximate }
+    set { mapFilter.hideApproximate = newValue }
+  }
   var browseMode = MacBrowseMode.explore
   var selectedPlace: PlaceResult?
   var selection: MacSelection?
@@ -70,15 +74,15 @@ final class MacExploreSession {
   }
 
   var isHotelQuery: Bool {
-    HotelBrand.isHotelQuery(query)
+    store.isHotelQuery(query)
   }
 
   var hotelSearchResults: [Hotel] {
-    guard !query.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else { return [] }
-    let filter = HotelFilter(query: query, brands: brands)
-    let favorites = store.favorites
-    return Array(
-      store.hotels.lazy.filter { filter.matches($0, favorites: favorites) }.prefix(30))
+    store.searchHotels(query: query, filter: mapFilter, limit: 30)
+  }
+
+  func resetFilters() {
+    mapFilter = HotelFilter()
   }
 
   var nearbyHotels: [NearbyHotel] {

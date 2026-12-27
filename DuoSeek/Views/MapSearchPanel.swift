@@ -22,13 +22,11 @@ struct MapSearchPanel: View {
 
   private var hotelMatches: [Hotel] {
     guard !query.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else { return [] }
-    let filter = HotelFilter(query: query, brands: store.filter.brands)
-    let favorites = store.favorites
-    return Array(store.hotels.lazy.filter { filter.matches($0, favorites: favorites) }.prefix(8))
+    return store.searchHotels(query: query, filter: store.filter, limit: 8)
   }
 
   private var isHotelQuery: Bool {
-    HotelBrand.isHotelQuery(query)
+    store.isHotelQuery(query)
   }
 
   private var controlSize: CGFloat {
@@ -130,7 +128,7 @@ struct MapSearchPanel: View {
         } else if !search.isSearching && search.results.isEmpty && search.suggestions.isEmpty
           && matches.isEmpty
         {
-          Text("输入学校、车站、商圈或详细地址，再点击键盘上的搜索。")
+          Text("试试其他地点、集团、品牌或酒店名，也可以调整筛选条件。")
             .font(.subheadline).foregroundStyle(.secondary).padding(.vertical, 16)
         }
       }
@@ -142,7 +140,7 @@ struct MapSearchPanel: View {
   private var searchField: some View {
     HStack(spacing: 10) {
       Image(systemName: "magnifyingglass").foregroundStyle(.secondary)
-      TextField("搜索地点、酒店或地址", text: $query)
+      TextField("搜索地点、酒店或品牌", text: $query)
         .focused($focused).submitLabel(.search).autocorrectionDisabled()
         .accessibilityIdentifier("placeSearch")
         .onSubmit {
@@ -234,7 +232,7 @@ struct MapSearchPanel: View {
       }
       .accessibilityIdentifier("savedHotels")
       Divider()
-      Text("搜索目的地，查看附近的亚朵和全季酒店。")
+      Text("搜索目的地查看附近酒店，也可以按集团或品牌查找。")
         .font(.subheadline).foregroundStyle(.secondary)
       Button {
         focused = false
@@ -255,46 +253,284 @@ struct BrandFilterMenu: View {
   let store: HotelStore
   var diameter = MapPanelMetrics.controlSize
   @Environment(\.dynamicTypeSize) private var dynamicTypeSize
+  @State private var showingFilters = false
+
+  private var active: Bool {
+    !store.filter.brands.isEmpty || store.filter.hideApproximate
+  }
 
   var body: some View {
-    Menu {
-      Button {
-        store.filter.brands = []
-      } label: {
-        Label("全部品牌", systemImage: store.filter.brands.isEmpty ? "checkmark" : "circle")
-      }
-      Divider()
-      ForEach(store.availableBrands) { brand in
-        Toggle(
-          brand.name,
-          isOn: Binding(
-            get: { store.filter.brands.contains(brand) },
-            set: { selected in
-              if selected {
-                store.filter.brands.insert(brand)
-              } else {
-                store.filter.brands.remove(brand)
-              }
-            }
-          ))
-      }
+    let count = store.filter.brands.count
+    let summary = count == 0 ? "全部品牌" : "已选 \(count) 个品牌"
+    Button {
+      showingFilters = true
     } label: {
       VStack(spacing: 3) {
-        Image(systemName: "line.3.horizontal.decrease").font(.system(size: 18, weight: .semibold))
+        Image(
+          systemName: active
+            ? "line.3.horizontal.decrease.circle.fill" : "line.3.horizontal.decrease"
+        )
+        .font(.system(size: 18, weight: .semibold))
         if !dynamicTypeSize.isAccessibilitySize {
-          Text(store.filter.brands.isEmpty ? "筛选" : "筛选 \(store.filter.brands.count)")
-            .font(.system(size: 11, weight: .medium))
+          Text(count == 0 ? "筛选" : "筛选 \(count)")
+            .font(.system(size: 11, weight: .medium)).lineLimit(1).minimumScaleFactor(0.8)
         }
       }
       .mapPanelControl(diameter: diameter)
     }
     .buttonStyle(.plain)
-    .menuActionDismissBehavior(.disabled)
     .accessibilityLabel("筛选酒店品牌")
-    .accessibilityValue(
-      store.filter.brands.isEmpty ? "全部品牌" : "已选 \(store.filter.brands.count) 个品牌"
-    )
+    .accessibilityValue(summary + (store.filter.hideApproximate ? "，已隐藏约略位置" : ""))
     .accessibilityIdentifier("brandFilter")
+    .sheet(isPresented: $showingFilters) {
+      BrandFilterSheet(store: store)
+        .presentationDetents([.large])
+        .presentationDragIndicator(.hidden)
+        .presentationContentInteraction(.scrolls)
+    }
+  }
+}
+
+private struct BrandFilterSheet: View {
+  let store: HotelStore
+  @Environment(\.dismiss) private var dismiss
+  @Environment(\.dynamicTypeSize) private var dynamicTypeSize
+  @State private var selection: Set<HotelBrand>
+  @State private var hideApproximate: Bool
+  @State private var expanded: Set<HotelGroup> = []
+  @State private var search = ""
+  @FocusState private var searching: Bool
+
+  init(store: HotelStore) {
+    self.store = store
+    _selection = State(initialValue: store.filter.brands)
+    _hideApproximate = State(initialValue: store.filter.hideApproximate)
+  }
+
+  private var keyword: String {
+    search.filter { !$0.isWhitespace }.normalizedHotelText
+  }
+
+  private var results: [(entry: HotelBrandGroup, brands: [HotelBrand])] {
+    let term = keyword
+    func matches(_ name: String) -> Bool {
+      name.filter { !$0.isWhitespace }.normalizedHotelText.localizedStandardContains(term)
+    }
+    return store.brandGroups.compactMap { entry in
+      let all = term.isEmpty || matches(entry.group.name) || matches(entry.group.rawValue)
+        || matches(entry.group.miniProgramName)
+      let brands = all ? entry.brands : entry.brands.filter { matches($0.name) }
+      return brands.isEmpty ? nil : (entry, brands)
+    }
+  }
+
+  var body: some View {
+    let visible = results
+    NavigationStack {
+      VStack(spacing: 0) {
+        searchBar
+        List {
+          if keyword.isEmpty {
+            Toggle("隐藏约略位置", isOn: $hideApproximate)
+              .accessibilityIdentifier("hideApproximate")
+          }
+          if let error = store.loadError {
+            Text(error)
+            Button("重新加载酒店", action: store.load)
+          } else if store.brandGroups.isEmpty {
+            ProgressView("正在加载品牌…")
+          } else if visible.isEmpty {
+            ContentUnavailableView(
+              "没有匹配的集团或品牌", systemImage: "magnifyingglass",
+              description: Text("试试更短的关键词"))
+              .listRowBackground(Color.clear)
+              .accessibilityElement(children: .combine)
+              .accessibilityIdentifier("noMatchingBrands")
+          } else {
+            Section {
+              ForEach(visible, id: \.entry.id) { match in
+                groupRow(match.entry, visibleCount: match.brands.count)
+                if !keyword.isEmpty || expanded.contains(match.entry.group) {
+                  ForEach(match.brands, id: \.self) { brand in
+                    brandRow(brand)
+                  }
+                }
+              }
+            } header: {
+              Text(keyword.isEmpty ? "酒店集团" : "搜索结果")
+            }
+          }
+        }
+        .listStyle(.insetGrouped)
+        .listSectionSpacing(.compact)
+        .scrollDismissesKeyboard(.interactively)
+        .accessibilityIdentifier("brandFilterList")
+      }
+      .background(Color(uiColor: .systemGroupedBackground))
+      .navigationTitle("筛选酒店")
+      .navigationBarTitleDisplayMode(.inline)
+      .toolbar {
+        ToolbarItem(placement: .cancellationAction) {
+          Button("取消") { dismiss() }
+            .accessibilityIdentifier("cancelBrandFilter")
+        }
+        ToolbarItem(placement: .confirmationAction) {
+          Button("完成") {
+            // Commit once so selecting several brands only refreshes the map once.
+            var filter = store.filter
+            filter.brands = selection
+            filter.hideApproximate = hideApproximate
+            store.filter = filter
+            dismiss()
+          }
+          .accessibilityIdentifier("applyBrandFilter")
+        }
+      }
+    }
+    .interactiveDismissDisabled(
+      selection != store.filter.brands || hideApproximate != store.filter.hideApproximate)
+  }
+
+  private var searchBar: some View {
+    VStack(spacing: 0) {
+      HStack(spacing: 8) {
+        Image(systemName: "magnifyingglass").foregroundStyle(.secondary).accessibilityHidden(true)
+        TextField("搜索集团或品牌", text: $search)
+          .focused($searching)
+          .autocorrectionDisabled()
+          .submitLabel(.done)
+          .accessibilityIdentifier("brandSearch")
+          .onSubmit { searching = false }
+        if !search.isEmpty {
+          Button { search = "" } label: {
+            Image(systemName: "xmark.circle.fill").foregroundStyle(.secondary)
+              .frame(width: 44, height: 44).contentShape(Rectangle())
+          }
+          .accessibilityLabel("清除品牌搜索")
+          .accessibilityIdentifier("clearBrandSearch")
+        }
+      }
+      .padding(.leading, 14).padding(.trailing, search.isEmpty ? 14 : 0)
+      .frame(minHeight: 44)
+      .background(Color(uiColor: .tertiarySystemFill), in: RoundedRectangle(cornerRadius: 14))
+      HStack {
+        Text(selection.isEmpty ? "全部品牌" : "已选 \(selection.count) 个品牌")
+          .foregroundStyle(.secondary).accessibilityIdentifier("brandSelectionSummary")
+        Spacer(minLength: 8)
+        Button {
+          selection.removeAll()
+          hideApproximate = false
+          search = ""
+          searching = false
+        } label: {
+          Text("重置")
+            .frame(minWidth: 44, minHeight: 44).contentShape(Rectangle())
+        }
+        .disabled(selection.isEmpty && !hideApproximate && search.isEmpty)
+        .accessibilityIdentifier("resetBrandFilter")
+      }
+      .font(.subheadline)
+    }
+    .padding(.horizontal, 20).padding(.top, 8)
+  }
+
+  private func groupRow(_ entry: HotelBrandGroup, visibleCount: Int) -> some View {
+    let group = entry.group
+    let selected = entry.brands.filter(selection.contains).count
+    let allSelected = selected == entry.brands.count
+    let isExpanded = expanded.contains(group)
+    let showAll = visibleCount == entry.brands.count
+    let summary = showAll
+      ? groupSummary(entry, selected: selected) : "匹配 \(visibleCount) 个品牌"
+    let layout = dynamicTypeSize.isAccessibilitySize
+      ? AnyLayout(VStackLayout(alignment: .leading, spacing: 0))
+      : AnyLayout(HStackLayout(spacing: 8))
+    let label = HStack(spacing: 10) {
+      if keyword.isEmpty {
+        Image(systemName: isExpanded ? "chevron.down" : "chevron.right")
+          .font(.footnote.bold()).foregroundStyle(.secondary).frame(width: 16)
+      }
+      RoundedRectangle(cornerRadius: 3).fill(group.color).frame(width: 11, height: 11)
+      VStack(alignment: .leading, spacing: 3) {
+        Text(group.name).font(.headline)
+        Text(summary).font(.subheadline).foregroundStyle(.secondary)
+      }
+      .fixedSize(horizontal: false, vertical: true)
+      Spacer(minLength: 0)
+    }
+    .multilineTextAlignment(.leading)
+    .frame(minHeight: 48).contentShape(Rectangle())
+
+    return layout {
+      if keyword.isEmpty {
+        Button {
+          if !expanded.insert(group).inserted { expanded.remove(group) }
+        } label: {
+          label
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel(group.name)
+        .accessibilityValue(summary)
+        .accessibilityHint(isExpanded ? "收起品牌" : "展开品牌")
+        .accessibilityIdentifier("brandGroup_\(group.rawValue)")
+      } else {
+        label.accessibilityElement(children: .combine).accessibilityAddTraits(.isHeader)
+      }
+
+      if showAll {
+        Button {
+          if allSelected { selection.subtract(entry.brands) }
+          else { selection.formUnion(entry.brands) }
+        } label: {
+          Text(allSelected ? "清空" : "全选")
+            .font(.subheadline.weight(.medium))
+            .padding(.horizontal, 12).padding(.vertical, 6)
+            .background(.tint.opacity(0.1), in: Capsule())
+            .frame(minWidth: 44, minHeight: 44).contentShape(Rectangle())
+        }
+        .buttonStyle(.borderless)
+        .accessibilityLabel((allSelected ? "清空" : "全选") + group.name)
+        .accessibilityIdentifier("selectBrandGroup_\(group.rawValue)")
+      }
+    }
+  }
+
+  private func groupSummary(_ entry: HotelBrandGroup, selected: Int) -> String {
+    let count = entry.brands.count
+    let brands = selected == 0 ? "\(count) 个品牌" : "已选 \(selected)/\(count) 个品牌"
+    return "\(brands) · \(entry.count.formatted()) 家"
+  }
+
+  private func brandRow(_ brand: HotelBrand) -> some View {
+    let selected = selection.contains(brand)
+    let count = store.brandCounts[brand, default: 0]
+    let layout = dynamicTypeSize.isAccessibilitySize
+      ? AnyLayout(VStackLayout(alignment: .leading, spacing: 4))
+      : AnyLayout(HStackLayout(spacing: 10))
+    return Button {
+      if !selection.insert(brand).inserted { selection.remove(brand) }
+    } label: {
+      HStack(spacing: 10) {
+        Image(systemName: selected ? "checkmark.circle.fill" : "circle")
+          .font(.title3)
+          .foregroundStyle(selected ? Color.accentColor : Color.secondary)
+        layout {
+          Text(brand.name).fixedSize(horizontal: false, vertical: true)
+          if !dynamicTypeSize.isAccessibilitySize { Spacer(minLength: 0) }
+          Text("\(count.formatted()) 家")
+            .font(.subheadline).foregroundStyle(.secondary).layoutPriority(1)
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+      }
+      .multilineTextAlignment(.leading)
+      .padding(.leading, dynamicTypeSize.isAccessibilitySize ? 0 : 20)
+      .frame(minHeight: 44).contentShape(Rectangle())
+    }
+    .buttonStyle(.plain)
+    .accessibilityLabel(brand.name)
+    .accessibilityValue("\(count.formatted()) 家酒店")
+    .accessibilityAddTraits(selected ? .isSelected : [])
+    .accessibilityIdentifier("brandOption_\(brand.rawValue)")
   }
 }
 

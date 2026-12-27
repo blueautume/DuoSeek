@@ -3,12 +3,13 @@ import SwiftUI
 
 @main
 struct DuoSeekMacApp: App {
-  @State private var store = HotelStore()
+  @State private var store = HotelStore(deferLoading: true)
 
   var body: some Scene {
     WindowGroup("寻朵") {
       MacExploreView(store: store)
         .tint(.blue)
+        .task { await store.loadIfNeeded() }
     }
     .defaultSize(width: 1_220, height: 780)
     .windowResizability(.contentMinSize)
@@ -19,6 +20,7 @@ struct DuoSeekMacApp: App {
     Settings {
       MacSettingsView(store: store)
         .frame(width: 460)
+        .task { await store.loadIfNeeded() }
     }
   }
 }
@@ -50,7 +52,7 @@ private struct MacMapCommands: Commands {
   var body: some Commands {
     CommandMenu("地图") {
       Group {
-        Button("搜索地点、酒店或地址") { actions?.search() }.keyboardShortcut("f")
+        Button("搜索地点、酒店或品牌") { actions?.search() }.keyboardShortcut("f")
         Divider()
         Button("放大") { actions?.zoomIn() }.keyboardShortcut("=")
         Button("缩小") { actions?.zoomOut() }.keyboardShortcut("-")

@@ -54,11 +54,15 @@ final class HotelBookingTests: XCTestCase {
       XCTAssertTrue(weChat.absoluteString.contains("query=chainId%3D\(id)"))
       XCTAssertEqual(try query(target.webURL, "id"), id)
     }
-    XCTAssertNil(try destination("ji:6505001").weChatURL)
   }
 
-  func testJiPreservesLeadingZeroAndLocalDatesOnBothRoutes() throws {
+  func testJiPreservesLeadingZeroAndLocalDatesOnAllRoutes() throws {
     let target = try destination("ji:0100206")
+    let mini = try XCTUnwrap(target.weChatURL)
+    XCTAssertEqual(try query(mini, "appid"), "wx286efc12868f2559")
+    XCTAssertEqual(try query(mini, "path"), "packages/booking/pages/hotel/detail/index")
+    XCTAssertEqual(try query(mini, "query"),
+      "hotelId=0100206&checkInDate=2027-01-01&checkOutDate=2027-01-02&dayCount=1")
     let app = try XCTUnwrap(target.appURL)
     XCTAssertEqual(app.scheme, "hanting")
     XCTAssertEqual(app.host?.lowercased(), "hotel")
@@ -74,7 +78,7 @@ final class HotelBookingTests: XCTestCase {
   func testWeChatHuazhuAndDirectWebsiteNeverCopyTheName() async throws {
     let unexpectedCopy: (String) -> Void = { XCTFail("Unexpected copy of \($0)") }
     let choices: [(String, HotelBooking.Route)] = [
-      ("5401012", .weChat), ("ji:3130093", .app),
+      ("5401012", .weChat), ("ji:3130093", .app), ("ji:3130093", .weChat),
     ]
     for (id, route) in choices {
       let booking = try destination(id)
