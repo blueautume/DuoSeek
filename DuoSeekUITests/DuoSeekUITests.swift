@@ -449,6 +449,24 @@ final class DuoSeekUITests: XCTestCase {
     XCTAssertTrue(book.isHittable)
   }
 
+  func testOverviewFromHotelDetail() {
+    openHotel(id: hotelID, name: hotelName)
+    let fit = app.buttons["fitFilteredHotels"]
+    let close = app.buttons["closeHotelDetails"]
+    waitForStableFrame(element("mapPanelContent"))
+    XCTAssertTrue(close.isHittable)
+    attachScreenshot(named: "上海酒店详情与街区地图")
+
+    tapWhenHittable(fit)
+    // The map frame stays fixed while the camera moves. Allow the recording to capture the zoom.
+    let overviewTime = Date().addingTimeInterval(2.5)
+    XCTAssertTrue(waitUntil(fit) { Date() >= overviewTime && $0.exists && $0.isHittable })
+    XCTAssertEqual(element("hotelPanelTitle").label, hotelName)
+    XCTAssertTrue(close.isHittable)
+    XCTAssertTrue(app.buttons["放大地图"].isHittable)
+    attachScreenshot(named: "全局缩放后保留上海酒店详情")
+  }
+
   func testRepeatedZoomControlsRemainUsableAfterHotelSelection() {
     openFixtureHotel()
     tapWhenHittable(app.buttons["closeHotelDetails"])

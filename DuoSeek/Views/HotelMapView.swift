@@ -61,8 +61,12 @@ struct HotelMapView: UIViewRepresentable {
       HotelClusterView.self, forAnnotationViewWithReuseIdentifier: HotelClusterView.groupReuseID)
     map.register(
       PlaceMarkerView.self, forAnnotationViewWithReuseIdentifier: PlaceMarkerView.reuseID)
+    map.addGestureRecognizer(OverviewInterrupt { [weak coordinator = context.coordinator] in
+      coordinator?.cancelOverview()
+    })
     map.onSizeChange = { [weak coordinator = context.coordinator, weak map] in
       guard let map else { return }
+      coordinator?.cancelOverview()
       coordinator?.hotelLayer.cameraMoved(in: map)
     }
     map.setRegion(Self.nationalRegion, animated: false)
@@ -94,6 +98,7 @@ struct HotelMapView: UIViewRepresentable {
   }
 
   static func dismantleUIView(_ map: MKMapView, coordinator: Coordinator) {
+    coordinator.cancelOverview()
     map.delegate = nil
     (map as? ContentInsetMapView)?.onSizeChange = nil
     coordinator.hotelLayer.reset()
@@ -105,11 +110,17 @@ struct HotelMapView: UIViewRepresentable {
   )
 
   final class Coordinator: NSObject, MKMapViewDelegate {
-    var parent: HotelMapView
+    var parent: HotelMapView {
+      didSet {
+        if overview != nil, parent.hotels != oldValue.hotels { cancelOverview() }
+      }
+    }
     var lastCommandID: UUID?
     let hotelLayer = HotelMapLayer()
     private var placeAnnotation: PlaceAnnotation?
     private var isSynchronizingSelection = false
+    private var overview: OverviewZoom?
+    private var displayLink: CADisplayLink?
 
     init(_ parent: HotelMapView) {
       self.parent = parent
@@ -149,24 +160,38 @@ struct HotelMapView: UIViewRepresentable {
     }
 
     func perform(_ action: MapCommand.Action, in map: MKMapView) {
+      cancelOverview()
       (map as? ContentInsetMapView)?.applyContentInsets()
       // MapKit already accounts for the bottom sheet and controls via layoutMargins.
       switch action {
       case .fit:
-        let rect = hotelLayer.hotelBounds
+        var rect = hotelLayer.hotelBounds
         guard !rect.isNull else { return }
+        var padding = UIEdgeInsets.zero
         if rect.width <= 1 && rect.height <= 1 {
           // A single property or several sharing the same coordinates.
-          focus(on: rect.origin.coordinate, span: 0.025, in: map, animated: false)
+          rect = focusRect(on: rect.origin.coordinate, span: 0.025)
         } else {
           // Leave just the extra room needed for badges around the outermost points.
           let top = max(12, map.safeAreaInsets.top + 44 - map.layoutMargins.top)
-          let padding = UIEdgeInsets(top: top, left: 12, bottom: 12, right: 16)
-          map.setVisibleMapRect(rect, edgePadding: padding, animated: false)
+          padding = UIEdgeInsets(top: top, left: 12, bottom: 12, right: 16)
         }
+        guard map.window != nil, !UIAccessibility.isReduceMotionEnabled else {
+          map.setVisibleMapRect(rect, edgePadding: padding, animated: false)
+          return
+        }
+        guard let zoom = OverviewZoom(map: map, target: rect, padding: padding) else {
+          map.setVisibleMapRect(rect, edgePadding: padding, animated: true)
+          return
+        }
+        overview = zoom
+        let link = CADisplayLink(target: self, selector: #selector(stepOverview))
+        link.preferredFrameRateRange = CAFrameRateRange(minimum: 30, maximum: 60, preferred: 60)
+        displayLink = link
+        link.add(to: .main, forMode: .common)
       case .center(let coordinate, let span):
         let delta = min(max(span, 0.002), 100)
-        focus(on: coordinate, span: delta, in: map)
+        map.setVisibleMapRect(focusRect(on: coordinate, span: delta), edgePadding: .zero, animated: true)
       case .zoomIn:
         zoom(map, factor: 0.5)
       case .zoomOut:
@@ -174,9 +199,27 @@ struct HotelMapView: UIViewRepresentable {
       }
     }
 
-    private func focus(
-      on coordinate: CLLocationCoordinate2D, span: Double, in map: MKMapView, animated: Bool = true
-    ) {
+    func cancelOverview() {
+      displayLink?.invalidate()
+      displayLink = nil
+      overview = nil
+    }
+
+    @objc private func stepOverview(_ link: CADisplayLink) {
+      guard let zoom = overview, zoom.map.window != nil else {
+        cancelOverview()
+        return
+      }
+      let progress = zoom.advance(to: link.targetTimestamp)
+      if progress >= 1 || UIAccessibility.isReduceMotionEnabled {
+        cancelOverview()
+        zoom.map.setVisibleMapRect(zoom.target, edgePadding: zoom.padding, animated: false)
+      } else {
+        zoom.map.setVisibleMapRect(zoom.rect(at: progress), edgePadding: zoom.padding, animated: false)
+      }
+    }
+
+    private func focusRect(on coordinate: CLLocationCoordinate2D, span: Double) -> MKMapRect {
       let northWest = MKMapPoint(
         CLLocationCoordinate2D(
           latitude: min(85, coordinate.latitude + span / 2),
@@ -187,12 +230,11 @@ struct HotelMapView: UIViewRepresentable {
           latitude: max(-85, coordinate.latitude - span / 2),
           longitude: coordinate.longitude + span / 2
         ))
-      let rect = MKMapRect(
+      return MKMapRect(
         x: min(northWest.x, southEast.x), y: min(northWest.y, southEast.y),
         width: max(abs(southEast.x - northWest.x), 1),
         height: max(abs(southEast.y - northWest.y), 1)
       )
-      map.setVisibleMapRect(rect, edgePadding: .zero, animated: animated)
     }
 
     private func zoom(_ map: MKMapView, factor: Double) {
@@ -278,11 +320,83 @@ struct HotelMapView: UIViewRepresentable {
     }
 
     func mapView(_ mapView: MKMapView, regionDidChangeAnimated animated: Bool) {
+      // During the zoom, mapViewDidChangeVisibleRegion already schedules cluster updates.
+      guard overview == nil else { return }
       hotelLayer.refresh(in: mapView)
       updateSelection(in: mapView)
       let region = mapView.region
       DispatchQueue.main.async { [weak self] in self?.parent.onRegionChange(region) }
     }
+  }
+}
+
+/// For long zooms, advance through map levels at a steady rate instead of
+/// interpolating distances in metres. Keep the hotel in view as the centre moves.
+@MainActor
+private final class OverviewZoom {
+  let map: MKMapView
+  let target: MKMapRect
+  let padding: UIEdgeInsets
+  private var lastFrame = CACurrentMediaTime()
+  private var elapsed: TimeInterval = 0
+  private let duration: TimeInterval
+  private let origin: MKMapPoint
+  private let viewport: CGSize
+  private let scale: Double
+  private let ratio: Double
+
+  init?(map: MKMapView, target: MKMapRect, padding: UIEdgeInsets) {
+    let area = map.bounds.inset(by: map.layoutMargins).inset(by: padding)
+    guard area.width > 0, area.height > 0, map.camera.heading == 0 else { return nil }
+    let initial = map.visibleMapRect.width / map.bounds.width
+    let final = max(target.width / area.width, target.height / area.height)
+    let levels = abs(log2(final / initial))
+    // MapKit handles short adjustments well, including pans of similar scale.
+    guard levels.isFinite, levels > 1 else { return nil }
+    self.map = map
+    self.target = target
+    self.padding = padding
+    origin = MKMapPoint(map.convert(CGPoint(x: area.midX, y: area.midY), toCoordinateFrom: map))
+    viewport = area.size
+    scale = initial
+    ratio = final / initial
+    duration = min(1.35, 0.35 + levels * 0.085)
+  }
+
+  func advance(to timestamp: CFTimeInterval) -> Double {
+    // A slow tile or cluster update should not skip several zoom levels.
+    elapsed += min(0.05, max(0, timestamp - lastFrame))
+    lastFrame = timestamp
+    return elapsed / duration
+  }
+
+  func rect(at progress: Double) -> MKMapRect {
+    let t = progress * progress * (3 - 2 * progress)
+    let factor = pow(ratio, t)
+    // Move proportionally to the visible distance, so most panning happens
+    // while zoomed out rather than sweeping rapidly past streets.
+    let pan = (factor - 1) / (ratio - 1)
+    let width = viewport.width * scale * factor
+    let height = viewport.height * scale * factor
+    return MKMapRect(
+      x: origin.x + (target.midX - origin.x) * pan - width / 2,
+      y: origin.y + (target.midY - origin.y) * pan - height / 2,
+      width: width, height: height)
+  }
+}
+
+/// Yield to MapKit's own gesture recognizers as soon as a finger touches the map.
+private final class OverviewInterrupt: UIGestureRecognizer {
+  private let interrupt: () -> Void
+
+  init(_ interrupt: @escaping () -> Void) {
+    self.interrupt = interrupt
+    super.init(target: nil, action: nil)
+  }
+
+  override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+    interrupt()
+    state = .failed
   }
 }
 

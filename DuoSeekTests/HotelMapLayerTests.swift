@@ -5,6 +5,64 @@ import XCTest
 
 @MainActor
 final class HotelMapLayerTests: XCTestCase {
+  func testVisibleOverviewTraversesIntermediateScalesInBothDirections() async throws {
+    let scene = try XCTUnwrap(UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }.first)
+    let previous = scene.windows.first(where: \.isKeyWindow)
+    let window = UIWindow(windowScene: scene)
+    let map = nationalMap()
+    let host = UIViewController()
+    host.view = map
+    window.rootViewController = host
+    window.makeKeyAndVisible()
+    defer {
+      window.isHidden = true
+      previous?.makeKey()
+    }
+    map.layoutIfNeeded()
+
+    let hotels = HotelStore().hotels
+    let hotel = try XCTUnwrap(hotels.first { $0.brand == .atHouse })
+    let coordinator = HotelMapView(
+      hotels: hotels, selectedHotelID: nil, command: nil,
+      onSelect: { _ in }, onRegionChange: { _ in }).makeCoordinator()
+    map.setRegion(MKCoordinateRegion(
+      center: hotel.coordinate, span: .init(latitudeDelta: 0.025, longitudeDelta: 0.025)),
+      animated: false)
+    for results in [hotels, [hotel]] {
+      coordinator.hotelLayer.update(hotels: results, selectedID: nil, in: map)
+      let start = map.visibleMapRect.width
+      coordinator.perform(.fit, in: map)
+      var widths = [Double]()
+      let deadline = ContinuousClock.now + .seconds(4)
+      while ContinuousClock.now < deadline {
+        try await Task.sleep(for: .milliseconds(20))
+        let width = map.visibleMapRect.width
+        widths.append(width)
+        if widths.count > 4, width != start, widths.suffix(4).allSatisfy({ $0 == width }) { break }
+      }
+      let end = map.visibleMapRect.width
+      let lower = min(start, end), upper = max(start, end)
+      XCTAssertGreaterThan(upper / lower, 100)
+      if !UIAccessibility.isReduceMotionEnabled {
+        let intermediate = Set(widths.filter { $0 > lower * 1.05 && $0 < upper / 1.05 })
+        XCTAssertGreaterThanOrEqual(intermediate.count, 3, "Overview should zoom continuously")
+      }
+      XCTAssertTrue(map.visibleMapRect.contains(coordinator.hotelLayer.hotelBounds))
+    }
+
+    // A new user interaction must leave the camera where the zoom was interrupted.
+    if !UIAccessibility.isReduceMotionEnabled {
+      coordinator.hotelLayer.update(hotels: hotels, selectedID: nil, in: map)
+      coordinator.perform(.fit, in: map)
+      try await Task.sleep(for: .milliseconds(250))
+      coordinator.cancelOverview()
+      let stopped = map.visibleMapRect
+      try await Task.sleep(for: .milliseconds(150))
+      XCTAssertTrue(MKMapRectEqualToRect(map.visibleMapRect, stopped))
+      XCTAssertFalse(stopped.contains(coordinator.hotelLayer.hotelBounds))
+    }
+  }
+
   func testOverviewFitsTheWholeFilterBeforeAndAfterIndexing() async throws {
     let store = HotelStore()
     store.filter.brands = [.light, .atourS]
