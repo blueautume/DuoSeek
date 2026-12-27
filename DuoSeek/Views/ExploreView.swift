@@ -59,6 +59,7 @@ struct ExploreView: View {
   @State private var hotelReturnDetent = MapPanelDetent.compact
   @State private var detent = MapPanelDetent.compact
   @State private var viewportHeight: CGFloat = 0
+  @State private var hotelHeight: CGFloat = 350
   @State private var panelMeasurement: MapPanelMeasurement?
   @State private var query = ""
   @State private var selectedPlace: PlaceResult?
@@ -76,8 +77,19 @@ struct ExploreView: View {
       || (viewportHeight > 0 && viewportHeight < 400)
   }
 
+  private var hotelDetent: PresentationDetent {
+    if viewportHeight > 0 && hotelHeight + 72 >= viewportHeight { return .large }
+    return .height(hotelHeight)
+  }
+
+  private var interactiveDetent: PresentationDetent {
+    if case .hotel = route, !requiresFullHeight, hotelDetent != .large { return hotelDetent }
+    return .medium
+  }
+
   private var panelDetents: Set<PresentationDetent> {
     if requiresFullHeight { return [.large] }
+    if case .hotel = route { return [hotelDetent, .large] }
     let minimumHeight = MapPanelDetent.minimumHeight(for: route, searchHeight: searchCompactHeight)
     // A system medium height can be shorter than our content minimum on small screens.
     let includesMedium = viewportHeight > 0 && viewportHeight / 2 >= minimumHeight + 16
@@ -89,6 +101,7 @@ struct ExploreView: View {
   // Keep the sheet binding valid before SwiftUI evaluates its presentation.
   private var visibleDetent: PresentationDetent {
     if panelDetents.contains(detent) { return detent }
+    if case .hotel = route { return requiresFullHeight ? .large : hotelDetent }
     let minimum = MapPanelDetent.minimum(for: route, searchHeight: searchCompactHeight)
     return panelDetents.contains(minimum) ? minimum : .large
   }
@@ -158,7 +171,7 @@ struct ExploreView: View {
         .presentationCornerRadius(32)
         .presentationDragIndicator(.visible)
         .presentationContentInteraction(.resizes)
-        .presentationBackgroundInteraction(.enabled(upThrough: .medium))
+        .presentationBackgroundInteraction(.enabled(upThrough: interactiveDetent))
         .presentationCompactAdaptation(.none)
         .interactiveDismissDisabled()
         .sheet(isPresented: $showingAbout) { AboutView(store: store) }
@@ -221,7 +234,11 @@ struct ExploreView: View {
     case .hotel(let hotel):
       HotelDetailView(
         hotel: hotel, store: store, origin: selectedPlace,
-        onClose: closeHotel, onExpand: { detent = .large }
+        onClose: closeHotel, onContentHeight: { height in
+          guard route == .hotel(hotel), !requiresFullHeight,
+            height.isFinite, height > 0, abs(height - hotelHeight) >= 1 else { return }
+          hotelHeight = height
+        }
       )
       .id(hotel.id)
     }
@@ -241,6 +258,8 @@ struct ExploreView: View {
     let fallback: CGFloat
     if visibleDetent == .large {
       fallback = height * 0.8
+    } else if case .hotel = route {
+      fallback = hotelHeight
     } else if visibleDetent == .medium {
       fallback = height / 2
     } else if visibleDetent == MapPanelDetent.detail {
@@ -297,8 +316,10 @@ struct ExploreView: View {
     }
     searchTask?.cancel()
     store.selectedHotelID = hotel.id
+    // Frame the destination before the sheet has its first measured height.
+    hotelHeight = 325 + (hotel.phone == nil ? 0 : 64) + (selectedPlace == nil ? 0 : 32)
     route = .hotel(hotel)
-    detent = MapPanelDetent.detail
+    detent = .height(hotelHeight)
     command = MapCommand(action: .center(hotel.coordinate, span: 0.025))
   }
 

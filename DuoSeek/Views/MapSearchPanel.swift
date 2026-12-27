@@ -198,6 +198,7 @@ struct MapSearchPanel: View {
             color: hotel.brand.color)
         }
         .accessibilityIdentifier("hotelSearchResult_\(hotel.id)")
+        .hotelFavoriteMenu(hotel: hotel, store: store)
         Divider()
       }
     }

@@ -6,8 +6,10 @@ struct HotelDetailView: View {
   let store: HotelStore
   let origin: PlaceResult?
   let onClose: () -> Void
-  let onExpand: () -> Void
+  let onContentHeight: (CGFloat) -> Void
+  @Environment(\.dynamicTypeSize) private var dynamicTypeSize
   @State private var copied = false
+  @State private var bookingFailed = false
 
   private var distance: String? {
     guard let origin else { return nil }
@@ -21,82 +23,108 @@ struct HotelDetailView: View {
       name: hotel.name, subtitle: "\(hotel.brand.name) · \(hotel.city)",
       shareText: hotel.shareText, compactTitle: "酒店详情",
       headerID: "hotelPanelHeader", titleID: "hotelPanelTitle", contentID: "hotelDetails",
-      closeID: "closeHotelDetails", onClose: onClose
+      closeID: "closeHotelDetails", onClose: onClose, onContentHeight: onContentHeight
     ) {
-      primaryActions
+      let layout = dynamicTypeSize.isAccessibilitySize
+        ? AnyLayout(VStackLayout(spacing: 12)) : AnyLayout(HStackLayout(spacing: 12))
+      layout {
+        Button {
+          openDirections(name: hotel.name, coordinate: hotel.coordinate)
+        } label: {
+          Label("导航", systemImage: "arrow.triangle.turn.up.right.diamond.fill")
+            .frame(maxWidth: .infinity, minHeight: 42)
+        }
+        .mapPrimaryButton()
+        .accessibilityIdentifier("navigateToHotel")
+        Button { openBooking() } label: {
+          Label(hotel.brand == .ji ? "华住会预订" : "亚朵预订", systemImage: "bed.double.fill")
+            .frame(maxWidth: .infinity, minHeight: 42)
+        }
+        .mapSecondaryButton()
+        .buttonBorderShape(.roundedRectangle(radius: 20))
+        .tint(hotel.brand.color)
+        .accessibilityLabel(hotel.bookingLabel)
+        .accessibilityIdentifier("bookHotel")
+        .contextMenu {
+          Button("打开门店网页", systemImage: "safari") { openBooking(webOnly: true) }
+        }
+        .accessibilityAction(named: "打开门店网页") { openBooking(webOnly: true) }
+      }
+      .font(.headline)
     } content: {
-      if let distance, let origin {
-        Label(
-          "距\(origin.name) \(distance) · 直线距离",
-          systemImage: "point.topleft.down.to.point.bottomright.curvepath"
-        )
-        .font(.subheadline).foregroundStyle(.secondary)
-      }
-      Button(action: onExpand) {
-        HStack {
-          Text("查看更多信息")
-          Spacer()
-          Image(systemName: "chevron.up").font(.caption.weight(.semibold))
+      VStack(alignment: .leading, spacing: 12) {
+        if let distance, let origin {
+          Text("距\(origin.name)直线 \(distance)")
+            .font(.subheadline).foregroundStyle(.secondary)
         }
-        .font(.subheadline.weight(.medium))
-      }
-      .accessibilityIdentifier("expandDetails")
-      Divider()
-      Text("详细信息").font(.title2.bold())
-      VStack(alignment: .leading, spacing: 10) {
-        Text("地址").font(.subheadline).foregroundStyle(.secondary)
-        Text(hotel.address).font(.body).textSelection(.enabled)
-        Button(copied ? "已复制地址" : "复制地址") {
-          UIPasteboard.general.string = hotel.address
-          copied = true
+        HStack(spacing: 12) {
+          Image(systemName: "mappin.and.ellipse")
+            .foregroundStyle(.secondary).frame(width: 22).accessibilityHidden(true)
+          Text(hotel.address)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .fixedSize(horizontal: false, vertical: true)
+            .textSelection(.enabled)
+          Button {
+            UIPasteboard.general.string = hotel.address
+            copied = true
+          } label: {
+            Image(systemName: copied ? "checkmark" : "doc.on.doc")
+              .frame(width: 44, height: 44).contentShape(Rectangle())
+          }
+          .accessibilityLabel(copied ? "已复制地址" : "复制地址")
+          .accessibilityIdentifier("copyHotelAddress")
         }
-        .font(.subheadline)
-      }
-      if let phone = hotel.phone, let url = hotel.telephoneURL {
-        Divider()
-        VStack(alignment: .leading, spacing: 8) {
-          Text("电话").font(.subheadline).foregroundStyle(.secondary)
-          Link(phone, destination: url)
-          if hotel.hasHistoricalPhone {
-            Text("历史门店资料中的号码，尚未经本次官方目录复核。")
-              .font(.caption).foregroundStyle(.secondary)
+        if let phone = hotel.phone, let url = hotel.telephoneURL {
+          Divider()
+          VStack(alignment: .leading, spacing: 2) {
+            Link(destination: url) {
+              HStack(spacing: 12) {
+                Image(systemName: "phone").frame(width: 22)
+                Text(phone).fixedSize(horizontal: false, vertical: true)
+              }
+              .frame(minHeight: 44)
+            }
+            .accessibilityIdentifier("hotelPhone")
+            if hotel.hasHistoricalPhone {
+              Text("历史号码，尚未复核。").font(.caption).foregroundStyle(.secondary)
+            }
           }
         }
-      }
-      Divider()
-      Link(destination: hotel.bookingURL) {
-        Label(hotel.bookingLabel, systemImage: "safari")
-      }
-      .font(.subheadline)
-      if hotel.listingSource == "detail_only" {
-        Text("采集时仅官网详情页可查，出发前请确认营业状态。")
+        Divider()
+        if hotel.listingSource == "detail_only" {
+          Text("采集时仅官网详情页可查，出发前请确认营业状态。")
+            .font(.caption).foregroundStyle(.secondary)
+        }
+        Text("目录更新于 \(store.snapshotDate(for: hotel)) · 营业及预订信息以官方为准")
           .font(.caption).foregroundStyle(.secondary)
+          .fixedSize(horizontal: false, vertical: true)
+          .accessibilityIdentifier("hotelSnapshot")
       }
-      Text("门店目录更新于 \(store.snapshotDate(for: hotel))。营业和预订状态以官方渠道为准。")
-        .font(.caption).foregroundStyle(.secondary)
+    }
+    .alert("暂时无法打开预订页面", isPresented: $bookingFailed) {
+      Button("复制门店链接") { UIPasteboard.general.url = hotel.bookingURL }
+      Button("取消", role: .cancel) {}
     }
   }
 
-  private var primaryActions: some View {
-    HStack(spacing: 12) {
-      Button {
-        openDirections(name: hotel.name, coordinate: hotel.coordinate)
-      } label: {
-        Label("导航", systemImage: "arrow.triangle.turn.up.right.diamond.fill")
-          .font(.headline).lineLimit(1).frame(maxWidth: .infinity, minHeight: 52)
-      }
-      .mapPrimaryButton()
-      .accessibilityIdentifier("navigateToHotel")
-      Button {
-        store.toggleFavorite(hotel)
-      } label: {
-        Image(systemName: store.favorites.contains(hotel.id) ? "heart.fill" : "heart")
-          .font(.system(size: 22)).frame(width: 54, height: 52)
-      }
-      .mapSecondaryButton()
-      .accessibilityLabel(store.favorites.contains(hotel.id) ? "已收藏" : "收藏酒店")
-      .accessibilityIdentifier("detailFavorite")
+  private func openBooking(webOnly: Bool = false) {
+    let destination = HotelBooking(hotel: hotel)
+    Task { @MainActor in
+      bookingFailed = !(await destination.open(webOnly: webOnly) { url in
+        await UIApplication.shared.open(url)
+      })
     }
+  }
+}
+
+extension View {
+  func hotelFavoriteMenu(hotel: Hotel, store: HotelStore) -> some View {
+    let action = store.favorites.contains(hotel.id) ? "取消收藏" : "收藏酒店"
+    return contextMenu {
+      Button(action) { store.toggleFavorite(hotel) }
+        .accessibilityIdentifier("toggleHotelFavorite")
+    }
+    .accessibilityAction(named: Text(action)) { store.toggleFavorite(hotel) }
   }
 }
 
@@ -322,6 +350,7 @@ struct NearbyHotelsView: View {
           NearbyHotelRow(
             hotel: item.hotel, distance: item.formattedDistance,
             onSelect: { onSelectHotel(item.hotel) })
+          .hotelFavoriteMenu(hotel: item.hotel, store: store)
           Divider().padding(.leading, 53)
         }
       }
@@ -353,10 +382,11 @@ struct SavedHotelsView: View {
         LazyVStack(spacing: 0) {
           if hotels.isEmpty {
             ContentUnavailableView(
-              "还没有收藏的酒店", systemImage: "heart", description: Text("在酒店详情中轻点爱心，即可保存到这里。"))
+              "还没有收藏的酒店", systemImage: "heart", description: Text("长按搜索结果或附近列表中的酒店，即可收藏。"))
           }
           ForEach(hotels) { hotel in
             NearbyHotelRow(hotel: hotel, distance: nil, onSelect: { onSelectHotel(hotel) })
+              .hotelFavoriteMenu(hotel: hotel, store: store)
             Divider()
           }
         }
@@ -423,6 +453,27 @@ struct NearbyHotelRow: View {
   }
 }
 
+// Add the fixed header and the scroll view's natural content height. Measuring
+// the scroll view itself would report the old detent and clip long addresses.
+private struct DetailHeight: PreferenceKey {
+  static let defaultValue: CGFloat = 0
+  static func reduce(value: inout CGFloat, nextValue: () -> CGFloat) {
+    value += nextValue()
+  }
+}
+
+private extension View {
+  func measureDetailHeight(_ enabled: Bool) -> some View {
+    background {
+      if enabled {
+        GeometryReader { proxy in
+          Color.clear.preference(key: DetailHeight.self, value: proxy.size.height)
+        }
+      }
+    }
+  }
+}
+
 private struct MapDetailPanel<Actions: View, Content: View>: View {
   let name: String
   let subtitle: String
@@ -433,6 +484,7 @@ private struct MapDetailPanel<Actions: View, Content: View>: View {
   let contentID: String
   let closeID: String
   let onClose: () -> Void
+  var onContentHeight: ((CGFloat) -> Void)? = nil
   @ViewBuilder let actions: () -> Actions
   @ViewBuilder let content: () -> Content
   @Environment(\.verticalSizeClass) private var verticalSizeClass
@@ -443,18 +495,22 @@ private struct MapDetailPanel<Actions: View, Content: View>: View {
   }
 
   var body: some View {
+    let measure = onContentHeight != nil && !scrollsActions
     VStack(spacing: 0) {
       MapPlaceHeader(
         name: name, subtitle: subtitle, shareText: shareText,
         compactTitle: compactTitle, showsFullTitle: !scrollsActions,
+        allowsLongTitle: measure,
         headerID: headerID, titleID: titleID, closeID: closeID, onClose: onClose
       )
       .padding(.horizontal, 22).padding(.top, 25).padding(.bottom, 16)
+      .measureDetailHeight(measure)
       .layoutPriority(1)
 
       if !scrollsActions {
         actions()
           .padding(.horizontal, 22).padding(.bottom, 18)
+          .measureDetailHeight(measure)
           .layoutPriority(1)
       }
 
@@ -472,9 +528,13 @@ private struct MapDetailPanel<Actions: View, Content: View>: View {
           content()
         }
         .frame(maxWidth: .infinity, alignment: .leading)
-        .padding(.horizontal, 22).padding(.bottom, 30)
+        .padding(.horizontal, 22).padding(.bottom, measure ? 18 : 30)
+        .measureDetailHeight(measure)
       }
       .accessibilityIdentifier(contentID)
+    }
+    .onPreferenceChange(DetailHeight.self) { height in
+      if measure && height > 0 { onContentHeight?(ceil(height)) }
     }
   }
 }
@@ -485,6 +545,7 @@ private struct MapPlaceHeader: View {
   let shareText: String
   let compactTitle: String
   let showsFullTitle: Bool
+  let allowsLongTitle: Bool
   let headerID: String
   let titleID: String
   let closeID: String
@@ -500,7 +561,7 @@ private struct MapPlaceHeader: View {
       VStack(spacing: 6) {
         Text(showsFullTitle ? name : compactTitle)
           .font(showsFullTitle ? .title3.weight(.bold) : .system(size: 17, weight: .semibold))
-          .multilineTextAlignment(.center).lineLimit(showsFullTitle ? 2 : 1)
+          .multilineTextAlignment(.center).lineLimit(allowsLongTitle ? nil : showsFullTitle ? 2 : 1)
           .fixedSize(horizontal: false, vertical: true)
           .accessibilityIdentifier(showsFullTitle ? titleID : "\(titleID)Toolbar")
         if showsFullTitle {

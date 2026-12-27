@@ -74,21 +74,7 @@ struct Hotel: Codable, Identifiable, Hashable {
     brand == .ji ? "前往华住会查询与预订" : "前往亚朵官方查询与预订"
   }
 
-  var bookingURL: URL {
-    guard brand == .ji else { return URL(string: "https://mobile.yaduo.com/atour/hotel")! }
-    let home = URL(string: "https://hrewards.huazhu.com/hotel")!
-    guard id.hasPrefix("ji:"), id.count > 3 else { return home }
-    // Huazhu's room search expects local stay dates and the unmodified string ID.
-    let formatter = ISO8601DateFormatter()
-    formatter.timeZone = TimeZone(identifier: "Asia/Shanghai")
-    formatter.formatOptions = [.withFullDate]
-    let today = Date()
-    return home.appending(path: "detail").appending(queryItems: [
-      URLQueryItem(name: "checkInDate", value: formatter.string(from: today)),
-      URLQueryItem(name: "checkOutDate", value: formatter.string(from: today.addingTimeInterval(86_400))),
-      URLQueryItem(name: "hotelId", value: String(id.dropFirst(3))),
-    ])
-  }
+  var bookingURL: URL { HotelBooking(hotel: self).webURL }
 
   var coordinate: CLLocationCoordinate2D {
     CLLocationCoordinate2D(latitude: latitude, longitude: longitude)
@@ -111,6 +97,69 @@ struct Hotel: Codable, Identifiable, Hashable {
     let primary = phone.components(separatedBy: CharacterSet(charactersIn: "/,，;； ")).first ?? phone
     let digits = primary.filter { $0.isNumber || $0 == "+" }
     return digits.isEmpty ? nil : URL(string: "tel:\(digits)")
+  }
+}
+
+/// Built at the moment of the tap so a sheet left open overnight uses fresh dates.
+struct HotelBooking {
+  let webURL: URL
+  let appURL: URL?
+
+  private struct AtourStay: Encodable {
+    let chainId: Int
+    let checkInDate: String
+    let checkOutDate: String
+  }
+
+  init(hotel: Hotel, now: Date = Date()) {
+    let isJi = hotel.brand == .ji
+    let home = isJi
+      ? URL(string: "https://hrewards.huazhu.com/hotel")!
+      : URL(string: "https://mobile.yaduo.com/atour/hotel")!
+    let id = isJi ? String(hotel.id.dropFirst(3)) : hotel.id
+    guard !isJi || hotel.id.hasPrefix("ji:"), !id.isEmpty,
+      id.utf8.allSatisfy({ (48...57).contains($0) }), let number = Int(id), number > 0
+    else {
+      webURL = home
+      appURL = nil
+      return
+    }
+
+    let formatter = ISO8601DateFormatter()
+    formatter.timeZone = TimeZone(identifier: "Asia/Shanghai")
+    formatter.formatOptions = [.withFullDate]
+    let start = formatter.string(from: now)
+    let end = formatter.string(from: now.addingTimeInterval(86_400))
+    let detail = home.appending(path: "detail")
+    if isJi {
+      // Hotel IDs in Huazhu links are strings, including any leading zeroes.
+      webURL = detail.appending(queryItems: [
+        URLQueryItem(name: "checkInDate", value: start),
+        URLQueryItem(name: "checkOutDate", value: end),
+        URLQueryItem(name: "hotelId", value: id),
+      ])
+      appURL = URL(string: "hanting://Hotel/Detail")!.appending(queryItems: [
+        URLQueryItem(name: "hotelid", value: id),
+        URLQueryItem(name: "citysource", value: "1"),
+        URLQueryItem(name: "checkindate", value: start.replacingOccurrences(of: "-", with: "/")),
+        URLQueryItem(name: "checkoutdate", value: end.replacingOccurrences(of: "-", with: "/")),
+      ])
+    } else {
+      webURL = detail.appending(queryItems: [URLQueryItem(name: "id", value: id)])
+      // Atour's public mobile site sends the stay itself as Base64 JSON.
+      let stay = AtourStay(chainId: number, checkInDate: start, checkOutDate: end)
+      appURL = (try? JSONEncoder().encode(stay)).map { data in
+        URL(string: "atourlife://hoteldetails")!.appending(queryItems: [
+          URLQueryItem(name: "param", value: data.base64EncodedString())
+        ])
+      }
+    }
+  }
+
+  @MainActor
+  func open(webOnly: Bool = false, using openURL: (URL) async -> Bool) async -> Bool {
+    if !webOnly, let appURL, await openURL(appURL) { return true }
+    return await openURL(webURL)
   }
 }
 

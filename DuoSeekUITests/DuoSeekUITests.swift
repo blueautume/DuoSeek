@@ -47,20 +47,22 @@ final class DuoSeekUITests: XCTestCase {
   }
 
   func testJiLocalSearchOpensHotelWithHuazhuBookingLink() {
-    let name = "全季湖州南浔酒店"
-    let search = app.textFields["placeSearch"]
-    tapWhenHittable(search)
-    search.typeText(name)
-    tapWhenHittable(app.buttons["hotelSearchResult_ji:3130093"])
-    XCTAssertTrue(waitUntil(element("hotelPanelTitle")) { $0.exists && $0.label == name })
-    tapWhenHittable(app.buttons["expandDetails"])
-    let details = app.scrollViews["hotelDetails"]
-    let booking = details.descendants(matching: .any).matching(
-      NSPredicate(format: "label == %@", "前往华住会查询与预订")
-    ).firstMatch
-    scrollTo(booking, in: details)
-    XCTAssertTrue(waitUntil(booking) { $0.exists && $0.isHittable })
+    openHotel(id: "ji:3130093", name: "全季湖州南浔酒店")
+    assertCompleteHotelDetails(bookingLabel: "前往华住会查询与预订")
+    assertFullyVisible(element("hotelPhone"), inside: element("mapPanelContent"))
+    XCTAssertTrue(element("hotelPhone").label.contains("0572-3015688"))
     attachScreenshot(named: "全季酒店详情及华住会预订入口")
+  }
+
+  func testLhasaHotelShowsFullInformationImmediatelyWithoutFavoriteOrExpandActions() {
+    openHotel(id: "5401012", name: "拉萨布达拉宫宗角禄康公园亚朵酒店")
+    assertCompleteHotelDetails(bookingLabel: "前往亚朵官方查询与预订")
+    assertFullyVisible(
+      app.staticTexts["西藏自治区拉萨市城关区公德林街道巴尔库南路4号"], inside: element("mapPanelContent"))
+    XCTAssertFalse(element("hotelPhone").exists)
+    attachScreenshot(named: "拉萨门店首次打开即显示完整详情")
+    tapWhenHittable(app.buttons["closeHotelDetails"])
+    assertSearchControlsAreReachable()
   }
 
   func testRepeatedZoomControlsRemainUsableAfterHotelSelection() {
@@ -77,34 +79,18 @@ final class DuoSeekUITests: XCTestCase {
     attachScreenshot(named: "选择酒店并反复缩放后的数量聚合")
   }
 
-  func testLocalHotelSearchOpensLowDetailsAndFavoritesSurviveRelaunch() {
-    openFixtureHotel()
-    XCTAssertTrue(app.buttons["navigateToHotel"].waitForExistence(timeout: 5))
-    XCTAssertTrue(app.buttons["closeHotelDetails"].exists)
-    XCTAssertTrue(waitUntil(app.buttons["expandDetails"]) { $0.exists && $0.isHittable })
-    attachScreenshot(named: "酒店默认低位详情")
-    tapWhenHittable(app.buttons["expandDetails"])
-    let favorite = app.buttons["detailFavorite"]
-    XCTAssertTrue(waitUntil(favorite) { $0.exists && $0.isHittable })
-    if !favorite.label.contains("已收藏") {
-      // Repeated isolated test runs may already have saved this fixture.
-      tapWhenHittable(favorite)
-    }
-    XCTAssertTrue(waitUntil(favorite) { $0.label.contains("已收藏") })
-    attachScreenshot(named: "上拉后的酒店详情")
-
+  func testSearchResultFavoriteSurvivesRelaunchAndCanBeRemovedFromSavedList() {
+    let added = saveFixtureFromSearch()
     app.terminate()
     app.launch()
-    openFixtureHotel()
-    XCTAssertTrue(waitUntil(element("hotelPanelTitle")) { $0.exists && $0.label == self.hotelName })
-    waitForStableFrame(app.buttons["expandDetails"])
-    tapWhenHittable(app.buttons["expandDetails"])
-    let restored = app.buttons["detailFavorite"]
-    XCTAssertTrue(waitUntil(restored) { $0.exists && $0.isHittable && $0.label.contains("已收藏") })
-    restored.tap()
-    XCTAssertTrue(waitUntil(restored) { !$0.label.contains("已收藏") })
-    tapWhenHittable(app.buttons["closeHotelDetails"])
-    XCTAssertTrue(waitUntil(app.textFields["placeSearch"]) { $0.exists && $0.isHittable })
+    openSearchShortcut("savedHotels")
+    let list = app.scrollViews["savedHotelsList"]
+    let row = list.buttons["hotelRow_\(hotelID)"]
+    scrollTo(row, in: list)
+    XCTAssertTrue(waitUntil(row) { $0.exists && $0.isHittable })
+    if added { removeSavedFixture(row) }
+    tapWhenHittable(app.buttons["closeSavedHotels"])
+    assertSearchControlsAreReachable()
   }
 
   func testSearchAndBrandFilterRemainReachableAfterRotation() {
@@ -157,16 +143,22 @@ final class DuoSeekUITests: XCTestCase {
   func testHotelDetailsKeepNavigationAndCloseVisibleAfterCollapsing() {
     openFixtureHotel()
     let panel = element("mapPanelContent")
+    waitForStableFrame(panel)
     let lowHeight = panel.frame.height
-    tapWhenHittable(app.buttons["expandDetails"])
+    let header = element("hotelPanelHeader")
+    let start = header.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
+    let top = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.15))
+    start.press(forDuration: 0.1, thenDragTo: top)
     XCTAssertTrue(waitUntil(panel) { $0.frame.height > lowHeight + 40 })
+    waitForStableFrame(panel)
     let expandedTop = panel.frame.minY
 
-    dragSheetToLowestDetent(from: element("hotelPanelHeader"))
+    dragSheetToLowestDetent(from: header)
     XCTAssertTrue(
       waitUntil(panel) { $0.exists && $0.frame.minY > expandedTop + 12 },
       "The gesture must actually lower the hotel details")
     assertFullyVisible(app.buttons["navigateToHotel"], inside: panel)
+    assertFullyVisible(element("bookHotel"), inside: panel)
     assertFullyVisible(app.buttons["closeHotelDetails"], inside: panel)
     attachScreenshot(named: "酒店详情下拉后导航与关闭可见")
 
@@ -219,14 +211,7 @@ final class DuoSeekUITests: XCTestCase {
   }
 
   func testPopulatedFavoritesCanOpenHotelAndReturnAfterCollapsing() {
-    openFixtureHotel()
-    let favorite = app.buttons["detailFavorite"]
-    XCTAssertTrue(waitUntil(favorite) { $0.exists && $0.isHittable })
-    let wasFavorite = favorite.label.contains("已收藏")
-    if !wasFavorite { tapWhenHittable(favorite) }
-    XCTAssertTrue(waitUntil(favorite) { $0.label.contains("已收藏") })
-    tapWhenHittable(app.buttons["closeHotelDetails"])
-
+    let added = saveFixtureFromSearch()
     openSearchShortcut("savedHotels")
     let panel = element("mapPanelContent")
     let expandedTop = panel.frame.minY
@@ -237,14 +222,10 @@ final class DuoSeekUITests: XCTestCase {
     scrollTo(row, in: app.scrollViews["savedHotelsList"])
     tapWhenHittable(row)
     assertFullyVisible(app.buttons["closeHotelDetails"], inside: panel)
-    // Restore this fixture's original saved state without clearing other saved hotels.
-    if !wasFavorite {
-      tapWhenHittable(app.buttons["detailFavorite"])
-      XCTAssertTrue(waitUntil(app.buttons["detailFavorite"]) { !$0.label.contains("已收藏") })
-    }
     tapWhenHittable(app.buttons["closeHotelDetails"])
     assertSavedHeaderIsVisible(inside: panel)
     attachScreenshot(named: "酒店详情返回收藏列表")
+    if added { removeSavedFixture(row) }
     tapWhenHittable(app.buttons["closeSavedHotels"])
     assertSearchControlsAreReachable()
     XCTAssertFalse(app.scrollViews["placeSearchResults"].exists)
@@ -314,7 +295,8 @@ final class DuoSeekUITests: XCTestCase {
     dragSheetToLowestDetent(from: element("hotelPanelHeader"))
     assertFullHeight(panel)
     for control in [
-      element("hotelPanelTitle"), app.buttons["navigateToHotel"], app.buttons["closeHotelDetails"],
+      element("hotelPanelTitle"), app.buttons["navigateToHotel"], element("bookHotel"),
+      app.buttons["closeHotelDetails"],
     ] {
       assertFullyVisible(control, inside: panel)
     }
@@ -362,11 +344,69 @@ final class DuoSeekUITests: XCTestCase {
   }
 
   private func openFixtureHotel() {
+    openHotel(id: hotelID, name: hotelName)
+  }
+
+  private func searchHotel(id: String, name: String) -> XCUIElement {
     let search = app.textFields["placeSearch"]
     tapWhenHittable(search)
     // Local catalogue matches are available while typing, with no network prerequisite.
-    search.typeText(hotelName)
-    tapWhenHittable(app.buttons["hotelSearchResult_\(hotelID)"])
+    search.typeText(name)
+    return app.buttons["hotelSearchResult_\(id)"]
+  }
+
+  private func openHotel(id: String, name: String) {
+    tapWhenHittable(searchHotel(id: id, name: name))
+    XCTAssertTrue(waitUntil(element("hotelPanelTitle")) { $0.exists && $0.label == name })
+  }
+
+  private func assertCompleteHotelDetails(bookingLabel: String) {
+    let panel = element("mapPanelContent")
+    waitForStableFrame(panel)
+    // Read every field without dragging, scrolling, or tapping the booking link.
+    for control in [
+      element("hotelPanelTitle"), app.buttons["closeHotelDetails"], app.buttons["navigateToHotel"],
+      element("bookHotel"), element("copyHotelAddress"), element("hotelSnapshot"),
+    ] {
+      assertFullyVisible(control, inside: panel)
+    }
+    XCTAssertEqual(element("bookHotel").label, bookingLabel)
+    XCTAssertFalse(app.buttons["detailFavorite"].exists)
+    XCTAssertFalse(app.buttons["expandDetails"].exists)
+    XCTAssertFalse(app.staticTexts["查看更多信息"].exists)
+    XCTAssertFalse(app.staticTexts["详细信息"].exists)
+  }
+
+  private func favoriteAction(for row: XCUIElement) -> XCUIElement {
+    XCTAssertTrue(waitUntil(row) { $0.exists && $0.isHittable })
+    row.press(forDuration: 1)
+    let action = app.buttons.matching(NSPredicate(
+      format: "identifier == %@ OR label IN %@", "toggleHotelFavorite", ["收藏酒店", "取消收藏"] as NSArray
+    )).firstMatch
+    XCTAssertTrue(waitUntil(action) { $0.exists && $0.isHittable })
+    return action
+  }
+
+  /// Return true only when the test added the hotel, so user favorites survive.
+  private func saveFixtureFromSearch() -> Bool {
+    let action = favoriteAction(for: searchHotel(id: hotelID, name: hotelName))
+    if action.label == "取消收藏" {
+      // Dismiss the context menu without changing this existing favorite.
+      app.coordinate(withNormalizedOffset: CGVector(dx: 0.05, dy: 0.1)).tap()
+      XCTAssertTrue(waitUntil(action) { !$0.exists })
+      return false
+    }
+    XCTAssertEqual(action.label, "收藏酒店")
+    action.tap()
+    XCTAssertTrue(waitUntil(action) { !$0.exists })
+    return true
+  }
+
+  private func removeSavedFixture(_ row: XCUIElement) {
+    let action = favoriteAction(for: row)
+    XCTAssertEqual(action.label, "取消收藏")
+    action.tap()
+    XCTAssertTrue(waitUntil(row) { !$0.exists })
   }
 
   private func openSearchShortcut(_ identifier: String) {
