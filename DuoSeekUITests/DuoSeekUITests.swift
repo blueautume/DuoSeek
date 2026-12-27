@@ -82,23 +82,44 @@ final class DuoSeekUITests: XCTestCase {
   }
 
   func testAtourBookingOffersThreeRoutesAndCancelKeepsSelectedHotel() {
-    openFixtureHotel()
+    let name = "嘉兴南湖世贸中心亚朵酒店"
+    openHotel(id: "330403", name: name)
     tapWhenHittable(element("bookHotel"))
     let miniProgram = app.buttons["微信小程序"]
     XCTAssertTrue(waitUntil(miniProgram) { $0.exists && $0.isHittable })
-    XCTAssertTrue(app.buttons["亚朵 App"].isHittable)
+    let atour = app.buttons["openAtourApp"]
+    XCTAssertTrue(atour.isHittable)
+    XCTAssertTrue(atour.label.contains("复制店名"))
     XCTAssertTrue(app.buttons["打开门店网页"].isHittable)
     attachScreenshot(named: "亚朵门店预订方式")
-    // A popover dismisses on an outside tap and omits the explicit cancel action.
-    let cancel = app.buttons["取消"]
-    if cancel.exists {
-      tapWhenHittable(cancel)
-    } else {
-      app.coordinate(withNormalizedOffset: CGVector(dx: 0.08, dy: 0.15)).tap()
-    }
+    app.coordinate(withNormalizedOffset: CGVector(dx: 0.08, dy: 0.15)).tap()
     XCTAssertTrue(waitUntil(miniProgram) { !$0.exists })
-    XCTAssertEqual(element("hotelPanelTitle").label, hotelName)
+    XCTAssertEqual(element("hotelPanelTitle").label, name)
     XCTAssertTrue(element("bookHotel").isHittable)
+  }
+
+  func testAtourBookingOptionsRemainReachableAtLargestTextSize() {
+    app.terminate()
+    app.launchArguments += [
+      "-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL",
+    ]
+    app.launch()
+    assertSearchControlsAreReachable()
+    openHotel(id: "330403", name: "嘉兴南湖世贸中心亚朵酒店")
+    let book = element("bookHotel")
+    scrollTo(book, in: app.scrollViews["hotelDetails"])
+    tapWhenHittable(book)
+    let options = app.scrollViews["bookingOptions"]
+    XCTAssertTrue(options.waitForExistence(timeout: 8))
+    for id in ["openAtourApp", "微信小程序", "打开门店网页"] {
+      let button = app.buttons[id]
+      scrollTo(button, in: options)
+      XCTAssertTrue(button.isHittable)
+    }
+    attachScreenshot(named: "大字预订方式")
+    tapWhenHittable(app.buttons["closeBookingOptions"])
+    XCTAssertTrue(waitUntil(options) { !$0.exists })
+    XCTAssertTrue(book.isHittable)
   }
 
   func testRepeatedZoomControlsRemainUsableAfterHotelSelection() {

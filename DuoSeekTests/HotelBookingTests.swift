@@ -17,23 +17,28 @@ final class HotelBookingTests: XCTestCase {
     return try XCTUnwrap(items?.first { $0.name == key }?.value)
   }
 
-  func testAtourAppAndWebsiteUseTheSameLhasaProperty() throws {
-    let target = try destination("5401012")
-    XCTAssertEqual(target.webURL.absoluteString, "https://mobile.yaduo.com/atour/hotel/detail?id=5401012")
-    let app = try XCTUnwrap(target.appURL)
-    XCTAssertEqual(app.scheme, "atourlife")
-    XCTAssertEqual(app.host, "page")
-    XCTAssertEqual(app.path, "/jumpToWhere")
-    let encoded = try query(app, "param")
-    XCTAssertEqual(app.query(percentEncoded: true), "param=\(encoded)")
-    let data = try XCTUnwrap(Data(base64Encoded: encoded))
-    let page = try XCTUnwrap(JSONSerialization.jsonObject(with: data) as? [String: Any])
-    XCTAssertEqual(page["page"] as? String, "hotelDetail")
-    XCTAssertNil(page["callId"])
-    let request = try XCTUnwrap(page["data"] as? [String: Any])
-    XCTAssertEqual(request["chainId"] as? Int, 5_401_012)
-    XCTAssertEqual(request["beginDate"] as? String, "2027-01-01")
-    XCTAssertEqual(request["endDate"] as? String, "2027-01-02")
+  func testAtourCopiesTheFullNameBeforeLaunchingWithoutPageOrParameters() async throws {
+    for (id, name) in [
+      ("330403", "嘉兴南湖世贸中心亚朵酒店"), ("510115", "成都太古里亚朵S酒店"),
+    ] {
+      let target = try destination(id)
+      var events: [String] = []
+      let opened = await target.open(.app, copyHotelName: { events.append($0) }) { url in
+        events.append(url.absoluteString)
+        return true
+      }
+      XCTAssertTrue(opened)
+      XCTAssertEqual(events, [name, "atourlife://"])
+
+      events.removeAll()
+      let fallback = await target.open(.app, copyHotelName: { events.append($0) }) { url in
+        events.append(url.absoluteString)
+        return url.scheme == "https"
+      }
+      XCTAssertTrue(fallback)
+      XCTAssertEqual(
+        events, [name, "atourlife://", "https://mobile.yaduo.com/atour/hotel/detail?id=\(id)"])
+    }
   }
 
   func testAtourWeChatLinkEncodesExactlyOneHotelQuery() throws {
@@ -66,30 +71,43 @@ final class HotelBookingTests: XCTestCase {
     XCTAssertEqual(try query(target.webURL, "checkOutDate"), "2027-01-02")
   }
 
-  func testOnlyTheSelectedAppIsTriedBeforeTheHotelWebsite() async throws {
+  func testWeChatHuazhuAndDirectWebsiteNeverCopyTheName() async throws {
+    let unexpectedCopy: (String) -> Void = { XCTFail("Unexpected copy of \($0)") }
     let choices: [(String, HotelBooking.Route)] = [
-      ("200003", .app), ("5401012", .weChat), ("ji:3130093", .app),
+      ("5401012", .weChat), ("ji:3130093", .app),
     ]
     for (id, route) in choices {
       let booking = try destination(id)
       let app = try XCTUnwrap(route == .weChat ? booking.weChatURL : booking.appURL)
       var calls: [URL] = []
-      let accepted = await booking.open(route) { calls.append($0); return true }
+      let accepted = await booking.open(route, copyHotelName: unexpectedCopy) { url in
+        calls.append(url)
+        return true
+      }
       XCTAssertTrue(accepted)
       XCTAssertEqual(calls, [app])
 
       calls.removeAll()
-      let fallback = await booking.open(route) { calls.append($0); return $0.scheme == "https" }
+      let fallback = await booking.open(route, copyHotelName: unexpectedCopy) { url in
+        calls.append(url)
+        return url.scheme == "https"
+      }
       XCTAssertTrue(fallback)
       XCTAssertEqual(calls, [app, booking.webURL])
 
       calls.removeAll()
-      let manual = await booking.open(.web) { calls.append($0); return true }
+      let manual = await booking.open(.web, copyHotelName: unexpectedCopy) { url in
+        calls.append(url)
+        return true
+      }
       XCTAssertTrue(manual)
       XCTAssertEqual(calls, [booking.webURL])
 
       calls.removeAll()
-      let failed = await booking.open(route) { calls.append($0); return false }
+      let failed = await booking.open(route, copyHotelName: unexpectedCopy) { url in
+        calls.append(url)
+        return false
+      }
       XCTAssertFalse(failed)
       XCTAssertEqual(calls, [app, booking.webURL])
     }

@@ -107,20 +107,11 @@ struct HotelBooking {
   let webURL: URL
   let appURL: URL?
   let weChatURL: URL?
-
-  private struct AtourHotelDetail: Encodable {
-    let page = "hotelDetail"
-    let data: Stay
-
-    struct Stay: Encodable {
-      let chainId: Int
-      let beginDate: String
-      let endDate: String
-    }
-  }
+  private let atourName: String?
 
   init(hotel: Hotel, now: Date = Date()) {
     let isJi = hotel.brand == .ji
+    atourName = isJi ? nil : hotel.name
     let home = isJi
       ? URL(string: "https://hrewards.huazhu.com/hotel")!
       : URL(string: "https://mobile.yaduo.com/atour/hotel")!
@@ -134,14 +125,14 @@ struct HotelBooking {
       return
     }
 
-    let formatter = ISO8601DateFormatter()
-    formatter.timeZone = TimeZone(identifier: "Asia/Shanghai")
-    formatter.formatOptions = [.withFullDate]
-    let start = formatter.string(from: now)
-    let end = formatter.string(from: now.addingTimeInterval(86_400))
     let detail = home.appending(path: "detail")
     if isJi {
       weChatURL = nil
+      let formatter = ISO8601DateFormatter()
+      formatter.timeZone = TimeZone(identifier: "Asia/Shanghai")
+      formatter.formatOptions = [.withFullDate]
+      let start = formatter.string(from: now)
+      let end = formatter.string(from: now.addingTimeInterval(86_400))
       // Hotel IDs in Huazhu links are strings, including any leading zeroes.
       webURL = detail.appending(queryItems: [
         URLQueryItem(name: "checkInDate", value: start),
@@ -162,24 +153,24 @@ struct HotelBooking {
         URLQueryItem(name: "path", value: "subpacks/NormalModule/HotelDetails/HotelDetails"),
         URLQueryItem(name: "query", value: "chainId=\(id)"),
       ])
-      // Atour's iPhone launcher encodes the page payload without the in-app bridge's callId.
-      let page = AtourHotelDetail(data: .init(chainId: number, beginDate: start, endDate: end))
-      // Match the launcher's literal Base64 padding. URLQueryItem would turn "=" into "%3D".
-      appURL = (try? JSONEncoder().encode(page)).flatMap { data in
-        URL(string: "atourlife://page/jumpToWhere?param=\(data.base64EncodedString())")
-      }
+      appURL = URL(string: "atourlife://")
     }
   }
 
   @MainActor
-  func open(_ route: Route, using openURL: (URL) async -> Bool) async -> Bool {
+  func open(
+    _ route: Route, copyHotelName: (String) -> Void, using openURL: (URL) async -> Bool
+  ) async -> Bool {
     let preferred: URL? = switch route {
     case .app: appURL
     case .weChat: weChatURL
     case .web: nil
     }
-    // iOS can tell us whether it handed off the URL, not what the other app displayed.
-    if let preferred, await openURL(preferred) { return true }
+    if let preferred {
+      // Copy while DuoSeek is still in the foreground so the name is ready to paste on arrival.
+      if route == .app, let atourName { copyHotelName(atourName) }
+      if await openURL(preferred) { return true }
+    }
     return await openURL(webURL)
   }
 }

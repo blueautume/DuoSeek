@@ -1,5 +1,6 @@
 import MapKit
 import SwiftUI
+import UniformTypeIdentifiers
 
 struct HotelDetailView: View {
   let hotel: Hotel
@@ -9,6 +10,7 @@ struct HotelDetailView: View {
   let onContentHeight: (CGFloat) -> Void
   @Environment(\.colorScheme) private var colorScheme
   @Environment(\.dynamicTypeSize) private var dynamicTypeSize
+  @Environment(\.verticalSizeClass) private var verticalSizeClass
   @State private var copied = false
   @State private var showBookingOptions = false
   @State private var bookingFailed = false
@@ -51,11 +53,14 @@ struct HotelDetailView: View {
         .tint(colorScheme == .dark ? Color.primary : hotel.brand.color)
         .accessibilityLabel(hotel.bookingLabel)
         .accessibilityIdentifier("bookHotel")
-        .confirmationDialog(hotel.name, isPresented: $showBookingOptions, titleVisibility: .visible) {
-          Button("微信小程序") { openBooking(.weChat) }
-          Button("亚朵 App") { openBooking(.app) }
-          Button("打开门店网页") { openBooking(.web) }
-          Button("取消", role: .cancel) {}
+        .popover(isPresented: $showBookingOptions) {
+          let expanded = dynamicTypeSize.isAccessibilitySize || verticalSizeClass == .compact
+          AtourBookingOptions(hotelName: hotel.name, expanded: expanded) { route in
+            showBookingOptions = false
+            openBooking(route)
+          }
+          .presentationCompactAdaptation(expanded ? .sheet : .popover)
+          .presentationBackground(Color(uiColor: .secondarySystemGroupedBackground))
         }
         .contextMenu {
           Button("打开门店网页", systemImage: "safari") { openBooking(.web) }
@@ -66,7 +71,7 @@ struct HotelDetailView: View {
       VStack(alignment: .leading, spacing: 12) {
         if let distance, let origin {
           Text("距\(origin.name)直线 \(distance)")
-            .font(.subheadline).foregroundStyle(.secondary)
+            .font(.subheadline).foregroundStyle(.primary.opacity(0.8))
         }
         HStack(spacing: 12) {
           Image(systemName: "mappin.and.ellipse")
@@ -97,17 +102,17 @@ struct HotelDetailView: View {
             }
             .accessibilityIdentifier("hotelPhone")
             if hotel.hasHistoricalPhone {
-              Text("历史号码，尚未复核。").font(.caption).foregroundStyle(.secondary)
+              Text("历史号码，尚未复核。").font(.caption).foregroundStyle(.primary.opacity(0.8))
             }
           }
         }
         Divider()
         if hotel.listingSource == "detail_only" {
           Text("采集时仅官网详情页可查，出发前请确认营业状态。")
-            .font(.caption).foregroundStyle(.secondary)
+            .font(.caption).foregroundStyle(.primary.opacity(0.8))
         }
         Text("目录更新于 \(store.snapshotDate(for: hotel)) · 营业及预订信息以官方为准")
-          .font(.caption).foregroundStyle(.secondary)
+          .font(.caption).foregroundStyle(.primary.opacity(0.8))
           .fixedSize(horizontal: false, vertical: true)
           .accessibilityIdentifier("hotelSnapshot")
       }
@@ -121,10 +126,88 @@ struct HotelDetailView: View {
   private func openBooking(_ route: HotelBooking.Route) {
     let destination = HotelBooking(hotel: hotel)
     Task { @MainActor in
-      bookingFailed = !(await destination.open(route) { url in
+      bookingFailed = !(await destination.open(route, copyHotelName: { name in
+        UIPasteboard.general.setItems(
+          [[UTType.utf8PlainText.identifier: name]], options: [.localOnly: true])
+        copied = false
+      }) { url in
         await UIApplication.shared.open(url)
       })
     }
+  }
+}
+
+private struct AtourBookingOptions: View {
+  let hotelName: String
+  let expanded: Bool
+  let select: (HotelBooking.Route) -> Void
+  @Environment(\.dismiss) private var dismiss
+  @Environment(\.dynamicTypeSize) private var dynamicTypeSize
+
+  var body: some View {
+    if expanded {
+      VStack(spacing: 0) {
+        MapCloseButton(id: "closeBookingOptions") { dismiss() }
+          .tint(.primary)
+          .frame(maxWidth: .infinity, alignment: .trailing)
+          .padding([.top, .horizontal], 16)
+        ScrollView { options }
+          .scrollBounceBehavior(.basedOnSize)
+          .accessibilityIdentifier("bookingOptions")
+      }
+      .frame(idealWidth: 440, idealHeight: 540)
+    } else {
+      ViewThatFits(in: .vertical) {
+        options.fixedSize(horizontal: false, vertical: true)
+        ScrollView { options }
+      }
+      .frame(idealWidth: 312)
+    }
+  }
+
+  private var options: some View {
+    VStack(alignment: .leading, spacing: 0) {
+      Text(hotelName)
+        .font(.headline).fixedSize(horizontal: false, vertical: true)
+        .accessibilityAddTraits(.isHeader)
+        .padding(.vertical, 16)
+      Divider()
+      Button {
+        select(.app)
+      } label: {
+        row("打开亚朵 App", icon: "doc.on.doc", hint: "自动复制店名，粘贴即可搜索")
+      }
+      .accessibilityIdentifier("openAtourApp")
+      Divider()
+      Button { select(.weChat) } label: {
+        row("微信小程序", icon: "message")
+      }
+      Divider()
+      Button { select(.web) } label: {
+        row("打开门店网页", icon: "safari")
+      }
+    }
+    .foregroundStyle(.primary)
+    .buttonStyle(.plain)
+    .padding(.horizontal, 20)
+    .padding(.vertical, 6)
+  }
+
+  private func row(_ title: String, icon: String, hint: String? = nil) -> some View {
+    HStack(spacing: 12) {
+      if !dynamicTypeSize.isAccessibilitySize {
+        Image(systemName: icon).frame(width: 24).accessibilityHidden(true)
+      }
+      VStack(alignment: .leading, spacing: 4) {
+        Text(title).font(.body.weight(.medium))
+        if let hint { Text(hint).font(.subheadline).foregroundStyle(.primary.opacity(0.8)) }
+      }
+      .fixedSize(horizontal: false, vertical: true)
+    }
+    .multilineTextAlignment(.leading)
+    .padding(.vertical, 12)
+    .frame(maxWidth: .infinity, minHeight: 52, alignment: .leading)
+    .contentShape(Rectangle())
   }
 }
 
@@ -551,7 +634,7 @@ private struct MapDetailPanel<Actions: View, Content: View>: View {
               Text(name).font(.title3.bold())
                 .fixedSize(horizontal: false, vertical: true)
                 .accessibilityIdentifier(titleID)
-              Text(subtitle).font(.subheadline).foregroundStyle(.secondary)
+              Text(subtitle).font(.subheadline).foregroundStyle(.primary.opacity(0.8))
             }
             actions()
           }
@@ -596,7 +679,7 @@ private struct MapPlaceHeader: View {
           .fixedSize(horizontal: false, vertical: true)
           .accessibilityIdentifier(showsFullTitle ? titleID : "\(titleID)Toolbar")
         if showsFullTitle {
-          Text(subtitle).font(.subheadline).foregroundStyle(.secondary).lineLimit(1)
+          Text(subtitle).font(.subheadline).foregroundStyle(.primary.opacity(0.8)).lineLimit(1)
         }
       }
       .frame(maxWidth: .infinity)
