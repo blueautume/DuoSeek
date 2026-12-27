@@ -68,7 +68,7 @@ struct ExploreView: View {
   @State private var searchTask: Task<Void, Never>?
   @State private var showingAbout = false
 
-  private var searchFieldHeight: CGFloat { max(50, searchLineHeight + 28) }
+  private var searchFieldHeight: CGFloat { max(MapPanelMetrics.controlSize, searchLineHeight + 28) }
   private var searchCompactHeight: CGFloat { max(92, searchFieldHeight + 42) }
   private var searchCompactDetent: PresentationDetent { .height(searchCompactHeight) }
 
@@ -249,6 +249,7 @@ struct ExploreView: View {
     Button(action: action) {
       Image(systemName: image).font(.system(size: 18, weight: .medium))
         .frame(width: 48, height: 46)
+        .contentShape(Rectangle())
     }
     .buttonStyle(.plain)
     .accessibilityLabel(label)

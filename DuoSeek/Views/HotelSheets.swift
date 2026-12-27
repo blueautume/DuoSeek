@@ -7,6 +7,7 @@ struct HotelDetailView: View {
   let origin: PlaceResult?
   let onClose: () -> Void
   let onContentHeight: (CGFloat) -> Void
+  @Environment(\.colorScheme) private var colorScheme
   @Environment(\.dynamicTypeSize) private var dynamicTypeSize
   @State private var copied = false
   @State private var showBookingOptions = false
@@ -24,16 +25,15 @@ struct HotelDetailView: View {
       name: hotel.name, subtitle: "\(hotel.brand.name) · \(hotel.city)",
       shareText: hotel.shareText, compactTitle: "酒店详情",
       headerID: "hotelPanelHeader", titleID: "hotelPanelTitle", contentID: "hotelDetails",
-      closeID: "closeHotelDetails", onClose: onClose, onContentHeight: onContentHeight
+      shareID: "shareHotel", closeID: "closeHotelDetails", onClose: onClose,
+      onContentHeight: onContentHeight
     ) {
-      let layout = dynamicTypeSize.isAccessibilitySize
-        ? AnyLayout(VStackLayout(spacing: 12)) : AnyLayout(HStackLayout(spacing: 12))
-      layout {
+      DetailActionsLayout(stack: dynamicTypeSize.isAccessibilitySize) {
         Button {
           openDirections(name: hotel.name, coordinate: hotel.coordinate)
         } label: {
           Label("导航", systemImage: "arrow.triangle.turn.up.right.diamond.fill")
-            .frame(maxWidth: .infinity, minHeight: 42)
+            .detailActionLabel()
         }
         .mapPrimaryButton()
         .accessibilityIdentifier("navigateToHotel")
@@ -45,11 +45,10 @@ struct HotelDetailView: View {
           }
         } label: {
           Label(hotel.brand == .ji ? "华住会预订" : "亚朵预订", systemImage: "bed.double.fill")
-            .frame(maxWidth: .infinity, minHeight: 42)
+            .detailActionLabel()
         }
         .mapSecondaryButton()
-        .buttonBorderShape(.roundedRectangle(radius: 20))
-        .tint(hotel.brand.color)
+        .tint(colorScheme == .dark ? Color.primary : hotel.brand.color)
         .accessibilityLabel(hotel.bookingLabel)
         .accessibilityIdentifier("bookHotel")
         .confirmationDialog(hotel.name, isPresented: $showBookingOptions, titleVisibility: .visible) {
@@ -63,7 +62,6 @@ struct HotelDetailView: View {
         }
         .accessibilityAction(named: "打开门店网页") { openBooking(.web) }
       }
-      .font(.headline)
     } content: {
       VStack(alignment: .leading, spacing: 12) {
         if let distance, let origin {
@@ -155,9 +153,26 @@ struct PlaceDetailView: View {
     MapDetailPanel(
       name: place.name, subtitle: place.category ?? "地点", shareText: place.shareText,
       compactTitle: "地点详情", headerID: "placePanelHeader", titleID: "placePanelTitle",
-      contentID: "placeDetails", closeID: "closePlaceDetails", onClose: onClose
+      contentID: "placeDetails", shareID: "sharePlace", closeID: "closePlaceDetails", onClose: onClose
     ) {
-      primaryActions
+      DetailActionsLayout(stack: dynamicTypeSize.isAccessibilitySize) {
+        Button(action: onNearby) {
+          Label("附近酒店", systemImage: "bed.double.fill")
+            .detailActionLabel()
+        }
+        .mapPrimaryButton()
+        .accessibilityIdentifier("nearbyAtour")
+
+        Button {
+          openDirections(name: place.name, coordinate: place.coordinate)
+        } label: {
+          Label("导航", systemImage: "arrow.triangle.turn.up.right.diamond.fill")
+            .detailActionLabel()
+        }
+        .mapSecondaryButton()
+        .accessibilityLabel("导航到\(place.name)")
+        .accessibilityIdentifier("navigateToPlace")
+      }
     } content: {
       Text("\(Int(radius / 1_000))公里内 \(nearbyCount) 家 · 按直线距离查看")
         .font(.subheadline).foregroundStyle(.secondary)
@@ -168,6 +183,7 @@ struct PlaceDetailView: View {
           Image(systemName: "chevron.up").font(.caption.weight(.semibold))
         }
         .font(.subheadline.weight(.medium))
+        .frame(minHeight: 44).contentShape(Rectangle())
       }
       .accessibilityIdentifier("expandDetails")
       Divider()
@@ -176,59 +192,55 @@ struct PlaceDetailView: View {
         Text("地址").font(.subheadline).foregroundStyle(.secondary)
         Text(place.address.isEmpty ? "该地点未提供详细地址" : place.address).textSelection(.enabled)
         if !place.address.isEmpty {
-          Button(copied ? "已复制地址" : "复制地址") {
+          Button {
             UIPasteboard.general.string = place.address
             copied = true
+          } label: {
+            Text(copied ? "已复制地址" : "复制地址")
+              .font(.subheadline).frame(minHeight: 44).contentShape(Rectangle())
           }
-          .font(.subheadline)
         }
       }
       Divider()
-      Link(destination: place.mapURL) { Label("在 Apple 地图中查看", systemImage: "map") }
-        .font(.subheadline)
-    }
-  }
-
-  @ViewBuilder private var primaryActions: some View {
-    if dynamicTypeSize.isAccessibilitySize {
-      VStack(spacing: 12) {
-        nearbyAction
-        navigationAction
-      }
-    } else {
-      HStack(spacing: 12) {
-        nearbyAction
-        navigationAction
+      Link(destination: place.mapURL) {
+        Label("在 Apple 地图中查看", systemImage: "map")
+          .font(.subheadline).frame(minHeight: 44).contentShape(Rectangle())
       }
     }
   }
+}
 
-  private var nearbyAction: some View {
-    Button(action: onNearby) {
-      Label("附近酒店", systemImage: "bed.double.fill")
-        .font(.headline).lineLimit(dynamicTypeSize.isAccessibilitySize ? nil : 1)
-        .fixedSize(horizontal: false, vertical: true)
-        .frame(maxWidth: .infinity, minHeight: 52)
-    }
-    .mapPrimaryButton()
-    .accessibilityIdentifier("nearbyAtour")
+/// Give each action half the row only when both labels fit at their preferred size.
+private struct DetailActionsLayout: Layout {
+  let stack: Bool
+  private let spacing: CGFloat = 12
+
+  func makeCache(subviews: Subviews) -> CGFloat {
+    subviews.map { $0.sizeThatFits(.unspecified).width }.max() ?? 0
   }
 
-  private var navigationAction: some View {
-    Button {
-      openDirections(name: place.name, coordinate: place.coordinate)
-    } label: {
-      if dynamicTypeSize.isAccessibilitySize {
-        Label("导航", systemImage: "arrow.triangle.turn.up.right.diamond.fill")
-          .font(.headline).frame(maxWidth: .infinity, minHeight: 52)
-      } else {
-        Image(systemName: "arrow.triangle.turn.up.right.diamond.fill")
-          .font(.system(size: 22)).frame(width: 54, height: 52)
-      }
+  func sizeThatFits(
+    proposal: ProposedViewSize, subviews: Subviews, cache widest: inout CGFloat
+  ) -> CGSize {
+    let preferred = stack ? widest : widest * 2 + spacing
+    let width = proposal.width.flatMap { $0.isFinite ? $0 : nil } ?? preferred
+    let vertical = stack || width < preferred
+    let cell = ProposedViewSize(width: vertical ? width : (width - spacing) / 2, height: nil)
+    let height = subviews.map { $0.sizeThatFits(cell).height }.max() ?? 0
+    return CGSize(width: width, height: vertical ? height * 2 + spacing : height)
+  }
+
+  func placeSubviews(
+    in bounds: CGRect, proposal: ProposedViewSize, subviews: Subviews, cache widest: inout CGFloat
+  ) {
+    let vertical = stack || bounds.width < widest * 2 + spacing
+    let width = vertical ? bounds.width : (bounds.width - spacing) / 2
+    let height = vertical ? max(0, (bounds.height - spacing) / 2) : bounds.height
+    for (index, view) in subviews.enumerated() {
+      let x = bounds.minX + (vertical ? 0 : CGFloat(index) * (width + spacing))
+      let y = bounds.minY + (vertical ? CGFloat(index) * (height + spacing) : 0)
+      view.place(at: CGPoint(x: x, y: y), proposal: ProposedViewSize(width: width, height: height))
     }
-    .mapSecondaryButton()
-    .accessibilityLabel("导航到\(place.name)")
-    .accessibilityIdentifier("navigateToPlace")
   }
 }
 
@@ -288,7 +300,7 @@ struct NearbyHotelsView: View {
           MapCloseButton(id: "closeNearbyHotels", action: onClose)
         }
       } else {
-        HStack(alignment: .center, spacing: 14) {
+        HStack(spacing: 12) {
           backButton
           title
           BrandFilterMenu(store: store)
@@ -304,9 +316,9 @@ struct NearbyHotelsView: View {
   private var backButton: some View {
     Button(action: onBack) {
       Image(systemName: "chevron.left").font(.system(size: 18, weight: .semibold))
-        .frame(width: 40, height: 40)
+        .mapPanelControl()
     }
-    .mapSecondaryButton()
+    .buttonStyle(.plain)
     .accessibilityLabel("返回地点详情")
     .accessibilityIdentifier("backToPlaceDetails")
   }
@@ -380,7 +392,7 @@ struct SavedHotelsView: View {
     let favorites = store.favorites
     let hotels: [Hotel] = favorites.isEmpty ? [] : store.filteredHotels.filter { favorites.contains($0.id) }
     VStack(spacing: 18) {
-      HStack(alignment: .top, spacing: 12) {
+      HStack(spacing: 12) {
         Text("收藏的酒店").font(.title2.bold()).lineLimit(2)
           .fixedSize(horizontal: false, vertical: true)
           .frame(maxWidth: .infinity, alignment: .leading)
@@ -476,6 +488,10 @@ private struct DetailHeight: PreferenceKey {
 }
 
 private extension View {
+  func detailActionLabel() -> some View {
+    font(.headline).frame(maxWidth: .infinity, minHeight: 42, maxHeight: .infinity)
+  }
+
   func measureDetailHeight(_ enabled: Bool) -> some View {
     background {
       if enabled {
@@ -495,6 +511,7 @@ private struct MapDetailPanel<Actions: View, Content: View>: View {
   let headerID: String
   let titleID: String
   let contentID: String
+  let shareID: String
   let closeID: String
   let onClose: () -> Void
   var onContentHeight: ((CGFloat) -> Void)? = nil
@@ -514,7 +531,7 @@ private struct MapDetailPanel<Actions: View, Content: View>: View {
         name: name, subtitle: subtitle, shareText: shareText,
         compactTitle: compactTitle, showsFullTitle: !scrollsActions,
         allowsLongTitle: measure,
-        headerID: headerID, titleID: titleID, closeID: closeID, onClose: onClose
+        headerID: headerID, titleID: titleID, shareID: shareID, closeID: closeID, onClose: onClose
       )
       .padding(.horizontal, 22).padding(.top, 25).padding(.bottom, 16)
       .measureDetailHeight(measure)
@@ -561,16 +578,17 @@ private struct MapPlaceHeader: View {
   let allowsLongTitle: Bool
   let headerID: String
   let titleID: String
+  let shareID: String
   let closeID: String
   let onClose: () -> Void
 
   var body: some View {
-    HStack(alignment: .top, spacing: 12) {
+    HStack(spacing: 12) {
       ShareLink(item: shareText) {
         Image(systemName: "square.and.arrow.up").font(.system(size: 20))
-          .frame(width: 42, height: 42)
+          .mapPanelControl()
       }
-      .mapSecondaryButton().accessibilityLabel("分享地点")
+      .buttonStyle(.plain).accessibilityLabel("分享地点").accessibilityIdentifier(shareID)
       VStack(spacing: 6) {
         Text(showsFullTitle ? name : compactTitle)
           .font(showsFullTitle ? .title3.weight(.bold) : .system(size: 17, weight: .semibold))
@@ -594,10 +612,10 @@ struct MapCloseButton: View {
   let action: () -> Void
   var body: some View {
     Button(action: action) {
-      Image(systemName: "xmark").font(.system(size: 17, weight: .semibold)).frame(
-        width: 42, height: 42)
+      Image(systemName: "xmark").font(.system(size: 17, weight: .semibold))
+        .mapPanelControl()
     }
-    .mapSecondaryButton().accessibilityLabel("关闭").accessibilityIdentifier(id)
+    .buttonStyle(.plain).accessibilityLabel("关闭").accessibilityIdentifier(id)
   }
 }
 
@@ -612,7 +630,19 @@ struct NativeMapSheetBackground: View {
   }
 }
 
+enum MapPanelMetrics {
+  static let controlSize: CGFloat = 50
+}
+
 extension View {
+  // Apply the material to the label so Menu, ShareLink and Button have the same outer size.
+  func mapPanelControl(diameter: CGFloat = MapPanelMetrics.controlSize) -> some View {
+    frame(width: diameter, height: diameter)
+      .foregroundStyle(.tint)
+      .mapGlass(cornerRadius: diameter / 2)
+      .contentShape(Circle())
+  }
+
   @ViewBuilder func mapGlass(cornerRadius: CGFloat) -> some View {
     if #available(iOS 26.0, *) {
       self.glassEffect(
@@ -634,9 +664,9 @@ extension View {
 
   @ViewBuilder func mapSecondaryButton() -> some View {
     if #available(iOS 26.0, *) {
-      self.buttonStyle(.glass).buttonBorderShape(.capsule)
+      self.buttonStyle(.glass).buttonBorderShape(.roundedRectangle(radius: 20))
     } else {
-      self.buttonStyle(.bordered).buttonBorderShape(.capsule)
+      self.buttonStyle(.bordered).buttonBorderShape(.roundedRectangle(radius: 20))
     }
   }
 }

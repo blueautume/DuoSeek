@@ -31,19 +31,23 @@ struct MapSearchPanel: View {
     HotelBrand.isHotelQuery(query)
   }
 
+  private var controlSize: CGFloat {
+    dynamicTypeSize.isAccessibilitySize ? MapPanelMetrics.controlSize : fieldHeight
+  }
+
   var body: some View {
     VStack(spacing: 0) {
       Group {
         if dynamicTypeSize.isAccessibilitySize {
           HStack {
-            BrandFilterMenu(store: store)
+            BrandFilterMenu(store: store, diameter: controlSize)
             Spacer()
             searchControls
           }
         } else {
           HStack(spacing: 12) {
             searchField
-            BrandFilterMenu(store: store)
+            BrandFilterMenu(store: store, diameter: controlSize)
             searchControls
           }
         }
@@ -151,6 +155,7 @@ struct MapSearchPanel: View {
         } label: {
           Image(systemName: "xmark.circle.fill").foregroundStyle(.secondary)
             .frame(width: 44, height: 44)
+            .contentShape(Rectangle())
         }
         .accessibilityLabel("清除搜索")
       }
@@ -161,27 +166,17 @@ struct MapSearchPanel: View {
   }
 
   @ViewBuilder private var searchControls: some View {
-    if focused {
+    if focused || (isExpanded && canCollapse) {
       Button {
-        focused = false
+        if focused { focused = false } else { onCollapse() }
       } label: {
-        Image(systemName: "keyboard.chevron.compact.down")
-          .font(.system(size: 18, weight: .medium)).frame(width: 44, height: 44)
+        Image(systemName: focused ? "keyboard.chevron.compact.down" : "chevron.down")
+          .font(.system(size: 18, weight: .semibold))
+          .mapPanelControl(diameter: controlSize)
       }
-      .mapSecondaryButton()
-      .accessibilityLabel("收起键盘")
-      .accessibilityIdentifier("dismissSearchKeyboard")
-    } else if isExpanded && canCollapse {
-      Button {
-        focused = false
-        onCollapse()
-      } label: {
-        Image(systemName: "chevron.down")
-          .font(.system(size: 18, weight: .medium)).frame(width: 44, height: 44)
-      }
-      .mapSecondaryButton()
-      .accessibilityLabel("收起搜索")
-      .accessibilityIdentifier("collapseSearch")
+      .buttonStyle(.plain)
+      .accessibilityLabel(focused ? "收起键盘" : "收起搜索")
+      .accessibilityIdentifier(focused ? "dismissSearchKeyboard" : "collapseSearch")
     }
   }
 
@@ -241,11 +236,12 @@ struct MapSearchPanel: View {
       Divider()
       Text("搜索目的地，查看附近的亚朵和全季酒店。")
         .font(.subheadline).foregroundStyle(.secondary)
-      Button("关于酒店目录") {
+      Button {
         focused = false
         onAbout()
+      } label: {
+        Text("关于酒店目录").font(.footnote).frame(minHeight: 44).contentShape(Rectangle())
       }
-      .font(.footnote)
       .accessibilityIdentifier("aboutDirectory")
     }
   }
@@ -257,6 +253,7 @@ struct MapSearchPanel: View {
 
 struct BrandFilterMenu: View {
   let store: HotelStore
+  var diameter = MapPanelMetrics.controlSize
   @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
   var body: some View {
@@ -289,9 +286,9 @@ struct BrandFilterMenu: View {
             .font(.system(size: 11, weight: .medium))
         }
       }
-      .frame(width: 52, height: 50)
-      .mapGlass(cornerRadius: 25)
+      .mapPanelControl(diameter: diameter)
     }
+    .buttonStyle(.plain)
     .menuActionDismissBehavior(.disabled)
     .accessibilityLabel("筛选酒店品牌")
     .accessibilityValue(
@@ -306,20 +303,23 @@ struct SearchResultLabel: View {
   let subtitle: String
   let symbol: String
   var color: Color = .blue
+  @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
   var body: some View {
     HStack(alignment: .center, spacing: 14) {
       Image(systemName: symbol).font(.system(size: 32)).foregroundStyle(color)
         .frame(width: 40).accessibilityHidden(true)
       VStack(alignment: .leading, spacing: 5) {
-        Text(title).font(.body.weight(.medium)).foregroundStyle(.primary).lineLimit(2)
+        Text(title).font(.body.weight(.medium)).foregroundStyle(.primary)
         if !subtitle.isEmpty {
-          Text(subtitle).font(.subheadline).foregroundStyle(.secondary).lineLimit(2)
+          Text(subtitle).font(.subheadline).foregroundStyle(.secondary)
         }
       }
+      .lineLimit(dynamicTypeSize.isAccessibilitySize ? nil : 2)
+      .fixedSize(horizontal: false, vertical: true)
       Spacer(minLength: 0)
     }
     .multilineTextAlignment(.leading).frame(maxWidth: .infinity, alignment: .leading)
-    .padding(.vertical, 3).contentShape(Rectangle())
+    .padding(.vertical, 3).frame(minHeight: 44).contentShape(Rectangle())
   }
 }

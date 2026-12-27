@@ -33,6 +33,22 @@ final class DuoSeekUITests: XCTestCase {
     attachScreenshot(named: "地图与低位搜索面板")
   }
 
+  func testSearchHeaderKeepsControlsAligned() {
+    tapWhenHittable(app.textFields["placeSearch"])
+    let dismiss = app.buttons["dismissSearchKeyboard"]
+    waitForStableFrame(dismiss)
+    assertAlignedButtons(["brandFilter", "dismissSearchKeyboard"])
+    tapWhenHittable(dismiss)
+
+    let collapse = app.buttons["collapseSearch"]
+    waitForStableFrame(collapse)
+    assertAlignedButtons(["brandFilter", "collapseSearch"])
+    attachScreenshot(named: "展开搜索按钮对齐")
+    tapWhenHittable(collapse)
+    XCTAssertTrue(waitUntil(app.scrollViews["placeSearchResults"]) { !$0.exists })
+    assertSearchControlsAreReachable()
+  }
+
   func testBrandMenuAcceptsMoreThanOneBrandAndCanReset() {
     selectMenuItem("亚朵 S")
     XCTAssertTrue(waitUntil(app.buttons["brandFilter"]) { ($0.value as? String) == "已选 1 个品牌" })
@@ -150,6 +166,7 @@ final class DuoSeekUITests: XCTestCase {
     ] {
       assertFullyVisible(control, inside: panel)
     }
+    assertAlignedButtons(["backToPlaceDetails", "brandFilter", "closeNearbyHotels"])
     let widestRadius = element("nearbyRadius").buttons["20公里"]
     tapWhenHittable(widestRadius)
     XCTAssertTrue(waitUntil(widestRadius) { $0.isSelected })
@@ -295,6 +312,7 @@ final class DuoSeekUITests: XCTestCase {
     ] {
       assertFullyVisible(control, inside: panel)
     }
+    assertAlignedButtons(["backToPlaceDetails", "brandFilter", "closeNearbyHotels"])
     attachScreenshot(named: "辅助功能最大文字附近列表全高回退")
 
     tapWhenHittable(app.buttons["backToPlaceDetails"])
@@ -353,6 +371,7 @@ final class DuoSeekUITests: XCTestCase {
         $0.exists && $0.isHittable && $0.frame.maxY <= keyboard.frame.minY + 1
       },
       "The entire keyboard-dismiss button must remain above the software keyboard")
+    assertAlignedButtons(["brandFilter", "dismissSearchKeyboard"])
     attachScreenshot(named: "辅助功能最大文字横屏键盘收起按钮固定可见")
 
     tapWhenHittable(dismissKeyboard)
@@ -390,6 +409,8 @@ final class DuoSeekUITests: XCTestCase {
     ] {
       assertFullyVisible(control, inside: panel)
     }
+    assertAlignedButtons(["shareHotel", "closeHotelDetails"])
+    assertAlignedButtons(["navigateToHotel", "bookHotel"], allowStack: true)
     XCTAssertEqual(element("bookHotel").label, bookingLabel)
     XCTAssertFalse(app.buttons["detailFavorite"].exists)
     XCTAssertFalse(app.buttons["expandDetails"].exists)
@@ -457,6 +478,8 @@ final class DuoSeekUITests: XCTestCase {
     ] {
       assertFullyVisible(control, inside: panel)
     }
+    assertAlignedButtons(["sharePlace", "closePlaceDetails"])
+    assertAlignedButtons(["nearbyAtour", "navigateToPlace"], allowStack: true)
   }
 
   private func assertSavedHeaderIsVisible(inside panel: XCUIElement) {
@@ -523,6 +546,23 @@ final class DuoSeekUITests: XCTestCase {
         return Date().timeIntervalSince(unchangedSince) >= 0.35
       },
       "Layout did not settle for \(element.identifier)")
+  }
+
+  private func assertAlignedButtons(
+    _ ids: [String], allowStack: Bool = false, file: StaticString = #filePath, line: UInt = #line
+  ) {
+    let frames = ids.map { element($0).frame }
+    guard let first = frames.first else { return }
+    for (id, frame) in zip(ids, frames) {
+      XCTAssertGreaterThanOrEqual(min(frame.width, frame.height), 44, id, file: file, line: line)
+      XCTAssertEqual(frame.width, first.width, accuracy: 1, id, file: file, line: line)
+      if allowStack && frame.minY >= first.maxY {
+        XCTAssertEqual(frame.midX, first.midX, accuracy: 1, id, file: file, line: line)
+      } else {
+        XCTAssertEqual(frame.height, first.height, accuracy: 1, id, file: file, line: line)
+        XCTAssertEqual(frame.midY, first.midY, accuracy: 1, id, file: file, line: line)
+      }
+    }
   }
 
   private func assertFullyVisible(
