@@ -81,6 +81,48 @@ final class DuoSeekUITests: XCTestCase {
     assertSearchControlsAreReachable()
   }
 
+  func testClosingHotelRestoresCompactSearchThenNearbyList() {
+    let id = "4114002"
+    let name = "商丘夏邑长寿阁汉唐文化街亚朵酒店"
+    let panel = element("mapPanelContent")
+    waitForStableFrame(panel)
+    let compactHeight = panel.frame.height
+    let close = app.buttons["closeHotelDetails"]
+
+    openHotel(id: id, name: name)
+    waitForStableFrame(panel)
+    XCTAssertGreaterThan(panel.frame.height, compactHeight)
+    assertFullyVisible(close, inside: panel)
+    tapWhenHittable(close)
+    XCTAssertTrue(waitUntil(close) { !$0.exists })
+    assertSearchControlsAreReachable()
+    waitForStableFrame(panel)
+    XCTAssertEqual(panel.frame.height, compactHeight, accuracy: 1)
+    XCTAssertFalse(app.scrollViews["placeSearchResults"].exists)
+    XCTAssertFalse(app.keyboards.firstMatch.exists)
+    XCTAssertEqual(app.textFields["placeSearch"].value as? String, name)
+
+    // The map is now centered on this hotel, so the nearby list needs no location permission.
+    openSearchShortcut("mapAreaAtour")
+    let radius = element("nearbyRadius").buttons["20公里"]
+    tapWhenHittable(radius)
+    XCTAssertTrue(waitUntil(radius) { $0.isSelected })
+    let row = app.scrollViews["nearbyHotelsList"].buttons["hotelRow_\(id)"]
+    assertFullyVisible(row, inside: panel)
+    waitForStableFrame(panel)
+    let nearbyHeight = panel.frame.height
+    tapWhenHittable(row)
+    XCTAssertTrue(waitUntil(element("hotelPanelTitle")) { $0.exists && $0.label == name })
+    tapWhenHittable(close)
+    XCTAssertTrue(waitUntil(close) { !$0.exists })
+    assertFullyVisible(row, inside: panel)
+    waitForStableFrame(panel)
+    XCTAssertEqual(panel.frame.height, nearbyHeight, accuracy: 1)
+    XCTAssertTrue(radius.isSelected)
+    tapWhenHittable(app.buttons["closeNearbyHotels"])
+    assertSearchControlsAreReachable()
+  }
+
   func testAtourBookingOffersThreeRoutesAndCancelKeepsSelectedHotel() {
     let name = "嘉兴南湖世贸中心亚朵酒店"
     openHotel(id: "330403", name: name)
@@ -229,9 +271,15 @@ final class DuoSeekUITests: XCTestCase {
     openSearchShortcut("mapAreaAtour")
     tapWhenHittable(app.buttons["backToPlaceDetails"])
     let panel = element("mapPanelContent")
+    waitForStableFrame(panel)
     let lowHeight = panel.frame.height
-    tapWhenHittable(app.buttons["expandDetails"])
-    XCTAssertTrue(waitUntil(panel) { $0.frame.height > lowHeight + 40 })
+    let expand = app.buttons["expandDetails"]
+    assertFullyVisible(expand, inside: panel)
+    tapWhenHittable(expand)
+    XCTAssertTrue(
+      waitUntil(panel) { $0.frame.height > lowHeight + 40 },
+      "Expected expansion from \(lowHeight), got \(panel.frame)")
+    waitForStableFrame(panel)
     let expandedTop = panel.frame.minY
 
     dragSheetToLowestDetent(from: element("placePanelHeader"))

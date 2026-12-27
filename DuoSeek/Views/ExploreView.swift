@@ -48,6 +48,7 @@ private struct MapPanelMeasurement {
 struct ExploreView: View {
   @Environment(\.verticalSizeClass) private var verticalSizeClass
   @Environment(\.dynamicTypeSize) private var dynamicTypeSize
+  @Environment(\.accessibilityReduceMotion) private var reduceMotion
   @ScaledMetric(relativeTo: .body) private var searchLineHeight: CGFloat = 22
   @State private var store = HotelStore()
   @State private var location = LocationService()
@@ -58,6 +59,8 @@ struct ExploreView: View {
   @State private var hotelReturnRoute = MapPanelRoute.search
   @State private var hotelReturnDetent = MapPanelDetent.compact
   @State private var detent = MapPanelDetent.compact
+  @State private var outgoingDetents: Set<PresentationDetent> = []
+  @State private var transitionID = 0
   @State private var viewportHeight: CGFloat = 0
   @State private var hotelHeight: CGFloat = 350
   @State private var panelMeasurement: MapPanelMeasurement?
@@ -107,7 +110,46 @@ struct ExploreView: View {
   }
 
   private var panelDetentSelection: Binding<PresentationDetent> {
-    Binding(get: { visibleDetent }, set: { detent = $0 })
+    Binding(get: { visibleDetent }, set: { value in
+      // A disappearing stop is only an animation endpoint, never a new selection.
+      if panelDetents.contains(value) { detent = value }
+    })
+  }
+
+  private var presentedDetents: Set<PresentationDetent> {
+    guard !requiresFullHeight, !outgoingDetents.isEmpty else { return panelDetents }
+    // Introducing a new, shorter minimum midway through a move can make
+    // UIKit start from that height instead of the currently visible sheet.
+    var stops = outgoingDetents.union([visibleDetent, .large])
+    // Retain the system threshold for interacting with the map behind the sheet.
+    if panelDetents.contains(.medium) { stops.insert(.medium) }
+    return stops
+  }
+
+  private var detailTransition: AnyTransition {
+    reduceMotion ? .opacity : .move(edge: .bottom).combined(with: .opacity)
+  }
+
+  // Keep the current stop installed until the native sheet finishes moving.
+  // A second selection or a measured hotel height can supersede the first move.
+  private func movePanel(
+    to destination: MapPanelRoute, at height: PresentationDetent, updateContent: () -> Void = {}
+  ) {
+    let start = visibleDetent
+    transitionID += 1
+    let id = transitionID
+    withAnimation(reduceMotion ? .easeOut(duration: 0.18) : .smooth, completionCriteria: .removed) {
+      // Changes that insert or remove a conditional panel belong in the same transaction.
+      updateContent()
+      route = destination
+      detent = height
+      if !outgoingDetents.isEmpty || !panelDetents.contains(start) {
+        outgoingDetents.insert(start)
+      }
+    } completion: {
+      guard transitionID == id else { return }
+      outgoingDetents.removeAll()
+    }
   }
 
   var body: some View {
@@ -154,41 +196,43 @@ struct ExploreView: View {
     }
     .onChange(of: radius) { _, _ in if route == .nearby { focusNearbyArea() } }
     .sheet(isPresented: $panelPresented) {
-      panelContent
-        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
-        .background {
-          GeometryReader { geometry in
-            Color.clear.onChange(of: geometry.size.height, initial: true) { _, height in
-              panelMeasurement = MapPanelMeasurement(
-                route: route, detent: visibleDetent, viewportHeight: viewportHeight, height: height)
-            }
+      ZStack(alignment: .top) {
+        panelContent
+      }
+      .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
+      .background {
+        GeometryReader { geometry in
+          Color.clear.onChange(of: geometry.size.height, initial: true) { _, height in
+            panelMeasurement = MapPanelMeasurement(
+              route: route, detent: visibleDetent, viewportHeight: viewportHeight, height: height)
           }
         }
-        .accessibilityElement(children: .contain)
-        .accessibilityIdentifier("mapPanelContent")
-        .presentationDetents(panelDetents, selection: panelDetentSelection)
-        .presentationBackground { NativeMapSheetBackground() }
-        .presentationCornerRadius(32)
-        .presentationDragIndicator(.visible)
-        .presentationContentInteraction(.resizes)
-        .presentationBackgroundInteraction(.enabled(upThrough: interactiveDetent))
-        .presentationCompactAdaptation(.none)
-        .interactiveDismissDisabled()
-        .sheet(isPresented: $showingAbout) { AboutView(store: store) }
-        .alert(
-          "当前位置",
-          isPresented: Binding(
-            get: { location.message != nil },
-            set: { if !$0 { location.message = nil } }
-          )
-        ) {
-          Button("知道了", role: .cancel) { location.message = nil }
-          if let url = URL(string: UIApplication.openSettingsURLString) {
-            Link("打开设置", destination: url)
-          }
-        } message: {
-          Text(location.message ?? "")
+      }
+      .accessibilityElement(children: .contain)
+      .accessibilityIdentifier("mapPanelContent")
+      .presentationDetents(presentedDetents, selection: panelDetentSelection)
+      .presentationBackground { NativeMapSheetBackground() }
+      .presentationCornerRadius(32)
+      .presentationDragIndicator(.visible)
+      .presentationContentInteraction(.resizes)
+      .presentationBackgroundInteraction(.enabled(upThrough: interactiveDetent))
+      .presentationCompactAdaptation(.none)
+      .interactiveDismissDisabled()
+      .sheet(isPresented: $showingAbout) { AboutView(store: store) }
+      .alert(
+        "当前位置",
+        isPresented: Binding(
+          get: { location.message != nil },
+          set: { if !$0 { location.message = nil } }
+        )
+      ) {
+        Button("知道了", role: .cancel) { location.message = nil }
+        if let url = URL(string: UIApplication.openSettingsURLString) {
+          Link("打开设置", destination: url)
         }
+      } message: {
+        Text(location.message ?? "")
+      }
     }
   }
 
@@ -199,27 +243,26 @@ struct ExploreView: View {
         query: $query, search: search, store: store, recentPlaces: recentPlaces,
         isExpanded: visibleDetent != searchCompactDetent,
         fieldHeight: searchFieldHeight, canCollapse: !requiresFullHeight,
-        onExpand: { detent = .large }, onCollapse: { detent = searchCompactDetent },
+        onExpand: { movePanel(to: .search, at: .large) },
+        onCollapse: { movePanel(to: .search, at: searchCompactDetent) },
         onSearch: submitSearch, onSelectPlace: selectPlace, onSuggestion: resolve,
         onSelectHotel: selectHotel, onMapArea: showMapAreaHotels,
-        onFavorites: {
-          route = .favorites
-          detent = .medium
-        },
+        onFavorites: { movePanel(to: .favorites, at: .medium) },
         onAbout: { showingAbout = true }
       )
+      .transition(.opacity)
     case .place:
       if let place = selectedPlace {
         PlaceDetailView(
           place: place,
           nearbyCount: store.nearbyHotels(to: place.coordinate, radius: radius).count,
-          radius: radius, onClose: closePlace, onExpand: { detent = .large },
+          radius: radius, onClose: closePlace, onExpand: { movePanel(to: .place, at: .large) },
           onNearby: {
-            route = .nearby
-            detent = .medium
+            movePanel(to: .nearby, at: .medium)
             focusNearbyArea()
           }
         )
+        .transition(detailTransition)
       }
     case .nearby:
       if let place = selectedPlace {
@@ -228,19 +271,25 @@ struct ExploreView: View {
           isCompact: visibleDetent == MapPanelDetent.nearby,
           onBack: reopenPlace, onClose: closePlace, onSelectHotel: selectHotel
         )
+        .transition(detailTransition)
       }
     case .favorites:
       SavedHotelsView(store: store, onClose: closePlace, onSelectHotel: selectHotel)
+        .transition(detailTransition)
     case .hotel(let hotel):
       HotelDetailView(
         hotel: hotel, store: store, origin: selectedPlace,
         onClose: closeHotel, onContentHeight: { height in
           guard route == .hotel(hotel), !requiresFullHeight,
             height.isFinite, height > 0, abs(height - hotelHeight) >= 1 else { return }
-          hotelHeight = height
+          movePanel(to: .hotel(hotel), at: detent == .large ? .large : .height(height)) {
+            hotelHeight = height
+          }
         }
       )
       .id(hotel.id)
+      .transition(detailTransition)
+      .zIndex(1)
     }
   }
 
@@ -282,7 +331,7 @@ struct ExploreView: View {
   }
 
   private func submitSearch() {
-    detent = .large
+    movePanel(to: .search, at: .large)
     searchTask?.cancel()
     search.updateQuery(query, region: store.region)
     searchTask = Task { await search.search(region: store.region) }
@@ -299,13 +348,13 @@ struct ExploreView: View {
   }
 
   private func selectPlace(_ place: PlaceResult) {
-    selectedPlace = place
     store.selectedHotelID = nil
-    recentPlaces.removeAll { $0.id == place.id }
-    recentPlaces.insert(place, at: 0)
-    recentPlaces = Array(recentPlaces.prefix(6))
-    route = .place
-    detent = MapPanelDetent.detail
+    movePanel(to: .place, at: MapPanelDetent.detail) {
+      selectedPlace = place
+      recentPlaces.removeAll { $0.id == place.id }
+      recentPlaces.insert(place, at: 0)
+      recentPlaces = Array(recentPlaces.prefix(6))
+    }
     command = MapCommand(action: .center(place.coordinate, span: 0.045))
   }
 
@@ -318,34 +367,31 @@ struct ExploreView: View {
     searchTask?.cancel()
     store.selectedHotelID = hotel.id
     // Frame the destination before the sheet has its first measured height.
-    hotelHeight = 325 + (hotel.phone == nil ? 0 : 64) + (selectedPlace == nil ? 0 : 32)
-    route = .hotel(hotel)
-    detent = .height(hotelHeight)
+    let estimate: CGFloat = 325 + (hotel.phone == nil ? 0 : 64) + (selectedPlace == nil ? 0 : 32)
+    movePanel(to: .hotel(hotel), at: .height(estimate)) { hotelHeight = estimate }
     command = MapCommand(action: .center(hotel.coordinate, span: 0.025))
   }
 
   private func reopenPlace() {
     guard selectedPlace != nil else { return }
     store.selectedHotelID = nil
-    route = .place
-    detent = MapPanelDetent.detail
+    movePanel(to: .place, at: MapPanelDetent.detail)
   }
 
   private func closePlace() {
-    selectedPlace = nil
     store.selectedHotelID = nil
-    query = ""
-    search.clear()
-    route = .search
-    detent = searchCompactDetent
+    movePanel(to: .search, at: searchCompactDetent) {
+      selectedPlace = nil
+      query = ""
+      search.clear()
+    }
   }
 
   private func closeHotel() {
     store.selectedHotelID = nil
-    route = hotelReturnRoute
-    detent = hotelReturnDetent
-    if route == .nearby || route == .favorites {
-      if route == .nearby { focusNearbyArea() }
+    movePanel(to: hotelReturnRoute, at: hotelReturnDetent)
+    if route == .nearby {
+      focusNearbyArea()
     } else if route == .place {
       if let place = selectedPlace {
         command = MapCommand(action: .center(place.coordinate, span: 0.045))
@@ -354,17 +400,17 @@ struct ExploreView: View {
   }
 
   private func showMapAreaHotels() {
-    if selectedPlace == nil {
-      let coordinate = location.location?.coordinate ?? store.region.center
-      selectedPlace = PlaceResult(
-        id: "map-area", name: location.location == nil ? "地图中心" : "我的位置",
-        address: "以此位置为起点查找周围酒店", latitude: coordinate.latitude,
-        longitude: coordinate.longitude, category: "地图位置"
-      )
-    }
     store.selectedHotelID = nil
-    route = .nearby
-    detent = .medium
+    movePanel(to: .nearby, at: .medium) {
+      if selectedPlace == nil {
+        let coordinate = location.location?.coordinate ?? store.region.center
+        selectedPlace = PlaceResult(
+          id: "map-area", name: location.location == nil ? "地图中心" : "我的位置",
+          address: "以此位置为起点查找周围酒店", latitude: coordinate.latitude,
+          longitude: coordinate.longitude, category: "地图位置"
+        )
+      }
+    }
     focusNearbyArea()
   }
 
