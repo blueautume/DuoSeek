@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "211000",
+    "cityName": "辽阳",
+    "parentCity": "",
+    "provinceName": "辽宁省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "辽阳"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9018542",
+      "hotelName": "全季辽阳新运大街酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "211000",
+      "cityName": "辽阳",
+      "province": "",
+      "hotelCityArea": "白塔区",
+      "hotelAddress": "白塔区熊家街01号（近二院转盘）(白塔区第二人民医院西侧，锦州银行正对面。)",
+      "hotelAddressShort": "白塔区熊家街01号（近二院转盘）",
+      "lat": 41.267673,
+      "lon": 123.169421,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "May 17, 2023 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:37:35+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:37:41+08:00"
+}

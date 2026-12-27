@@ -1,0 +1,26 @@
+{
+  "hotelId": "9007546",
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "success": true,
+  "hotel": {
+    "hotelId": "9007546",
+    "hotelStyle": 2,
+    "hotelName": "全季日照东夷小镇万平口景区酒店",
+    "cityId": "371100",
+    "cityName": "日照",
+    "hotelAddress": "山东省日照山海天旅游度假区太公岛二路与海天一路交汇处东南角(山东省日照山海天旅游度假区太公岛二路与海天一路交汇处东南角)",
+    "hotelNation": "CN",
+    "lat": 35.4469,
+    "lon": 119.574,
+    "phones": [
+      "0633-6111112"
+    ],
+    "isOpening": true,
+    "isOpenResv": true,
+    "isOverBooked": false
+  },
+  "updatedAt": "2026-12-27T18:02:50+08:00"
+}

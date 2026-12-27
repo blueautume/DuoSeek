@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "420300",
+    "cityName": "十堰",
+    "parentCity": "",
+    "provinceName": "湖北省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "十堰"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9009686",
+      "hotelName": "全季十堰上海路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "420300",
+      "cityName": "十堰",
+      "province": "",
+      "hotelCityArea": "茅箭区",
+      "hotelAddress": "上海路99号(上海名都2号楼)",
+      "hotelAddressShort": "上海路99号",
+      "lat": 32.6174,
+      "lon": 110.792,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Aug 13, 2021 12:00:00 AM"
+    },
+    {
+      "hotelId": "9029939",
+      "hotelName": "全季十堰市政府环球港酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "420300",
+      "cityName": "十堰",
+      "province": "",
+      "hotelCityArea": "茅箭区",
+      "hotelAddress": "十堰市北京北路环球港2号楼(十堰市环球港商场2号楼，星巴克附近)",
+      "hotelAddressShort": "十堰市北京北路环球港2号楼",
+      "lat": 32.637104,
+      "lon": 110.79824,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 29, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "4421991",
+      "hotelName": "全季十堰房县步行街酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "420300",
+      "cityName": "十堰",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "人和路商业街1号楼(房县汽车站正对面)",
+      "hotelAddressShort": "人和路商业街1号楼",
+      "lat": 32.054322,
+      "lon": 110.744608,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Aug 10, 2018 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:45:49+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:45:56+08:00"
+}

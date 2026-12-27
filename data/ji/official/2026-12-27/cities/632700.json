@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "632700",
+    "cityName": "玉树藏族自治州",
+    "parentCity": "",
+    "provinceName": "青海省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "玉树藏族自治州"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9027092",
+      "hotelName": "全季玉树结古大道酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "632700",
+      "cityName": "玉树藏族自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "西杭街道结古大道33号全季酒店(青海省玉树藏族自治州玉树市西杭结古大道33号)",
+      "hotelAddressShort": "西杭街道结古大道33号全季酒店",
+      "lat": 32.98984,
+      "lon": 97.008175,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Feb 28, 2025 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:55:11+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:55:17+08:00"
+}

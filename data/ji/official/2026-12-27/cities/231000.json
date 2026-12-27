@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "231000",
+    "cityName": "牡丹江",
+    "parentCity": "",
+    "provinceName": "黑龙江省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "牡丹江"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9033555",
+      "hotelName": "全季牡丹江市政府会展中心酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "231000",
+      "cityName": "牡丹江",
+      "province": "",
+      "hotelCityArea": "东安区",
+      "hotelAddress": "镜泊湖路与乜河街路口1层、6-9层(镜泊湖路与乜河街交汇处)",
+      "hotelAddressShort": "镜泊湖路与乜河街路口1层、6-9层",
+      "lat": 44.556963,
+      "lon": 129.632341,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jun 14, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "1570061",
+      "hotelName": "全季牡丹江火车站步行街酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "231000",
+      "cityName": "牡丹江",
+      "province": "",
+      "hotelCityArea": "东安区",
+      "hotelAddress": "牡丹江市东安区长安街永安路22号（长安街与永安路交叉口）(原京江保利酒店，酒店位于长安街和永安路交叉口南走50米。)",
+      "hotelAddressShort": "牡丹江市东安区长安街永安路22号（长安街与永安路交叉口）",
+      "lat": 44.5789,
+      "lon": 129.621,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Dec 15, 2018 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:40:21+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:40:27+08:00"
+}

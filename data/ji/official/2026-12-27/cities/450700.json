@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "450700",
+    "cityName": "钦州",
+    "parentCity": "",
+    "provinceName": "广西壮族自治区",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "钦州"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9013277",
+      "hotelName": "全季钦州市行政中心酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "450700",
+      "cityName": "钦州",
+      "province": "",
+      "hotelCityArea": "钦北区",
+      "hotelAddress": "钦州市钦北区北环西路51号(钦州市钦北区北环西路51号)",
+      "hotelAddressShort": "钦州市钦北区北环西路51号",
+      "lat": 21.986757,
+      "lon": 108.639958,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Aug 18, 2022 12:00:00 AM"
+    },
+    {
+      "hotelId": "9033163",
+      "hotelName": "全季钦州长融世贸广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "450700",
+      "cityName": "钦州",
+      "province": "",
+      "hotelCityArea": "钦南区",
+      "hotelAddress": "扬帆北大道9号国贸城市花园9号楼（一层部分、四至七层）(距钦州东站4.7公里)",
+      "hotelAddressShort": "扬帆北大道9号国贸城市花园9号楼（一层部分、四至七层）",
+      "lat": 21.958065,
+      "lon": 108.644469,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 8, 2025 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:42:56+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:43:02+08:00"
+}

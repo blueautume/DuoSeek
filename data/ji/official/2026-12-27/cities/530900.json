@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "530900",
+    "cityName": "临沧",
+    "parentCity": "",
+    "provinceName": "云南省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "临沧"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9023386",
+      "hotelName": "全季临沧市政府广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "530900",
+      "cityName": "临沧",
+      "province": "",
+      "hotelCityArea": "临翔区",
+      "hotelAddress": "章嘎社区世纪路565号1层、4-9层(临沧市人民政府东北750米)",
+      "hotelAddressShort": "章嘎社区世纪路565号1层、4-9层",
+      "lat": 23.88587,
+      "lon": 100.090642,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Feb 9, 2025 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:37:52+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:37:58+08:00"
+}

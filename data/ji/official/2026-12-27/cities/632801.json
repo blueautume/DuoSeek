@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "632801",
+    "cityName": "格尔木",
+    "parentCity": "海西蒙古族藏族自治州",
+    "provinceName": "青海省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "格尔木(海西蒙古族藏族自治州)"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "8160993",
+      "hotelName": "全季格尔木昆仑路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "632800",
+      "cityName": "海西蒙古族藏族自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "青海省海西蒙古族藏族自治州格尔木市昆仑中路46号(青海省海西州格尔木市昆仑中路46号)",
+      "hotelAddressShort": "青海省海西蒙古族藏族自治州格尔木市昆仑中路46号",
+      "lat": 36.4045,
+      "lon": 94.903,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 23, 2020 12:00:00 AM"
+    },
+    {
+      "hotelId": "9030004",
+      "hotelName": "全季格尔木中山路世邦城市广场富氧酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "632800",
+      "cityName": "海西蒙古族藏族自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "中山路46号1-6层(酒店位于中山路46号中山路小学斜对面、位于格尔木火车站2.3公里、位于格尔木机场9\n.7公里。)",
+      "hotelAddressShort": "中山路46号1-6层",
+      "lat": 36.396009,
+      "lon": 94.895232,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jun 30, 2026 12:00:00 AM"
+    },
+    {
+      "hotelId": "9034067",
+      "hotelName": "全季格尔木江源路火车站美食街酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "632800",
+      "cityName": "海西蒙古族藏族自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "江源路24号(格尔木市人保大厦对面)",
+      "hotelAddressShort": "江源路24号",
+      "lat": 36.39209,
+      "lon": 94.908956,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Aug 10, 2025 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T18:00:52+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T18:00:58+08:00"
+}

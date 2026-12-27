@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "451000",
+    "cityName": "百色",
+    "parentCity": "",
+    "provinceName": "广西壮族自治区",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "百色"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9037479",
+      "hotelName": "全季百色靖西锦绣古镇古龙路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "451000",
+      "cityName": "百色",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "古龙路长丰国际大酒店副楼2号(下高速路出口往前行驶大约5分钟往左边长丰商业中心，距锦绣古镇有1.5公里)",
+      "hotelAddressShort": "古龙路长丰国际大酒店副楼2号",
+      "lat": 23.10863,
+      "lon": 106.439245,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 23, 2026 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:21:36+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:21:42+08:00"
+}

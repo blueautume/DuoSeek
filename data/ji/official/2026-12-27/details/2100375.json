@@ -1,0 +1,26 @@
+{
+  "hotelId": "2100375",
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "success": true,
+  "hotel": {
+    "hotelId": "2100375",
+    "hotelStyle": 2,
+    "hotelName": "全季南京中央门建宁路酒店",
+    "cityId": "320100",
+    "cityName": "南京",
+    "hotelAddress": "建宁路61号（距金川科技园200米）(江苏省南京市鼓楼区建宁路61号)",
+    "hotelNation": "CN",
+    "lat": 32.0924,
+    "lon": 118.77,
+    "phones": [
+      "18963618557"
+    ],
+    "isOpening": true,
+    "isOpenResv": true,
+    "isOverBooked": false
+  },
+  "updatedAt": "2026-12-27T18:01:48+08:00"
+}

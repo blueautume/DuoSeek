@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "431100",
+    "cityName": "永州",
+    "parentCity": "",
+    "provinceName": "湖南省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "永州"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9019163",
+      "hotelName": "全季永州冷水滩区政府广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "431100",
+      "cityName": "永州",
+      "province": "",
+      "hotelCityArea": "冷水滩区",
+      "hotelAddress": "湖南省永州市冷水滩区梧桐路777号(永州市冷水滩区梧桐路777号，愿景国际对面)",
+      "hotelAddressShort": "湖南省永州市冷水滩区梧桐路777号",
+      "lat": 26.46,
+      "lon": 111.594,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": true,
+      "businessDate": "Aug 30, 2023 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:54:34+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:54:40+08:00"
+}

@@ -1,0 +1,26 @@
+{
+  "hotelId": "9026287",
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "success": true,
+  "hotel": {
+    "hotelId": "9026287",
+    "hotelStyle": 2,
+    "hotelName": "全季广州三元里中医药大学酒店",
+    "cityId": "440100",
+    "cityName": "广州",
+    "hotelAddress": "机场路18号（近广州中医药大学第一附属医院）(近广州中医药大学第一附属医院)",
+    "hotelNation": "CN",
+    "lat": 23.159828,
+    "lon": 113.264006,
+    "phones": [
+      "020-83399288"
+    ],
+    "isOpening": true,
+    "isOpenResv": true,
+    "isOverBooked": false
+  },
+  "updatedAt": "2026-12-27T18:01:17+08:00"
+}

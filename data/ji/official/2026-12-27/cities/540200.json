@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "540200",
+    "cityName": "日喀则",
+    "parentCity": "",
+    "provinceName": "西藏自治区",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "日喀则"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "8570111",
+      "hotelName": "全季日喀则青岛路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "540200",
+      "cityName": "日喀则",
+      "province": "",
+      "hotelCityArea": "桑珠孜区",
+      "hotelAddress": "西藏日喀则市桑珠孜区青岛路16号(全季日喀则青岛路店位于日喀则市青岛路16号)",
+      "hotelAddressShort": "西藏日喀则市桑珠孜区青岛路16号",
+      "lat": 29.2699,
+      "lon": 88.8902,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 17, 2018 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:43:52+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:43:58+08:00"
+}

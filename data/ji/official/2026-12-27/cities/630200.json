@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "630200",
+    "cityName": "海东",
+    "parentCity": "",
+    "provinceName": "青海省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "海东"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9019595",
+      "hotelName": "全季海东乐都滨河南路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "630200",
+      "cityName": "海东",
+      "province": "",
+      "hotelCityArea": "乐都区",
+      "hotelAddress": "青海省海东市乐都区岗沟街道滨河南路71号(青海省海东市乐都区岗沟街道滨河南路71号（锦绣水居旁边）)",
+      "hotelAddressShort": "青海省海东市乐都区岗沟街道滨河南路71号",
+      "lat": 36.480689,
+      "lon": 102.376117,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "May 16, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:30:23+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:30:31+08:00"
+}

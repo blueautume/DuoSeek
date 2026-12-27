@@ -1,0 +1,110 @@
+{
+  "city": {
+    "cityId": "445100",
+    "cityName": "潮州",
+    "parentCity": "",
+    "provinceName": "广东省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "潮州"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9036909",
+      "hotelName": "全季潮州古城牌坊街酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "445100",
+      "cityName": "潮州",
+      "province": "",
+      "hotelCityArea": "湘桥区",
+      "hotelAddress": "环城北路北门市场沿街16号(北门市场楼上)",
+      "hotelAddressShort": "环城北路北门市场沿街16号",
+      "lat": 23.674095,
+      "lon": 116.648507,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Mar 1, 2026 12:00:00 AM"
+    },
+    {
+      "hotelId": "9022632",
+      "hotelName": "全季潮州古城人民广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "445100",
+      "cityName": "潮州",
+      "province": "",
+      "hotelCityArea": "湘桥区",
+      "hotelAddress": "广东省潮州市绿茵路1号全季酒店(中国人保大厦正对面)",
+      "hotelAddressShort": "广东省潮州市绿茵路1号全季酒店",
+      "lat": 23.655412,
+      "lon": 116.631097,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Feb 9, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9022016",
+      "hotelName": "全季潮州韩江江景酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "445100",
+      "cityName": "潮州",
+      "province": "",
+      "hotelCityArea": "湘桥区",
+      "hotelAddress": "广东省潮州市湘桥区宝塔路东一城商业中心(潮州市湘桥区宝塔路东一城商业中心全季酒店)",
+      "hotelAddressShort": "广东省潮州市湘桥区宝塔路东一城商业中心",
+      "lat": 23.6436,
+      "lon": 116.66,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jun 15, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9035462",
+      "hotelName": "全季潮州古城绿榕北路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "445100",
+      "cityName": "潮州",
+      "province": "",
+      "hotelCityArea": "湘桥区",
+      "hotelAddress": "绿榕北路740号(腾瑞星河城对面)",
+      "hotelAddressShort": "绿榕北路740号",
+      "lat": 23.670989,
+      "lon": 116.619599,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 26, 2026 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 4,
+      "returnedRows": 4
+    }
+  ],
+  "success": true,
+  "reportedTotal": 4,
+  "startedAt": "2026-12-27T17:25:06+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:25:12+08:00"
+}

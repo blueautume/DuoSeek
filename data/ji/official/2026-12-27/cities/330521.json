@@ -1,0 +1,110 @@
+{
+  "city": {
+    "cityId": "330521",
+    "cityName": "德清县",
+    "parentCity": "湖州",
+    "provinceName": "浙江省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "德清县(湖州)"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9027457",
+      "hotelName": "全季德清莫干山酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "330500",
+      "cityName": "湖州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "浙江省湖州市德清县武康街道沈长圩街180号一层106号第9-13层(浙江省湖州市德清县武康街道沈长圩街180号一层106号第9-13层)",
+      "hotelAddressShort": "浙江省湖州市德清县武康街道沈长圩街180号一层106号第9-13层",
+      "lat": 30.542371,
+      "lon": 119.992126,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Aug 1, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "3132992",
+      "hotelName": "全季德清余英坊酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "330500",
+      "cityName": "湖州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "浙江省湖州市德清县武康街道余英坊74幢德清县政府斜对面图书馆旁(曲园北路与千秋街交叉口)",
+      "hotelAddressShort": "浙江省湖州市德清县武康街道余英坊74幢德清县政府斜对面图书馆旁",
+      "lat": 30.540533,
+      "lon": 119.974226,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jun 8, 2017 12:00:00 AM"
+    },
+    {
+      "hotelId": "8916365",
+      "hotelName": "全季德清乾元酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "330500",
+      "cityName": "湖州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "环城北路107号(浙江省湖州市德清县乾元镇县委党校门口)",
+      "hotelAddressShort": "环城北路107号",
+      "lat": 30.552449,
+      "lon": 120.089929,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Mar 10, 2020 12:00:00 AM"
+    },
+    {
+      "hotelId": "9029440",
+      "hotelName": "全季湖州德清雷甸酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "330500",
+      "cityName": "湖州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "浙江省湖州市雷甸镇白云北路317号一层大厅、4-7层(鑫永涛超市往南20米处)",
+      "hotelAddressShort": "浙江省湖州市雷甸镇白云北路317号一层大厅、4-7层",
+      "lat": 30.514438,
+      "lon": 120.142072,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jun 7, 2025 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 4,
+      "returnedRows": 4
+    }
+  ],
+  "success": true,
+  "reportedTotal": 4,
+  "startedAt": "2026-12-27T17:59:01+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:59:07+08:00"
+}

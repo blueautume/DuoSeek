@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "532801",
+    "cityName": "景洪",
+    "parentCity": "西双版纳傣族自治州",
+    "provinceName": "云南省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "景洪(西双版纳傣族自治州)"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9022802",
+      "hotelName": "全季西双版纳热带花卉园酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "532800",
+      "cityName": "西双版纳傣族自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "宣慰大道107号(景洪市宣慰大道107号)",
+      "hotelAddressShort": "宣慰大道107号",
+      "lat": 22.002639,
+      "lon": 100.782461,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 31, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9032528",
+      "hotelName": "全季西双版纳景洪泼水广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "532800",
+      "cityName": "西双版纳傣族自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "勐龙路6号1-13层(云南省西双版纳景洪市勐龙路6号)",
+      "hotelAddressShort": "勐龙路6号1-13层",
+      "lat": 22.000748,
+      "lon": 100.800867,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Dec 31, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9021910",
+      "hotelName": "全季西双版纳告庄星光夜市酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "532800",
+      "cityName": "西双版纳傣族自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "告庄西双景孔雀城3单元对面（全季酒店）(孔雀城A1三单元对面)",
+      "hotelAddressShort": "告庄西双景孔雀城3单元对面（全季酒店）",
+      "lat": 22.0103,
+      "lon": 100.813,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 28, 2023 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:58:50+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:58:54+08:00"
+}

@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "411700",
+    "cityName": "驻马店",
+    "parentCity": "",
+    "provinceName": "河南省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "驻马店"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9034309",
+      "hotelName": "全季驻马店中骏世界城酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "411700",
+      "cityName": "驻马店",
+      "province": "",
+      "hotelCityArea": "驿城区",
+      "hotelAddress": "驻马店市农业路与东祥路交叉口东北角地上一层及2-6层(河南省驻马店市驿城区农业路与东祥路交叉口)",
+      "hotelAddressShort": "驻马店市农业路与东祥路交叉口东北角地上一层及2-6层",
+      "lat": 32.991638,
+      "lon": 114.048553,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Feb 2, 2026 12:00:00 AM"
+    },
+    {
+      "hotelId": "9006229",
+      "hotelName": "全季驻马店西站酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "411700",
+      "cityName": "驻马店",
+      "province": "",
+      "hotelCityArea": "驿城区",
+      "hotelAddress": "驿城区淮河大道中多中环国际2号楼高铁西站对面(驻马店高铁西站出站口左前方步行3分钟至酒店，在车站内即可看到酒店招牌。)",
+      "hotelAddressShort": "驿城区淮河大道中多中环国际2号楼高铁西站对面",
+      "lat": 33.001389,
+      "lon": 113.982183,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Dec 24, 2023 12:00:00 AM"
+    },
+    {
+      "hotelId": "9017123",
+      "hotelName": "全季驻马店市政府酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "411700",
+      "cityName": "驻马店",
+      "province": "",
+      "hotelCityArea": "驿城区",
+      "hotelAddress": "文明大道与泰山路交叉口东北角华隆国际A座(文明大道与泰山路交叉口东北角华隆国际A座)",
+      "hotelAddressShort": "文明大道与泰山路交叉口东北角华隆国际A座",
+      "lat": 33.015933,
+      "lon": 114.015181,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 14, 2023 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:56:56+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:57:03+08:00"
+}

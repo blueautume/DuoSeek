@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "220200",
+    "cityName": "吉林",
+    "parentCity": "",
+    "provinceName": "吉林省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "吉林"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9002935",
+      "hotelName": "全季吉林江南火炬大厦酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "220200",
+      "cityName": "吉林",
+      "province": "",
+      "hotelCityArea": "丰满区",
+      "hotelAddress": "吉林省吉林市丰满区高新技术产业开发区深圳街8号民营科技园A1区（火炬大厦）南行200米(吉林市丰满区高新技术产业开发区深圳街8号民营科技园A1区（火炬大厦）南行200米    )",
+      "hotelAddressShort": "吉林省吉林市丰满区高新技术产业开发区深圳街8号民营科技园A1区（火炬大厦）南行200米",
+      "lat": 43.822942,
+      "lon": 126.548358,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jun 19, 2020 12:00:00 AM"
+    },
+    {
+      "hotelId": "1320114",
+      "hotelName": "全季吉林万达广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "220200",
+      "cityName": "吉林",
+      "province": "",
+      "hotelCityArea": "昌邑区",
+      "hotelAddress": "吉林省吉林市昌邑区吉林昌邑万达项目A2-6号公寓1单元4层003号(酒店毗邻万达广场步行2分钟，酒店距离吉林市火车站4.3公里、15分钟车程。)",
+      "hotelAddressShort": "吉林省吉林市昌邑区吉林昌邑万达项目A2-6号公寓1单元4层003号",
+      "lat": 43.8845,
+      "lon": 126.566,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Mar 24, 2019 12:00:00 AM"
+    },
+    {
+      "hotelId": "1320011",
+      "hotelName": "全季吉林大街火车站酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "220200",
+      "cityName": "吉林",
+      "province": "",
+      "hotelCityArea": "昌邑区",
+      "hotelAddress": "吉林省吉林市昌邑区吉林大街360-20号(吉林大街360-20号)",
+      "hotelAddressShort": "吉林省吉林市昌邑区吉林大街360-20号",
+      "lat": 43.8635,
+      "lon": 126.567,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 30, 2018 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:34:39+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:34:50+08:00"
+}

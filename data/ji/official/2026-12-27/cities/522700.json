@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "522700",
+    "cityName": "黔南布依族苗族自治州",
+    "parentCity": "",
+    "provinceName": "贵州省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "黔南布依族苗族自治州"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "5584001",
+      "hotelName": "全季荔波旅游城酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "522700",
+      "cityName": "黔南布依族苗族自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "贵州省黔南布依族苗族自治州荔波县民族路荔波旅游城B3栋(荔波县司法局对面。)",
+      "hotelAddressShort": "贵州省黔南布依族苗族自治州荔波县民族路荔波旅游城B3栋",
+      "lat": 25.412334,
+      "lon": 107.875366,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 10, 2019 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:42:25+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:42:31+08:00"
+}

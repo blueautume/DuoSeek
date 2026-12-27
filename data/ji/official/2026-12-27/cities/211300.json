@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "211300",
+    "cityName": "朝阳",
+    "parentCity": "",
+    "provinceName": "辽宁省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "朝阳"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "8916658",
+      "hotelName": "全季辽宁朝阳站酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "211300",
+      "cityName": "朝阳",
+      "province": "",
+      "hotelCityArea": "龙城区",
+      "hotelAddress": "龙城区中山大街二段3号81C整座(龙城区中山大街二段3号81C整座（龙城区政府对面）)",
+      "hotelAddressShort": "龙城区中山大街二段3号81C整座",
+      "lat": 41.5944,
+      "lon": 120.436,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Feb 7, 2023 12:00:00 AM"
+    },
+    {
+      "hotelId": "9001399",
+      "hotelName": "全季朝阳市政府酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "211300",
+      "cityName": "朝阳",
+      "province": "",
+      "hotelCityArea": "双塔区",
+      "hotelAddress": "双塔区龙腾大街312号（市政府东100米）(市政府广场东侧)",
+      "hotelAddressShort": "双塔区龙腾大街312号（市政府东100米）",
+      "lat": 41.5982,
+      "lon": 120.488,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Dec 30, 2022 12:00:00 AM"
+    },
+    {
+      "hotelId": "9011002",
+      "hotelName": "全季凌源天益广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "211300",
+      "cityName": "朝阳",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "北大街北段110号（天益广场正对面）(辽宁省凌源市北大街北段110号)",
+      "hotelAddressShort": "北大街北段110号（天益广场正对面）",
+      "lat": 41.2479,
+      "lon": 119.409,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jun 23, 2022 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:57:34+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:57:40+08:00"
+}

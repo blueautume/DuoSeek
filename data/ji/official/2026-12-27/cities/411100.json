@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "411100",
+    "cityName": "漯河",
+    "parentCity": "",
+    "provinceName": "河南省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "漯河"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9038396",
+      "hotelName": "全季漯河西站万达广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "411100",
+      "cityName": "漯河",
+      "province": "",
+      "hotelCityArea": "源汇区",
+      "hotelAddress": "西城区长江路与九龙山路交叉口星汇广场1号楼(万达广场东门北侧)",
+      "hotelAddressShort": "西城区长江路与九龙山路交叉口星汇广场1号楼",
+      "lat": 33.572233,
+      "lon": 113.972504,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 7, 2026 12:00:00 AM"
+    },
+    {
+      "hotelId": "9025989",
+      "hotelName": "全季漯河市政府酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "411100",
+      "cityName": "漯河",
+      "province": "",
+      "hotelCityArea": "源汇区",
+      "hotelAddress": "漯河市太行山和汉江路交叉口南(漯河高铁站东3.5公里，漯河体院场东600米，黄河广场南500米。)",
+      "hotelAddressShort": "漯河市太行山和汉江路交叉口南",
+      "lat": 33.574147,
+      "lon": 114.00439,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Feb 9, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:39:19+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:39:25+08:00"
+}

@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "150900",
+    "cityName": "乌兰察布",
+    "parentCity": "",
+    "provinceName": "内蒙古自治区",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "乌兰察布"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9005954",
+      "hotelName": "全季乌兰察布维多利摩尔城酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "150900",
+      "cityName": "乌兰察布",
+      "province": "",
+      "hotelCityArea": "集宁区",
+      "hotelAddress": "幸福路16号维多利金街2号楼（近维多利广场）(内蒙古自治区乌兰察布市集宁区幸福路16号维多利金街2号楼)",
+      "hotelAddressShort": "幸福路16号维多利金街2号楼（近维多利广场）",
+      "lat": 41.0373,
+      "lon": 113.125,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Oct 13, 2021 12:00:00 AM"
+    },
+    {
+      "hotelId": "9030797",
+      "hotelName": "全季乌兰察布高铁站酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "150900",
+      "cityName": "乌兰察布",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "内蒙古自治区乌兰察布市察哈尔右翼前旗平地泉镇高铁站东配楼(乌兰察布市察哈尔右翼前旗平地泉镇高铁站东配楼)",
+      "hotelAddressShort": "内蒙古自治区乌兰察布市察哈尔右翼前旗平地泉镇高铁站东配楼",
+      "lat": 40.964195,
+      "lon": 113.162271,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "May 1, 2026 12:00:00 AM"
+    },
+    {
+      "hotelId": "9022377",
+      "hotelName": "全季乌兰察布察右中旗酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "150900",
+      "cityName": "乌兰察布",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "察右中旗纳令河公园东侧260米(纳令河公园向东260米)",
+      "hotelAddressShort": "察右中旗纳令河公园东侧260米",
+      "lat": 41.28565,
+      "lon": 112.641159,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 15, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:50:01+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:50:07+08:00"
+}

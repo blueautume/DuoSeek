@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "622900",
+    "cityName": "临夏回族自治州",
+    "parentCity": "",
+    "provinceName": "甘肃省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "临夏回族自治州"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9036262",
+      "hotelName": "全季临夏百益时代广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "622900",
+      "cityName": "临夏回族自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "民主西路49号百益时代广场1栋1层部分、13-18层(临夏市百益时代广场一层大堂)",
+      "hotelAddressShort": "民主西路49号百益时代广场1栋1层部分、13-18层",
+      "lat": 35.604749,
+      "lon": 103.210939,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "May 1, 2026 12:00:00 AM"
+    },
+    {
+      "hotelId": "9017990",
+      "hotelName": "全季临夏八坊十三巷酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "622900",
+      "cityName": "临夏回族自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "甘肃省临夏市红园路101号（甘肃银行旁边）近临夏州政府。(甘肃省临夏市红园路101号)",
+      "hotelAddressShort": "甘肃省临夏市红园路101号（甘肃银行旁边）近临夏州政府。",
+      "lat": 35.5993,
+      "lon": 103.204,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jun 27, 2023 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:38:17+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:38:23+08:00"
+}

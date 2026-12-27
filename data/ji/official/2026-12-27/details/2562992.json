@@ -1,0 +1,26 @@
+{
+  "hotelId": "2562992",
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "success": true,
+  "hotel": {
+    "hotelId": "2562992",
+    "hotelStyle": 2,
+    "hotelName": "全季邹平铝谷酒店",
+    "cityId": "371600",
+    "cityName": "滨州",
+    "hotelAddress": "醴泉七路311号(醴泉七路311号)",
+    "hotelNation": "CN",
+    "lat": 36.857,
+    "lon": 117.756,
+    "phones": [
+      "0543-4661111"
+    ],
+    "isOpening": true,
+    "isOpenResv": true,
+    "isOverBooked": false
+  },
+  "updatedAt": "2026-12-27T18:02:13+08:00"
+}

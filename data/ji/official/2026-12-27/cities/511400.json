@@ -1,0 +1,110 @@
+{
+  "city": {
+    "cityId": "511400",
+    "cityName": "眉山",
+    "parentCity": "",
+    "provinceName": "四川省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "眉山"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9033459",
+      "hotelName": "全季眉山彭山北站凤鸣公园酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "511400",
+      "cityName": "眉山",
+      "province": "",
+      "hotelCityArea": "彭山区",
+      "hotelAddress": "古城北路232号(酒店位于眉山市彭山区古城北路 232 号，临近彭山北站 1500米.)",
+      "hotelAddressShort": "古城北路232号",
+      "lat": 30.197099,
+      "lon": 103.871731,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jun 30, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9027400",
+      "hotelName": "全季眉山仁寿怡和春熙步行街酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "511400",
+      "cityName": "眉山",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "文林街道建设路三段32号岷山广场银城岷山广场1幢1F,16-24f(仁寿民富村镇银行马路对面)",
+      "hotelAddressShort": "文林街道建设路三段32号岷山广场银城岷山广场1幢1F,16-24f",
+      "lat": 29.989627,
+      "lon": 104.145273,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Oct 23, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9026808",
+      "hotelName": "全季眉山仁寿城市湿地公园酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "511400",
+      "cityName": "眉山",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "普宁街道视高路1号1幢1层局部、6-11层全部(长平文化水街旁边)",
+      "hotelAddressShort": "普宁街道视高路1号1幢1层局部、6-11层全部",
+      "lat": 30.003224,
+      "lon": 104.184617,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Nov 2, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9020883",
+      "hotelName": "全季眉山天府新区天府大道酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "511400",
+      "cityName": "眉山",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "天府新区-天府大道西侧-视高街道-袍商朗诗天府绿郡7号楼(四川省眉山市仁寿县视高街道袍商朗诗7号楼)",
+      "hotelAddressShort": "天府新区-天府大道西侧-视高街道-袍商朗诗天府绿郡7号楼",
+      "lat": 30.238721,
+      "lon": 104.068607,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 31, 2023 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 4,
+      "returnedRows": 4
+    }
+  ],
+  "success": true,
+  "reportedTotal": 4,
+  "startedAt": "2026-12-27T17:40:02+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:40:09+08:00"
+}

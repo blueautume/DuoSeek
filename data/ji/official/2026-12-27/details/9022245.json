@@ -1,0 +1,26 @@
+{
+  "hotelId": "9022245",
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "success": true,
+  "hotel": {
+    "hotelId": "9022245",
+    "hotelStyle": 2,
+    "hotelName": "全季建德新安江体育馆酒店",
+    "cityId": "330100",
+    "cityName": "杭州",
+    "hotelAddress": "新安东路581号(大转盘西北30米)",
+    "hotelNation": "CN",
+    "lat": 29.4882,
+    "lon": 119.298,
+    "phones": [
+      "0571-28283388"
+    ],
+    "isOpening": true,
+    "isOpenResv": true,
+    "isOverBooked": false
+  },
+  "updatedAt": "2026-12-27T18:01:11+08:00"
+}

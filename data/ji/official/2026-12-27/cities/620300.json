@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "620300",
+    "cityName": "金昌",
+    "parentCity": "",
+    "provinceName": "甘肃省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "金昌"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9036661",
+      "hotelName": "全季金昌金川酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "620300",
+      "cityName": "金昌",
+      "province": "",
+      "hotelCityArea": "金川区",
+      "hotelAddress": "北京路街道金川路以南、玉门路以西瑞鼎书苑商业楼87-3号1层部分、5-12层全部(金川集团股份有限公司向东200米)",
+      "hotelAddressShort": "北京路街道金川路以南、玉门路以西瑞鼎书苑商业楼87-3号1层部分、5-12层全部",
+      "lat": 38.50659,
+      "lon": 102.18582,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "May 18, 2026 12:00:00 AM"
+    },
+    {
+      "hotelId": "9016346",
+      "hotelName": "全季金昌国芳广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "620300",
+      "cityName": "金昌",
+      "province": "",
+      "hotelCityArea": "金川区",
+      "hotelAddress": " 甘肃省金昌市金川区国芳广场A5号楼1-3层(金川区上海路国芳广场西门口)",
+      "hotelAddressShort": " 甘肃省金昌市金川区国芳广场A5号楼1-3层",
+      "lat": 38.540692,
+      "lon": 102.175265,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 5, 2025 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:34:50+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:34:54+08:00"
+}

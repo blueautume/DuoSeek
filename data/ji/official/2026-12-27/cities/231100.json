@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "231100",
+    "cityName": "黑河",
+    "parentCity": "",
+    "provinceName": "黑龙江省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "黑河"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9025811",
+      "hotelName": "全季黑河海关轮渡码头酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "231100",
+      "cityName": "黑河",
+      "province": "",
+      "hotelCityArea": "爱辉区",
+      "hotelAddress": "黑龙江省黑河市爱辉区双城国际水岸阳光1号楼(广兴路70号)(2路公交车（开往黑河技师学院方向）双城国际公交站旁)",
+      "hotelAddressShort": "黑龙江省黑河市爱辉区双城国际水岸阳光1号楼(广兴路70号)",
+      "lat": 50.254726,
+      "lon": 127.478392,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 29, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9036009",
+      "hotelName": "全季黑河中央商业步行街酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "231100",
+      "cityName": "黑河",
+      "province": "",
+      "hotelCityArea": "爱辉区",
+      "hotelAddress": "中央东大街36号(黑河小学东走20米)",
+      "hotelAddressShort": "中央东大街36号",
+      "lat": 50.242951,
+      "lon": 127.515566,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Apr 15, 2026 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:31:26+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:31:32+08:00"
+}

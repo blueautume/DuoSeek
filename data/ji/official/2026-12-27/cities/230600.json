@@ -1,0 +1,110 @@
+{
+  "city": {
+    "cityId": "230600",
+    "cityName": "大庆",
+    "parentCity": "",
+    "provinceName": "黑龙江省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "大庆"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9026479",
+      "hotelName": "全季大庆市政府万达广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "230600",
+      "cityName": "大庆",
+      "province": "",
+      "hotelCityArea": "萨尔图区",
+      "hotelAddress": "经三街5号(大庆市人力资源和社会保障局斜对面)",
+      "hotelAddressShort": "经三街5号",
+      "lat": 46.596301,
+      "lon": 125.099332,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Feb 24, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9024891",
+      "hotelName": "全季大庆东站人民医院酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "230600",
+      "cityName": "大庆",
+      "province": "",
+      "hotelCityArea": "龙凤区",
+      "hotelAddress": "黑龙江省大庆市龙凤区凤舞街153-10号（人民医院南院住院部西100米）(人民医院（南院）住院部西100米)",
+      "hotelAddressShort": "黑龙江省大庆市龙凤区凤舞街153-10号（人民医院南院住院部西100米）",
+      "lat": 46.557188,
+      "lon": 125.147759,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Apr 15, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9033940",
+      "hotelName": "全季大庆油田公司铁人广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "230600",
+      "cityName": "大庆",
+      "province": "",
+      "hotelCityArea": "让胡路区",
+      "hotelAddress": "大庆市让胡路区西强路38号(西强路38号（新潮建材城广汇电器隔壁）)",
+      "hotelAddressShort": "大庆市让胡路区西强路38号",
+      "lat": 46.610147,
+      "lon": 124.898399,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "May 30, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9016909",
+      "hotelName": "全季大庆西站万达广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "230600",
+      "cityName": "大庆",
+      "province": "",
+      "hotelCityArea": "让胡路区",
+      "hotelAddress": "让胡路区北星路1号(环球时代影城对面)",
+      "hotelAddressShort": "让胡路区北星路1号",
+      "lat": 46.6214,
+      "lon": 124.871,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Apr 24, 2023 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 4,
+      "returnedRows": 4
+    }
+  ],
+  "success": true,
+  "reportedTotal": 4,
+  "startedAt": "2026-12-27T17:26:16+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:26:22+08:00"
+}

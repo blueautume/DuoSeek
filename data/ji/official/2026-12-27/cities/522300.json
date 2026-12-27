@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "522300",
+    "cityName": "黔西南布依族苗族自治州",
+    "parentCity": "",
+    "provinceName": "贵州省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "黔西南布依族苗族自治州"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9039479",
+      "hotelName": "全季兴义桔山广场碧云路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "522300",
+      "cityName": "黔西南布依族苗族自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "兴义市桔山街道碧云路侧-官-居-1-1号商业楼1层3-6层(兴义市桔山街道碧云路侧-官-居-1-1号商业楼1层3-6层)",
+      "hotelAddressShort": "兴义市桔山街道碧云路侧-官-居-1-1号商业楼1层3-6层",
+      "lat": 25.098452,
+      "lon": 104.915066,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 25, 2026 12:00:00 AM"
+    },
+    {
+      "hotelId": "9023855",
+      "hotelName": "全季兴义桔山广场安贞路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "522300",
+      "cityName": "黔西南布依族苗族自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "一方华府2栋(一方华府2栋一方华府大门旁)",
+      "hotelAddressShort": "一方华府2栋",
+      "lat": 25.100319,
+      "lon": 104.924684,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 16, 2026 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:42:31+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:42:37+08:00"
+}

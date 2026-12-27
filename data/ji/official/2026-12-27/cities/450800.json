@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "450800",
+    "cityName": "贵港",
+    "parentCity": "",
+    "provinceName": "广西壮族自治区",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "贵港"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9030341",
+      "hotelName": "全季贵港市政府酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "450800",
+      "cityName": "贵港",
+      "province": "",
+      "hotelCityArea": "港北区",
+      "hotelAddress": "中山北路1号院吉田大厦 1层部分及5-9层(新世纪广场正对面)",
+      "hotelAddressShort": "中山北路1号院吉田大厦 1层部分及5-9层",
+      "lat": 23.106356,
+      "lon": 109.595776,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 17, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9022467",
+      "hotelName": "全季贵港平南江北公园酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "450800",
+      "cityName": "贵港",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "平南街道罗合村上苏合（明珠楼东南侧400米））(平南县巴黎城购物城东南侧约150米)",
+      "hotelAddressShort": "平南街道罗合村上苏合（明珠楼东南侧400米））",
+      "lat": 23.524367,
+      "lon": 110.413304,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Feb 6, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:57:40+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:57:46+08:00"
+}

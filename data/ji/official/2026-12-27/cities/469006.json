@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "469006",
+    "cityName": "万宁",
+    "parentCity": "",
+    "provinceName": "海南省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "万宁"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9029786",
+      "hotelName": "全季万宁兴隆迎宾大道酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "469006",
+      "cityName": "万宁",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "兴隆华侨农场金叶桃源度温泉假村副楼一楼(海南省万宁市兴隆农场迎宾大道金叶桃源度假村)",
+      "hotelAddressShort": "兴隆华侨农场金叶桃源度温泉假村副楼一楼",
+      "lat": 18.742796,
+      "lon": 110.227384,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 17, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9027498",
+      "hotelName": "全季万宁站酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "469006",
+      "cityName": "万宁",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "万城镇环市一西路南侧1层部分2-7层(海南省万宁市万城镇环市一西路108号，华亚欢乐城斜对面)",
+      "hotelAddressShort": "万城镇环市一西路南侧1层部分2-7层",
+      "lat": 18.802385,
+      "lon": 110.383562,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 29, 2025 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:49:05+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:49:11+08:00"
+}

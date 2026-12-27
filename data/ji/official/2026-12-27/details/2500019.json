@@ -1,0 +1,26 @@
+{
+  "hotelId": "2500019",
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "success": true,
+  "hotel": {
+    "hotelId": "2500019",
+    "hotelStyle": 2,
+    "hotelName": "全季济南经十路和谐广场酒店",
+    "cityId": "370100",
+    "cityName": "济南",
+    "hotelAddress": "经七纬七路127-5号(西临和谐广场、连成广场，北临省立医院中心院区，周边交通便利，休闲娱乐很方便)",
+    "hotelNation": "CN",
+    "lat": 36.6514,
+    "lon": 116.984,
+    "phones": [
+      "0531-82669999"
+    ],
+    "isOpening": false,
+    "isOpenResv": true,
+    "isOverBooked": false
+  },
+  "updatedAt": "2026-12-27T18:02:38+08:00"
+}

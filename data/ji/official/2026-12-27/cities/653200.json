@@ -1,0 +1,110 @@
+{
+  "city": {
+    "cityId": "653200",
+    "cityName": "和田地区",
+    "parentCity": "",
+    "provinceName": "新疆维吾尔自治区",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "和田地区"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9007435",
+      "hotelName": "全季和田昆冈机场老夜市酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "653200",
+      "cityName": "和田地区",
+      "province": "",
+      "hotelCityArea": "和田地区",
+      "hotelAddress": "迎宾路京苑街2号(和田地区公安局对面)",
+      "hotelAddressShort": "迎宾路京苑街2号",
+      "lat": 37.0893,
+      "lon": 79.9208,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jun 27, 2022 12:00:00 AM"
+    },
+    {
+      "hotelId": "9018625",
+      "hotelName": "全季和田团城夜市风情街东门酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "653200",
+      "cityName": "和田地区",
+      "province": "",
+      "hotelCityArea": "和田地区",
+      "hotelAddress": "乌鲁木齐北路382号（315国道二建建材市场旁）(乌鲁木齐北路与315国道交汇处，北临国际家具建材城，西靠新海未来城)",
+      "hotelAddressShort": "乌鲁木齐北路382号（315国道二建建材市场旁）",
+      "lat": 37.1305,
+      "lon": 79.9146,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 6, 2023 12:00:00 AM"
+    },
+    {
+      "hotelId": "9025443",
+      "hotelName": "全季策勒团结广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "653200",
+      "cityName": "和田地区",
+      "province": "",
+      "hotelCityArea": "和田地区",
+      "hotelAddress": "新疆和田地区策勒县平安社区英巴扎东路34号（客运站旁）(和田地区策勒县客运站以北，策勒县团结广场对面；)",
+      "hotelAddressShort": "新疆和田地区策勒县平安社区英巴扎东路34号（客运站旁）",
+      "lat": 36.998442,
+      "lon": 80.810563,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Dec 19, 2026 12:00:00 AM"
+    },
+    {
+      "hotelId": "9038767",
+      "hotelName": "全季民丰尼亚湾湿地公园酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "653200",
+      "cityName": "和田地区",
+      "province": "",
+      "hotelCityArea": "和田地区",
+      "hotelAddress": "人民北路与金华东路交叉口东北侧182号宝海大厦(毛主席语录塔向北200米)",
+      "hotelAddressShort": "人民北路与金华东路交叉口东北侧182号宝海大厦",
+      "lat": 37.06819,
+      "lon": 82.691062,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 28, 2026 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 4,
+      "returnedRows": 4
+    }
+  ],
+  "success": true,
+  "reportedTotal": 4,
+  "startedAt": "2026-12-27T17:31:44+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:31:51+08:00"
+}

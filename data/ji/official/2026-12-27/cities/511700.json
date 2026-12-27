@@ -1,0 +1,110 @@
+{
+  "city": {
+    "cityId": "511700",
+    "cityName": "达州",
+    "parentCity": "",
+    "provinceName": "四川省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "达州"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9025517",
+      "hotelName": "全季达州三里古街酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "511700",
+      "cityName": "达州",
+      "province": "",
+      "hotelCityArea": "达川区",
+      "hotelAddress": "达州市达川区巴国大道777号B6栋1F-5F(达川区凤凰大桥桥头对面河边停车场，乘坐观光电梯上1楼。)",
+      "hotelAddressShort": "达州市达川区巴国大道777号B6栋1F-5F",
+      "lat": 31.220763,
+      "lon": 107.524347,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Feb 8, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9012226",
+      "hotelName": "全季达州紫荆花路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "511700",
+      "cityName": "达州",
+      "province": "",
+      "hotelCityArea": "通川区",
+      "hotelAddress": "紫荆花路138号(四川省达州市通川区西外新区通锦国际嘉园IV期3号楼138号)",
+      "hotelAddressShort": "紫荆花路138号",
+      "lat": 31.217133,
+      "lon": 107.460335,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 19, 2022 12:00:00 AM"
+    },
+    {
+      "hotelId": "9029951",
+      "hotelName": "全季达州宣汉酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "511700",
+      "cityName": "达州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "东乡镇永安大道亿联国际商贸城C1号楼11楼1、11、12、13、14、15、16、17层(宣汉县蒲江街道永安大道亿联国际商贸城 ，西商农博园旁)",
+      "hotelAddressShort": "东乡镇永安大道亿联国际商贸城C1号楼11楼1、11、12、13、14、15、16、17层",
+      "lat": 31.363799,
+      "lon": 107.70676,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 18, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9012412",
+      "hotelName": "全季达州大竹酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "511700",
+      "cityName": "达州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "体育大道243号7幢1-57号(商贸物流园一期7栋6-11层)",
+      "hotelAddressShort": "体育大道243号7幢1-57号",
+      "lat": 30.754997,
+      "lon": 107.204838,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 21, 2022 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 4,
+      "returnedRows": 4
+    }
+  ],
+  "success": true,
+  "reportedTotal": 4,
+  "startedAt": "2026-12-27T17:26:34+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:26:41+08:00"
+}

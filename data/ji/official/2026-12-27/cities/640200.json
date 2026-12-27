@@ -1,0 +1,29 @@
+{
+  "city": {
+    "cityId": "640200",
+    "cityName": "石嘴山",
+    "parentCity": "",
+    "provinceName": "宁夏回族自治区",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "石嘴山"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 0,
+      "returnedRows": 0
+    }
+  ],
+  "success": true,
+  "reportedTotal": 0,
+  "startedAt": "2026-12-27T17:45:56+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:46:01+08:00"
+}

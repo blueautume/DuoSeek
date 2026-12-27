@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "429005",
+    "cityName": "潜江",
+    "parentCity": "",
+    "provinceName": "湖北省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "潜江"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9020144",
+      "hotelName": "全季潜江火车站酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "429005",
+      "cityName": "潜江",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "潜江市紫月路9号(潜江站正对面，中科科创生态城玻璃写字楼)",
+      "hotelAddressShort": "潜江市紫月路9号",
+      "lat": 30.393711,
+      "lon": 112.937829,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 30, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:42:19+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:42:25+08:00"
+}

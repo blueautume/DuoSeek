@@ -1,0 +1,110 @@
+{
+  "city": {
+    "cityId": "652700",
+    "cityName": "博尔塔拉蒙古自治州",
+    "parentCity": "",
+    "provinceName": "新疆维吾尔自治区",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "博尔塔拉蒙古自治州"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9036160",
+      "hotelName": "全季博乐赛里木湖酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "652700",
+      "cityName": "博尔塔拉蒙古自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "新疆博尔塔拉蒙古自治州博乐市赛里木湖景区丝路风情街2号楼122号(赛里木湖景区新游客中心东侧300米，丝路风情街2号楼)",
+      "hotelAddressShort": "新疆博尔塔拉蒙古自治州博乐市赛里木湖景区丝路风情街2号楼122号",
+      "lat": 44.618091,
+      "lon": 81.388479,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 11, 2026 12:00:00 AM"
+    },
+    {
+      "hotelId": "9035899",
+      "hotelName": "全季精河和平东路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "652700",
+      "cityName": "博尔塔拉蒙古自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "精河县(距精河南站步行630米，约8分钟。)",
+      "hotelAddressShort": "精河县",
+      "lat": 44.599932,
+      "lon": 82.901398,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jun 29, 2026 12:00:00 AM"
+    },
+    {
+      "hotelId": "9000587",
+      "hotelName": "全季博乐酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "652700",
+      "cityName": "博尔塔拉蒙古自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "新疆博州博乐市克尔根卓街道新华路中央广场7号楼一层3-01铺(博乐市中央广场7号楼美食街)",
+      "hotelAddressShort": "新疆博州博乐市克尔根卓街道新华路中央广场7号楼一层3-01铺",
+      "lat": 44.8885,
+      "lon": 82.0621,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 27, 2020 12:00:00 AM"
+    },
+    {
+      "hotelId": "9036973",
+      "hotelName": "全季博乐站友谊路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "652700",
+      "cityName": "博尔塔拉蒙古自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "青得里街道友谊路与光明路交叉口(御景尚都对面)",
+      "hotelAddressShort": "青得里街道友谊路与光明路交叉口",
+      "lat": 44.893821,
+      "lon": 82.086424,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "May 30, 2026 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 4,
+      "returnedRows": 4
+    }
+  ],
+  "success": true,
+  "reportedTotal": 4,
+  "startedAt": "2026-12-27T17:23:34+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:23:40+08:00"
+}

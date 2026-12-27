@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "654200",
+    "cityName": "塔城地区",
+    "parentCity": "",
+    "provinceName": "新疆维吾尔自治区",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "塔城地区"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9019072",
+      "hotelName": "全季塔城酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "654200",
+      "cityName": "塔城地区",
+      "province": "",
+      "hotelCityArea": "塔城地区",
+      "hotelAddress": "至鼎嘉苑小区 北区东侧 5号商业楼(塔城市至鼎嘉苑小区 北区东侧 5号商业楼  全季酒店)",
+      "hotelAddressShort": "至鼎嘉苑小区 北区东侧 5号商业楼",
+      "lat": 46.734927,
+      "lon": 83.006108,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Aug 31, 2023 12:00:00 AM"
+    },
+    {
+      "hotelId": "9011540",
+      "hotelName": "全季塔城文化南路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "654200",
+      "cityName": "塔城地区",
+      "province": "",
+      "hotelCityArea": "塔城地区",
+      "hotelAddress": "文化南路993号(距离千泉湖2公里，距离红楼博物馆2.5公里，下高速第一个核心商圈，交通便利)",
+      "hotelAddressShort": "文化南路993号",
+      "lat": 46.7277,
+      "lon": 82.9669,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Nov 10, 2023 12:00:00 AM"
+    },
+    {
+      "hotelId": "9023892",
+      "hotelName": "全季塔城额敏酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "654200",
+      "cityName": "塔城地区",
+      "province": "",
+      "hotelCityArea": "塔城地区",
+      "hotelAddress": "第九师朝阳新区阿格勒克西街377号1#商业楼1层局部，4-12层全部(九师汽车站左50米，向右转100米)",
+      "hotelAddressShort": "第九师朝阳新区阿格勒克西街377号1#商业楼1层局部，4-12层全部",
+      "lat": 46.520453,
+      "lon": 83.623235,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 10, 2025 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:47:14+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:47:20+08:00"
+}

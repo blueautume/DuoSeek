@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "610300",
+    "cityName": "宝鸡",
+    "parentCity": "",
+    "provinceName": "陕西省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "宝鸡"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "7210003",
+      "hotelName": "全季宝鸡南站高新区酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "610300",
+      "cityName": "宝鸡",
+      "province": "",
+      "hotelCityArea": "渭滨区",
+      "hotelAddress": "高新大道10号水木清华(宝鸡新文理学院正对面,距离石鼓园，青铜器博物馆1.7公里。)",
+      "hotelAddressShort": "高新大道10号水木清华",
+      "lat": 34.34634,
+      "lon": 107.21107,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jun 8, 2016 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:22:15+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:22:19+08:00"
+}

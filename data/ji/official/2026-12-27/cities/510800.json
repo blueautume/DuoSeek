@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "510800",
+    "cityName": "广元",
+    "parentCity": "",
+    "provinceName": "四川省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "广元"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "6280003",
+      "hotelName": "全季广元万达酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "510800",
+      "cityName": "广元",
+      "province": "",
+      "hotelCityArea": "利州区",
+      "hotelAddress": "米仓西路碧水云天1幢3-1、4-1号(万达广场1号门正对面，比邻凰里商业步行街、人民法院、政务中心、国投大厦、如意湖、澳源体育中心。)",
+      "hotelAddressShort": "米仓西路碧水云天1幢3-1、4-1号",
+      "lat": 32.424246,
+      "lon": 105.874743,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 10, 2019 12:00:00 AM"
+    },
+    {
+      "hotelId": "9035900",
+      "hotelName": "全季广元火车站酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "510800",
+      "cityName": "广元",
+      "province": "",
+      "hotelCityArea": "利州区",
+      "hotelAddress": "四川省广元市利州区南河街道蜀门南路236-242号民航大厦（三层至九层）(酒店位于广元市利州区南河片区蜀门南路236-242号。沿南河汽车站蜀门南路前行463米。)",
+      "hotelAddressShort": "四川省广元市利州区南河街道蜀门南路236-242号民航大厦（三层至九层）",
+      "lat": 32.423345,
+      "lon": 105.827794,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "May 27, 2026 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:29:09+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:29:17+08:00"
+}

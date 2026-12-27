@@ -2,10 +2,11 @@
 """Export only hotels observed in one Huazhu run. No network access or app changes."""
 
 import argparse
-from collections import Counter
+from collections import Counter, defaultdict
 import csv
 import io
 from pathlib import Path
+import re
 
 from probe_ji import BASE, normalize
 from refresh_hotels import PROVINCES, clean, json_bytes, read
@@ -17,6 +18,7 @@ PHONE_LABELS = {
 }
 CSV_FIELDS = {
     "province": "省份", "city": "城市", "district": "区县", "name": "酒店名称", "address": "地址",
+    "listingSource": "门店来源",
     "phone": "电话", "phoneSource": "电话来源", "isOpening": "营业标记", "isOpenResv": "开放预订",
     "isOverBooked": "满房标记", "longitude": "经度 WGS-84", "latitude": "纬度 WGS-84",
     "sourceLongitude": "官网经度", "sourceLatitude": "官网纬度", "id": "门店标识", "hotelId": "华住原始ID",
@@ -28,19 +30,20 @@ def csv_bytes(hotels):
     writer = csv.writer(buf)
     writer.writerow(CSV_FIELDS.values())
     for h in hotels:
-        row = {**h, "phoneSource": PHONE_LABELS.get(h["phoneSource"])}
+        row = {**h, "phoneSource": PHONE_LABELS.get(h["phoneSource"]),
+               "listingSource": "官网预订列表" if h["listingSource"] == "list" else "仅官网详情页可查"}
         values = ["是" if row[k] is True else "否" if row[k] is False else row[k] for k in CSV_FIELDS]
         writer.writerow(["'" + v if isinstance(v, str) and v.startswith(("=", "+", "-", "@")) else v
                          for v in values])
     return buf.getvalue().encode("utf-8-sig")
 
 
-def add_phones(run, hotels, dates):
+def add_details(run, hotels, dates, mainland):
     """The date-matched pilot and historical file can fill phones, never create listings."""
     base = run.parent.parent
     pilot = base / "validation" / run.name
     history = base / "processed" / "hotels.partial.json"
-    issues = []
+    issues, unlisted = [], []
 
     def match(key, source, name, lat, lon, phones):
         h = hotels.get(key)
@@ -62,6 +65,22 @@ def add_phones(run, hotels, dates):
             issues.append({"hotelId": path.stem, "source": "huazhu_official_detail",
                            "reason": item.get("error") or "invalid detail or different dates"})
             continue
+        if path.stem not in hotels:
+            check = {k: h.get(k) for k in ("hotelId", "hotelName", "cityName", "isOpening",
+                                           "isOpenResv", "isOverBooked")}
+            check["included"] = False
+            unlisted.append(check)
+            # Prior IDs only guide the lookup. All fields have to come from a current detail.
+            if (h.get("isOpening") is not True or item.get("queryDates") != dates
+                    or not clean(h.get("hotelName")) or not clean(h.get("hotelAddress"))):
+                continue
+            try:
+                row = normalize(path.stem, {**h, "hotelCityArea": None}, mainland, mainland[str(h["cityId"])])
+            except (KeyError, ValueError, TypeError) as error:
+                check["error"] = str(error)
+                continue
+            hotels[path.stem] = {**row, "queryCityIds": [], "listingSource": "detail_only"}
+            check["included"] = True
         match(path.stem, "huazhu_official_detail", h["hotelName"], h["lat"], h["lon"], h.get("phones"))
 
     if (pilot / "validation-report.json").exists() and (pilot / "sample-hotels.json").exists():
@@ -74,7 +93,7 @@ def add_phones(run, hotels, dates):
     if history.exists():
         for h in read(history):
             match(h["id"], "historical_partial_match", h["name"], h["latitude"], h["longitude"], h["phone"])
-    return issues
+    return issues, unlisted
 
 
 def outcome(checkpoint):
@@ -89,6 +108,31 @@ def outcome(checkpoint):
         if page.get("pageIndex") != index or page.get("reportedTotal") != total:
             return "incomplete"
     return "positive" if total else "zero"
+
+
+def complete_districts(records, mainland):
+    """Keep the original area. Only supplement from an explicit local address prefix."""
+    children = defaultdict(set)
+    for c in mainland.values():
+        if c["parentCity"]:
+            name = c["cityName"]
+            label = name if name.endswith(("县", "区", "旗", "市")) else name + "市"
+            children[c["provinceName"], c["parentCity"]].add(label)
+    for r in records:
+        r["districtSource"] = "official_list" if r["district"] else None
+        if r["district"] or not r["address"]:
+            continue
+        province, city = r["province"], r["city"]
+        matches = set()
+        for pos, part in enumerate(re.split(r"[(（]", r["address"])):
+            prefix = part.strip().removeprefix(province)
+            for label in children[province, city]:
+                if pos and label[:-1] not in r["name"]:
+                    continue
+                if prefix.startswith((label, city + label, city + "市" + label)):
+                    matches.add(label)
+        if len(matches) == 1:
+            r.update(district=matches.pop(), districtSource="official_address_and_city_index")
 
 
 def build(run):
@@ -141,21 +185,23 @@ def build(run):
                 if cid not in old["queryCityIds"]:
                     old["queryCityIds"].append(cid)
             else:
-                hotels[key] = {**row, "queryCityIds": [cid]}
+                hotels[key] = {**row, "queryCityIds": [cid], "listingSource": "list"}
                 if level == "child":
                     child_only.add(key)
 
     if not hotels:
         raise ValueError("No eligible live listings. Existing outputs left unchanged.")
-    phone_issues = add_phones(run, hotels, dates)
+    list_ids = set(hotels)
+    phone_issues, unlisted = add_details(run, hotels, dates, mainland)
     records = sorted(hotels.values(), key=lambda h: (h["province"], h["city"], h["name"], h["hotelId"]))
+    complete_districts(records, mainland)
     provinces = Counter(h["province"] for h in records)
     phones = Counter(h["phoneSource"] for h in records if h["phone"])
     history_report = run.parent.parent / "processed" / "partial-report.json"
     history_date = read(history_report).get("snapshotDate") if history_report.exists() else None
     report = {
         "snapshot": run.name, "queryDates": dates, "nationalCoverageVerified": False,
-        "scope": "仅含本轮华住会大陆全季列表中通过品牌、地点和坐标检查的门店，含未完成查询中已观察到的门店。零条结果不能证明没有门店。",
+        "scope": "本轮中国大陆全季预订列表的有效门店，另补入本轮官网详情可查且标记营业的门店。零条结果不能证明没有门店。",
         "source": BASE, "hotelStyle": 2, "sourceCoordinateSystem": "GCJ-02 (inferred)",
         "coordinateSystem": "WGS-84", "deduplication": "按华住 hotelId 去重，优先主目的地，冲突字段另列。",
         "sourceFiles": {
@@ -165,21 +211,36 @@ def build(run):
             "historical_partial_match": "processed/hotels.partial.json", "historicalSnapshot": history_date,
         },
         "summary": {
+            "primaryPages": sum(q.get("pages", 0) for q in queries if not q["parentCity"]),
+            "childPages": sum(q.get("pages", 0) for q in queries if q["parentCity"]),
             "liveRows": row_count, "rejectedRows": len(rejected), "duplicateRows": repeats,
+            "uniqueListHotels": len(list_ids), "detailOnlyHotels": len(hotels) - len(list_ids),
             "uniqueHotels": len(records), "childOnlyHotels": len(child_only), "provinces": len(provinces),
             "cities": len({(h["province"], h["city"]) for h in records}),
             "flaggedOpen": sum(h["isOpening"] is True for h in records),
             "withAddress": sum(bool(h["address"]) for h in records),
             "withDistrict": sum(bool(h["district"]) for h in records),
+            "districtSources": dict(Counter(h["districtSource"] for h in records if h["district"])),
+            "flaggedOverBooked": sum(h["isOverBooked"] is True for h in records),
+            "flaggedOpenForReservations": sum(h["isOpenResv"] is True for h in records),
             "withPhone": sum(phones.values()), "phoneSources": dict(phones),
         },
-        "phoneSources": PHONE_LABELS, "phoneIssues": phone_issues,
+        "phoneSources": PHONE_LABELS, "phoneIssues": phone_issues, "detailsOutsideList": unlisted,
         "provinceCounts": {p: provinces[p] for p in PROVINCES.values()},
         "destinations": {k: {"total": sum(c.values()), **c} for k, c in counts.items()},
         "notFlaggedOpenIds": [h["hotelId"] for h in records if h["isOpening"] is not True],
         "childOnlyIds": sorted(child_only), "rejectedRows": rejected, "conflicts": conflicts,
         "outOfScopeCheckpoints": sorted(set(checkpoints) - set(mainland)), "queries": queries,
     }
+    previous = run.parent.parent / "processed" / "hotels.partial.json"
+    if previous.exists():
+        prior = {h["id"]: h for h in read(previous)}
+        report["previousPartialComparison"] = {
+            "snapshot": history_date, "previousIds": len(prior), "matchedIds": len(prior.keys() & hotels.keys()),
+            "previousIdsNotObserved": sorted(prior.keys() - hotels.keys()),
+            "previousIdsNotListed": sorted(prior.keys() - list_ids),
+            "note": "matchedIds 包含当日详情补录。旧样本只用于核对，不凭历史记录新增门店。",
+        }
     return records, report
 
 

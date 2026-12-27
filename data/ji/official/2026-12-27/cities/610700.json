@@ -1,0 +1,110 @@
+{
+  "city": {
+    "cityId": "610700",
+    "cityName": "汉中",
+    "parentCity": "",
+    "provinceName": "陕西省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "汉中"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "7230992",
+      "hotelName": "全季汉中北街口酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "610700",
+      "cityName": "汉中",
+      "province": "",
+      "hotelCityArea": "汉台区",
+      "hotelAddress": "石灰巷20号(中山街街心花园石灰巷20号建设银行对面)",
+      "hotelAddressShort": "石灰巷20号",
+      "lat": 33.069632,
+      "lon": 107.028631,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Feb 4, 2013 12:00:00 AM"
+    },
+    {
+      "hotelId": "7230994",
+      "hotelName": "全季汉中中心广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "610700",
+      "cityName": "汉中",
+      "province": "",
+      "hotelCityArea": "汉台区",
+      "hotelAddress": "兴汉路14号(桃心岛超市（人民路商业大厦店）对面，距离汽车站300米斜角位置。)",
+      "hotelAddressShort": "兴汉路14号",
+      "lat": 33.080713,
+      "lon": 107.030509,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Aug 23, 2018 12:00:00 AM"
+    },
+    {
+      "hotelId": "9014595",
+      "hotelName": "全季汉中国贸酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "610700",
+      "cityName": "汉中",
+      "province": "",
+      "hotelCityArea": "汉台区",
+      "hotelAddress": "中心广场西侧国贸中心主楼(陕西省汉中市汉台区中心广场西南侧国贸中心主楼\n)",
+      "hotelAddressShort": "中心广场西侧国贸中心主楼",
+      "lat": 33.0787,
+      "lon": 107.027,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 12, 2022 12:00:00 AM"
+    },
+    {
+      "hotelId": "9019335",
+      "hotelName": "全季汉中勉县金牛大道酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "610700",
+      "cityName": "汉中",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "勉阳街道办事处高潮社区金牛大道南侧天荡山加油站旁(国家税务总局勉县第二分司旁)",
+      "hotelAddressShort": "勉阳街道办事处高潮社区金牛大道南侧天荡山加油站旁",
+      "lat": 33.160264,
+      "lon": 106.684697,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Oct 16, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 4,
+      "returnedRows": 4
+    }
+  ],
+  "success": true,
+  "reportedTotal": 4,
+  "startedAt": "2026-12-27T17:31:03+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:31:09+08:00"
+}

@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "652901",
+    "cityName": "阿克苏",
+    "parentCity": "阿克苏地区",
+    "provinceName": "新疆维吾尔自治区",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "阿克苏(阿克苏地区)"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9027820",
+      "hotelName": "全季阿克苏机场解放北路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "652900",
+      "cityName": "阿克苏地区",
+      "province": "",
+      "hotelCityArea": "阿克苏地区",
+      "hotelAddress": "天山路与解放北路交叉口东北20米(新疆阿克苏市兰干街道绿苑社区解放北路44号胜利农贸综合市场1区1层1-14号商铺)",
+      "hotelAddressShort": "天山路与解放北路交叉口东北20米",
+      "lat": 41.193019,
+      "lon": 80.271189,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 23, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "8430041",
+      "hotelName": "全季阿克苏酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "652900",
+      "cityName": "阿克苏地区",
+      "province": "",
+      "hotelCityArea": "阿克苏地区",
+      "hotelAddress": "新疆阿克苏地区阿克苏市红桥街道南昌路15号滨河花园小区宾馆楼(新疆阿克苏市红桥街道南昌路15号)",
+      "hotelAddressShort": "新疆阿克苏地区阿克苏市红桥街道南昌路15号滨河花园小区宾馆楼",
+      "lat": 41.174023,
+      "lon": 80.251405,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 3, 2020 12:00:00 AM"
+    },
+    {
+      "hotelId": "9024116",
+      "hotelName": "全季阿克苏金兰广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "652900",
+      "cityName": "阿克苏地区",
+      "province": "",
+      "hotelCityArea": "阿克苏地区",
+      "hotelAddress": "阿克苏市幸福南路24号(石油公司对面)",
+      "hotelAddressShort": "阿克苏市幸福南路24号",
+      "lat": 41.151221,
+      "lon": 80.286635,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Aug 14, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:58:05+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:58:11+08:00"
+}

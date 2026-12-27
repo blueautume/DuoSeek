@@ -1,0 +1,110 @@
+{
+  "city": {
+    "cityId": "141100",
+    "cityName": "吕梁",
+    "parentCity": "",
+    "provinceName": "山西省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "吕梁"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9027894",
+      "hotelName": "全季吕梁离石中央公园酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "141100",
+      "cityName": "吕梁",
+      "province": "",
+      "hotelCityArea": "离石区",
+      "hotelAddress": "山西省吕梁市离石区凤山街道凤山路70号(凤山路与文丰路十字东北角，状元城小区对面)",
+      "hotelAddressShort": "山西省吕梁市离石区凤山街道凤山路70号",
+      "lat": 37.548496,
+      "lon": 111.143516,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 19, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9022047",
+      "hotelName": "全季吕梁世纪广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "141100",
+      "cityName": "吕梁",
+      "province": "",
+      "hotelCityArea": "离石区",
+      "hotelAddress": "山西省吕梁市离石区龙山路968号(酒店位于吕梁双宇假日酒店隔壁，吕梁世纪广场向南460米)",
+      "hotelAddressShort": "山西省吕梁市离石区龙山路968号",
+      "lat": 37.5145,
+      "lon": 111.141,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 25, 2023 12:00:00 AM"
+    },
+    {
+      "hotelId": "9010622",
+      "hotelName": "全季吕梁交城南环路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "141100",
+      "cityName": "吕梁",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "南环路南兴华苑西商1号(山西省吕梁市交城县南环路电视台路口)",
+      "hotelAddressShort": "南环路南兴华苑西商1号",
+      "lat": 37.5412,
+      "lon": 112.155,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 20, 2022 12:00:00 AM"
+    },
+    {
+      "hotelId": "0323004",
+      "hotelName": "全季孝义府前街酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "141100",
+      "cityName": "吕梁",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "府前街432号(近市政府)",
+      "hotelAddressShort": "府前街432号",
+      "lat": 37.1449,
+      "lon": 111.768,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Dec 28, 2020 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 4,
+      "returnedRows": 4
+    }
+  ],
+  "success": true,
+  "reportedTotal": 4,
+  "startedAt": "2026-12-27T17:39:44+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:39:50+08:00"
+}

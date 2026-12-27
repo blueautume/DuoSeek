@@ -1,0 +1,29 @@
+{
+  "city": {
+    "cityId": "469025",
+    "cityName": "白沙黎族自治县",
+    "parentCity": "",
+    "provinceName": "海南省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "白沙黎族自治县"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 0,
+      "returnedRows": 0
+    }
+  ],
+  "success": true,
+  "reportedTotal": 0,
+  "startedAt": "2026-12-27T17:21:42+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:21:48+08:00"
+}

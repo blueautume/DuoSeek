@@ -1,0 +1,110 @@
+{
+  "city": {
+    "cityId": "510300",
+    "cityName": "自贡",
+    "parentCity": "",
+    "provinceName": "四川省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "自贡"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9014946",
+      "hotelName": "全季自贡华商国际城酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "510300",
+      "cityName": "自贡",
+      "province": "",
+      "hotelCityArea": "自流井区",
+      "hotelAddress": "华商国际城三期31号楼18-07号（靠近华商小吃街）(自贡市自流井区华商城三期31栋18-07号)",
+      "hotelAddressShort": "华商国际城三期31号楼18-07号（靠近华商小吃街）",
+      "lat": 29.320981,
+      "lon": 104.763734,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 20, 2023 12:00:00 AM"
+    },
+    {
+      "hotelId": "6430001",
+      "hotelName": "全季自贡酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "510300",
+      "cityName": "自贡",
+      "province": "",
+      "hotelCityArea": "自流井区",
+      "hotelAddress": "汇东新区汇兴路515号(四川省自流井区汇兴路515号)",
+      "hotelAddressShort": "汇东新区汇兴路515号",
+      "lat": 29.3347,
+      "lon": 104.768,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 11, 2018 12:00:00 AM"
+    },
+    {
+      "hotelId": "9017733",
+      "hotelName": "全季自贡彩灯公园酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "510300",
+      "cityName": "自贡",
+      "province": "",
+      "hotelCityArea": "大安区",
+      "hotelAddress": "广华路58号（靠近五星街梵华1939购物广场、檀木林体育场）(五星街往广华路方向，靠近大安区政府)",
+      "hotelAddressShort": "广华路58号（靠近五星街梵华1939购物广场、檀木林体育场）",
+      "lat": 29.361,
+      "lon": 104.773241,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Nov 21, 2023 12:00:00 AM"
+    },
+    {
+      "hotelId": "9032858",
+      "hotelName": "全季自贡荣县沃尔玛酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "510300",
+      "cityName": "自贡",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "青阳街道冲路西二段119号河西新区D4-06号地块星河云璟1号商业楼整栋(星河云璟商业广场（荣县市民健身中心、游泳馆正对面）)",
+      "hotelAddressShort": "青阳街道冲路西二段119号河西新区D4-06号地块星河云璟1号商业楼整栋",
+      "lat": 29.436012,
+      "lon": 104.401858,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Feb 14, 2026 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 4,
+      "returnedRows": 4
+    }
+  ],
+  "success": true,
+  "reportedTotal": 4,
+  "startedAt": "2026-12-27T17:57:15+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:57:21+08:00"
+}

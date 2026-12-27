@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "429004",
+    "cityName": "仙桃",
+    "parentCity": "",
+    "provinceName": "湖北省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "仙桃"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "8914292",
+      "hotelName": "全季仙桃沔街酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "429004",
+      "cityName": "仙桃",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "前通路99号S1栋-103(仙桃市前通路99号)",
+      "hotelAddressShort": "前通路99号S1栋-103",
+      "lat": 30.3516,
+      "lon": 113.446,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Apr 8, 2021 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:50:57+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:51:03+08:00"
+}

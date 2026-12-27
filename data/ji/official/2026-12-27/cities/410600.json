@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "410600",
+    "cityName": "鹤壁",
+    "parentCity": "",
+    "provinceName": "河南省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "鹤壁"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9008758",
+      "hotelName": "全季鹤壁市政府酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "410600",
+      "cityName": "鹤壁",
+      "province": "",
+      "hotelCityArea": "淇滨区",
+      "hotelAddress": "河南省鹤壁市淇滨区淇滨大道233号(河南省鹤壁市淇滨区233号银杏雅苑南门西侧)",
+      "hotelAddressShort": "河南省鹤壁市淇滨区淇滨大道233号",
+      "lat": 35.7506,
+      "lon": 114.311,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Mar 30, 2023 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:31:09+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:31:15+08:00"
+}

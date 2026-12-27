@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "530300",
+    "cityName": "曲靖",
+    "parentCity": "",
+    "provinceName": "云南省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "曲靖"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9030704",
+      "hotelName": "全季曲靖南城门酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "530300",
+      "cityName": "曲靖",
+      "province": "",
+      "hotelCityArea": "麒麟区",
+      "hotelAddress": "花柯路（16号）1层、2层10层至15层(距离曲靖市麒麟区南城门500米)",
+      "hotelAddressShort": "花柯路（16号）1层、2层10层至15层",
+      "lat": 25.478673,
+      "lon": 103.799334,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 1, 2026 12:00:00 AM"
+    },
+    {
+      "hotelId": "9012873",
+      "hotelName": "全季曲靖麒麟区翠峰东路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "530300",
+      "cityName": "曲靖",
+      "province": "",
+      "hotelCityArea": "麒麟区",
+      "hotelAddress": "翠峰东路172号附1号(西苑小区，临近安厦集团，靠近福满楼。)",
+      "hotelAddressShort": "翠峰东路172号附1号",
+      "lat": 25.506891,
+      "lon": 103.773297,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Apr 22, 2022 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:43:40+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:43:46+08:00"
+}

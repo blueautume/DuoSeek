@@ -1,0 +1,110 @@
+{
+  "city": {
+    "cityId": "620500",
+    "cityName": "天水",
+    "parentCity": "",
+    "provinceName": "甘肃省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "天水"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9034481",
+      "hotelName": "全季天水南站盛达广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "620500",
+      "cityName": "天水",
+      "province": "",
+      "hotelCityArea": "麦积区",
+      "hotelAddress": "麦积区桥南街道天河南路盛达新城12号楼1层(天庆国际对面（麦积万达广场）西邻天水南站，地处麦积闹市繁华地带，毗邻盛达广场距离麦积山风景区18公里)",
+      "hotelAddressShort": "麦积区桥南街道天河南路盛达新城12号楼1层",
+      "lat": 34.546692,
+      "lon": 105.898391,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Apr 3, 2026 12:00:00 AM"
+    },
+    {
+      "hotelId": "9037235",
+      "hotelName": "全季天水古城酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "620500",
+      "cityName": "天水",
+      "province": "",
+      "hotelCityArea": "秦州区",
+      "hotelAddress": "民主东路9号1层大堂及4层至7层客房(天水古城南门向东150米，紧邻解放路主干道)",
+      "hotelAddressShort": "民主东路9号1层大堂及4层至7层客房",
+      "lat": 34.580238,
+      "lon": 105.728084,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 11, 2026 12:00:00 AM"
+    },
+    {
+      "hotelId": "7410202",
+      "hotelName": "全季天水南站酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "620500",
+      "cityName": "天水",
+      "province": "",
+      "hotelCityArea": "麦积区",
+      "hotelAddress": "渭河南路32号(近马玉林麻辣烫、法院路口早市、天水火车站、天水南站、麦积山、仙人崖)(天水火车站正对渭河对面，麦积区盘旋路天桥东侧)",
+      "hotelAddressShort": "渭河南路32号(近马玉林麻辣烫、法院路口早市、天水火车站、天水南站、麦积山、仙人崖)",
+      "lat": 34.5576,
+      "lon": 105.898,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 9, 2019 12:00:00 AM"
+    },
+    {
+      "hotelId": "7410181",
+      "hotelName": "全季天水中心广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "620500",
+      "cityName": "天水",
+      "province": "",
+      "hotelCityArea": "秦州区",
+      "hotelAddress": "南郭路87号（海英麻辣/开元麻辣烫/伏羲庙/古城/万达广场)(秦州区羲皇大道西路眼科医院隔壁)",
+      "hotelAddressShort": "南郭路87号（海英麻辣/开元麻辣烫/伏羲庙/古城/万达广场)",
+      "lat": 34.5694,
+      "lon": 105.724,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Mar 27, 2019 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 4,
+      "returnedRows": 4
+    }
+  ],
+  "success": true,
+  "reportedTotal": 4,
+  "startedAt": "2026-12-27T17:47:57+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:48:03+08:00"
+}

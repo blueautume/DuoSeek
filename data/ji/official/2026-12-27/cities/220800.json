@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "220800",
+    "cityName": "白城",
+    "parentCity": "",
+    "provinceName": "吉林省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "白城"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9025835",
+      "hotelName": "全季白城纯阳路欧亚购物中心酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "220800",
+      "cityName": "白城",
+      "province": "",
+      "hotelCityArea": "洮北区",
+      "hotelAddress": "纯阳路28号(白城市洮北区纯阳路28号)",
+      "hotelAddressShort": "纯阳路28号",
+      "lat": 45.603752,
+      "lon": 122.824281,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 5, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:21:29+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:21:36+08:00"
+}

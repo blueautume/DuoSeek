@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "520200",
+    "cityName": "六盘水",
+    "parentCity": "",
+    "provinceName": "贵州省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "六盘水"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9028132",
+      "hotelName": "全季六盘水万达广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "520200",
+      "cityName": "六盘水",
+      "province": "",
+      "hotelCityArea": "钟山区",
+      "hotelAddress": "贵州省六盘水市钟山区凤凰街道凉都明珠大厦1楼(万达广场南500米，爱情海购物西南中心600米，六盘水市人民广场南780米)",
+      "hotelAddressShort": "贵州省六盘水市钟山区凤凰街道凉都明珠大厦1楼",
+      "lat": 26.572746,
+      "lon": 104.854686,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 12, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9033875",
+      "hotelName": "全季六盘水钟山大道水城古镇酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "520200",
+      "cityName": "六盘水",
+      "province": "",
+      "hotelCityArea": "钟山区",
+      "hotelAddress": "官厅路与钟山大道交叉口东北100米浙商大厦(贵州省六盘水市钟山区荷城街道官厅路与钟山大道交叉口东北100米浙商大厦)",
+      "hotelAddressShort": "官厅路与钟山大道交叉口东北100米浙商大厦",
+      "lat": 26.571647,
+      "lon": 104.878001,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 20, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9030393",
+      "hotelName": "全季盘州南湖公园酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "520200",
+      "cityName": "六盘水",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "贵州省六盘水市盘州市亦资街道胜境大道与平川西路交叉口物资大厦1层、2层、9--15层(盘州市胜境大道检察院正对面)",
+      "hotelAddressShort": "贵州省六盘水市盘州市亦资街道胜境大道与平川西路交叉口物资大厦1层、2层、9--15层",
+      "lat": 25.694872,
+      "lon": 104.466282,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 1, 2025 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:38:42+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:38:48+08:00"
+}

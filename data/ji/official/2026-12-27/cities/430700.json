@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "430700",
+    "cityName": "常德",
+    "parentCity": "",
+    "provinceName": "湖南省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "常德"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9031737",
+      "hotelName": "全季常德桥南吾悦广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "430700",
+      "cityName": "常德",
+      "province": "",
+      "hotelCityArea": "鼎城区",
+      "hotelAddress": "玉霞街道永安社区善卷中路2505号(玉霞街道永安社区善卷中路2505号，南城天街斜对面)",
+      "hotelAddressShort": "玉霞街道永安社区善卷中路2505号",
+      "lat": 29.001753,
+      "lon": 111.691003,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Aug 23, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9001031",
+      "hotelName": "全季常德湖南文理学院酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "430700",
+      "cityName": "常德",
+      "province": "",
+      "hotelCityArea": "武陵区",
+      "hotelAddress": "龙港路85号，免费代客洗衣.(龙港路85号，近常德诗墙1公里，距万达广场2公里，大小河街5公里，市中心商圈，交通餐饮服务业态丰富)",
+      "hotelAddressShort": "龙港路85号，免费代客洗衣.",
+      "lat": 29.037863,
+      "lon": 111.675527,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Apr 25, 2021 12:00:00 AM"
+    },
+    {
+      "hotelId": "9001034",
+      "hotelName": "全季常德柳叶湖大小河街酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "430700",
+      "cityName": "常德",
+      "province": "",
+      "hotelCityArea": "武陵区",
+      "hotelAddress": "武陵区柳叶大道1159号天润广场5栋(湖南省常德市武陵区柳叶大道1159号天润广场5栋)",
+      "hotelAddressShort": "武陵区柳叶大道1159号天润广场5栋",
+      "lat": 29.0547,
+      "lon": 111.713,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Mar 17, 2021 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:23:53+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:23:59+08:00"
+}

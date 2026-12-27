@@ -1,0 +1,26 @@
+{
+  "hotelId": "9001002",
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "success": true,
+  "hotel": {
+    "hotelId": "9001002",
+    "hotelStyle": 2,
+    "hotelName": "全季北京798艺术区酒仙桥路酒店",
+    "cityId": "110100",
+    "cityName": "北京",
+    "hotelAddress": "北京市朝阳区酒仙桥路3号(798艺术区西门对面)",
+    "hotelNation": "CN",
+    "lat": 39.9868,
+    "lon": 116.489,
+    "phones": [
+      "010-64310107"
+    ],
+    "isOpening": true,
+    "isOpenResv": true,
+    "isOverBooked": false
+  },
+  "updatedAt": "2026-12-27T18:01:05+08:00"
+}

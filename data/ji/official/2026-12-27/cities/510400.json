@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "510400",
+    "cityName": "攀枝花",
+    "parentCity": "",
+    "provinceName": "四川省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "攀枝花"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9021175",
+      "hotelName": "全季攀枝花公园人民街酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "510400",
+      "cityName": "攀枝花",
+      "province": "",
+      "hotelCityArea": "东区",
+      "hotelAddress": "四川省攀枝花市东区人民街4号(酒店左邻攀枝花中西医结合医院，右行即可到达攀枝花市农业银行、交通银行、建设银行，财政局等)",
+      "hotelAddressShort": "四川省攀枝花市东区人民街4号",
+      "lat": 26.5806,
+      "lon": 101.722,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 28, 2023 12:00:00 AM"
+    },
+    {
+      "hotelId": "9029708",
+      "hotelName": "全季攀枝花学院万达广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "510400",
+      "cityName": "攀枝花",
+      "province": "",
+      "hotelCityArea": "东区",
+      "hotelAddress": "三线大道北段36号3栋附1层部分、14-20层(攀枝花学院西门上行500米)",
+      "hotelAddressShort": "三线大道北段36号3栋附1层部分、14-20层",
+      "lat": 26.561573,
+      "lon": 101.720776,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 27, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9022409",
+      "hotelName": "全季攀枝花米易酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "510400",
+      "cityName": "攀枝花",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "四川省攀枝花市米易县河滨路南一段88号(四川省攀枝花市米易县攀莲镇南街1号附2号南玺-新川菜旁。)",
+      "hotelAddressShort": "四川省攀枝花市米易县河滨路南一段88号",
+      "lat": 26.88269,
+      "lon": 102.106491,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Feb 6, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:41:29+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:41:35+08:00"
+}

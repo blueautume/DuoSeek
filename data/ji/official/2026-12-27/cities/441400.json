@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "441400",
+    "cityName": "梅州",
+    "parentCity": "",
+    "provinceName": "广东省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "梅州"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9027657",
+      "hotelName": "全季梅州万达广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "441400",
+      "cityName": "梅州",
+      "province": "",
+      "hotelCityArea": "梅江区",
+      "hotelAddress": "佳都方圆东方时光公寓2栋1层、13层、14层、16层、17层(安康路1号)",
+      "hotelAddressShort": "佳都方圆东方时光公寓2栋1层、13层、14层、16层、17层",
+      "lat": 24.25958,
+      "lon": 116.125009,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jun 17, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9036719",
+      "hotelName": "全季梅州市区丽都西路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "441400",
+      "cityName": "梅州",
+      "province": "",
+      "hotelCityArea": "梅江区",
+      "hotelAddress": "梅州市梅江区丽都西路34号(梅州市梅江区丽都西路34号)",
+      "hotelAddressShort": "梅州市梅江区丽都西路34号",
+      "lat": 24.281922,
+      "lon": 116.115798,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 12, 2026 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:40:09+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:40:15+08:00"
+}

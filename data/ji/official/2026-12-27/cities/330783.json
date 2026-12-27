@@ -1,0 +1,110 @@
+{
+  "city": {
+    "cityId": "330783",
+    "cityName": "东阳",
+    "parentCity": "金华",
+    "provinceName": "浙江省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "东阳(金华)"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9032800",
+      "hotelName": "全季东阳银泰城酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "330700",
+      "cityName": "金华",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "白云街道兴平西路436号(酒店位于东阳市义东高速与兴平西路交叉口处，距离银泰城步行595米)",
+      "hotelAddressShort": "白云街道兴平西路436号",
+      "lat": 29.283209,
+      "lon": 120.204231,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Mar 10, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9015443",
+      "hotelName": "全季东阳总部中心酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "330700",
+      "cityName": "金华",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "东阳市江北街道艺海北路389-6号(东阳市江北街道艺海北路389号)",
+      "hotelAddressShort": "东阳市江北街道艺海北路389-6号",
+      "lat": 29.2926,
+      "lon": 120.253,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 7, 2022 12:00:00 AM"
+    },
+    {
+      "hotelId": "9011356",
+      "hotelName": "全季横店影视城秦王宫酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "330700",
+      "cityName": "金华",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "浙江省东阳市横店镇东溪路23号（距秦王宫800米，清明上河图1.2千米）(浙江省东阳市横店镇东溪路23号（距离秦王宫景区800米，清明上河图1.2千米）)",
+      "hotelAddressShort": "浙江省东阳市横店镇东溪路23号（距秦王宫800米，清明上河图1.2千米）",
+      "lat": 29.138133,
+      "lon": 120.325601,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 28, 2021 12:00:00 AM"
+    },
+    {
+      "hotelId": "9026335",
+      "hotelName": "全季横店影视城步行街酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "330700",
+      "cityName": "金华",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "横店镇都督南街46号(浙江省东阳市横店镇都督南路46号)",
+      "hotelAddressShort": "横店镇都督南街46号",
+      "lat": 29.153228,
+      "lon": 120.328462,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 11, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 4,
+      "returnedRows": 4
+    }
+  ],
+  "success": true,
+  "reportedTotal": 4,
+  "startedAt": "2026-12-27T18:00:35+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T18:00:42+08:00"
+}

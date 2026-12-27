@@ -1,0 +1,29 @@
+{
+  "city": {
+    "cityId": "620600",
+    "cityName": "武威",
+    "parentCity": "",
+    "provinceName": "甘肃省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "武威"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 0,
+      "returnedRows": 0
+    }
+  ],
+  "success": true,
+  "reportedTotal": 0,
+  "startedAt": "2026-12-27T17:50:07+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:50:13+08:00"
+}

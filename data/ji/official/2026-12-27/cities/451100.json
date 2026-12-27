@@ -1,0 +1,110 @@
+{
+  "city": {
+    "cityId": "451100",
+    "cityName": "贺州",
+    "parentCity": "",
+    "provinceName": "广西壮族自治区",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "贺州"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9023052",
+      "hotelName": "全季贺州学院火车站酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "451100",
+      "cityName": "贺州",
+      "province": "",
+      "hotelCityArea": "平桂区",
+      "hotelAddress": "贺州建设西路222号(常兴大厦正对面)",
+      "hotelAddressShort": "贺州建设西路222号",
+      "lat": 24.41448,
+      "lon": 111.522746,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Feb 14, 2026 12:00:00 AM"
+    },
+    {
+      "hotelId": "9036994",
+      "hotelName": "全季贺州麒麟广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "451100",
+      "cityName": "贺州",
+      "province": "",
+      "hotelCityArea": "八步区",
+      "hotelAddress": "桃源北路3-25号4栋(桃源北路与太兴路交叉口西南90米)",
+      "hotelAddressShort": "桃源北路3-25号4栋",
+      "lat": 24.401962,
+      "lon": 111.578856,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Oct 28, 2026 12:00:00 AM"
+    },
+    {
+      "hotelId": "9016275",
+      "hotelName": "全季贺州灵峰广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "451100",
+      "cityName": "贺州",
+      "province": "",
+      "hotelCityArea": "八步区",
+      "hotelAddress": " 灵峰北路6号(灵峰广场前面十字路口左转步行20米)",
+      "hotelAddressShort": " 灵峰北路6号",
+      "lat": 24.412221,
+      "lon": 111.554153,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Dec 30, 2023 12:00:00 AM"
+    },
+    {
+      "hotelId": "9028056",
+      "hotelName": "全季贺州昭平政务中心酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "451100",
+      "cityName": "贺州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "昭平镇东宁中路15号1栋(昭平县东宁中路15号1栋（原昭平大酒店）)",
+      "hotelAddressShort": "昭平镇东宁中路15号1栋",
+      "lat": 24.173113,
+      "lon": 110.81198,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Feb 5, 2025 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 4,
+      "returnedRows": 4
+    }
+  ],
+  "success": true,
+  "reportedTotal": 4,
+  "startedAt": "2026-12-27T17:32:04+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:32:09+08:00"
+}

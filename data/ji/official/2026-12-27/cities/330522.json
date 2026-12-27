@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "330522",
+    "cityName": "长兴县",
+    "parentCity": "湖州",
+    "provinceName": "浙江省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "长兴县(湖州)"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9000048",
+      "hotelName": "全季湖州长兴酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "330500",
+      "cityName": "湖州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "浙江省湖州市长兴县太湖街道图影大道长兴五金城A区1幢1号楼(长兴五金城A区1幢)",
+      "hotelAddressShort": "浙江省湖州市长兴县太湖街道图影大道长兴五金城A区1幢1号楼",
+      "lat": 30.99565,
+      "lon": 119.927761,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Nov 22, 2019 12:00:00 AM"
+    },
+    {
+      "hotelId": "9011541",
+      "hotelName": "全季湖州长兴人才大厦酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "330500",
+      "cityName": "湖州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "湖州市长兴县太湖街道长兴大道660号  （人才大厦一楼）(长兴大道660号近中央大道)",
+      "hotelAddressShort": "湖州市长兴县太湖街道长兴大道660号  （人才大厦一楼）",
+      "lat": 31.020388,
+      "lon": 119.937995,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 17, 2022 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:59:07+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:59:13+08:00"
+}

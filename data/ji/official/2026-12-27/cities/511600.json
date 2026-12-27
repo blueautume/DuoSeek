@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "511600",
+    "cityName": "广安",
+    "parentCity": "",
+    "provinceName": "四川省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "广安"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "8915992",
+      "hotelName": "全季广安思源广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "511600",
+      "cityName": "广安",
+      "province": "",
+      "hotelCityArea": "广安区",
+      "hotelAddress": "广惠街金瑞国际95-6号(四川省广安市广安区广惠街金瑞国际95-6号)",
+      "hotelAddressShort": "广惠街金瑞国际95-6号",
+      "lat": 30.4556,
+      "lon": 106.636,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Feb 10, 2021 12:00:00 AM"
+    },
+    {
+      "hotelId": "9021787",
+      "hotelName": "全季广安南站酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "511600",
+      "cityName": "广安",
+      "province": "",
+      "hotelCityArea": "广安区",
+      "hotelAddress": "蚕房湾街103号1-6层(距离广安南站1.1公里，长途汽车站500米。)",
+      "hotelAddressShort": "蚕房湾街103号1-6层",
+      "lat": 30.450292,
+      "lon": 106.602183,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Apr 24, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:29:03+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:29:09+08:00"
+}

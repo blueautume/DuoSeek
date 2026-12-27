@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "640300",
+    "cityName": "吴忠",
+    "parentCity": "",
+    "provinceName": "宁夏回族自治区",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "吴忠"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9001787",
+      "hotelName": "全季吴忠光耀美食街酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "640300",
+      "cityName": "吴忠",
+      "province": "",
+      "hotelCityArea": "利通区",
+      "hotelAddress": "利通北街与古城路4号交汇处(吴忠市利通区利通街与河奇路交汇处光耀美食街旁，光耀大厦)",
+      "hotelAddressShort": "利通北街与古城路4号交汇处",
+      "lat": 38.0088,
+      "lon": 106.212,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jun 11, 2021 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:50:19+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:50:26+08:00"
+}

@@ -1,0 +1,26 @@
+{
+  "hotelId": "9023118",
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "success": true,
+  "hotel": {
+    "hotelId": "9023118",
+    "hotelStyle": 2,
+    "hotelName": "全季通辽河西创业大道酒店",
+    "cityId": "150500",
+    "cityName": "通辽",
+    "hotelAddress": "通辽经济技术开发区创业大道以西香山大街以北占文综合楼1-4层(酒店距离通辽市骨科医院步行9分钟，从霍林河大街直行至创业大道即可到达酒店。)",
+    "hotelNation": "CN",
+    "lat": 43.626204,
+    "lon": 122.222554,
+    "phones": [
+      "0475-8611999"
+    ],
+    "isOpening": true,
+    "isOpenResv": true,
+    "isOverBooked": false
+  },
+  "updatedAt": "2026-12-27T18:02:56+08:00"
+}

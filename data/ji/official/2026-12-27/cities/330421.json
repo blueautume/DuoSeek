@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "330421",
+    "cityName": "嘉善县",
+    "parentCity": "嘉兴",
+    "provinceName": "浙江省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "嘉善县(嘉兴)"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9024627",
+      "hotelName": "全季嘉善酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "330400",
+      "cityName": "嘉兴",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "罗星街道晋阳西路273号(酒店位置位于文启路与晋阳西路交叉口，永福花园公交站B站台)",
+      "hotelAddressShort": "罗星街道晋阳西路273号",
+      "lat": 30.834456,
+      "lon": 120.915623,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Feb 12, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "3141021",
+      "hotelName": "全季嘉兴西塘酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "330400",
+      "cityName": "嘉兴",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "浙江省嘉兴市嘉善县南苑路309号(西塘古镇正门对面，建设银行旁)",
+      "hotelAddressShort": "浙江省嘉兴市嘉善县南苑路309号",
+      "lat": 30.937784,
+      "lon": 120.888127,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "May 4, 2018 12:00:00 AM"
+    },
+    {
+      "hotelId": "9035941",
+      "hotelName": "全季嘉善经开区姚庄青年城酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "330400",
+      "cityName": "嘉兴",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "嘉善县姚庄镇清凉大道219号姚庄青年城(姚庄镇清凉大道219号帝恒青年城B栋)",
+      "hotelAddressShort": "嘉善县姚庄镇清凉大道219号姚庄青年城",
+      "lat": 30.916525,
+      "lon": 120.989325,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Oct 29, 2026 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:58:42+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:58:50+08:00"
+}

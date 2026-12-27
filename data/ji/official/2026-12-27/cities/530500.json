@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "530500",
+    "cityName": "保山",
+    "parentCity": "",
+    "provinceName": "云南省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "保山"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9017717",
+      "hotelName": "全季保山永昌大道酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "530500",
+      "cityName": "保山",
+      "province": "",
+      "hotelCityArea": "隆阳区",
+      "hotelAddress": "保山市隆阳区永昌大道165号附近(永昌路165号（320国道边）)",
+      "hotelAddressShort": "保山市隆阳区永昌大道165号附近",
+      "lat": 25.106172,
+      "lon": 99.172606,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jun 14, 2023 12:00:00 AM"
+    },
+    {
+      "hotelId": "9031789",
+      "hotelName": "全季腾冲热海路温泉酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "530500",
+      "cityName": "保山",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "腾越镇下绮罗社区居民委员会世博小区17号5幢1层-6层(翡翠城旁边世博小区里面)",
+      "hotelAddressShort": "腾越镇下绮罗社区居民委员会世博小区17号5幢1层-6层",
+      "lat": 24.997714,
+      "lon": 98.483242,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jun 30, 2025 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:22:19+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:22:25+08:00"
+}

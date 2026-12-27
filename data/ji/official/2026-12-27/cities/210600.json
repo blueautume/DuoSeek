@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "210600",
+    "cityName": "丹东",
+    "parentCity": "",
+    "provinceName": "辽宁省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "丹东"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9000751",
+      "hotelName": "全季丹东火车站酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "210600",
+      "cityName": "丹东",
+      "province": "",
+      "hotelCityArea": "振兴区",
+      "hotelAddress": "振兴区八经街6号（原邮电大厦）(酒店位置八经街6号，位于七经街与八纬路交汇处，近丹东市中医院，新一百商城。)",
+      "hotelAddressShort": "振兴区八经街6号（原邮电大厦）",
+      "lat": 40.1283,
+      "lon": 124.389,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Apr 28, 2021 12:00:00 AM"
+    },
+    {
+      "hotelId": "9023607",
+      "hotelName": "全季丹东东港桥南开发区酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "210600",
+      "cityName": "丹东",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "桥南经济开发区临园东街9-E2号（临近太子港火锅）(翡翠公馆东门，丹东东港体育馆向东900米)",
+      "hotelAddressShort": "桥南经济开发区临园东街9-E2号（临近太子港火锅）",
+      "lat": 39.873317,
+      "lon": 124.159542,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 25, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:26:05+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:26:09+08:00"
+}

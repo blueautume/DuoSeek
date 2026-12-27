@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "420700",
+    "cityName": "鄂州",
+    "parentCity": "",
+    "provinceName": "湖北省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "鄂州"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9010126",
+      "hotelName": "全季鄂州吾悦广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "420700",
+      "cityName": "鄂州",
+      "province": "",
+      "hotelCityArea": "鄂城区",
+      "hotelAddress": "鄂黄大桥头处武汉东14号楼(湖北省鄂州市鄂城区鄂黄大桥头武汉东14栋)",
+      "hotelAddressShort": "鄂黄大桥头处武汉东14号楼",
+      "lat": 30.3924,
+      "lon": 114.921,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 17, 2022 12:00:00 AM"
+    },
+    {
+      "hotelId": "9009999",
+      "hotelName": "全季鄂州葛店开发区酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "420700",
+      "cityName": "鄂州",
+      "province": "",
+      "hotelCityArea": "华容区",
+      "hotelAddress": "葛洪大道葛店开发区一号工业园B-III厂房(一号工业区B-III厂房)",
+      "hotelAddressShort": "葛洪大道葛店开发区一号工业园B-III厂房",
+      "lat": 30.541402,
+      "lon": 114.672553,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Mar 21, 2022 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:27:55+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:28:00+08:00"
+}

@@ -1,0 +1,26 @@
+{
+  "hotelId": "9035928",
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "success": true,
+  "hotel": {
+    "hotelId": "9035928",
+    "hotelStyle": 2,
+    "hotelName": "全季深圳CBD福田地铁站酒店",
+    "cityId": "440300",
+    "cityName": "深圳",
+    "hotelAddress": "新闻路1号(距离福田地铁站32号出口600米，距离福田会展中心2.6km，距离莲花山公园1.6km)",
+    "hotelNation": "CN",
+    "lat": 22.541402,
+    "lon": 114.048207,
+    "phones": [
+      "0755-26988188"
+    ],
+    "isOpening": true,
+    "isOpenResv": true,
+    "isOverBooked": false
+  },
+  "updatedAt": "2026-12-27T18:01:24+08:00"
+}

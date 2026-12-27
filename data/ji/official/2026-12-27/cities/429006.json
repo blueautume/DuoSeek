@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "429006",
+    "cityName": "天门",
+    "parentCity": "",
+    "provinceName": "湖北省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "天门"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9022587",
+      "hotelName": "全季天门陆羽大道西湖酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "429006",
+      "cityName": "天门",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "竟陵办事处陆羽大道西21号，天门市市场监督管理局干部培训中心大楼十层至十九层及附属楼一层至四层(天门市场监督管理局旁)",
+      "hotelAddressShort": "竟陵办事处陆羽大道西21号，天门市市场监督管理局干部培训中心大楼十层至十九层及附属楼一层至四层",
+      "lat": 30.665158,
+      "lon": 113.157224,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 18, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:47:51+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:47:57+08:00"
+}

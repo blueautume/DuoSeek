@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "533100",
+    "cityName": "德宏傣族景颇族自治州",
+    "parentCity": "",
+    "provinceName": "云南省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "德宏傣族景颇族自治州"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9023642",
+      "hotelName": "全季瑞丽大道酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "533100",
+      "cityName": "德宏傣族景颇族自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "瑞丽市勐卯街道办事处瑞丽大道651号(德龙国际珠宝城斜对面、勐卯宴餐厅旁)",
+      "hotelAddressShort": "瑞丽市勐卯街道办事处瑞丽大道651号",
+      "lat": 23.988229,
+      "lon": 97.868149,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 5, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9024047",
+      "hotelName": "全季芒市广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "533100",
+      "cityName": "德宏傣族景颇族自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "金孔雀大街46号(德宏印象隔壁 ME KTV对面)",
+      "hotelAddressShort": "金孔雀大街46号",
+      "lat": 24.4326,
+      "lon": 98.562373,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Dec 28, 2023 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:26:41+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:26:46+08:00"
+}

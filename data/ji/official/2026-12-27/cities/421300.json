@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "421300",
+    "cityName": "随州",
+    "parentCity": "",
+    "provinceName": "湖北省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "随州"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9031684",
+      "hotelName": "全季随州舜井大道文峰塔酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "421300",
+      "cityName": "随州",
+      "province": "",
+      "hotelCityArea": "曾都区",
+      "hotelAddress": "舜井大道与神农大道交叉处东北角草甸子社区综合体大楼（舜井三桥头）(随州舜井大道草甸子文化旅游街对面)",
+      "hotelAddressShort": "舜井大道与神农大道交叉处东北角草甸子社区综合体大楼（舜井三桥头）",
+      "lat": 31.699719,
+      "lon": 113.378142,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Aug 9, 2025 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:46:55+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:47:01+08:00"
+}

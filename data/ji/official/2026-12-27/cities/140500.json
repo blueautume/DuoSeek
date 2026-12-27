@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "140500",
+    "cityName": "晋城",
+    "parentCity": "",
+    "provinceName": "山西省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "晋城"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9033091",
+      "hotelName": "全季晋城红星东街国贸酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "140500",
+      "cityName": "晋城",
+      "province": "",
+      "hotelCityArea": "城区",
+      "hotelAddress": "上辇街239号高级技工学校综合实训楼(酒店位于红星东街，国贸广场向东200米。)",
+      "hotelAddressShort": "上辇街239号高级技工学校综合实训楼",
+      "lat": 35.495749,
+      "lon": 112.85816,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Aug 23, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9019013",
+      "hotelName": "全季晋城经济开发区兰花路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "140500",
+      "cityName": "晋城",
+      "province": "",
+      "hotelCityArea": "城区",
+      "hotelAddress": "兰花路699号（农商银行开发区支行北侧50米）(兰花路699号（农商银行开发区支行北侧50米）)",
+      "hotelAddressShort": "兰花路699号（农商银行开发区支行北侧50米）",
+      "lat": 35.492864,
+      "lon": 112.880461,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Apr 27, 2023 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:34:54+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:35:02+08:00"
+}

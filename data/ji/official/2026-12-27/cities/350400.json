@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "350400",
+    "cityName": "三明",
+    "parentCity": "",
+    "provinceName": "福建省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "三明"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9039970",
+      "hotelName": "全季沙县三明北站酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "350400",
+      "cityName": "三明",
+      "province": "",
+      "hotelCityArea": "沙县区",
+      "hotelAddress": "嘉禾路99号(沙县区嘉禾路99号)",
+      "hotelAddressShort": "嘉禾路99号",
+      "lat": 26.388125,
+      "lon": 117.80647,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Dec 1, 2026 12:00:00 AM"
+    },
+    {
+      "hotelId": "9024023",
+      "hotelName": "全季三明市政府下洋酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "350400",
+      "cityName": "三明",
+      "province": "",
+      "hotelCityArea": "三元区",
+      "hotelAddress": "新市中路389号1楼局部、5-15层(距市建委公交站30米、三明市人民检察院旁)",
+      "hotelAddressShort": "新市中路389号1楼局部、5-15层",
+      "lat": 26.246638,
+      "lon": 117.629861,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Feb 6, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:44:11+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:44:27+08:00"
+}

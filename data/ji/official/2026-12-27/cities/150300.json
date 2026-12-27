@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "150300",
+    "cityName": "乌海",
+    "parentCity": "",
+    "provinceName": "内蒙古自治区",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "乌海"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9027250",
+      "hotelName": "全季乌海万锦广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "150300",
+      "cityName": "乌海",
+      "province": "",
+      "hotelCityArea": "海勃湾区",
+      "hotelAddress": "海拉路西、千里山东街78号（万锦广场东侧20米,原锦江之星酒店）(酒店位于乌海市海勃湾区千里山东街78号)",
+      "hotelAddressShort": "海拉路西、千里山东街78号（万锦广场东侧20米,原锦江之星酒店）",
+      "lat": 39.672502,
+      "lon": 106.826434,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Nov 24, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:49:42+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:49:48+08:00"
+}

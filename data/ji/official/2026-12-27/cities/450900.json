@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "450900",
+    "cityName": "玉林",
+    "parentCity": "",
+    "provinceName": "广西壮族自治区",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "玉林"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9027763",
+      "hotelName": "全季玉林北流万达广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "450900",
+      "cityName": "玉林",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "陶瓷城红绿灯路口整栋(陶瓷城派出所旁30米)",
+      "hotelAddressShort": "陶瓷城红绿灯路口整栋",
+      "lat": 22.718063,
+      "lon": 110.343205,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 9, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9020758",
+      "hotelName": "全季玉林博白客家文化步行街酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "450900",
+      "cityName": "玉林",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "人民北路95号食品大厦 1层部分及4-9层(1层大堂、2层餐厅、4~9层客房)",
+      "hotelAddressShort": "人民北路95号食品大厦 1层部分及4-9层",
+      "lat": 22.273128,
+      "lon": 109.985107,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Nov 4, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:54:46+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:54:52+08:00"
+}

@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "441200",
+    "cityName": "肇庆",
+    "parentCity": "",
+    "provinceName": "广东省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "肇庆"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9025924",
+      "hotelName": "全季肇庆七星岩恒裕城酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "441200",
+      "cityName": "肇庆",
+      "province": "",
+      "hotelCityArea": "端州区",
+      "hotelAddress": "星湖大道15号恒裕城沿街商业楼，即“恒裕城购物公园”一/四/五层 130/131/403B/403C/404B/404C/404G-404T/503D-503O号商铺 (恒裕城砚都大道辅道一侧)",
+      "hotelAddressShort": "星湖大道15号恒裕城沿街商业楼，即“恒裕城购物公园”一/四/五层 130/131/403B/403C/404B/404C/404G-404T/503D-503O号商铺 ",
+      "lat": 23.084055,
+      "lon": 112.494659,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Nov 26, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9032658",
+      "hotelName": "全季肇庆七星岩敏捷城广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "441200",
+      "cityName": "肇庆",
+      "province": "",
+      "hotelCityArea": "端州区",
+      "hotelAddress": "信安大道三路3号一层部分12-15层整层(敏捷城西塔)",
+      "hotelAddressShort": "信安大道三路3号一层部分12-15层整层",
+      "lat": 23.076474,
+      "lon": 112.500862,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "May 20, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9020182",
+      "hotelName": "全季肇庆四会大旺高新区酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "441200",
+      "cityName": "肇庆",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "农场路29号景泰花园2栋首层1013、1014商铺及10至15层全部(农场路29号景泰花园2栋首层1013、1014商铺)",
+      "hotelAddressShort": "农场路29号景泰花园2栋首层1013、1014商铺及10至15层全部",
+      "lat": 23.310791,
+      "lon": 112.816199,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Nov 10, 2023 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:56:01+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:56:07+08:00"
+}

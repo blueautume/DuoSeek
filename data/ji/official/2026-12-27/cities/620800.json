@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "620800",
+    "cityName": "平凉",
+    "parentCity": "",
+    "provinceName": "甘肃省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "平凉"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9011478",
+      "hotelName": "全季平凉景海丽都酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "620800",
+      "cityName": "平凉",
+      "province": "",
+      "hotelCityArea": "崆峒区",
+      "hotelAddress": "过店街景海丽都6号楼（近南门什字夜市，新世纪购物中心，宝塔公园，汽车东站，甘肃医学院附属医院）(过店街41号全季酒店；景海丽都小区6号楼北面；一楼大堂)",
+      "hotelAddressShort": "过店街景海丽都6号楼（近南门什字夜市，新世纪购物中心，宝塔公园，汽车东站，甘肃医学院附属医院）",
+      "lat": 35.5325,
+      "lon": 106.698,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Nov 16, 2021 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:41:42+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:41:48+08:00"
+}

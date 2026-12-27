@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "360500",
+    "cityName": "新余",
+    "parentCity": "",
+    "provinceName": "江西省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "新余"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9037251",
+      "hotelName": "全季新余市政府酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "360500",
+      "cityName": "新余",
+      "province": "",
+      "hotelCityArea": "渝水区",
+      "hotelAddress": "仙来中大道101号一层部份，5层至11层(酒店正对新余人民广场，距离总工会美食一条街500米，距离市政府364米。)",
+      "hotelAddressShort": "仙来中大道101号一层部份，5层至11层",
+      "lat": 27.817411,
+      "lon": 114.920706,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Feb 4, 2026 12:00:00 AM"
+    },
+    {
+      "hotelId": "9026913",
+      "hotelName": "全季新余体育中心酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "360500",
+      "cityName": "新余",
+      "province": "",
+      "hotelCityArea": "渝水区",
+      "hotelAddress": "城北毓秀东大道718号百乐村18栋（综合楼）一层部份，6层至10层(新东方大厦斜对面)",
+      "hotelAddressShort": "城北毓秀东大道718号百乐村18栋（综合楼）一层部份，6层至10层",
+      "lat": 27.836184,
+      "lon": 114.926676,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Apr 30, 2025 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:51:52+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:51:59+08:00"
+}

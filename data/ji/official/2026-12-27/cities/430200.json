@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "430200",
+    "cityName": "株洲",
+    "parentCity": "",
+    "provinceName": "湖南省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "株洲"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9033501",
+      "hotelName": "全季株洲市政府炎帝广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "430200",
+      "cityName": "株洲",
+      "province": "",
+      "hotelCityArea": "天元区",
+      "hotelAddress": "天台路266号(株洲市天元区天台路266号)",
+      "hotelAddressShort": "天台路266号",
+      "lat": 27.82371,
+      "lon": 113.127029,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Aug 27, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9013215",
+      "hotelName": "全季株洲天元区湖南工业大学酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "430200",
+      "cityName": "株洲",
+      "province": "",
+      "hotelCityArea": "天元区",
+      "hotelAddress": "株雷路1918号碧海家园1栋(湖南省株洲市天元区株雷路1918号碧海家园1栋)",
+      "hotelAddressShort": "株雷路1918号碧海家园1栋",
+      "lat": 27.8093,
+      "lon": 113.111,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Oct 24, 2022 12:00:00 AM"
+    },
+    {
+      "hotelId": "9023028",
+      "hotelName": "全季株洲汽车博览园酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "430200",
+      "cityName": "株洲",
+      "province": "",
+      "hotelCityArea": "天元区",
+      "hotelAddress": "奔腾路66号株洲汽博园服务中心商务酒店 1层部分，5-8层(汽车博览园中心A馆、B馆、C馆、D馆、E馆、F馆对面200米)",
+      "hotelAddressShort": "奔腾路66号株洲汽博园服务中心商务酒店 1层部分，5-8层",
+      "lat": 27.822105,
+      "lon": 113.055813,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Dec 28, 2023 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:57:03+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:57:09+08:00"
+}

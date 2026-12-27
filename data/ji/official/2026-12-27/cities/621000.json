@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "621000",
+    "cityName": "庆阳",
+    "parentCity": "",
+    "provinceName": "甘肃省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "庆阳"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9035043",
+      "hotelName": "全季庆阳长庆大道酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "621000",
+      "cityName": "庆阳",
+      "province": "",
+      "hotelCityArea": "西峰区",
+      "hotelAddress": "长庆北路东侧，古象路北侧杏苑小区2#楼商业楼(庆阳市中医医院向北200米（天马回收公司对面）)",
+      "hotelAddressShort": "长庆北路东侧，古象路北侧杏苑小区2#楼商业楼",
+      "lat": 35.751016,
+      "lon": 107.631167,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Mar 18, 2026 12:00:00 AM"
+    },
+    {
+      "hotelId": "9008421",
+      "hotelName": "全季庆阳惠风尚院酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "621000",
+      "cityName": "庆阳",
+      "province": "",
+      "hotelCityArea": "西峰区",
+      "hotelAddress": "西峰区朔州东路7号惠风尚院7号楼一层(西峰区朔州东路7号惠风尚院7号楼一层)",
+      "hotelAddressShort": "西峰区朔州东路7号惠风尚院7号楼一层",
+      "lat": 35.707706,
+      "lon": 107.655776,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Apr 24, 2023 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:42:37+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:42:44+08:00"
+}

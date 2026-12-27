@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "532500",
+    "cityName": "红河哈尼族彝族自治州",
+    "parentCity": "",
+    "provinceName": "云南省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "红河哈尼族彝族自治州"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9035191",
+      "hotelName": "全季弥勒湖泉水乡温泉酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "532500",
+      "cityName": "红河哈尼族彝族自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "湖泉御府2栋(云南省红河哈尼族彝族自治州弥勒市弥阳街道银杏大道湖泉御府2栋)",
+      "hotelAddressShort": "湖泉御府2栋",
+      "lat": 24.400233,
+      "lon": 103.41792,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Feb 11, 2026 12:00:00 AM"
+    },
+    {
+      "hotelId": "9026577",
+      "hotelName": "全季红河州建水古城惠历路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "532500",
+      "cityName": "红河哈尼族彝族自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "云南省红河哈尼族彝族自治州建水县临安镇永善社区惠历路7号附1号(云南省红河哈尼族彝族自治州建建水县临安镇惠历路建水客运站进站口右侧综合楼)",
+      "hotelAddressShort": "云南省红河哈尼族彝族自治州建水县临安镇永善社区惠历路7号附1号",
+      "lat": 23.63668,
+      "lon": 102.842726,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jun 18, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9026575",
+      "hotelName": "全季蒙自州政府北京路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "532500",
+      "cityName": "红河哈尼族彝族自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "红河大道与北京路交叉口西南侧负1至6层隆泰酒店1-6层(新世纪国际汽车城对面,酒店停车场配有充电桩)",
+      "hotelAddressShort": "红河大道与北京路交叉口西南侧负1至6层隆泰酒店1-6层",
+      "lat": 23.368755,
+      "lon": 103.360129,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 16, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:32:09+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:32:15+08:00"
+}

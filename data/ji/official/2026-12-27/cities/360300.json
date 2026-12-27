@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "360300",
+    "cityName": "萍乡",
+    "parentCity": "",
+    "provinceName": "江西省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "萍乡"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9035801",
+      "hotelName": "全季萍乡市政府翠湖中心MALL酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "360300",
+      "cityName": "萍乡",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "兴贤东路12号投发大厦B座1层部分、11-14层(萍乡市安源区经开区市府东路投发大厦B座1层部分，11-14层)",
+      "hotelAddressShort": "兴贤东路12号投发大厦B座1层部分、11-14层",
+      "lat": 27.662007,
+      "lon": 113.885972,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 30, 2026 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:41:48+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:41:54+08:00"
+}

@@ -1,0 +1,110 @@
+{
+  "city": {
+    "cityId": "441700",
+    "cityName": "阳江",
+    "parentCity": "",
+    "provinceName": "广东省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "阳江"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9030425",
+      "hotelName": "全季阳江江城国际会展中心酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "441700",
+      "cityName": "阳江",
+      "province": "",
+      "hotelCityArea": "江城区",
+      "hotelAddress": "阳江市江城区振兴路566号云天商业中心6栋(石湾路与振兴路交叉口南60米)",
+      "hotelAddressShort": "阳江市江城区振兴路566号云天商业中心6栋",
+      "lat": 21.899249,
+      "lon": 111.970512,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 24, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9034025",
+      "hotelName": "全季阳江市政府酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "441700",
+      "cityName": "阳江",
+      "province": "",
+      "hotelCityArea": "江城区",
+      "hotelAddress": "东风三路23号(广东省阳江市江城区东风三路23号。)",
+      "hotelAddressShort": "东风三路23号",
+      "lat": 21.860769,
+      "lon": 111.986046,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Feb 7, 2026 12:00:00 AM"
+    },
+    {
+      "hotelId": "5295002",
+      "hotelName": "全季阳江江城君怡广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "441700",
+      "cityName": "阳江",
+      "province": "",
+      "hotelCityArea": "江城区",
+      "hotelAddress": "西平北路363号君怡花园4幢138、139、150、151号商铺首层及四至九层(西平北路363号全季酒店)",
+      "hotelAddressShort": "西平北路363号君怡花园4幢138、139、150、151号商铺首层及四至九层",
+      "lat": 21.8728,
+      "lon": 111.964,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jun 29, 2018 12:00:00 AM"
+    },
+    {
+      "hotelId": "9029471",
+      "hotelName": "全季阳春东湖公园兴华路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "441700",
+      "cityName": "阳江",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "春城街道中兴名志铂金湾地块十三E7-2，一楼部分，2-5楼整层(阳春市育德路与兴华路交叉口西40米（新地中西美食荟旁边）)",
+      "hotelAddressShort": "春城街道中兴名志铂金湾地块十三E7-2，一楼部分，2-5楼整层",
+      "lat": 22.149368,
+      "lon": 111.78381,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jun 13, 2025 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 4,
+      "returnedRows": 4
+    }
+  ],
+  "success": true,
+  "reportedTotal": 4,
+  "startedAt": "2026-12-27T17:53:07+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:53:13+08:00"
+}

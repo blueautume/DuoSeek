@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "659001",
+    "cityName": "石河子",
+    "parentCity": "",
+    "provinceName": "新疆维吾尔自治区",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "石河子"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "8320991",
+      "hotelName": "全季石河子酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "659001",
+      "cityName": "石河子",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "新疆石河子市开发区东五路附34号(位于明珠新苑47小区商业楼附34号)",
+      "hotelAddressShort": "新疆石河子市开发区东五路附34号",
+      "lat": 44.3127,
+      "lon": 86.0857,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Nov 20, 2017 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:45:44+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:45:49+08:00"
+}

@@ -1,0 +1,110 @@
+{
+  "city": {
+    "cityId": "511300",
+    "cityName": "南充",
+    "parentCity": "",
+    "provinceName": "四川省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "南充"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9033857",
+      "hotelName": "全季南充北湖公园丝绸路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "511300",
+      "cityName": "南充",
+      "province": "",
+      "hotelCityArea": "顺庆区",
+      "hotelAddress": "丝绸路68号(距离北湖公园和环形中心步行约16分钟、距离五星花园商圈步行约18分钟、距离西山景风区约9分钟车程。)",
+      "hotelAddressShort": "丝绸路68号",
+      "lat": 30.795862,
+      "lon": 106.074329,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Feb 12, 2026 12:00:00 AM"
+    },
+    {
+      "hotelId": "9013714",
+      "hotelName": "全季南充西巷文化商业街酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "511300",
+      "cityName": "南充",
+      "province": "",
+      "hotelCityArea": "顺庆区",
+      "hotelAddress": "桂花路一段47号1号楼(桂花路一段47号西巷文化商业街1号楼。酒店停车场在西巷商业街负一楼停车场C区1号楼。)",
+      "hotelAddressShort": "桂花路一段47号1号楼",
+      "lat": 30.7833,
+      "lon": 106.075,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 28, 2022 12:00:00 AM"
+    },
+    {
+      "hotelId": "9023536",
+      "hotelName": "全季南充南部县政府酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "511300",
+      "cityName": "南充",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "全季酒店位于四川省南充市南部县桂仙路100号(四川省南部县桂仙路100号全季酒店\n)",
+      "hotelAddressShort": "全季酒店位于四川省南充市南部县桂仙路100号",
+      "lat": 31.3497,
+      "lon": 106.032,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Nov 2, 2023 12:00:00 AM"
+    },
+    {
+      "hotelId": "9009584",
+      "hotelName": "全季南充蓬安酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "511300",
+      "cityName": "南充",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "抚琴大道二段188号1幢(恒丰国际3号停车场入口处)",
+      "hotelAddressShort": "抚琴大道二段188号1幢",
+      "lat": 31.0158,
+      "lon": 106.426,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Apr 3, 2022 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 4,
+      "returnedRows": 4
+    }
+  ],
+  "success": true,
+  "reportedTotal": 4,
+  "startedAt": "2026-12-27T17:40:27+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:40:33+08:00"
+}

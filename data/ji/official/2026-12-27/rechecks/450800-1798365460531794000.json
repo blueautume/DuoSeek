@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "450800",
+    "cityName": "贵港",
+    "parentCity": "",
+    "provinceName": "广西壮族自治区",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "贵港"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [],
+  "pages": [],
+  "success": false,
+  "reportedTotal": null,
+  "startedAt": "2026-12-27T17:29:17+08:00",
+  "hotelStyle": 2,
+  "error": "Transport error 28, HTTP 000",
+  "updatedAt": "2026-12-27T17:29:46+08:00"
+}

@@ -1,0 +1,110 @@
+{
+  "city": {
+    "cityId": "510500",
+    "cityName": "泸州",
+    "parentCity": "",
+    "provinceName": "四川省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "泸州"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9025334",
+      "hotelName": "全季泸州万象汇金融中心酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "510500",
+      "cityName": "泸州",
+      "province": "",
+      "hotelCityArea": "江阳区",
+      "hotelAddress": "一环路酒城大道三段345号叙大铁路调度大厦一层部分及14-17层(环球购物中心斜对面)",
+      "hotelAddressShort": "一环路酒城大道三段345号叙大铁路调度大厦一层部分及14-17层",
+      "lat": 28.892773,
+      "lon": 105.40219,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Feb 2, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9027583",
+      "hotelName": "全季泸州爱琴海购物中心酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "510500",
+      "cityName": "泸州",
+      "province": "",
+      "hotelCityArea": "江阳区",
+      "hotelAddress": "二环路南二段602号2栋126号1层部分、10-15层、17层(泸州市高新区政务服务中心旁边，毗邻渔子溪湿地公园。)",
+      "hotelAddressShort": "二环路南二段602号2栋126号1层部分、10-15层、17层",
+      "lat": 28.857732,
+      "lon": 105.501331,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 25, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9007667",
+      "hotelName": "全季泸州步步高广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "510500",
+      "cityName": "泸州",
+      "province": "",
+      "hotelCityArea": "龙马潭区",
+      "hotelAddress": "泸州市龙马潭区龙南路629号(步步高超市对面，挨着市工商局大楼)",
+      "hotelAddressShort": "泸州市龙马潭区龙南路629号",
+      "lat": 28.895447,
+      "lon": 105.435368,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 16, 2021 12:00:00 AM"
+    },
+    {
+      "hotelId": "9033143",
+      "hotelName": "全季合江美荔城酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "510500",
+      "cityName": "泸州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "合江县符阳街道建设路上段456号(合江县新消防大队旁)",
+      "hotelAddressShort": "合江县符阳街道建设路上段456号",
+      "lat": 28.81965,
+      "lon": 105.815439,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Dec 26, 2025 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 4,
+      "returnedRows": 4
+    }
+  ],
+  "success": true,
+  "reportedTotal": 4,
+  "startedAt": "2026-12-27T17:39:38+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:39:44+08:00"
+}

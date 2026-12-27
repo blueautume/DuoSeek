@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "451400",
+    "cityName": "崇左",
+    "parentCity": "",
+    "provinceName": "广西壮族自治区",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "崇左"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9037058",
+      "hotelName": "全季崇左龙州天琴大道酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "451400",
+      "cityName": "崇左",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "龙州镇同顾大道12号龙州桂润大厦A栋1-11层(同顾大道与天琴大道交叉口)",
+      "hotelAddressShort": "龙州镇同顾大道12号龙州桂润大厦A栋1-11层",
+      "lat": 22.346259,
+      "lon": 106.879405,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 29, 2025 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:25:41+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:25:44+08:00"
+}

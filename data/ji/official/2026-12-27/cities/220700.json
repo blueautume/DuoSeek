@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "220700",
+    "cityName": "松原",
+    "parentCity": "",
+    "provinceName": "吉林省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "松原"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9024716",
+      "hotelName": "全季松原火车站酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "220700",
+      "cityName": "松原",
+      "province": "",
+      "hotelCityArea": "宁江区",
+      "hotelAddress": "康宁街1866号全季酒店（飞宇超市对面）(松原市宁江区康宁街1866号全季酒店（飞宇超市对面）)",
+      "hotelAddressShort": "康宁街1866号全季酒店（飞宇超市对面）",
+      "lat": 45.117022,
+      "lon": 124.814271,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Dec 16, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:46:37+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:46:42+08:00"
+}

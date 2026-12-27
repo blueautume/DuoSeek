@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "340700",
+    "cityName": "铜陵",
+    "parentCity": "",
+    "provinceName": "安徽省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "铜陵"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9025000",
+      "hotelName": "全季铜陵万达广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "340700",
+      "cityName": "铜陵",
+      "province": "",
+      "hotelCityArea": "铜官区",
+      "hotelAddress": "天津路238号诚兴大厦1楼4楼5楼6楼7楼(万达广场后方100米，到达。距离新苑小区南门站下车，步行200米左右，到达。    \n)",
+      "hotelAddressShort": "天津路238号诚兴大厦1楼4楼5楼6楼7楼",
+      "lat": 30.945981,
+      "lon": 117.829312,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Feb 4, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9030918",
+      "hotelName": "全季铜陵步行街酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "340700",
+      "cityName": "铜陵",
+      "province": "",
+      "hotelCityArea": "铜官区",
+      "hotelAddress": "长江中路46号1楼部分、2楼部分、5-10层(酒店位于长江东路46号黑天鹅大厦，紧邻铜陵市人民医院。)",
+      "hotelAddressShort": "长江中路46号1楼部分、2楼部分、5-10层",
+      "lat": 30.92278,
+      "lon": 117.821185,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 23, 2025 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:48:34+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:48:40+08:00"
+}

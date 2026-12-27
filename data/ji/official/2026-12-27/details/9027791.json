@@ -1,0 +1,26 @@
+{
+  "hotelId": "9027791",
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "success": true,
+  "hotel": {
+    "hotelId": "9027791",
+    "hotelStyle": 2,
+    "hotelName": "全季阿克苏机场政务中心酒店",
+    "cityId": "652900",
+    "cityName": "阿克苏地区",
+    "hotelAddress": "复兴大道以西、长兴街以北金桥水上乐园A段103室(海立方水上乐园向西300米左右)",
+    "hotelNation": "CN",
+    "lat": 41.244523,
+    "lon": 80.237116,
+    "phones": [
+      "18890979000"
+    ],
+    "isOpening": true,
+    "isOpenResv": true,
+    "isOverBooked": false
+  },
+  "updatedAt": "2026-12-27T18:02:00+08:00"
+}

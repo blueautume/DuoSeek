@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "652300",
+    "cityName": "昌吉回族自治州",
+    "parentCity": "",
+    "provinceName": "新疆维吾尔自治区",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "昌吉回族自治州"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9012730",
+      "hotelName": "全季昌吉东方广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "652300",
+      "cityName": "昌吉回族自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "延安北路198号东方广场（昌吉市5区3丘3栋）(昌吉市延安北路198号东方广场一楼)",
+      "hotelAddressShort": "延安北路198号东方广场（昌吉市5区3丘3栋）",
+      "lat": 44.017521,
+      "lon": 87.309721,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Aug 10, 2022 12:00:00 AM"
+    },
+    {
+      "hotelId": "8311002",
+      "hotelName": "全季昌吉环宇广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "652300",
+      "cityName": "昌吉回族自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "新疆维吾尔自治区昌吉回族自治州昌吉市石河子西路260号(环宇广场)",
+      "hotelAddressShort": "新疆维吾尔自治区昌吉回族自治州昌吉市石河子西路260号",
+      "lat": 43.984855,
+      "lon": 87.279933,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Nov 23, 2018 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:24:11+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:24:18+08:00"
+}

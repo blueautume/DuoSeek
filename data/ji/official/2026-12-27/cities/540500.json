@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "540500",
+    "cityName": "山南",
+    "parentCity": "",
+    "provinceName": "西藏自治区",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "山南"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9033859",
+      "hotelName": "全季山南市火车站酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "540500",
+      "cityName": "山南",
+      "province": "",
+      "hotelCityArea": "乃东区",
+      "hotelAddress": "湖北大道与泽当大道交叉口南200米(山南火车站向北200米)",
+      "hotelAddressShort": "湖北大道与泽当大道交叉口南200米",
+      "lat": 29.24285,
+      "lon": 91.75886,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Aug 18, 2026 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:44:55+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:45:00+08:00"
+}

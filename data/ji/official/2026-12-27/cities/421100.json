@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "421100",
+    "cityName": "黄冈",
+    "parentCity": "",
+    "provinceName": "湖北省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "黄冈"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9029319",
+      "hotelName": "全季黄冈武穴万达广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "421100",
+      "cityName": "黄冈",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "广济大道东166号（云镜盛宴旁）(欧亚达家具建材市场往东450米云镜盛宴旁，荣创服饰对面)",
+      "hotelAddressShort": "广济大道东166号（云镜盛宴旁）",
+      "lat": 29.856283,
+      "lon": 115.581621,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 28, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9033439",
+      "hotelName": "全季麻城市政府酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "421100",
+      "cityName": "黄冈",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "金桥大道9号全季酒店(中百仓储超市向东直行177米)",
+      "hotelAddressShort": "金桥大道9号全季酒店",
+      "lat": 31.170874,
+      "lon": 115.01681,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Aug 18, 2025 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:32:48+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:32:55+08:00"
+}

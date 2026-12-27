@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "469002",
+    "cityName": "琼海",
+    "parentCity": "",
+    "provinceName": "海南省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "琼海"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9010484",
+      "hotelName": "全季琼海银海路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "469002",
+      "cityName": "琼海",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "海南省琼海市嘉积镇银海路103号(海南省琼海市嘉积镇银海路103号，酒店位于琼海市银海路，海南省公路管理局琼海公路分局旁边)",
+      "hotelAddressShort": "海南省琼海市嘉积镇银海路103号",
+      "lat": 19.2579,
+      "lon": 110.464,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "May 5, 2022 12:00:00 AM"
+    },
+    {
+      "hotelId": "9020536",
+      "hotelName": "全季琼海文化体育中心人民路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "469002",
+      "cityName": "琼海",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "海南省琼海市嘉积镇富华路29号(在人民路与富华路交叉口)",
+      "hotelAddressShort": "海南省琼海市嘉积镇富华路29号",
+      "lat": 19.222697,
+      "lon": 110.471953,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Dec 21, 2023 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:43:02+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:43:09+08:00"
+}

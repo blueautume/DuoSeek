@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "520400",
+    "cityName": "安顺",
+    "parentCity": "",
+    "provinceName": "贵州省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "安顺"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9033474",
+      "hotelName": "全季安顺西秀顾府街酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "520400",
+      "cityName": "安顺",
+      "province": "",
+      "hotelCityArea": "西秀区",
+      "hotelAddress": "西秀区中华南路90号2幢1-3层、1-6层（2号楼）(安顺火车站往北方向600米，位于安顺供电局对面。)",
+      "hotelAddressShort": "西秀区中华南路90号2幢1-3层、1-6层（2号楼）",
+      "lat": 26.235716,
+      "lon": 105.939376,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 11, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9035930",
+      "hotelName": "全季安顺西站迎宾路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "520400",
+      "cityName": "安顺",
+      "province": "",
+      "hotelCityArea": "西秀区",
+      "hotelAddress": "安顺市开发区迎宾路30号(酒店停车场位于酒店正门口左侧地下停车场，可乘坐电梯直达酒店一层大堂)",
+      "hotelAddressShort": "安顺市开发区迎宾路30号",
+      "lat": 26.22829,
+      "lon": 105.89265,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 11, 2026 12:00:00 AM"
+    },
+    {
+      "hotelId": "9007101",
+      "hotelName": "全季安顺酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "520400",
+      "cityName": "安顺",
+      "province": "",
+      "hotelCityArea": "西秀区",
+      "hotelAddress": "贵州省安顺市开发区西航路绿玉苑综合楼地1-9(近黔中商贸城、距离安顺西站6.5公里、距离黄果树机场4.2公里、距离黄果树瀑布景区38公里)",
+      "hotelAddressShort": "贵州省安顺市开发区西航路绿玉苑综合楼地1-9",
+      "lat": 26.242937,
+      "lon": 105.917278,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 5, 2021 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:21:17+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:21:24+08:00"
+}

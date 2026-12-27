@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "140300",
+    "cityName": "阳泉",
+    "parentCity": "",
+    "provinceName": "山西省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "阳泉"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9026869",
+      "hotelName": "全季阳泉滨河新天地商业广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "140300",
+      "cityName": "阳泉",
+      "province": "",
+      "hotelCityArea": "城区",
+      "hotelAddress": "山西省阳泉市城区下站街道桃南东街与泉东路交汇处万通花园G座129号(山西省阳泉市城区下站街道桃南东街与泉东路交汇处万通花园G座129号)",
+      "hotelAddressShort": "山西省阳泉市城区下站街道桃南东街与泉东路交汇处万通花园G座129号",
+      "lat": 37.8589,
+      "lon": 113.601006,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 13, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9021665",
+      "hotelName": "全季阳泉万达广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "140300",
+      "cityName": "阳泉",
+      "province": "",
+      "hotelCityArea": "郊区",
+      "hotelAddress": "山西省阳泉高新技术产业开发区平阳路奥莱商业街区1号(紧邻万达广场、奥特莱斯购物广场)",
+      "hotelAddressShort": "山西省阳泉高新技术产业开发区平阳路奥莱商业街区1号",
+      "lat": 37.879235,
+      "lon": 113.596673,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Dec 12, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9023119",
+      "hotelName": "全季阳泉盂县秀水西街酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "140300",
+      "cityName": "阳泉",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "秀水西街006号、1层部分3至6层(秀水西街南侧，盂县信访局东侧)",
+      "hotelAddressShort": "秀水西街006号、1层部分3至6层",
+      "lat": 38.087038,
+      "lon": 113.402863,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 26, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:53:13+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:53:19+08:00"
+}

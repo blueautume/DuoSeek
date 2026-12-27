@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "630100",
+    "cityName": "西宁",
+    "parentCity": "",
+    "provinceName": "青海省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "西宁"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9028244",
+      "hotelName": "全季西宁火车站酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "630100",
+      "cityName": "西宁",
+      "province": "",
+      "hotelCityArea": "城东区",
+      "hotelAddress": "青海省西宁市城东区火车站站西巷37号全季酒店(青海省西宁市城东区站西巷37号)",
+      "hotelAddressShort": "青海省西宁市城东区火车站站西巷37号全季酒店",
+      "lat": 36.622792,
+      "lon": 101.809847,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 26, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "8100003",
+      "hotelName": "全季西宁大十字酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "630100",
+      "cityName": "西宁",
+      "province": "",
+      "hotelCityArea": "城中区",
+      "hotelAddress": "青海省西宁市城中区东大街53号(大十字百货商店后院)",
+      "hotelAddressShort": "青海省西宁市城中区东大街53号",
+      "lat": 36.6199,
+      "lon": 101.784708,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Aug 18, 2015 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:20:09+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:20:15+08:00"
+}

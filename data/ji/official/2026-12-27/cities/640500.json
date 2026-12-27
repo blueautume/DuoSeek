@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "640500",
+    "cityName": "中卫",
+    "parentCity": "",
+    "provinceName": "宁夏回族自治区",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "中卫"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9011938",
+      "hotelName": "全季中卫丰安东路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "640500",
+      "cityName": "中卫",
+      "province": "",
+      "hotelCityArea": "沙坡头区",
+      "hotelAddress": "宁夏中卫市沙坡头区怀远路东侧黄河花园3期72#楼(中卫市沙坡头区怀远南街与丰安东路交界口处，政务大厅东面，距高速出口4公里，距沙坡头景区26公里)",
+      "hotelAddressShort": "宁夏中卫市沙坡头区怀远路东侧黄河花园3期72#楼",
+      "lat": 37.4996,
+      "lon": 105.205,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Apr 18, 2023 12:00:00 AM"
+    },
+    {
+      "hotelId": "9021294",
+      "hotelName": "全季中宁恒辰世纪广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "640500",
+      "cityName": "中卫",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "全季酒店（中宁恒辰世纪广场店）(百隆商厦南门正对面)",
+      "hotelAddressShort": "全季酒店（中宁恒辰世纪广场店）",
+      "lat": 37.487965,
+      "lon": 105.674701,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jun 12, 2026 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:56:26+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:56:32+08:00"
+}

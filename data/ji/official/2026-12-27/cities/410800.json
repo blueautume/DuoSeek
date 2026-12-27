@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "410800",
+    "cityName": "焦作",
+    "parentCity": "",
+    "provinceName": "河南省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "焦作"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9004179",
+      "hotelName": "全季焦作市政府酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "410800",
+      "cityName": "焦作",
+      "province": "",
+      "hotelCityArea": "解放区",
+      "hotelAddress": "新安路与政二街交叉路口东侧100米（新安路2265号）(焦作市政二街与新安路交会处(政二街跨渠桥南50米路东），焦作市政府东临，距离高铁站仅800余米。)",
+      "hotelAddressShort": "新安路与政二街交叉路口东侧100米（新安路2265号）",
+      "lat": 35.218233,
+      "lon": 113.246629,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 5, 2022 12:00:00 AM"
+    },
+    {
+      "hotelId": "9024441",
+      "hotelName": "全季焦作修武西站酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "410800",
+      "cityName": "焦作",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "青龙大道16号宁城尚景小区商业1幢01号商业用房1层局部、2至4层整层(青龙大道与丰收路交叉口东北角)",
+      "hotelAddressShort": "青龙大道16号宁城尚景小区商业1幢01号商业用房1层局部、2至4层整层",
+      "lat": 35.218303,
+      "lon": 113.436676,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "May 1, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9023723",
+      "hotelName": "全季焦作温县黄河路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "410800",
+      "cityName": "焦作",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "黄河路西段北侧1-8层(酒店位于温县司马大街与黄河路交叉口往西200米)",
+      "hotelAddressShort": "黄河路西段北侧1-8层",
+      "lat": 34.939208,
+      "lon": 113.058382,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 7, 2025 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:34:08+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:34:15+08:00"
+}

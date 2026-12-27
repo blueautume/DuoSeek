@@ -1,0 +1,110 @@
+{
+  "city": {
+    "cityId": "441800",
+    "cityName": "清远",
+    "parentCity": "",
+    "provinceName": "广东省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "清远"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9038998",
+      "hotelName": "全季清远市政府酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "441800",
+      "cityName": "清远",
+      "province": "",
+      "hotelCityArea": "清城区",
+      "hotelAddress": "人民二路十七号长线局综合楼首层自编之一、二、三卡铺（西侧），三至八层，十二层(广东省清远市清城区人民二路17号长线大厦)",
+      "hotelAddressShort": "人民二路十七号长线局综合楼首层自编之一、二、三卡铺（西侧），三至八层，十二层",
+      "lat": 23.678993,
+      "lon": 113.054217,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 30, 2026 12:00:00 AM"
+    },
+    {
+      "hotelId": "9019166",
+      "hotelName": "全季清远广清城轨清城站酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "441800",
+      "cityName": "清远",
+      "province": "",
+      "hotelCityArea": "清城区",
+      "hotelAddress": "清远市清城区洲心清远大道80号泰顺大厦(清远市清城区洲心清远大道80号泰顺大厦)",
+      "hotelAddressShort": "清远市清城区洲心清远大道80号泰顺大厦",
+      "lat": 23.65946,
+      "lon": 113.060511,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Aug 29, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9022483",
+      "hotelName": "全季清远大道酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "441800",
+      "cityName": "清远",
+      "province": "",
+      "hotelCityArea": "清城区",
+      "hotelAddress": "清远大道77号华恒院3号楼(清远西高速口左转200米)",
+      "hotelAddressShort": "清远大道77号华恒院3号楼",
+      "lat": 23.6498,
+      "lon": 113.037,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Dec 1, 2023 12:00:00 AM"
+    },
+    {
+      "hotelId": "9025198",
+      "hotelName": "全季清远英德月桂湖酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "441800",
+      "cityName": "清远",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "仙水北路顺航雅居大厦1F、3F-8F(英德市英城街道金子山大道与仙水北路交汇处向西100米)",
+      "hotelAddressShort": "仙水北路顺航雅居大厦1F、3F-8F",
+      "lat": 24.202113,
+      "lon": 113.392039,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 29, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 4,
+      "returnedRows": 4
+    }
+  ],
+  "success": true,
+  "reportedTotal": 4,
+  "startedAt": "2026-12-27T17:42:44+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:42:51+08:00"
+}

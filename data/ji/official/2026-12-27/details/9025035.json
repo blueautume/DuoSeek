@@ -1,0 +1,26 @@
+{
+  "hotelId": "9025035",
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "success": true,
+  "hotel": {
+    "hotelId": "9025035",
+    "hotelStyle": 2,
+    "hotelName": "全季阿里改则县酒店",
+    "cityId": "542500",
+    "cityName": "阿里地区",
+    "hotelAddress": "改则镇鲁仁路东段(麻小度青花椒鱼隔壁)",
+    "hotelNation": "CN",
+    "lat": 32.301443,
+    "lon": 84.067046,
+    "phones": [
+      "0897-2981111"
+    ],
+    "isOpening": true,
+    "isOpenResv": true,
+    "isOverBooked": false
+  },
+  "updatedAt": "2026-12-27T18:01:54+08:00"
+}

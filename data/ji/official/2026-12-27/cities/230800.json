@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "230800",
+    "cityName": "佳木斯",
+    "parentCity": "",
+    "provinceName": "黑龙江省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "佳木斯"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9026725",
+      "hotelName": "全季佳木斯市政府万达广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "230800",
+      "cityName": "佳木斯",
+      "province": "",
+      "hotelCityArea": "郊区",
+      "hotelAddress": "光复西路715号(金融小区北门)(郊区光复西路与浦东街交叉口)",
+      "hotelAddressShort": "光复西路715号(金融小区北门)",
+      "lat": 46.794673,
+      "lon": 130.315442,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Mar 15, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9021505",
+      "hotelName": "全季佳木斯火车站新玛特酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "230800",
+      "cityName": "佳木斯",
+      "province": "",
+      "hotelCityArea": "向阳区",
+      "hotelAddress": "佳木斯市向阳区中山街280号安民社区1-7层（临向阳国税局）(距中心医院411米，距新玛特488米，距百货大楼655米)",
+      "hotelAddressShort": "佳木斯市向阳区中山街280号安民社区1-7层（临向阳国税局）",
+      "lat": 46.808188,
+      "lon": 130.36844,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 14, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9013045",
+      "hotelName": "全季佳木斯火车站长安路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "230800",
+      "cityName": "佳木斯",
+      "province": "",
+      "hotelCityArea": "东风区",
+      "hotelAddress": " 兴电社区长安东路401号（近东风区政府）(距离新玛特3.1公里，百货大楼3.6公里，万达广场6.2公里。)",
+      "hotelAddressShort": " 兴电社区长安东路401号（近东风区政府）",
+      "lat": 46.82451,
+      "lon": 130.405671,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Aug 2, 2022 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:33:49+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:33:57+08:00"
+}

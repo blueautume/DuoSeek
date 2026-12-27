@@ -1,0 +1,110 @@
+{
+  "city": {
+    "cityId": "420900",
+    "cityName": "孝感",
+    "parentCity": "",
+    "provinceName": "湖北省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "孝感"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9031626",
+      "hotelName": "全季孝感东站复兴大道酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "420900",
+      "cityName": "孝感",
+      "province": "",
+      "hotelCityArea": "孝南区",
+      "hotelAddress": "黄香路199号崇文广场3号楼(孝感市人力资源和社会保障局斜对面)",
+      "hotelAddressShort": "黄香路199号崇文广场3号楼",
+      "lat": 30.915716,
+      "lon": 113.962182,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Apr 30, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9031678",
+      "hotelName": "全季汉川帝景天樾府酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "420900",
+      "cityName": "孝感",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "仙女大道493号帝景天樾府4-2#整栋(汈东街道帝景天樾府西门汉长线上、市政府斜对面)",
+      "hotelAddressShort": "仙女大道493号帝景天樾府4-2#整栋",
+      "lat": 30.678517,
+      "lon": 113.832527,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 11, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9036761",
+      "hotelName": "全季孝感云梦楚王城大道酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "420900",
+      "cityName": "孝感",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "楚王城大道158号 四号楼2层、五号楼2层、六号楼1 2 3层(云梦县中医院正对面100米)",
+      "hotelAddressShort": "楚王城大道158号 四号楼2层、五号楼2层、六号楼1 2 3层",
+      "lat": 31.019884,
+      "lon": 113.755533,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 3, 2026 12:00:00 AM"
+    },
+    {
+      "hotelId": "9026931",
+      "hotelName": "全季孝感应城中央广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "420900",
+      "cityName": "孝感",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "古城大道41号（近蒲阳大道与古城大道交汇处） 1层大堂部分区域、6-10层(位于紫来大酒店旁)",
+      "hotelAddressShort": "古城大道41号（近蒲阳大道与古城大道交汇处） 1层大堂部分区域、6-10层",
+      "lat": 30.93869,
+      "lon": 113.572617,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Dec 31, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 4,
+      "returnedRows": 4
+    }
+  ],
+  "success": true,
+  "reportedTotal": 4,
+  "startedAt": "2026-12-27T17:51:09+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:51:15+08:00"
+}

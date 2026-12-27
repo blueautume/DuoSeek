@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "340600",
+    "cityName": "淮北",
+    "parentCity": "",
+    "provinceName": "安徽省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "淮北"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9024378",
+      "hotelName": "全季淮北市政府酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "340600",
+      "cityName": "淮北",
+      "province": "",
+      "hotelCityArea": "相山区",
+      "hotelAddress": "长山路281号商业中心1#1-3层(万马相山庭院西门，原万马银座大酒店，妇幼保健院南402米路东，体育场东门南841米路东)",
+      "hotelAddressShort": "长山路281号商业中心1#1-3层",
+      "lat": 33.946786,
+      "lon": 116.806696,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "May 18, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9002953",
+      "hotelName": "全季淮北万达广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "340600",
+      "cityName": "淮北",
+      "province": "",
+      "hotelCityArea": "相山区",
+      "hotelAddress": "安徽省淮北市相山区方安路与黎苑东路交叉口淮海御府14号楼(距淮北站3公里乘车10分钟；距万达广场800米步行10分钟；距桓谭公园600米步行8分钟)",
+      "hotelAddressShort": "安徽省淮北市相山区方安路与黎苑东路交叉口淮海御府14号楼",
+      "lat": 33.959251,
+      "lon": 116.825632,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Apr 25, 2021 12:00:00 AM"
+    },
+    {
+      "hotelId": "9011216",
+      "hotelName": "全季淮北濉溪县政府酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "340600",
+      "cityName": "淮北",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "淮北市濉溪县闸河路与烈山路交叉口城北农贸市场3号楼(城北农贸市场3号楼（时代之光对面）)",
+      "hotelAddressShort": "淮北市濉溪县闸河路与烈山路交叉口城北农贸市场3号楼",
+      "lat": 33.9213,
+      "lon": 116.772,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Oct 26, 2022 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:32:27+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:32:34+08:00"
+}

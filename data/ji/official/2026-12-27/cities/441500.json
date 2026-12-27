@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "441500",
+    "cityName": "汕尾",
+    "parentCity": "",
+    "provinceName": "广东省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "汕尾"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9030128",
+      "hotelName": "全季汕尾信利广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "441500",
+      "cityName": "汕尾",
+      "province": "",
+      "hotelCityArea": "城区",
+      "hotelAddress": "汕尾市城区香洲街道汕尾大道161号(公交信利城市广场站、信利城市广场正对面、华誉城旁边。)",
+      "hotelAddressShort": "汕尾市城区香洲街道汕尾大道161号",
+      "lat": 22.77463,
+      "lon": 115.361877,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 27, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9008107",
+      "hotelName": "全季汕尾海丰深汕合作区酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "441500",
+      "cityName": "汕尾",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "广东省汕尾市海丰县深汕特别合作区鹅埠镇深汕大道北侧、创富路东侧邻里中心1楼(广东省汕尾市海丰县深汕特别合作区鹅埠镇深汕大道北侧、创富路东侧邻里中心1楼)",
+      "hotelAddressShort": "广东省汕尾市海丰县深汕特别合作区鹅埠镇深汕大道北侧、创富路东侧邻里中心1楼",
+      "lat": 22.830217,
+      "lon": 114.989207,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Apr 30, 2021 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:45:05+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:45:12+08:00"
+}

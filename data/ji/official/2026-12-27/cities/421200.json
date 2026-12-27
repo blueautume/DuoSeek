@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "421200",
+    "cityName": "咸宁",
+    "parentCity": "",
+    "provinceName": "湖北省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "咸宁"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9023651",
+      "hotelName": "全季咸宁市政府酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "421200",
+      "cityName": "咸宁",
+      "province": "",
+      "hotelCityArea": "咸安区",
+      "hotelAddress": "咸宁市咸安区十六潭路与银泉大道交叉口东南角1幢1-2层，10-16层(地处咸宁市中心地理位置优越，正对风景秀丽的十六潭公园，毗邻同惠商业广场，近高铁站。)",
+      "hotelAddressShort": "咸宁市咸安区十六潭路与银泉大道交叉口东南角1幢1-2层，10-16层",
+      "lat": 29.853911,
+      "lon": 114.326888,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 30, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9023687",
+      "hotelName": "全季咸宁银泉大道酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "421200",
+      "cityName": "咸宁",
+      "province": "",
+      "hotelCityArea": "咸安区",
+      "hotelAddress": "湖北省咸宁市咸安区银泉大道95号(临麻塘风湿医院和咸安公安分局，青龙山公园东口，香泉国际旁)",
+      "hotelAddressShort": "湖北省咸宁市咸安区银泉大道95号",
+      "lat": 29.8746,
+      "lon": 114.313832,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 12, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:50:51+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:50:57+08:00"
+}

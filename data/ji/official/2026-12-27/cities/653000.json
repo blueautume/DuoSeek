@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "653000",
+    "cityName": "克孜勒苏柯尔克孜自治州",
+    "parentCity": "",
+    "provinceName": "新疆维吾尔自治区",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "克孜勒苏柯尔克孜自治州"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9015353",
+      "hotelName": "全季阿图什酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "653000",
+      "cityName": "克孜勒苏柯尔克孜自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "博格拉商业步行街二期—5号商业楼（临近克州人民医院、阿图什火车站）(松他克路博格拉步行街入口右侧)",
+      "hotelAddressShort": "博格拉商业步行街二期—5号商业楼（临近克州人民医院、阿图什火车站）",
+      "lat": 39.7124,
+      "lon": 76.1725,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Oct 25, 2023 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:36:38+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:36:44+08:00"
+}

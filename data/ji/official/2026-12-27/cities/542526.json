@@ -1,0 +1,29 @@
+{
+  "city": {
+    "cityId": "542526",
+    "cityName": "改则县",
+    "parentCity": "阿里地区",
+    "provinceName": "西藏自治区",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "改则县(阿里地区)"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 0,
+      "returnedRows": 0
+    }
+  ],
+  "success": true,
+  "reportedTotal": 0,
+  "startedAt": "2026-12-27T17:57:58+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:58:05+08:00"
+}

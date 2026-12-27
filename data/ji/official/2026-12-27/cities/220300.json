@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "220300",
+    "cityName": "四平",
+    "parentCity": "",
+    "provinceName": "吉林省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "四平"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9007918",
+      "hotelName": "全季四平英雄广场市政府酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "220300",
+      "cityName": "四平",
+      "province": "",
+      "hotelCityArea": "铁西区",
+      "hotelAddress": "南迎宾街313号(南迎宾街与公园北街交汇)(原四平宾馆，南迎宾街与公园北街交汇，毗邻地直商业街，对面即四平英雄广场，脑科医院斜对过)",
+      "hotelAddressShort": "南迎宾街313号(南迎宾街与公园北街交汇)",
+      "lat": 43.175791,
+      "lon": 124.358481,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Aug 9, 2022 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:46:31+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:46:37+08:00"
+}

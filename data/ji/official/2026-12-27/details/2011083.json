@@ -1,0 +1,26 @@
+{
+  "hotelId": "2011083",
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "success": true,
+  "hotel": {
+    "hotelId": "2011083",
+    "hotelStyle": 2,
+    "hotelName": "全季上海金都路酒店",
+    "cityId": "310100",
+    "cityName": "上海",
+    "hotelAddress": "都会路3538号（近春都路，距离15号线双柏路站4号口约930米，步行12分钟）(近春都路)",
+    "hotelNation": "CN",
+    "lat": 31.0828,
+    "lon": 121.412,
+    "phones": [
+      "021-52215558"
+    ],
+    "isOpening": true,
+    "isOpenResv": true,
+    "isOverBooked": false
+  },
+  "updatedAt": "2026-12-27T18:02:25+08:00"
+}

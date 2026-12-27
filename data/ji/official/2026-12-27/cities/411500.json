@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "411500",
+    "cityName": "信阳",
+    "parentCity": "",
+    "provinceName": "河南省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "信阳"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "4640994",
+      "hotelName": "全季信阳火车站天润广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "411500",
+      "cityName": "信阳",
+      "province": "",
+      "hotelCityArea": "浉河区",
+      "hotelAddress": "新华东路60号（信阳火车站南口斜对面）((原阳光宾馆）)",
+      "hotelAddressShort": "新华东路60号（信阳火车站南口斜对面）",
+      "lat": 32.127899,
+      "lon": 114.080195,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Nov 10, 2021 12:00:00 AM"
+    },
+    {
+      "hotelId": "9017487",
+      "hotelName": "全季信阳东站酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "411500",
+      "cityName": "信阳",
+      "province": "",
+      "hotelCityArea": "平桥区",
+      "hotelAddress": "新七大道与未来路交叉口龙飞山城二期天玺全季酒店(新七大道辅路与未来路交叉口东240米)",
+      "hotelAddressShort": "新七大道与未来路交叉口龙飞山城二期天玺全季酒店",
+      "lat": 32.1422,
+      "lon": 114.145,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Nov 24, 2022 12:00:00 AM"
+    },
+    {
+      "hotelId": "9025515",
+      "hotelName": "全季信阳市政府万达广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "411500",
+      "cityName": "信阳",
+      "province": "",
+      "hotelCityArea": "平桥区",
+      "hotelAddress": "信阳市平桥区新十四大街与九街交叉口向东50米路北(信阳万达广场后侧)",
+      "hotelAddressShort": "信阳市平桥区新十四大街与九街交叉口向东50米路北",
+      "lat": 32.137673,
+      "lon": 114.097949,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Feb 5, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:51:46+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:51:52+08:00"
+}

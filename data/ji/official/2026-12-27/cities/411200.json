@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "411200",
+    "cityName": "三门峡",
+    "parentCity": "",
+    "provinceName": "河南省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "三门峡"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9030182",
+      "hotelName": "全季三门峡市政府酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "411200",
+      "cityName": "三门峡",
+      "province": "",
+      "hotelCityArea": "湖滨区",
+      "hotelAddress": "湖滨区六峰路与崤山路交叉口西南角(三门峡市湖滨区六峰路与崤山路交汇处西南角，原中原银行)",
+      "hotelAddressShort": "湖滨区六峰路与崤山路交叉口西南角",
+      "lat": 34.774626,
+      "lon": 111.194308,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 1, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9000578",
+      "hotelName": "全季三门峡火车南站酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "411200",
+      "cityName": "三门峡",
+      "province": "",
+      "hotelCityArea": "陕州区",
+      "hotelAddress": "三门峡市湖滨区迎宾大道与周公路交叉口西50米路南(迎宾大道与周公路交叉口西50米路南)",
+      "hotelAddressShort": "三门峡市湖滨区迎宾大道与周公路交叉口西50米路南",
+      "lat": 34.7639,
+      "lon": 111.155,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Nov 10, 2021 12:00:00 AM"
+    },
+    {
+      "hotelId": "9019000",
+      "hotelName": "全季灵宝函谷路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "411200",
+      "cityName": "三门峡",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "灵宝市函谷北路与荆山路交汇处(灵宝市函谷北路与荆山路交汇处)",
+      "hotelAddressShort": "灵宝市函谷北路与荆山路交汇处",
+      "lat": 34.5302,
+      "lon": 110.891,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Apr 28, 2023 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:44:04+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:44:11+08:00"
+}

@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "620200",
+    "cityName": "嘉峪关",
+    "parentCity": "",
+    "provinceName": "甘肃省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "嘉峪关"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9025318",
+      "hotelName": "全季嘉峪关方特市政府酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "620200",
+      "cityName": "嘉峪关",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "五一南路2008号1层部分，3-5层全部，6层部分(甘肃省嘉峪关市五一南路2008号)",
+      "hotelAddressShort": "五一南路2008号1层部分，3-5层全部，6层部分",
+      "lat": 39.769654,
+      "lon": 98.29409,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 15, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9022293",
+      "hotelName": "全季嘉峪关迎宾湖酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "620200",
+      "cityName": "嘉峪关",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "迎宾西路1459号一层部分，三至七层全部(位于迎宾西路1459号，周临嘉峪关迎宾湖旅游园区、距火车站1.4公里)",
+      "hotelAddressShort": "迎宾西路1459号一层部分，三至七层全部",
+      "lat": 39.77031,
+      "lon": 98.269006,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jun 6, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:34:28+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:34:33+08:00"
+}

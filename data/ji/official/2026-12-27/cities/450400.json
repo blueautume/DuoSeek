@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "450400",
+    "cityName": "梧州",
+    "parentCity": "",
+    "provinceName": "广西壮族自治区",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "梧州"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9025252",
+      "hotelName": "全季梧州市政广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "450400",
+      "cityName": "梧州",
+      "province": "",
+      "hotelCityArea": "长洲区",
+      "hotelAddress": " 新兴二路116号(新兴二路116号)",
+      "hotelAddressShort": " 新兴二路116号",
+      "lat": 23.481315,
+      "lon": 111.279862,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Mar 6, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:50:26+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:50:32+08:00"
+}

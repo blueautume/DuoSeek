@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "511000",
+    "cityName": "内江",
+    "parentCity": "",
+    "provinceName": "四川省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "内江"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9027247",
+      "hotelName": "全季内江师范学院万晟天街店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "511000",
+      "cityName": "内江",
+      "province": "",
+      "hotelCityArea": "东兴区",
+      "hotelAddress": "东兴区(万晟天街3D大屏步行街对面，内江师范学院西北角（原内江师范学院学术交流中心）)",
+      "hotelAddressShort": "东兴区",
+      "lat": 29.608937,
+      "lon": 105.104316,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Aug 30, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9018754",
+      "hotelName": "全季内江资中一品天下酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "511000",
+      "cityName": "内江",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "资州大道南二段188号(一品天下粮票年代麻辣烫串串合作社旁100米)",
+      "hotelAddressShort": "资州大道南二段188号",
+      "lat": 29.7568,
+      "lon": 104.856,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 20, 2023 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:41:04+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:41:11+08:00"
+}

@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "621200",
+    "cityName": "陇南",
+    "parentCity": "",
+    "provinceName": "甘肃省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "陇南"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9031671",
+      "hotelName": "全季陇南徽县金徽大道店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "621200",
+      "cityName": "陇南",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "华泰-中达商业中心一层大堂及二层至七层客房区域(徽县实验小学对面)",
+      "hotelAddressShort": "华泰-中达商业中心一层大堂及二层至七层客房区域",
+      "lat": 33.777968,
+      "lon": 106.074739,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Nov 1, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9015134",
+      "hotelName": "全季陇南宕昌官鹅沟酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "621200",
+      "cityName": "陇南",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "城关镇南滨河路(宕昌县城关镇龙江大道关鹅桥向西500米)",
+      "hotelAddressShort": "城关镇南滨河路",
+      "lat": 34.028928,
+      "lon": 104.385076,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Aug 26, 2025 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:38:54+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:39:00+08:00"
+}

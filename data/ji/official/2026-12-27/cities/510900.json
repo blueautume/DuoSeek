@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "510900",
+    "cityName": "遂宁",
+    "parentCity": "",
+    "provinceName": "四川省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "遂宁"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9028084",
+      "hotelName": "全季遂宁酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "510900",
+      "cityName": "遂宁",
+      "province": "",
+      "hotelCityArea": "船山区",
+      "hotelAddress": "遂州南路192-196号蓝宝石大厦1-11层(中央商务区往南约500米，公园路和遂州南路交叉十字路口。)",
+      "hotelAddressShort": "遂州南路192-196号蓝宝石大厦1-11层",
+      "lat": 30.500448,
+      "lon": 105.582246,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 27, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9038156",
+      "hotelName": "全季射洪酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "510900",
+      "cityName": "遂宁",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "太和大道中段252号(原射洪沱牌大酒店、射洪慧星百货斜对面。)",
+      "hotelAddressShort": "太和大道中段252号",
+      "lat": 30.869135,
+      "lon": 105.382558,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 30, 2026 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:46:48+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:46:55+08:00"
+}

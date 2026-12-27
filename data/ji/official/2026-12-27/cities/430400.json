@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "430400",
+    "cityName": "衡阳",
+    "parentCity": "",
+    "provinceName": "湖南省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "衡阳"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9027025",
+      "hotelName": "全季衡阳南岳衡山风景区酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "430400",
+      "cityName": "衡阳",
+      "province": "",
+      "hotelCityArea": "南岳区",
+      "hotelAddress": "南岳镇方广路28号，一层局部，客房二层至六层全部(湖南省衡阳市南岳镇方广路28号)",
+      "hotelAddressShort": "南岳镇方广路28号，一层局部，客房二层至六层全部",
+      "lat": 27.236158,
+      "lon": 112.731222,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 28, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9027249",
+      "hotelName": "全季耒阳市政府酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "430400",
+      "cityName": "衡阳",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "湖南省耒阳市德泰隆大道755号(湖南省耒阳市德泰隆大道755号)",
+      "hotelAddressShort": "湖南省耒阳市德泰隆大道755号",
+      "lat": 26.430704,
+      "lon": 112.868932,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Nov 21, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:31:38+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:31:44+08:00"
+}

@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "411000",
+    "cityName": "许昌",
+    "parentCity": "",
+    "provinceName": "河南省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "许昌"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9022686",
+      "hotelName": "全季许昌建安大道天使城酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "411000",
+      "cityName": "许昌",
+      "province": "",
+      "hotelCityArea": "魏都区",
+      "hotelAddress": "魏都区建安大道与三里桥街交叉口（金石国际）(建安大道与三里桥街交叉口西南处，胖东来天使城对面（路南侧）)",
+      "hotelAddressShort": "魏都区建安大道与三里桥街交叉口（金石国际）",
+      "lat": 34.0346,
+      "lon": 113.848,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 25, 2023 12:00:00 AM"
+    },
+    {
+      "hotelId": "4610991",
+      "hotelName": "全季许昌胖东来时代广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "411000",
+      "cityName": "许昌",
+      "province": "",
+      "hotelCityArea": "魏都区",
+      "hotelAddress": "七一路与六一路交叉口(河南省许昌市魏都区七一路六一路交叉口胖东来时代广场东面)",
+      "hotelAddressShort": "七一路与六一路交叉口",
+      "lat": 34.018866,
+      "lon": 113.834612,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 17, 2020 12:00:00 AM"
+    },
+    {
+      "hotelId": "9009368",
+      "hotelName": "全季许昌长葛钟繇大道酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "411000",
+      "cityName": "许昌",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "机场路与钟繇大道交叉口向西北100米(酒店位于长葛市钟繇大道与机场路交卡口730号，位处金桥区老城区与新城区结合处，距东转盘南900米路西)",
+      "hotelAddressShort": "机场路与钟繇大道交叉口向西北100米",
+      "lat": 34.2151,
+      "lon": 113.788,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 21, 2022 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:52:17+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:52:23+08:00"
+}

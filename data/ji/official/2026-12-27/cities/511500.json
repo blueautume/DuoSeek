@@ -1,0 +1,110 @@
+{
+  "city": {
+    "cityId": "511500",
+    "cityName": "宜宾",
+    "parentCity": "",
+    "provinceName": "四川省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "宜宾"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9024895",
+      "hotelName": "全季宜宾临港中央酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "511500",
+      "cityName": "宜宾",
+      "province": "",
+      "hotelCityArea": "翠屏区",
+      "hotelAddress": "临港区化工路265号临港中央14号楼一层部分、16层-21层(恒旭国际大酒店对面。)",
+      "hotelAddressShort": "临港区化工路265号临港中央14号楼一层部分、16层-21层",
+      "lat": 28.788063,
+      "lon": 104.670679,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Mar 11, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9029493",
+      "hotelName": "全季宜宾五粮液生态园XIN立方酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "511500",
+      "cityName": "宜宾",
+      "province": "",
+      "hotelCityArea": "翠屏区",
+      "hotelAddress": "岷江新区新立方3号楼(岷江新区C-03-01地块3号楼1层部分、4-5层)",
+      "hotelAddressShort": "岷江新区新立方3号楼",
+      "lat": 28.8167,
+      "lon": 104.626264,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Nov 23, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "6440061",
+      "hotelName": "全季宜宾西站万象天地酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "511500",
+      "cityName": "宜宾",
+      "province": "",
+      "hotelCityArea": "叙州区",
+      "hotelAddress": "南丝绸路山水原著公馆贰号3幢(南丝绸路山水原著公馆贰号3幢全季酒店)",
+      "hotelAddressShort": "南丝绸路山水原著公馆贰号3幢",
+      "lat": 28.7378,
+      "lon": 104.631,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Nov 19, 2020 12:00:00 AM"
+    },
+    {
+      "hotelId": "9010824",
+      "hotelName": "全季宜宾西站站前广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "511500",
+      "cityName": "宜宾",
+      "province": "",
+      "hotelCityArea": "叙州区",
+      "hotelAddress": "四川省宜宾市叙州区高铁.城际公馆（2号楼）1层1-7号（天宫山路口直行步行10分钟）(四川省宜宾市叙州区金沙江南路东段与南八路交叉路口，高铁西站站前广场一期 高铁·城际公馆2号楼一楼)",
+      "hotelAddressShort": "四川省宜宾市叙州区高铁.城际公馆（2号楼）1层1-7号（天宫山路口直行步行10分钟）",
+      "lat": 28.7237,
+      "lon": 104.613,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 13, 2022 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 4,
+      "returnedRows": 4
+    }
+  ],
+  "success": true,
+  "reportedTotal": 4,
+  "startedAt": "2026-12-27T17:53:44+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:53:50+08:00"
+}

@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "131100",
+    "cityName": "衡水",
+    "parentCity": "",
+    "provinceName": "河北省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "衡水"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "8916350",
+      "hotelName": "全季衡水奥体中心酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "131100",
+      "cityName": "衡水",
+      "province": "",
+      "hotelCityArea": "桃城区",
+      "hotelAddress": "衡水市桃城区红旗大街1369号(酒店位于衡水市桃城区红旗大街1369号，乘车距离衡水火车站、汽车站13分钟，距衡水北站23分钟。)",
+      "hotelAddressShort": "衡水市桃城区红旗大街1369号",
+      "lat": 37.7155,
+      "lon": 115.692,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 26, 2021 12:00:00 AM"
+    },
+    {
+      "hotelId": "0530005",
+      "hotelName": "全季衡水火车北站酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "131100",
+      "cityName": "衡水",
+      "province": "",
+      "hotelCityArea": "桃城区",
+      "hotelAddress": "裕华东路588号(榕花北大街与裕华东路交叉口路东200米)",
+      "hotelAddressShort": "裕华东路588号",
+      "lat": 37.7649,
+      "lon": 115.702,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 24, 2019 12:00:00 AM"
+    },
+    {
+      "hotelId": "9039178",
+      "hotelName": "全季衡水安平国际会展中心酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "131100",
+      "cityName": "衡水",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "安平县高新技术产业开发区东区经五路以东、正港路以北(正港路567号)(安平县高新技术产业开发区东区经五路以东、正港路以北(正港路567号))",
+      "hotelAddressShort": "安平县高新技术产业开发区东区经五路以东、正港路以北(正港路567号)",
+      "lat": 38.234739,
+      "lon": 115.593442,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Oct 26, 2026 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:31:32+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:31:38+08:00"
+}

@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "520600",
+    "cityName": "铜仁",
+    "parentCity": "",
+    "provinceName": "贵州省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "铜仁"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9027131",
+      "hotelName": "全季铜仁火车站酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "520600",
+      "cityName": "铜仁",
+      "province": "",
+      "hotelCityArea": "碧江区",
+      "hotelAddress": "南长城路206号(贵州省铜仁市碧江区南长城路206号)",
+      "hotelAddressShort": "南长城路206号",
+      "lat": 27.730345,
+      "lon": 109.196407,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 8, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9022932",
+      "hotelName": "全季铜仁万山万和星城酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "520600",
+      "cityName": "铜仁",
+      "province": "",
+      "hotelCityArea": "万山区",
+      "hotelAddress": "金鳞大道195号万和星城C区S8栋、1层、3层、13-18层(九宜城·方圆荟商场斜对面，万和星城C区S8栋)",
+      "hotelAddressShort": "金鳞大道195号万和星城C区S8栋、1层、3层、13-18层",
+      "lat": 27.685404,
+      "lon": 109.176726,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Mar 29, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:48:40+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:48:46+08:00"
+}

@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "620700",
+    "cityName": "张掖",
+    "parentCity": "",
+    "provinceName": "甘肃省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "张掖"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9034536",
+      "hotelName": "全季张掖西站区政府酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "620700",
+      "cityName": "张掖",
+      "province": "",
+      "hotelCityArea": "甘州区",
+      "hotelAddress": "甘肃省张掖市甘州区玉关路与民乐北路交叉口西北100米(甘肃省张掖市甘州区玉关路与民乐北路交叉口西北100米)",
+      "hotelAddressShort": "甘肃省张掖市甘州区玉关路与民乐北路交叉口西北100米",
+      "lat": 38.933822,
+      "lon": 100.426615,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 15, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "7340993",
+      "hotelName": "全季张掖西站酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "620700",
+      "cityName": "张掖",
+      "province": "",
+      "hotelCityArea": "甘州区",
+      "hotelAddress": "甘州区高铁西站国芳商业综合体1期项目1号楼1楼(地处高铁西站500米处，距离火车站10.9公里，距离机场26.2公里)",
+      "hotelAddressShort": "甘州区高铁西站国芳商业综合体1期项目1号楼1楼",
+      "lat": 38.923887,
+      "lon": 100.433526,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Aug 19, 2019 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:55:42+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:55:48+08:00"
+}

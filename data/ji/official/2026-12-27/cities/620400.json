@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "620400",
+    "cityName": "白银",
+    "parentCity": "",
+    "provinceName": "甘肃省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "白银"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9004948",
+      "hotelName": "全季白银国芳百货酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "620400",
+      "cityName": "白银",
+      "province": "",
+      "hotelCityArea": "白银区",
+      "hotelAddress": "兰州路16号(国芳百货南侧100米)",
+      "hotelAddressShort": "兰州路16号",
+      "lat": 36.541785,
+      "lon": 104.140929,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Apr 30, 2025 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:22:01+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:22:06+08:00"
+}

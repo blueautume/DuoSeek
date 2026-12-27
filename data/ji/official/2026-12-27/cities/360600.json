@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "360600",
+    "cityName": "鹰潭",
+    "parentCity": "",
+    "provinceName": "江西省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "鹰潭"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9026729",
+      "hotelName": "全季鹰潭站凯翔购物广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "360600",
+      "cityName": "鹰潭",
+      "province": "",
+      "hotelCityArea": "月湖区",
+      "hotelAddress": "江西省鹰潭市月湖区林荫东路9号（原鹰潭宾馆）(位处鹰潭公园右侧对面，老码头对面，滨江公园左侧对面，原老鹰潭宾馆。)",
+      "hotelAddressShort": "江西省鹰潭市月湖区林荫东路9号（原鹰潭宾馆）",
+      "lat": 28.2405,
+      "lon": 117.039361,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 30, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9013779",
+      "hotelName": "全季鹰潭天虹购物中心酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "360600",
+      "cityName": "鹰潭",
+      "province": "",
+      "hotelCityArea": "月湖区",
+      "hotelAddress": "信江新区桂盛广场(天虹购物广场东南方向647米)",
+      "hotelAddressShort": "信江新区桂盛广场",
+      "lat": 28.250575,
+      "lon": 117.041591,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 27, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9023612",
+      "hotelName": "全季鹰潭贵溪市政府酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "360600",
+      "cityName": "鹰潭",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "江西省鹰潭市贵溪市建设大道与贵溪大道交汇处(早闲公园对面1分钟，福润印象城往东1.8公里开车8分钟)",
+      "hotelAddressShort": "江西省鹰潭市贵溪市建设大道与贵溪大道交汇处",
+      "lat": 28.291856,
+      "lon": 117.253305,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 11, 2025 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:54:21+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:54:28+08:00"
+}

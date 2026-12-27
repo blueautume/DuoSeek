@@ -1,0 +1,29 @@
+{
+  "city": {
+    "cityId": "632300",
+    "cityName": "黄南藏族自治州",
+    "parentCity": "",
+    "provinceName": "青海省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "黄南藏族自治州"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 0,
+      "returnedRows": 0
+    }
+  ],
+  "success": true,
+  "reportedTotal": 0,
+  "startedAt": "2026-12-27T17:32:55+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:32:58+08:00"
+}

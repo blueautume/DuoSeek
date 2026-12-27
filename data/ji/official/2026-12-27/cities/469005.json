@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "469005",
+    "cityName": "文昌",
+    "parentCity": "",
+    "provinceName": "海南省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "文昌"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9022010",
+      "hotelName": "全季文昌火车站大潭路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "469005",
+      "cityName": "文昌",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "文城镇大潭路1号，1-7层(临近高铁站（文昌站）)",
+      "hotelAddressShort": "文城镇大潭路1号，1-7层",
+      "lat": 19.607,
+      "lon": 110.747,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 28, 2023 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:49:30+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:49:36+08:00"
+}

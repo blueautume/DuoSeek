@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "430900",
+    "cityName": "益阳",
+    "parentCity": "",
+    "provinceName": "湖南省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "益阳"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9015735",
+      "hotelName": "全季益阳桃江金盆广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "430900",
+      "cityName": "益阳",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "湖南省益阳市桃江县金盆大道177号(湖南省益阳市桃江县金盆大道177号)",
+      "hotelAddressShort": "湖南省益阳市桃江县金盆大道177号",
+      "lat": 28.5226,
+      "lon": 112.153,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "May 5, 2023 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:54:28+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:54:34+08:00"
+}

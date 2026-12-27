@@ -5,7 +5,6 @@ from datetime import date, datetime, timedelta
 import fcntl
 import json
 import math
-from pathlib import Path
 import subprocess
 import time
 from urllib.parse import urlencode
@@ -65,7 +64,10 @@ class Client:
 
 
 def collect(client, city, query):
-    path = client.folder / "cities" / (str(city["cityId"]) + ".json")
+    target = client.folder / "cities" / (str(city["cityId"]) + ".json")
+    previous = read_json(target) if target.exists() else None
+    # Leave an existing checkpoint intact until the repeat search is complete.
+    path = (client.folder / "rechecks" / f"{target.stem}-{time.time_ns()}.json") if previous else target
     result = dict(city=city, queryDates=query, hotels=[], pages=[], success=False, reportedTotal=None,
                   startedAt=stamp(), hotelStyle=2)
     params = dict(**query, cityName=city["cityName"], pageSize=PAGE_SIZE, sortBy=0, hotelStyle="2", keyword="")
@@ -74,7 +76,10 @@ def collect(client, city, query):
         while page <= last:
             content = client.get("/hotel/list", {**params, "pageIndex": page})
             rows = content["hotelList"]
-            total = int(content["totalCount"])
+            value = content["totalCount"]
+            if not str(value).strip().isdigit():
+                raise ValueError("No numeric result count")
+            total = int(value)
             if page == 1:
                 result["reportedTotal"] = total
                 last = max(1, math.ceil(total / PAGE_SIZE))
@@ -104,7 +109,32 @@ def collect(client, city, query):
         write_json(path, result)
         if isinstance(exc, (AccessStopped, TimeoutError)):
             raise
+    if previous and result["success"] and (result["hotels"] or not previous["hotels"]):
+        write_json(path, previous)
+        write_json(target, result)
+    elif previous:
+        return previous
     return result
+
+
+def details(client, keys, query):
+    for key in dict.fromkeys(keys):
+        path = client.folder / "details" / (key + ".json")
+        if path.exists() and read_json(path).get("success"):
+            continue
+        entry = dict(hotelId=key, queryDates=query, success=False)
+        try:
+            row = client.get("/hotel/detail", {**query, "hotelId": key})
+            if str(row.get("hotelId")) != key or str(row.get("hotelStyle")) != "2":
+                raise ValueError("Unexpected hotel or brand")
+            fields = ("hotelId", "hotelStyle", "hotelName", "cityId", "cityName", "hotelAddress",
+                      "hotelNation", "lat", "lon", "phones", "isOpening", "isOpenResv", "isOverBooked")
+            entry.update(hotel={k: row.get(k) for k in fields}, success=True)
+        except ValueError as exc:
+            entry["error"] = str(exc)
+        entry["updatedAt"] = stamp()
+        write_json(path, entry)
+        print(stamp(), "detail", key, entry["success"], flush=True)
 
 
 def run(folder, args, deadline):
@@ -112,8 +142,8 @@ def run(folder, args, deadline):
     index = folder / "cities.json"
     if not index.exists():
         cities = client.get("/city/getCityList", {})["cityList"]
-        write_json(index, [{k:c[k] for k in ("cityId","cityName","parentCity","provinceName","nationName",
-                                            "domestic","overseas","disPlayName")} for c in cities])
+        fields = ("cityId", "cityName", "parentCity", "provinceName", "nationName", "domestic", "overseas", "disPlayName")
+        write_json(index, [{k: c[k] for k in fields} for c in cities])
     cities = read_json(index)
     names = Counter(c["cityName"] for c in cities)
     parents = [c for c in cities if c["provinceName"] in PROVINCES.values() and not c["parentCity"]]
@@ -121,6 +151,27 @@ def run(folder, args, deadline):
         raise ValueError("Unexpected city index")
     parents.sort(key=lambda c: MAJOR.index(c["cityName"]) if c["cityName"] in MAJOR else len(MAJOR))
     query = date_query((args.date + timedelta(days=1)).isoformat())
+    if args.review or args.details:
+        by_name = {c["cityName"]: c for c in cities if names[c["cityName"]] == 1
+                   and c["provinceName"] in PROVINCES.values()}
+        if set(args.review) - set(by_name) or not all(k.isalnum() for k in args.details):
+            raise ValueError("Ambiguous or unknown destination, or invalid hotel ID")
+        review = {"startedAt": stamp(), "queryDates": query, "cities": []}
+        path = folder / f"review-{time.time_ns()}.json"
+        try:
+            for name in dict.fromkeys(args.review):
+                result = collect(client, by_name[name], query)
+                review["cities"].append({"name": name, "success": result["success"], "rows": len(result["hotels"])})
+                write_json(path, review)
+                print(stamp(), name, result["success"], len(result["hotels"]), flush=True)
+            details(client, args.details, query)
+        except (AccessStopped, TimeoutError) as exc:
+            review["stopped"] = str(exc)
+            print("Stopped:", exc, flush=True)
+        finally:
+            review["finishedAt"] = stamp()
+            write_json(path, review)
+        return
     progress = dict(queryDates=query, destinations=len(parents), phase="parents", stopped=None)
     ids, errors, zeros = set(), [], []
     try:
@@ -157,6 +208,8 @@ if __name__ == "__main__":
     parser.add_argument("--date", type=date.fromisoformat, required=True)
     parser.add_argument("--until", type=datetime.fromisoformat, required=True)
     parser.add_argument("--interval", type=float, default=6.2)
+    parser.add_argument("--review", nargs="+", default=[], help="Only recheck these city or county names")
+    parser.add_argument("--details", nargs="+", default=[], help="Only fetch these detail IDs after any rechecks")
     args = parser.parse_args()
     if not 5 <= args.interval <= 3600 or not args.until.tzinfo:
         parser.error("Set interval >= 5 seconds and --until with timezone")

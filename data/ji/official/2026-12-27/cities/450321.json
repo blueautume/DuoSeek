@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "450321",
+    "cityName": "阳朔县",
+    "parentCity": "桂林",
+    "provinceName": "广西壮族自治区",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "阳朔县(桂林)"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9026899",
+      "hotelName": "全季桂林阳朔十里画廊酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "450300",
+      "cityName": "桂林",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "广西壮族自治区桂林阳朔县抗战路191号(广西壮族自治区桂林阳朔县抗战路191号)",
+      "hotelAddressShort": "广西壮族自治区桂林阳朔县抗战路191号",
+      "lat": 24.757373,
+      "lon": 110.491288,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 4, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9017913",
+      "hotelName": "全季桂林阳朔西街酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "450300",
+      "cityName": "桂林",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "抗战路6号A栋(广西省桂林市阳朔县抗战路6号)",
+      "hotelAddressShort": "抗战路6号A栋",
+      "lat": 24.772309,
+      "lon": 110.496895,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Feb 6, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9028717",
+      "hotelName": "全季桂林阳朔益田西街酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "450300",
+      "cityName": "桂林",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "阳朔镇城西路1号(阳朔镇城西路1号)",
+      "hotelAddressShort": "阳朔镇城西路1号",
+      "lat": 24.775277,
+      "lon": 110.48285,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 24, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:59:19+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:59:27+08:00"
+}

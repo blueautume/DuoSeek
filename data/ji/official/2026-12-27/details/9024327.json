@@ -1,0 +1,26 @@
+{
+  "hotelId": "9024327",
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "success": true,
+  "hotel": {
+    "hotelId": "9024327",
+    "hotelStyle": 2,
+    "hotelName": "全季太仓博物馆万达广场酒店",
+    "cityId": "320500",
+    "cityName": "苏州",
+    "hotelAddress": "上海东路77号(酒店位于五洋广场2幢一层)",
+    "hotelNation": "CN",
+    "lat": 31.450233,
+    "lon": 121.126333,
+    "phones": [
+      "0512-53559999"
+    ],
+    "isOpening": true,
+    "isOpenResv": true,
+    "isOverBooked": false
+  },
+  "updatedAt": "2026-12-27T18:01:30+08:00"
+}

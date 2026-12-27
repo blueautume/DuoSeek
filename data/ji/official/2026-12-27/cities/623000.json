@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "623000",
+    "cityName": "甘南藏族自治州",
+    "parentCity": "",
+    "provinceName": "甘肃省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "甘南藏族自治州"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9038899",
+      "hotelName": "全季甘南合作香巴拉主题文化广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "623000",
+      "cityName": "甘南藏族自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "伊合昂街道办格勒央宗大酒店整栋(永泰花苑隔壁，或国土局对面。)",
+      "hotelAddressShort": "伊合昂街道办格勒央宗大酒店整栋",
+      "lat": 34.984975,
+      "lon": 102.907567,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 25, 2026 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:28:44+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:28:50+08:00"
+}

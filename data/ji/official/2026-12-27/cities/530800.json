@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "530800",
+    "cityName": "普洱",
+    "parentCity": "",
+    "provinceName": "云南省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "普洱"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9027839",
+      "hotelName": "全季普洱茶苑路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "530800",
+      "cityName": "普洱",
+      "province": "",
+      "hotelCityArea": "思茅区",
+      "hotelAddress": "茶苑路21号1层、3-6层(普洱市思茅区茶苑路21号1层，3-6层（气象局旁）)",
+      "hotelAddressShort": "茶苑路21号1层、3-6层",
+      "lat": 22.761098,
+      "lon": 100.981887,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 20, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:41:54+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:42:00+08:00"
+}

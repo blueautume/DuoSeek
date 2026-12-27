@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "510600",
+    "cityName": "德阳",
+    "parentCity": "",
+    "provinceName": "四川省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "德阳"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9040998",
+      "hotelName": "全季德阳五洲广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "510600",
+      "cityName": "德阳",
+      "province": "",
+      "hotelCityArea": "旌阳区",
+      "hotelAddress": "嵩山街278号五洲广场(德阳市旌阳区五洲广场朝东步行150米)",
+      "hotelAddressShort": "嵩山街278号五洲广场",
+      "lat": 31.100149,
+      "lon": 104.391974,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Nov 9, 2026 12:00:00 AM"
+    },
+    {
+      "hotelId": "9034325",
+      "hotelName": "全季德阳文庙广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "510600",
+      "cityName": "德阳",
+      "province": "",
+      "hotelCityArea": "旌阳区",
+      "hotelAddress": "长江西路二段31号(文庙广场地铁站朝西步行700米，洋洋百货朝西步行100米)",
+      "hotelAddressShort": "长江西路二段31号",
+      "lat": 31.127967,
+      "lon": 104.387143,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Aug 18, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9018907",
+      "hotelName": "全季德阳万达广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "510600",
+      "cityName": "德阳",
+      "province": "",
+      "hotelCityArea": "旌阳区",
+      "hotelAddress": "庐山北路一段38号万达广场11栋1-5号(位于德阳万达广场2号门旁)",
+      "hotelAddressShort": "庐山北路一段38号万达广场11栋1-5号",
+      "lat": 31.1616,
+      "lon": 104.416,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Oct 31, 2023 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:26:46+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:26:53+08:00"
+}

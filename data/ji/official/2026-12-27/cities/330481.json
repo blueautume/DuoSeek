@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "330481",
+    "cityName": "海宁",
+    "parentCity": "嘉兴",
+    "provinceName": "浙江省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "海宁(嘉兴)"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9024306",
+      "hotelName": "全季海宁江南大道酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "330400",
+      "cityName": "嘉兴",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "浙江省嘉兴市海宁市硖石街道江南大道1267号一层部分7-10楼(海宁市江南大道1342号白金公馆对面，海宁市江南大道1309号连环商厦北侧。)",
+      "hotelAddressShort": "浙江省嘉兴市海宁市硖石街道江南大道1267号一层部分7-10楼",
+      "lat": 30.49467,
+      "lon": 120.714223,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "May 23, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9007878",
+      "hotelName": "全季海宁下沙奥特莱斯酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "330400",
+      "cityName": "嘉兴",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "嘉兴市海宁市长安镇文海北路1199号奥特莱斯广场二期2号楼E135室、E1201-E1801室(地处下沙奥特莱斯广场内，文海北路1199号，店内独立停车场（奥特莱斯停车楼也可停放）)",
+      "hotelAddressShort": "嘉兴市海宁市长安镇文海北路1199号奥特莱斯广场二期2号楼E135室、E1201-E1801室",
+      "lat": 30.3471,
+      "lon": 120.385,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "May 29, 2022 12:00:00 AM"
+    },
+    {
+      "hotelId": "3144001",
+      "hotelName": "全季海宁海昌南路皮革城酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "330400",
+      "cityName": "嘉兴",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "海昌南路78号(海昌南路与塘南西路十字路口南50米,交通银行旁)",
+      "hotelAddressShort": "海昌南路78号",
+      "lat": 30.516881,
+      "lon": 120.689632,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Aug 25, 2014 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T18:00:30+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T18:00:35+08:00"
+}

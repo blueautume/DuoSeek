@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "431200",
+    "cityName": "怀化",
+    "parentCity": "",
+    "provinceName": "湖南省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "怀化"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9033455",
+      "hotelName": "全季怀化市政府酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "431200",
+      "cityName": "怀化",
+      "province": "",
+      "hotelCityArea": "鹤城区",
+      "hotelAddress": "怀化市顺天北路402号(距市政大楼约600米,工人文化宫旁)(怀化市人民公园正对面,市妇幼、公园央著旁 )",
+      "hotelAddressShort": "怀化市顺天北路402号(距市政大楼约600米,工人文化宫旁)",
+      "lat": 27.572575,
+      "lon": 109.994462,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 9, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "4180001",
+      "hotelName": "全季怀化国际陆港滨江路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "431200",
+      "cityName": "怀化",
+      "province": "",
+      "hotelCityArea": "鹤城区",
+      "hotelAddress": "天星西路1号（近国际陆港、舞水风光带、湘菜美食街）(天星西路1号（近国际陆港、舞水风光带、妇幼保健院）)",
+      "hotelAddressShort": "天星西路1号（近国际陆港、舞水风光带、湘菜美食街）",
+      "lat": 27.5335,
+      "lon": 109.96,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Apr 19, 2019 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:32:34+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:32:40+08:00"
+}

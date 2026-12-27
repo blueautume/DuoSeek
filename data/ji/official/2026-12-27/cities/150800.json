@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "150800",
+    "cityName": "巴彦淖尔",
+    "parentCity": "",
+    "provinceName": "内蒙古自治区",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "巴彦淖尔"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9001340",
+      "hotelName": "全季巴彦淖尔图书大厦酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "150800",
+      "cityName": "巴彦淖尔",
+      "province": "",
+      "hotelCityArea": "临河区",
+      "hotelAddress": "临河区新华西街路南1号（百货大楼对面）(新华街与胜利路交汇处，距国泰购物中心500米，与百货大楼隔街相望。)",
+      "hotelAddressShort": "临河区新华西街路南1号（百货大楼对面）",
+      "lat": 40.755216,
+      "lon": 107.419596,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 8, 2020 12:00:00 AM"
+    },
+    {
+      "hotelId": "9031126",
+      "hotelName": "全季巴彦淖尔市政府酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "150800",
+      "cityName": "巴彦淖尔",
+      "province": "",
+      "hotelCityArea": "临河区",
+      "hotelAddress": "五一街南、沃野街北、丰河路东、乌兰布和路西奥林国际四期13号楼1层局部、2层局部、3-7层(巴彦淖尔市医院对面奥林国际四区南门西侧)",
+      "hotelAddressShort": "五一街南、沃野街北、丰河路东、乌兰布和路西奥林国际四期13号楼1层局部、2层局部、3-7层",
+      "lat": 40.73004,
+      "lon": 107.382467,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Apr 28, 2025 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:22:38+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:22:44+08:00"
+}

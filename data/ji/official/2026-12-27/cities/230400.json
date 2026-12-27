@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "230400",
+    "cityName": "鹤岗",
+    "parentCity": "",
+    "provinceName": "黑龙江省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "鹤岗"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9003359",
+      "hotelName": "全季鹤岗火车站酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "230400",
+      "cityName": "鹤岗",
+      "province": "",
+      "hotelCityArea": "向阳区",
+      "hotelAddress": "鹤岗市向阳区二跨桥头煤建路1号（近二跨桥头）(二跨桥头煤建路1号)",
+      "hotelAddressShort": "鹤岗市向阳区二跨桥头煤建路1号（近二跨桥头）",
+      "lat": 47.335,
+      "lon": 130.289,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Apr 26, 2021 12:00:00 AM"
+    },
+    {
+      "hotelId": "9029140",
+      "hotelName": "全季鹤岗市政府酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "230400",
+      "cityName": "鹤岗",
+      "province": "",
+      "hotelCityArea": "工农区",
+      "hotelAddress": "北红旗路196号（飞鹤商务大厦）(北红旗路196号（飞鹤商务大厦）)",
+      "hotelAddressShort": "北红旗路196号（飞鹤商务大厦）",
+      "lat": 47.302924,
+      "lon": 130.271346,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Nov 23, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:31:20+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:31:26+08:00"
+}

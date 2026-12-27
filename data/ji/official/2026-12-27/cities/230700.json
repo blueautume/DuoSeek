@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "230700",
+    "cityName": "伊春",
+    "parentCity": "",
+    "provinceName": "黑龙江省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "伊春"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9030721",
+      "hotelName": "全季伊春水上公园步行街酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "230700",
+      "cityName": "伊春",
+      "province": "",
+      "hotelCityArea": "伊美区",
+      "hotelAddress": "新兴中大街134号(伊春市伊美区新兴中大街134号)",
+      "hotelAddressShort": "新兴中大街134号",
+      "lat": 47.725489,
+      "lon": 128.897598,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jun 17, 2025 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:53:57+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:54:03+08:00"
+}

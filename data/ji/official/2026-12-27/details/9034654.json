@@ -1,0 +1,26 @@
+{
+  "hotelId": "9034654",
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "success": true,
+  "hotel": {
+    "hotelId": "9034654",
+    "hotelStyle": 2,
+    "hotelName": "全季酉阳桃花源酒店",
+    "cityId": "500000",
+    "cityName": "重庆",
+    "hotelAddress": "桃花源大道北段5号1幢1层、11层-16层(当您行至怡豪十字路口，看到农商行时，其正对面的建筑便是酒店所在，位置显眼，极易寻获。)",
+    "hotelNation": "CN",
+    "lat": 28.865573,
+    "lon": 108.765656,
+    "phones": [
+      "023-75588888"
+    ],
+    "isOpening": true,
+    "isOpenResv": true,
+    "isOverBooked": false
+  },
+  "updatedAt": "2026-12-27T18:01:36+08:00"
+}

@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "140600",
+    "cityName": "朔州",
+    "parentCity": "",
+    "provinceName": "山西省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "朔州"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9024876",
+      "hotelName": "全季朔州古城崇福寺酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "140600",
+      "cityName": "朔州",
+      "province": "",
+      "hotelCityArea": "朔城区",
+      "hotelAddress": "朔城区北关路古北街交叉口东南角东100米(朔城区北关路古北街交叉口东南角100米)",
+      "hotelAddressShort": "朔城区北关路古北街交叉口东南角东100米",
+      "lat": 39.32582,
+      "lon": 112.428469,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "May 9, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9034608",
+      "hotelName": "全季朔州开发北路美都汇酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "140600",
+      "cityName": "朔州",
+      "province": "",
+      "hotelCityArea": "朔城区",
+      "hotelAddress": "开发北路1号(朔州市农行大厦对面，中国银行（新市区支行）南侧50米)",
+      "hotelAddressShort": "开发北路1号",
+      "lat": 39.343321,
+      "lon": 112.435106,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Mar 21, 2026 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:46:29+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:46:31+08:00"
+}

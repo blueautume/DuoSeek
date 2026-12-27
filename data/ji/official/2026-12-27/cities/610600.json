@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "610600",
+    "cityName": "延安",
+    "parentCity": "",
+    "provinceName": "陕西省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "延安"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9023068",
+      "hotelName": "全季延安新区吾悦广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "610600",
+      "cityName": "延安",
+      "province": "",
+      "hotelCityArea": "宝塔区",
+      "hotelAddress": "遵义大街15号坤岗•金融国际项目1号楼(陕西 /延安 /宝塔区 新城街道办事处遵义大街15号)",
+      "hotelAddressShort": "遵义大街15号坤岗•金融国际项目1号楼",
+      "lat": 36.6439,
+      "lon": 109.502,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Nov 1, 2023 12:00:00 AM"
+    },
+    {
+      "hotelId": "9035577",
+      "hotelName": "全季延安富县洛滨路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "610600",
+      "cityName": "延安",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "延安市富县洛滨路126号(【南郊场优佰惠超市旁】)",
+      "hotelAddressShort": "延安市富县洛滨路126号",
+      "lat": 35.980802,
+      "lon": 109.378089,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jun 20, 2026 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:52:42+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:52:48+08:00"
+}

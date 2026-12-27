@@ -1,0 +1,110 @@
+{
+  "city": {
+    "cityId": "371600",
+    "cityName": "滨州",
+    "parentCity": "",
+    "provinceName": "山东省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "滨州"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9027437",
+      "hotelName": "全季滨州中心黄河五路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "371600",
+      "cityName": "滨州",
+      "province": "",
+      "hotelCityArea": "滨城区",
+      "hotelAddress": "黄河五路以南，渤海十八路以东1层大堂， 3、4、5、6(山东省滨州市黄河五路渤海十八路交叉口东南角滨州中心2号楼)",
+      "hotelAddressShort": "黄河五路以南，渤海十八路以东1层大堂， 3、4、5、6",
+      "lat": 37.379409,
+      "lon": 117.956885,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "May 6, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9005562",
+      "hotelName": "全季滨州山东医药大学滨医附院酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "371600",
+      "cityName": "滨州",
+      "province": "",
+      "hotelCityArea": "滨城区",
+      "hotelAddress": "黄河二路与渤海十一路交叉口西北角(酒店坐落于黄河二路与渤海十一路路口西北角邻山东航空学院南门、大学创意文化城、滨州医学院附属医院。)",
+      "hotelAddressShort": "黄河二路与渤海十一路交叉口西北角",
+      "lat": 37.370085,
+      "lon": 117.996982,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Oct 4, 2021 12:00:00 AM"
+    },
+    {
+      "hotelId": "9009328",
+      "hotelName": "全季滨州山东航空学院酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "371600",
+      "cityName": "滨州",
+      "province": "",
+      "hotelCityArea": "滨城区",
+      "hotelAddress": "黄河七路与渤海十一路交叉口(黄河七路渤海十一路路口西侧)",
+      "hotelAddressShort": "黄河七路与渤海十一路交叉口",
+      "lat": 37.386578,
+      "lon": 117.997207,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Dec 6, 2021 12:00:00 AM"
+    },
+    {
+      "hotelId": "9033915",
+      "hotelName": "全季滨州沾化区政府酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "371600",
+      "cityName": "滨州",
+      "province": "",
+      "hotelCityArea": "沾化区",
+      "hotelAddress": "山东省滨州市沾化区金海四路与徒骇河西路交叉口西北角(沾化全福元（金海四路店）对面)",
+      "hotelAddressShort": "山东省滨州市沾化区金海四路与徒骇河西路交叉口西北角",
+      "lat": 37.701301,
+      "lon": 118.113606,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Oct 20, 2025 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 4,
+      "returnedRows": 4
+    }
+  ],
+  "success": true,
+  "reportedTotal": 4,
+  "startedAt": "2026-12-27T17:23:28+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:23:34+08:00"
+}

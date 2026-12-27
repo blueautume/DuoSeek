@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "451200",
+    "cityName": "河池",
+    "parentCity": "",
+    "provinceName": "广西壮族自治区",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "河池"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9032311",
+      "hotelName": "全季河池金城江职教中心酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "451200",
+      "cityName": "河池",
+      "province": "",
+      "hotelCityArea": "金城江区",
+      "hotelAddress": "金城西路27号“俊蒙，金地王“1楼、13-24楼(地面停车场豚豚鲜生鲜超市超市旁20米，地下停车场在入口处右转进入。)",
+      "hotelAddressShort": "金城西路27号“俊蒙，金地王“1楼、13-24楼",
+      "lat": 24.687953,
+      "lon": 108.034908,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 3, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9035194",
+      "hotelName": "全季河池东兰长乐酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "451200",
+      "cityName": "河池",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "河池市东兰县东兰镇长乐村果龙坡(长乐镇旅游停车场上坡再沿着河边柏油路下坡向左走50米)",
+      "hotelAddressShort": "河池市东兰县东兰镇长乐村果龙坡",
+      "lat": 24.488316,
+      "lon": 107.48906,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Feb 16, 2026 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:31:15+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:31:20+08:00"
+}

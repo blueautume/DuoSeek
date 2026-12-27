@@ -1,0 +1,29 @@
+{
+  "city": {
+    "cityId": "659009",
+    "cityName": "昆玉",
+    "parentCity": "",
+    "provinceName": "新疆维吾尔自治区",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "昆玉"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 0,
+      "returnedRows": 0
+    }
+  ],
+  "success": true,
+  "reportedTotal": 0,
+  "startedAt": "2026-12-27T17:36:44+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:36:50+08:00"
+}

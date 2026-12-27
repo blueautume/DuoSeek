@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "620982",
+    "cityName": "敦煌",
+    "parentCity": "酒泉",
+    "provinceName": "甘肃省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "敦煌(酒泉)"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9024911",
+      "hotelName": "全季敦煌沙洲夜市市政广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "620900",
+      "cityName": "酒泉",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "阳关中路867号一层部分，二层部分，三至九层全部(敦煌市市政府南侧)",
+      "hotelAddressShort": "阳关中路867号一层部分，二层部分，三至九层全部",
+      "lat": 40.141291,
+      "lon": 94.66226,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Oct 11, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "7360211",
+      "hotelName": "全季敦煌沙洲夜市富森时代广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "620900",
+      "cityName": "酒泉",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "甘肃省敦煌市佛光西路和甘泉路交叉处（富森时代广场）(甘肃省敦煌市富森时代广场南侧，甘肃省敦煌市佛光西路和甘泉路交叉处)",
+      "hotelAddressShort": "甘肃省敦煌市佛光西路和甘泉路交叉处（富森时代广场）",
+      "lat": 40.134969,
+      "lon": 94.659272,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Apr 26, 2016 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T18:00:21+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T18:00:23+08:00"
+}

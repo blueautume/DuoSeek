@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "522600",
+    "cityName": "黔东南苗族侗族自治州",
+    "parentCity": "",
+    "provinceName": "贵州省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "黔东南苗族侗族自治州"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9027325",
+      "hotelName": "全季凯里未来城城市之门酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "522600",
+      "cityName": "黔东南苗族侗族自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "银桂大道城市之门A座11层-16层整层(酒店位于未来城城市之门，离体育馆1.8公里，离凯里南站11公里驾车约16分钟，距凯里站6.2公里)",
+      "hotelAddressShort": "银桂大道城市之门A座11层-16层整层",
+      "lat": 26.563453,
+      "lon": 107.961955,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 26, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9024855",
+      "hotelName": "全季凯里大十字万达广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "522600",
+      "cityName": "黔东南苗族侗族自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "贵州省凯里市文化南路16号（近山水间、假日广场旁）(（近山水间、假日广场旁），凯里16路公交车文化南路路口)",
+      "hotelAddressShort": "贵州省凯里市文化南路16号（近山水间、假日广场旁）",
+      "lat": 26.577628,
+      "lon": 107.987684,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Dec 31, 2023 12:00:00 AM"
+    },
+    {
+      "hotelId": "9030511",
+      "hotelName": "全季榕江高铁站酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "522600",
+      "cityName": "黔东南苗族侗族自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "榕江县车民街道中心大道东300米(中等职业技术学校大门南侧)",
+      "hotelAddressShort": "榕江县车民街道中心大道东300米",
+      "lat": 25.958453,
+      "lon": 108.539877,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "May 29, 2025 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:42:13+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:42:19+08:00"
+}

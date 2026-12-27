@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "210300",
+    "cityName": "鞍山",
+    "parentCity": "",
+    "provinceName": "辽宁省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "鞍山"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9022752",
+      "hotelName": "全季鞍山火车站市府广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "210300",
+      "cityName": "鞍山",
+      "province": "",
+      "hotelCityArea": "铁东区",
+      "hotelAddress": "五道街53号新玛特西侧（原军招一部）(新玛特购物广场西侧（原军招一部）)",
+      "hotelAddressShort": "五道街53号新玛特西侧（原军招一部）",
+      "lat": 41.112091,
+      "lon": 122.994691,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "May 23, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9027622",
+      "hotelName": "全季鞍山高新区万达广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "210300",
+      "cityName": "鞍山",
+      "province": "",
+      "hotelCityArea": "立山区",
+      "hotelAddress": "高新区深峪路39号1-4层全部(立山区高新鼎祥家园东100米万圣桃园小区)",
+      "hotelAddressShort": "高新区深峪路39号1-4层全部",
+      "lat": 41.110521,
+      "lon": 123.068701,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 30, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9016102",
+      "hotelName": "全季鞍山海城火车站酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "210300",
+      "cityName": "鞍山",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "酒店位于海城市站前街火车站正对面(海城站前（原商贸宾馆）)",
+      "hotelAddressShort": "酒店位于海城市站前街火车站正对面",
+      "lat": 40.8622,
+      "lon": 122.744,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 30, 2022 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:21:11+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:21:17+08:00"
+}

@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "350700",
+    "cityName": "南平",
+    "parentCity": "",
+    "provinceName": "福建省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "南平"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9000849",
+      "hotelName": "全季南平建阳区政府酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "350700",
+      "cityName": "南平",
+      "province": "",
+      "hotelCityArea": "建阳区",
+      "hotelAddress": "民主北路89号(福建省南平建阳区民主北路89号 实验小学旁边)",
+      "hotelAddressShort": "民主北路89号",
+      "lat": 27.3353,
+      "lon": 118.122,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Dec 31, 2020 12:00:00 AM"
+    },
+    {
+      "hotelId": "9037211",
+      "hotelName": "全季武夷山风景区印象大红袍酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "350700",
+      "cityName": "南平",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "大王峰南路64号(太阳城公交站向南100米，三姑老街向南100米)",
+      "hotelAddressShort": "大王峰南路64号",
+      "lat": 27.644194,
+      "lon": 117.978681,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jun 17, 2026 12:00:00 AM"
+    },
+    {
+      "hotelId": "9018102",
+      "hotelName": "全季武夷山度假区三姑老街酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "350700",
+      "cityName": "南平",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "福建省南平市武夷山三姑度假区玉女峰路8号(三姑老街旁，)",
+      "hotelAddressShort": "福建省南平市武夷山三姑度假区玉女峰路8号",
+      "lat": 27.648242,
+      "lon": 117.979399,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 29, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:40:33+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:40:40+08:00"
+}

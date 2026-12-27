@@ -1,0 +1,24 @@
+{
+  "city": {
+    "cityId": "211300",
+    "cityName": "朝阳",
+    "parentCity": "",
+    "provinceName": "辽宁省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "朝阳"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [],
+  "pages": [],
+  "success": false,
+  "reportedTotal": null,
+  "startedAt": "2026-12-27T17:24:40+08:00",
+  "hotelStyle": 2,
+  "error": "Transport error 35, HTTP 000",
+  "updatedAt": "2026-12-27T17:25:06+08:00"
+}

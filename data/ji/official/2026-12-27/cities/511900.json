@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "511900",
+    "cityName": "巴中",
+    "parentCity": "",
+    "provinceName": "四川省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "巴中"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9023379",
+      "hotelName": "全季巴中酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "511900",
+      "cityName": "巴中",
+      "province": "",
+      "hotelCityArea": "巴州区",
+      "hotelAddress": "天光梁街2号附1号（城南华府10号楼）(天光梁街2号附1号（城南华府10号楼）)",
+      "hotelAddressShort": "天光梁街2号附1号（城南华府10号楼）",
+      "lat": 31.841563,
+      "lon": 106.763778,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 21, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:22:53+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:22:57+08:00"
+}

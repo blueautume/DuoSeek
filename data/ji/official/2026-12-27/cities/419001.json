@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "419001",
+    "cityName": "济源",
+    "parentCity": "",
+    "provinceName": "河南省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "济源"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9028238",
+      "hotelName": "全季济源市政府宝龙广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "419001",
+      "cityName": "济源",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "济源市中心城区济源大道南、愚公路东、王屋路西宝龙广场9号楼1层部分和15-21层整层(济源市中心城区济源大道南、愚公路东、王屋路西宝龙广场南100米（1楼大堂）)",
+      "hotelAddressShort": "济源市中心城区济源大道南、愚公路东、王屋路西宝龙广场9号楼1层部分和15-21层整层",
+      "lat": 35.07133,
+      "lon": 112.616915,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Apr 11, 2025 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:36:07+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:36:15+08:00"
+}

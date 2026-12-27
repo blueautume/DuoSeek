@@ -1,0 +1,110 @@
+{
+  "city": {
+    "cityId": "361000",
+    "cityName": "抚州",
+    "parentCity": "",
+    "provinceName": "江西省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "抚州"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9008822",
+      "hotelName": "全季抚州火车站曾巩大道酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "361000",
+      "cityName": "抚州",
+      "province": "",
+      "hotelCityArea": "临川区",
+      "hotelAddress": "曾巩大道1001号中湖国际农贸城B4区(中湖国际农贸城B04栋)",
+      "hotelAddressShort": "曾巩大道1001号中湖国际农贸城B4区",
+      "lat": 27.9401,
+      "lon": 116.345,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Dec 31, 2021 12:00:00 AM"
+    },
+    {
+      "hotelId": "9000810",
+      "hotelName": "全季抚州财富广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "361000",
+      "cityName": "抚州",
+      "province": "",
+      "hotelCityArea": "临川区",
+      "hotelAddress": "赣东大道1988号5栋(赣东大道与惠泉路交叉路口处)",
+      "hotelAddressShort": "赣东大道1988号5栋",
+      "lat": 27.9412,
+      "lon": 116.362,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Dec 9, 2019 12:00:00 AM"
+    },
+    {
+      "hotelId": "9014787",
+      "hotelName": "全季抚州南城火车站酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "361000",
+      "cityName": "抚州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "建昌镇站前路北侧、火车站东侧206国道西侧F楼(江西省抚州市南城县建昌镇胜利西路388号)",
+      "hotelAddressShort": "建昌镇站前路北侧、火车站东侧206国道西侧F楼",
+      "lat": 27.56377,
+      "lon": 116.621193,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 17, 2023 12:00:00 AM"
+    },
+    {
+      "hotelId": "9030223",
+      "hotelName": "全季抚州广昌县政府酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "361000",
+      "cityName": "抚州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "旴江镇河东新区立骅大厦1层部分4层及10-16层(抚州市广昌县旴江镇东沿河路)",
+      "hotelAddressShort": "旴江镇河东新区立骅大厦1层部分4层及10-16层",
+      "lat": 26.846457,
+      "lon": 116.338561,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 28, 2025 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 4,
+      "returnedRows": 4
+    }
+  ],
+  "success": true,
+  "reportedTotal": 4,
+  "startedAt": "2026-12-27T17:28:38+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:28:44+08:00"
+}

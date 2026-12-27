@@ -1,0 +1,110 @@
+{
+  "city": {
+    "cityId": "220500",
+    "cityName": "通化",
+    "parentCity": "",
+    "provinceName": "吉林省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "通化"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9005184",
+      "hotelName": "全季通化火车站广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "220500",
+      "cityName": "通化",
+      "province": "",
+      "hotelCityArea": "东昌区",
+      "hotelAddress": "吉林省通化市建设大街926号(吉林省通化市建设大街926号)",
+      "hotelAddressShort": "吉林省通化市建设大街926号",
+      "lat": 41.7527,
+      "lon": 125.981,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Dec 28, 2020 12:00:00 AM"
+    },
+    {
+      "hotelId": "9016589",
+      "hotelName": "全季梅河口不夜城知北村酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "220500",
+      "cityName": "通化",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": " 普阳路与阳辉街交汇处北侧东北不夜城二期酒店( 梅河口知北村对面)",
+      "hotelAddressShort": " 普阳路与阳辉街交汇处北侧东北不夜城二期酒店",
+      "lat": 42.505812,
+      "lon": 125.707178,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Apr 30, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9023532",
+      "hotelName": "全季梅河口海龙湖不夜城酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "220500",
+      "cityName": "通化",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "临近东北不夜城，知北村，海龙湖风景区，梅河口市朝鲜族中学斜对面(免费停车场，步行10分钟抵达东北不夜城和海龙湖景区驾车10分钟抵达知北村、梅小野星光花海等多个景点，)",
+      "hotelAddressShort": "临近东北不夜城，知北村，海龙湖风景区，梅河口市朝鲜族中学斜对面",
+      "lat": 42.519862,
+      "lon": 125.705451,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Dec 15, 2023 12:00:00 AM"
+    },
+    {
+      "hotelId": "9006352",
+      "hotelName": "全季集安市政府酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "220500",
+      "cityName": "通化",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "建设街1077号，市政府西侧30米(集安市政府西侧30米)",
+      "hotelAddressShort": "建设街1077号，市政府西侧30米",
+      "lat": 41.125,
+      "lon": 126.192,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 13, 2022 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 4,
+      "returnedRows": 4
+    }
+  ],
+  "success": true,
+  "reportedTotal": 4,
+  "startedAt": "2026-12-27T17:48:21+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:48:28+08:00"
+}

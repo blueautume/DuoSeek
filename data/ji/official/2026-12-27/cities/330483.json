@@ -1,0 +1,110 @@
+{
+  "city": {
+    "cityId": "330483",
+    "cityName": "桐乡",
+    "parentCity": "嘉兴",
+    "provinceName": "浙江省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "桐乡(嘉兴)"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9008978",
+      "hotelName": "全季桐乡濮院大道酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "330400",
+      "cityName": "嘉兴",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "濮院大道4066号(嘉兴市桐乡市濮院大道4066号)",
+      "hotelAddressShort": "濮院大道4066号",
+      "lat": 30.671,
+      "lon": 120.627,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 24, 2021 12:00:00 AM"
+    },
+    {
+      "hotelId": "9027199",
+      "hotelName": "全季乌镇景区酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "330400",
+      "cityName": "嘉兴",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "乌镇镇子夜路91号(近景区东栅100米，西栅1.2公里）(子夜路91号，东栅景区南门入口右侧120米西栅景区入口约1200米  南栅入口约260米)",
+      "hotelAddressShort": "乌镇镇子夜路91号(近景区东栅100米，西栅1.2公里）",
+      "lat": 30.737204,
+      "lon": 120.495976,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Oct 26, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9009535",
+      "hotelName": "全季桐乡庆丰南路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "330400",
+      "cityName": "嘉兴",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "庆丰南路7号(嘉兴市桐乡市梧桐街道庆丰南路7号)",
+      "hotelAddressShort": "庆丰南路7号",
+      "lat": 30.6215,
+      "lon": 120.552,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jun 20, 2022 12:00:00 AM"
+    },
+    {
+      "hotelId": "9033898",
+      "hotelName": "全季桐乡文华南路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "330400",
+      "cityName": "嘉兴",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "浙江省桐乡市梧桐街道梧振西路538号(文华南路与梧振西路交叉口，立信大厦3幢大厅西侧353㎡及8-13层)",
+      "hotelAddressShort": "浙江省桐乡市梧桐街道梧振西路538号",
+      "lat": 30.608999,
+      "lon": 120.537055,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Mar 13, 2026 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 4,
+      "returnedRows": 4
+    }
+  ],
+  "success": true,
+  "reportedTotal": 4,
+  "startedAt": "2026-12-27T17:59:44+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:59:50+08:00"
+}

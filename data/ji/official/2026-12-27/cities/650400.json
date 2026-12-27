@@ -1,0 +1,110 @@
+{
+  "city": {
+    "cityId": "650400",
+    "cityName": "吐鲁番",
+    "parentCity": "",
+    "provinceName": "新疆维吾尔自治区",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "吐鲁番"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "8380991",
+      "hotelName": "全季吐鲁番铜锣湾商业广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "650400",
+      "cityName": "吐鲁番",
+      "province": "",
+      "hotelCityArea": "高昌区",
+      "hotelAddress": "新疆吐鲁番市高昌中路422号(吐鲁番市高昌区高昌中路422号（原吐鲁番大饭店）)",
+      "hotelAddressShort": "新疆吐鲁番市高昌中路422号",
+      "lat": 42.946887,
+      "lon": 89.180607,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 5, 2016 12:00:00 AM"
+    },
+    {
+      "hotelId": "8380994",
+      "hotelName": "全季吐鲁番葡萄夜市酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "650400",
+      "cityName": "吐鲁番",
+      "province": "",
+      "hotelCityArea": "高昌区",
+      "hotelAddress": "吐鲁番市军民共建路128号国泰民生广场B座(吐鲁番高昌区军民共建路128号全季酒店)",
+      "hotelAddressShort": "吐鲁番市军民共建路128号国泰民生广场B座",
+      "lat": 42.957109,
+      "lon": 89.178235,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Apr 30, 2019 12:00:00 AM"
+    },
+    {
+      "hotelId": "9038919",
+      "hotelName": "全季吐鲁番火焰山路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "650400",
+      "cityName": "吐鲁番",
+      "province": "",
+      "hotelCityArea": "高昌区",
+      "hotelAddress": "吐鲁番市高昌区新编11区火焰山路1561号(酒店位于新城政务中心附近)",
+      "hotelAddressShort": "吐鲁番市高昌区新编11区火焰山路1561号",
+      "lat": 42.956336,
+      "lon": 89.225098,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Aug 1, 2026 12:00:00 AM"
+    },
+    {
+      "hotelId": "9002008",
+      "hotelName": "全季吐鲁番托克逊飞马转盘酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "650400",
+      "cityName": "吐鲁番",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "飞马转盘友好西路与和谐北路交接口(飞马转盘友好西路与和谐北路交接口)",
+      "hotelAddressShort": "飞马转盘友好西路与和谐北路交接口",
+      "lat": 42.793193,
+      "lon": 88.636792,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Mar 31, 2023 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 4,
+      "returnedRows": 4
+    }
+  ],
+  "success": true,
+  "reportedTotal": 4,
+  "startedAt": "2026-12-27T17:48:46+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:48:52+08:00"
+}

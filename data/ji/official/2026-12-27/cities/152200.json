@@ -1,0 +1,110 @@
+{
+  "city": {
+    "cityId": "152200",
+    "cityName": "兴安盟",
+    "parentCity": "",
+    "provinceName": "内蒙古自治区",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "兴安盟"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9000027",
+      "hotelName": "全季乌兰浩特万达广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "152200",
+      "cityName": "兴安盟",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "兴安盟乌兰浩特市札萨克图西街万达二期晟大综合体C座(万达广场1号门正对面)",
+      "hotelAddressShort": "兴安盟乌兰浩特市札萨克图西街万达二期晟大综合体C座",
+      "lat": 46.0866,
+      "lon": 122.029,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Apr 25, 2021 12:00:00 AM"
+    },
+    {
+      "hotelId": "9014961",
+      "hotelName": "全季乌兰浩特兴安盟政府酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "152200",
+      "cityName": "兴安盟",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "罕山街南侧，铁西大路东侧 金泽时代大厦(罕山街南侧，铁西大路东侧 金泽时代大厦)",
+      "hotelAddressShort": "罕山街南侧，铁西大路东侧 金泽时代大厦",
+      "lat": 46.080228,
+      "lon": 122.048263,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 18, 2022 12:00:00 AM"
+    },
+    {
+      "hotelId": "9039636",
+      "hotelName": "全季兴安盟乌兰浩特前旗政府酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "152200",
+      "cityName": "兴安盟",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "内蒙古乌兰浩特兴安盟科尔沁右翼前旗泰宁东街金赛热电家园北门(金赛热点家园北门3号楼)",
+      "hotelAddressShort": "内蒙古乌兰浩特兴安盟科尔沁右翼前旗泰宁东街金赛热电家园北门",
+      "lat": 46.082042,
+      "lon": 121.984321,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Dec 9, 2026 12:00:00 AM"
+    },
+    {
+      "hotelId": "9025545",
+      "hotelName": "全季乌兰浩特兴安职业技术大学酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "152200",
+      "cityName": "兴安盟",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "兴安盟乌兰浩特学院路慧馨佳缘小区东南角(兴安盟乌兰浩特学院路慧馨佳缘小区东南角)",
+      "hotelAddressShort": "兴安盟乌兰浩特学院路慧馨佳缘小区东南角",
+      "lat": 46.057905,
+      "lon": 122.01383,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 21, 2024 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 4,
+      "returnedRows": 4
+    }
+  ],
+  "success": true,
+  "reportedTotal": 4,
+  "startedAt": "2026-12-27T17:51:21+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:51:28+08:00"
+}

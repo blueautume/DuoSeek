@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "532300",
+    "cityName": "楚雄彝族自治州",
+    "parentCity": "",
+    "provinceName": "云南省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "楚雄彝族自治州"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9034412",
+      "hotelName": "全季楚雄元谋西站酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "532300",
+      "cityName": "楚雄彝族自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "发祥路南段东侧1层-11层(元谋县马街南路与发祥路交叉口西北40米)",
+      "hotelAddressShort": "发祥路南段东侧1层-11层",
+      "lat": 25.695272,
+      "lon": 101.872354,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 1, 2026 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:25:44+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:25:51+08:00"
+}

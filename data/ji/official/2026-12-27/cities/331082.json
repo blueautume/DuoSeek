@@ -1,0 +1,110 @@
+{
+  "city": {
+    "cityId": "331082",
+    "cityName": "临海",
+    "parentCity": "台州",
+    "provinceName": "浙江省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "临海(台州)"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9024820",
+      "hotelName": "全季临海银泰城酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "331000",
+      "cityName": "台州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "古城街道柏叶西路123号1层部分，10-15层(浙江省临海市柏叶西路123号全季酒店)",
+      "hotelAddressShort": "古城街道柏叶西路123号1层部分，10-15层",
+      "lat": 28.85028,
+      "lon": 121.142664,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 26, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9011174",
+      "hotelName": "全季临海台州府城崇和门酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "331000",
+      "cityName": "台州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "浙江省台州临海市古城街道崇和路248-252号崇和大厦7-12层(全季临海崇和门酒店位于临海市机关幼儿园旁边，建行停车场处。)",
+      "hotelAddressShort": "浙江省台州临海市古城街道崇和路248-252号崇和大厦7-12层",
+      "lat": 28.848739,
+      "lon": 121.131481,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Aug 16, 2022 12:00:00 AM"
+    },
+    {
+      "hotelId": "9008184",
+      "hotelName": "全季临海客运站柏叶东路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "331000",
+      "cityName": "台州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "柏叶东路1161号(浙江省台州市临海市柏叶东路1161号)",
+      "hotelAddressShort": "柏叶东路1161号",
+      "lat": 28.8925,
+      "lon": 121.207,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jun 17, 2021 12:00:00 AM"
+    },
+    {
+      "hotelId": "9020991",
+      "hotelName": "全季临海杜桥宝龙城酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "331000",
+      "cityName": "台州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "台州市临海市杜桥镇滨海路623号(台州市临海市杜桥镇滨海路623号国威大厦1层、12-14层 )",
+      "hotelAddressShort": "台州市临海市杜桥镇滨海路623号",
+      "lat": 28.749885,
+      "lon": 121.495555,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Aug 27, 2023 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 4,
+      "returnedRows": 4
+    }
+  ],
+  "success": true,
+  "reportedTotal": 4,
+  "startedAt": "2026-12-27T17:59:13+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:59:19+08:00"
+}

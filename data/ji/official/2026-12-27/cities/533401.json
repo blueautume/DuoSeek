@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "533401",
+    "cityName": "香格里拉",
+    "parentCity": "迪庆藏族自治州",
+    "provinceName": "云南省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "香格里拉(迪庆藏族自治州)"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9031149",
+      "hotelName": "全季香格里拉古城酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "533400",
+      "cityName": "迪庆藏族自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "香巴拉大道74号(香巴拉大道74号)",
+      "hotelAddressShort": "香巴拉大道74号",
+      "lat": 27.826872,
+      "lon": 99.709988,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 8, 2026 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T18:00:42+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T18:00:47+08:00"
+}

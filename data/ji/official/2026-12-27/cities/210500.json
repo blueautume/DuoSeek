@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "210500",
+    "cityName": "本溪",
+    "parentCity": "",
+    "provinceName": "辽宁省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "本溪"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9034568",
+      "hotelName": "全季本溪峪明路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "210500",
+      "cityName": "本溪",
+      "province": "",
+      "hotelCityArea": "明山区",
+      "hotelAddress": "华程路19号（本溪广播电视台对面）(本溪广播电视台斜对面，G1113丹阜高速本溪（小堡）收费站南侧约800米，步行5分钟可达本溪市博物馆)",
+      "hotelAddressShort": "华程路19号（本溪广播电视台对面）",
+      "lat": 41.310938,
+      "lon": 123.820249,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 30, 2026 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:23:16+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:23:21+08:00"
+}

@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "611000",
+    "cityName": "商洛",
+    "parentCity": "",
+    "provinceName": "陕西省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "商洛"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9034033",
+      "hotelName": "全季商洛江滨北路酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "611000",
+      "cityName": "商洛",
+      "province": "",
+      "hotelCityArea": "商州区",
+      "hotelAddress": "江滨北路晨光江畔假日8号楼1层部分，2层部分，3-4层整层(陕西省商洛市商州江滨大道东段晨光江畔假日8号楼101商铺全季酒店)",
+      "hotelAddressShort": "江滨北路晨光江畔假日8号楼1层部分，2层部分，3-4层整层",
+      "lat": 33.856282,
+      "lon": 109.961057,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Sep 1, 2025 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:44:34+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:44:41+08:00"
+}

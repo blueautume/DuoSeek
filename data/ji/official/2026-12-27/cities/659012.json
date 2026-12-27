@@ -1,0 +1,29 @@
+{
+  "city": {
+    "cityId": "659012",
+    "cityName": "白杨",
+    "parentCity": "",
+    "provinceName": "新疆维吾尔自治区",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "白杨"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 0,
+      "returnedRows": 0
+    }
+  ],
+  "success": true,
+  "reportedTotal": 0,
+  "startedAt": "2026-12-27T17:21:54+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:22:01+08:00"
+}

@@ -1,0 +1,26 @@
+{
+  "hotelId": "9034765",
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "success": true,
+  "hotel": {
+    "hotelId": "9034765",
+    "hotelStyle": 2,
+    "hotelName": "全季成都一品天下地铁站酒店",
+    "cityId": "510100",
+    "cityName": "成都",
+    "hotelAddress": "成都市金牛区蜀兴西街36号7栋(距离一品天下（地铁站F2口）步行100米，约2分钟。)",
+    "hotelNation": "CN",
+    "lat": 30.690504,
+    "lon": 104.023259,
+    "phones": [
+      "028-68687888"
+    ],
+    "isOpening": true,
+    "isOpenResv": true,
+    "isOverBooked": false
+  },
+  "updatedAt": "2026-12-27T18:01:42+08:00"
+}

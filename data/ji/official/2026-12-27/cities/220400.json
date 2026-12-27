@@ -1,0 +1,29 @@
+{
+  "city": {
+    "cityId": "220400",
+    "cityName": "辽源",
+    "parentCity": "",
+    "provinceName": "吉林省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "辽源"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 0,
+      "returnedRows": 0
+    }
+  ],
+  "success": true,
+  "reportedTotal": 0,
+  "startedAt": "2026-12-27T17:37:41+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:37:46+08:00"
+}

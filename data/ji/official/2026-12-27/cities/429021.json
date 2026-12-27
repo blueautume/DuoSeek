@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "429021",
+    "cityName": "神农架林区",
+    "parentCity": "",
+    "provinceName": "湖北省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "神农架林区"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9029451",
+      "hotelName": "全季神农架木鱼酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "429021",
+      "cityName": "神农架林区",
+      "province": "",
+      "hotelCityArea": "神农架林区",
+      "hotelAddress": "湖北省神农架林区木鱼镇迎宾大道87号(距离官门山风景区入口700米，步行2分钟。斜对面为木鱼游客集散中心)",
+      "hotelAddressShort": "湖北省神农架林区木鱼镇迎宾大道87号",
+      "lat": 31.457915,
+      "lon": 110.401016,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Aug 4, 2025 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:45:36+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:45:44+08:00"
+}

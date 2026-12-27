@@ -1,0 +1,50 @@
+{
+  "city": {
+    "cityId": "210400",
+    "cityName": "抚顺",
+    "parentCity": "",
+    "provinceName": "辽宁省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "抚顺"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9015185",
+      "hotelName": "全季抚顺站新华大街酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "210400",
+      "cityName": "抚顺",
+      "province": "",
+      "hotelCityArea": "顺城区",
+      "hotelAddress": "顺城区临江路中段19号（新华乐都汇东侧马路对面）(距抚顺北站约1.4公里\n北站客运站约1.6公里\n城际巴士客运站约2.5公里)",
+      "hotelAddressShort": "顺城区临江路中段19号（新华乐都汇东侧马路对面）",
+      "lat": 41.8786,
+      "lon": 123.919,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 19, 2023 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 1,
+      "returnedRows": 1
+    }
+  ],
+  "success": true,
+  "reportedTotal": 1,
+  "startedAt": "2026-12-27T17:28:20+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:28:26+08:00"
+}

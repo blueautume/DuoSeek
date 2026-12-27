@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "433100",
+    "cityName": "湘西土家族苗族自治州",
+    "parentCity": "",
+    "provinceName": "湖南省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "湘西土家族苗族自治州"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9033232",
+      "hotelName": "全季湘西凤凰古城游客中心酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "433100",
+      "cityName": "湘西土家族苗族自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "凤凰县国际现代城E09栋（紧邻旅游集散中心）(乘观光磁悬浮达“凤凰之眼”观景台2分钟，接驳车至古城2.2公里。出行凤凰四大景点最方便。闹中取静。)",
+      "hotelAddressShort": "凤凰县国际现代城E09栋（紧邻旅游集散中心）",
+      "lat": 27.967402,
+      "lon": 109.589898,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Oct 18, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9022491",
+      "hotelName": "全季湘西凤凰古城虹桥酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "433100",
+      "cityName": "湘西土家族苗族自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "沱江镇虹桥路江天广场F幢101/102/103号(江天广场内直走50米左右)",
+      "hotelAddressShort": "沱江镇虹桥路江天广场F幢101/102/103号",
+      "lat": 27.949389,
+      "lon": 109.605835,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Feb 2, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9031748",
+      "hotelName": "全季湘西凤凰古城江景酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "433100",
+      "cityName": "湘西土家族苗族自治州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "沱江镇杜田路1号花园内1-5层(距凤凰高铁站约15分钟，酒店可提供免费接站，请提前一天进行预约。自驾距高速出口5公里约10分钟)",
+      "hotelAddressShort": "沱江镇杜田路1号花园内1-5层",
+      "lat": 27.943552,
+      "lon": 109.62097,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Apr 27, 2025 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:50:38+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:50:44+08:00"
+}

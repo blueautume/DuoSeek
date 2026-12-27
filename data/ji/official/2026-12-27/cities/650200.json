@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "650200",
+    "cityName": "克拉玛依",
+    "parentCity": "",
+    "provinceName": "新疆维吾尔自治区",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "克拉玛依"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9024299",
+      "hotelName": "全季克拉玛依油建北路美食街酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "650200",
+      "cityName": "克拉玛依",
+      "province": "",
+      "hotelCityArea": "克拉玛依区",
+      "hotelAddress": "克拉玛依油建北路120号(美食街向西100米、新疆特色干果批发市场右转100米、步行街向南1.5公里)",
+      "hotelAddressShort": "克拉玛依油建北路120号",
+      "lat": 45.607212,
+      "lon": 84.856314,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jul 24, 2025 12:00:00 AM"
+    },
+    {
+      "hotelId": "9016722",
+      "hotelName": "全季克拉玛依百瑞广场酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "650200",
+      "cityName": "克拉玛依",
+      "province": "",
+      "hotelCityArea": "克拉玛依区",
+      "hotelAddress": " 广源路22号(新疆克拉玛依市克拉玛依区广源路22-728号)",
+      "hotelAddressShort": " 广源路22号",
+      "lat": 45.569897,
+      "lon": 84.901804,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "May 27, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9028137",
+      "hotelName": "全季克拉玛依市泰富广场一号井酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "650200",
+      "cityName": "克拉玛依",
+      "province": "",
+      "hotelCityArea": "克拉玛依区",
+      "hotelAddress": "新疆克拉玛依市克拉玛依区汇源路97-2号(大油泡景区向南200米)",
+      "hotelAddressShort": "新疆克拉玛依市克拉玛依区汇源路97-2号",
+      "lat": 45.568365,
+      "lon": 84.91421,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Mar 13, 2026 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:36:31+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:36:38+08:00"
+}

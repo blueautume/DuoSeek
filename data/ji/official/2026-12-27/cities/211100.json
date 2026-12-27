@@ -1,0 +1,90 @@
+{
+  "city": {
+    "cityId": "211100",
+    "cityName": "盘锦",
+    "parentCity": "",
+    "provinceName": "辽宁省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "盘锦"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "1240211",
+      "hotelName": "全季盘锦火车站酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "211100",
+      "cityName": "盘锦",
+      "province": "",
+      "hotelCityArea": "双台子区",
+      "hotelAddress": "双台子区渤海路129号（大塑广场对面）(双台子区渤海路129号（大塑广场对面）)",
+      "hotelAddressShort": "双台子区渤海路129号（大塑广场对面）",
+      "lat": 41.195095,
+      "lon": 122.052827,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 10, 2014 12:00:00 AM"
+    },
+    {
+      "hotelId": "9010109",
+      "hotelName": "全季盘锦客运站酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "211100",
+      "cityName": "盘锦",
+      "province": "",
+      "hotelCityArea": "兴隆台区",
+      "hotelAddress": "兴隆台区石油大街178号(辽宁省盘锦市兴隆台区石油大街178号)",
+      "hotelAddressShort": "兴隆台区石油大街178号",
+      "lat": 41.122153,
+      "lon": 122.062577,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Dec 30, 2021 12:00:00 AM"
+    },
+    {
+      "hotelId": "1240004",
+      "hotelName": "全季盘锦广厦艺术街酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "211100",
+      "cityName": "盘锦",
+      "province": "",
+      "hotelCityArea": "兴隆台区",
+      "hotelAddress": "   辽宁省盘锦市兴隆台区兴隆台大街16号   (辽宁省盘锦市兴隆台区兴隆台大街16号)",
+      "hotelAddressShort": "   辽宁省盘锦市兴隆台区兴隆台大街16号   ",
+      "lat": 41.132805,
+      "lon": 122.103229,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Mar 29, 2018 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 3,
+      "returnedRows": 3
+    }
+  ],
+  "success": true,
+  "reportedTotal": 3,
+  "startedAt": "2026-12-27T17:41:24+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:41:29+08:00"
+}

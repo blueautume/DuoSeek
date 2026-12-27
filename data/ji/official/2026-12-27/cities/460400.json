@@ -1,0 +1,70 @@
+{
+  "city": {
+    "cityId": "460400",
+    "cityName": "儋州",
+    "parentCity": "",
+    "provinceName": "海南省",
+    "nationName": "中国",
+    "domestic": true,
+    "overseas": false,
+    "disPlayName": "儋州"
+  },
+  "queryDates": {
+    "checkInDate": "2026-12-28",
+    "checkOutDate": "2026-12-29"
+  },
+  "hotels": [
+    {
+      "hotelId": "9015790",
+      "hotelName": "全季儋州市政府中兴大街酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "460400",
+      "cityName": "儋州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": " 中兴大道西侧（原儋州邮电宾馆）(儋州汽车总站东150米)",
+      "hotelAddressShort": " 中兴大道西侧（原儋州邮电宾馆）",
+      "lat": 19.518697,
+      "lon": 109.569517,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Jan 10, 2024 12:00:00 AM"
+    },
+    {
+      "hotelId": "9011346",
+      "hotelName": "全季儋州洋浦经济开发区酒店",
+      "hotelStyle": 2,
+      "hotelStyleName": "",
+      "cityId": "460400",
+      "cityName": "儋州",
+      "province": "",
+      "hotelCityArea": "",
+      "hotelAddress": "洋浦经济开发区新英湾区远洋路7号（工商银行大厦）(海南省儋州市洋浦经济开发区新英湾区远洋路7号（工商银行大厦）1楼)",
+      "hotelAddressShort": "洋浦经济开发区新英湾区远洋路7号（工商银行大厦）",
+      "lat": 19.736113,
+      "lon": 109.206902,
+      "isDomestic": false,
+      "hotelNation": "CN",
+      "isOpening": true,
+      "isOpenResv": true,
+      "isOverBooked": false,
+      "businessDate": "Dec 31, 2022 12:00:00 AM"
+    }
+  ],
+  "pages": [
+    {
+      "pageIndex": 1,
+      "reportedTotal": 2,
+      "returnedRows": 2
+    }
+  ],
+  "success": true,
+  "reportedTotal": 2,
+  "startedAt": "2026-12-27T17:26:09+08:00",
+  "hotelStyle": 2,
+  "updatedAt": "2026-12-27T17:26:16+08:00"
+}
