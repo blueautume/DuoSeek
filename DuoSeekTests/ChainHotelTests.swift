@@ -4,25 +4,33 @@ import XCTest
 
 @MainActor
 final class ChainHotelTests: XCTestCase {
-  func testAllMarkerLabelsAreWholeWordsOrShortMonograms() throws {
+  func testMarkerLabelsUseTheFirstTwoBrandCharacters() throws {
     let store = HotelStore()
     XCTAssertFalse(store.availableBrands.isEmpty)
     for brand in store.availableBrands {
       let label = brand.shortName
       XCTAssertFalse(label.isEmpty, brand.name)
       XCTAssertTrue(label.allSatisfy { $0.isNumber || $0.isLetter }, brand.name)
-      let limit = label.allSatisfy(\.isASCII) ? 4 : 3
-      XCTAssertLessThanOrEqual(label.count, limit, brand.name)
+      XCTAssertLessThanOrEqual(label.count, 2, brand.name)
       XCTAssertFalse(label.contains("酒店"), brand.name)
     }
     for (key, label) in [
       "bth:睿柏·云酒店": "睿柏", "bth:如家·neo": "如家", "bth:逸扉酒店": "逸扉",
-      "jinjiang:锦江之星": "锦江", "jinjiang:维也纳国际酒店": "维也纳",
-      "hilton:希尔顿欢朋": "欢朋", "hilton:希尔顿花园": "花园", "ihg:智选假日": "智选",
-      "marriott:JW万豪": "JW", "hworld:桔子水晶": "水晶", "bth:未来·新品牌": "首旅",
+      "jinjiang:锦江之星": "锦江", "jinjiang:维也纳国际酒店": "维也",
+      "hilton:希尔顿欢朋": "希尔", "hilton:希尔顿花园": "希尔", "ihg:智选假日": "智选",
+      "marriott:JW万豪": "JW", "hworld:桔子水晶": "桔子", "bth:未来·新品牌": "未来",
+      "marriott:喜来登": "喜来", "marriott:W酒店": "W", "ihg:假日酒店": "假日",
     ] {
       XCTAssertEqual(HotelBrand(rawValue: key)?.shortName, label, key)
     }
+  }
+
+  func testGroupSummaryOnlyListsSelectedBrandsInDisplayOrder() {
+    let group = HotelBrandGroup(group: .atour, brands: [.atour, .light, .atourS], count: 10)
+    XCTAssertNil(group.selectionSummary([]))
+    XCTAssertNil(group.selectionSummary([.ji]))
+    XCTAssertEqual(group.selectionSummary([.atourS, .light, .ji]), "已选 轻居、亚朵 S")
+    XCTAssertEqual(group.selectionSummary(Set(group.brands)), "已选全部")
   }
 
   func testAtHouseUsesTheExistingIDAndIsSearchableByEitherName() throws {
@@ -31,7 +39,7 @@ final class ChainHotelTests: XCTestCase {
     XCTAssertFalse(atour.brands.contains { $0.name == "其他品牌" })
     XCTAssertEqual(HotelBrand(rawValue: "other"), .atHouse)
     XCTAssertEqual(HotelBrand.atHouse.name, "A.T.HOUSE")
-    XCTAssertEqual(HotelBrand.atHouse.shortName, "嘉邸")
+    XCTAssertEqual(HotelBrand.atHouse.shortName, "AT")
     XCTAssertEqual(store.brandCounts[.atHouse], 1)
     for query in ["A.T.HOUSE", "Athouse", "嘉邸", "上海athouse"] {
       XCTAssertTrue(store.isHotelQuery(query))
@@ -110,7 +118,7 @@ final class ChainHotelTests: XCTestCase {
     XCTAssertEqual(invalid.webURL, HotelGroup.hilton.website)
   }
 
-  func testApproximateLocationsUseMapSearchAndCanBeHidden() throws {
+  func testApproximateLocationsRemainSearchableAndUseMapSearch() throws {
     let store = HotelStore()
     let hotel = try XCTUnwrap(store.hotels.first { $0.id == "ihg:SHGPJ" })
     XCTAssertTrue(hotel.isApproximate)
@@ -119,10 +127,10 @@ final class ChainHotelTests: XCTestCase {
     XCTAssertTrue(parts.queryItems?.first?.value?.contains(hotel.name) == true)
     XCTAssertNil(HotelBooking(hotel: hotel).weChatURL)
     XCTAssertEqual(hotel.bookingURL.host, "www.ihg.com.cn")
-    store.filter.hideApproximate = true
-    XCTAssertEqual(store.filteredHotels.count, 37_384)
-    XCTAssertFalse(store.filteredHotels.contains(where: \.isApproximate))
-    XCTAssertTrue(store.searchHotels(query: hotel.name, filter: store.filter, limit: 8).isEmpty)
+    store.filter.brands = [hotel.brand]
+    XCTAssertTrue(store.filteredHotels.contains { $0.id == hotel.id })
+    XCTAssertTrue(store.searchHotels(query: hotel.name, filter: store.filter, limit: 8)
+      .contains { $0.id == hotel.id })
   }
 
   func testSearchUnderstandsGroupsBrandsAliasesAndCityOrdering() throws {

@@ -424,6 +424,15 @@ final class HotelMarkerView: MKMarkerAnnotationView {
     configureRole()
   }
 
+  override func prepareForDisplay() {
+    super.prepareForDisplay()
+    // Scale once per display, around the pin tip. MapKit already enlarges
+    // selected markers, so give those a smaller additional lift.
+    let scale: CGFloat = reuseIdentifier == Self.selectedReuseID ? 1.08 : 1.22
+    let rise = bounds.height * (scale - 1) / 2
+    transform = CGAffineTransform(a: scale, b: 0, c: 0, d: scale, tx: 0, ty: -rise)
+  }
+
   private func configureRole() {
     let selected = reuseIdentifier == Self.selectedReuseID
     clusteringIdentifier = selected ? nil : Self.groupID
@@ -434,8 +443,7 @@ final class HotelMarkerView: MKMarkerAnnotationView {
   func configure(_ hotel: Hotel) {
     markerTintColor = UIColor(hotel.brand.color)
     glyphTintColor = .white
-    // MapKit scales glyphText down uniformly, making three Chinese characters
-    // very small. Give the two marker sizes their own high-resolution masks.
+    // Render separate masks so both sizes keep crisp, high-contrast lettering.
     let label = hotel.brand.shortName
     glyphImage = Self.glyph(label, selected: false)
     selectedGlyphImage = Self.glyph(label, selected: true)
@@ -458,7 +466,7 @@ final class HotelMarkerView: MKMarkerAnnotationView {
     if let cached = glyphs.object(forKey: key) { return cached }
     let scale: CGFloat = selected ? 2 : 1
     let canvas = CGSize(width: 22 * scale, height: 20 * scale)
-    let size: CGFloat = text.count == 1 ? 15 : (text.count == 2 ? 11.5 : 9.5)
+    let size: CGFloat = text.count == 1 ? 15 : 13
     let attributes: [NSAttributedString.Key: Any] = [
       .font: UIFont.systemFont(ofSize: size * scale, weight: .semibold),
       .foregroundColor: UIColor.white,

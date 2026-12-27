@@ -255,24 +255,20 @@ struct BrandFilterMenu: View {
   @Environment(\.dynamicTypeSize) private var dynamicTypeSize
   @State private var showingFilters = false
 
-  private var active: Bool {
-    !store.filter.brands.isEmpty || store.filter.hideApproximate
-  }
-
   var body: some View {
     let count = store.filter.brands.count
-    let summary = count == 0 ? "全部品牌" : "已选 \(count) 个品牌"
+    let summary = count == 0 ? "全部品牌" : "已选 \(count) 项"
     Button {
       showingFilters = true
     } label: {
       VStack(spacing: 3) {
         Image(
-          systemName: active
+          systemName: count > 0
             ? "line.3.horizontal.decrease.circle.fill" : "line.3.horizontal.decrease"
         )
         .font(.system(size: 18, weight: .semibold))
         if !dynamicTypeSize.isAccessibilitySize {
-          Text(count == 0 ? "筛选" : "筛选 \(count)")
+          Text("筛选")
             .font(.system(size: 11, weight: .medium)).lineLimit(1).minimumScaleFactor(0.8)
         }
       }
@@ -280,7 +276,7 @@ struct BrandFilterMenu: View {
     }
     .buttonStyle(.plain)
     .accessibilityLabel("筛选酒店品牌")
-    .accessibilityValue(summary + (store.filter.hideApproximate ? "，已隐藏约略位置" : ""))
+    .accessibilityValue(summary)
     .accessibilityIdentifier("brandFilter")
     .sheet(isPresented: $showingFilters) {
       BrandFilterSheet(store: store)
@@ -297,7 +293,7 @@ private struct BrandFilterSheet: View {
   @Environment(\.dynamicTypeSize) private var dynamicTypeSize
   @Environment(\.accessibilityReduceMotion) private var reduceMotion
   @State private var selection: Set<HotelBrand>
-  @State private var hideApproximate: Bool
+  @State private var closing: Set<HotelGroup> = []
   @State private var expanded: Set<HotelGroup> = []
   @State private var search = ""
   @FocusState private var searching: Bool
@@ -305,7 +301,6 @@ private struct BrandFilterSheet: View {
   init(store: HotelStore) {
     self.store = store
     _selection = State(initialValue: store.filter.brands)
-    _hideApproximate = State(initialValue: store.filter.hideApproximate)
   }
 
   private var keyword: String {
@@ -313,7 +308,7 @@ private struct BrandFilterSheet: View {
   }
 
   private var disclosureAnimation: Animation? {
-    reduceMotion ? nil : .smooth(duration: 0.24)
+    reduceMotion ? nil : .easeInOut(duration: 0.32)
   }
 
   private var results: [(entry: HotelBrandGroup, brands: [HotelBrand])] {
@@ -336,42 +331,51 @@ private struct BrandFilterSheet: View {
     NavigationStack {
       VStack(spacing: 0) {
         searchBar
-        List {
-          if keyword.isEmpty {
-            Toggle("隐藏约略位置", isOn: $hideApproximate)
-              .accessibilityIdentifier("hideApproximate")
-          }
-          if let error = store.loadError {
-            Text(error)
-            Button("重新加载酒店", action: store.load)
-          } else if store.brandGroups.isEmpty {
-            ProgressView("正在加载品牌…")
-          } else if visible.isEmpty {
-            ContentUnavailableView(
-              "没有匹配的集团或品牌", systemImage: "magnifyingglass",
-              description: Text("试试更短的关键词"))
-              .listRowBackground(Color.clear)
-              .accessibilityElement(children: .combine)
-              .accessibilityIdentifier("noMatchingBrands")
-          } else {
-            Section {
-              ForEach(visible, id: \.entry.id) { match in
-                groupRow(match.entry, visibleCount: match.brands.count)
-                if !keyword.isEmpty || expanded.contains(match.entry.group) {
-                  ForEach(match.brands, id: \.self) { brand in
-                    brandRow(brand)
+        GeometryReader { area in
+          ScrollView {
+            if let error = store.loadError {
+              Text(error)
+              Button("重新加载酒店", action: store.load)
+            } else if store.brandGroups.isEmpty {
+              ProgressView("正在加载品牌…")
+            } else if visible.isEmpty {
+              ContentUnavailableView(
+                "没有匹配的集团或品牌", systemImage: "magnifyingglass",
+                description: Text("试试更短的关键词"))
+                .accessibilityElement(children: .combine)
+                .accessibilityIdentifier("noMatchingBrands")
+            } else {
+              VStack(spacing: 0) {
+                ForEach(visible, id: \.entry.id) { match in
+                  let entry = match.entry
+                  let isOpen = !keyword.isEmpty || expanded.contains(entry.group)
+                  if entry.id != visible.first?.entry.id { Divider().padding(.leading, 42) }
+                  groupRow(entry, showAll: match.brands.count == entry.brands.count)
+                  BrandRevealLayout(progress: isOpen ? 1 : 0, viewport: area.size.height) {
+                    if isOpen || closing.contains(entry.group) {
+                      VStack(spacing: 0) {
+                        ForEach(match.brands, id: \.self) { brand in
+                          Divider().padding(.leading, 48)
+                          brandRow(brand)
+                        }
+                      }
+                      .transition(.identity)
+                    }
                   }
+                  .clipped()
+                  .allowsHitTesting(isOpen)
+                  .accessibilityHidden(!isOpen)
                 }
               }
-            } header: {
-              Text(keyword.isEmpty ? "酒店集团" : "搜索结果")
+              .background(Color(uiColor: .secondarySystemGroupedBackground),
+                          in: RoundedRectangle(cornerRadius: 18))
+              .padding(.horizontal, 20)
+              .padding(.bottom, 20)
             }
           }
+          .scrollDismissesKeyboard(.interactively)
+          .accessibilityIdentifier("brandFilterList")
         }
-        .listStyle(.insetGrouped)
-        .listSectionSpacing(.compact)
-        .scrollDismissesKeyboard(.interactively)
-        .accessibilityIdentifier("brandFilterList")
       }
       .background(Color(uiColor: .systemGroupedBackground))
       .navigationTitle("筛选酒店")
@@ -384,22 +388,18 @@ private struct BrandFilterSheet: View {
         ToolbarItem(placement: .confirmationAction) {
           Button("完成") {
             // Commit once so selecting several brands only refreshes the map once.
-            var filter = store.filter
-            filter.brands = selection
-            filter.hideApproximate = hideApproximate
-            store.filter = filter
+            store.filter.brands = selection
             dismiss()
           }
           .accessibilityIdentifier("applyBrandFilter")
         }
       }
     }
-    .interactiveDismissDisabled(
-      selection != store.filter.brands || hideApproximate != store.filter.hideApproximate)
+    .interactiveDismissDisabled(selection != store.filter.brands)
   }
 
   private var searchBar: some View {
-    VStack(spacing: 0) {
+    HStack(spacing: 8) {
       HStack(spacing: 8) {
         Image(systemName: "magnifyingglass").foregroundStyle(.secondary).accessibilityHidden(true)
         TextField("搜索集团或品牌", text: $search)
@@ -420,35 +420,41 @@ private struct BrandFilterSheet: View {
       .padding(.leading, 14).padding(.trailing, search.isEmpty ? 14 : 0)
       .frame(minHeight: 44)
       .background(Color(uiColor: .tertiarySystemFill), in: RoundedRectangle(cornerRadius: 14))
-      HStack {
-        Text(selection.isEmpty ? "全部品牌" : "已选 \(selection.count) 个品牌")
-          .foregroundStyle(.secondary).accessibilityIdentifier("brandSelectionSummary")
-        Spacer(minLength: 8)
+      if !selection.isEmpty {
         Button {
           selection.removeAll()
-          hideApproximate = false
           search = ""
           searching = false
         } label: {
-          Text("重置")
+          Text("重置").font(.subheadline).foregroundStyle(.secondary)
             .frame(minWidth: 44, minHeight: 44).contentShape(Rectangle())
         }
-        .disabled(selection.isEmpty && !hideApproximate && search.isEmpty)
+        .buttonStyle(.plain)
         .accessibilityIdentifier("resetBrandFilter")
       }
-      .font(.subheadline)
     }
-    .padding(.horizontal, 20).padding(.top, 8)
+    .padding(.horizontal, 20).padding(.top, 8).padding(.bottom, 14)
   }
 
-  private func groupRow(_ entry: HotelBrandGroup, visibleCount: Int) -> some View {
+  private func toggleGroup(_ group: HotelGroup) {
+    guard expanded.contains(group) else {
+      withAnimation(disclosureAnimation) { _ = expanded.insert(group) }
+      return
+    }
+    // Keep the rows mounted until the clip has closed.
+    closing.insert(group)
+    withAnimation(disclosureAnimation, completionCriteria: .removed) {
+      _ = expanded.remove(group)
+    } completion: {
+      closing.remove(group)
+    }
+  }
+
+  private func groupRow(_ entry: HotelBrandGroup, showAll: Bool) -> some View {
     let group = entry.group
-    let selected = entry.brands.filter(selection.contains).count
-    let allSelected = selected == entry.brands.count
+    let allSelected = entry.brands.allSatisfy(selection.contains)
     let isExpanded = expanded.contains(group)
-    let showAll = visibleCount == entry.brands.count
-    let summary = showAll
-      ? groupSummary(entry, selected: selected) : "匹配 \(visibleCount) 个品牌"
+    let summary = entry.selectionSummary(selection)
     let layout = dynamicTypeSize.isAccessibilitySize
       ? AnyLayout(VStackLayout(alignment: .leading, spacing: 0))
       : AnyLayout(HStackLayout(spacing: 8))
@@ -457,32 +463,30 @@ private struct BrandFilterSheet: View {
         Image(systemName: "chevron.right")
           .font(.footnote.bold()).foregroundStyle(.secondary).frame(width: 16)
           .rotationEffect(.degrees(isExpanded ? 90 : 0))
-          .animation(disclosureAnimation, value: isExpanded)
       }
       RoundedRectangle(cornerRadius: 3).fill(group.color).frame(width: 11, height: 11)
       VStack(alignment: .leading, spacing: 3) {
         Text(group.name).font(.headline)
-        Text(summary).font(.subheadline).foregroundStyle(.secondary)
+        if let summary {
+          Text(summary).font(.subheadline).foregroundStyle(.secondary).lineLimit(1)
+        }
       }
       .fixedSize(horizontal: false, vertical: true)
       Spacer(minLength: 0)
     }
     .multilineTextAlignment(.leading)
-    .frame(minHeight: 48).contentShape(Rectangle())
+    .padding(.vertical, 8).frame(minHeight: 54).contentShape(Rectangle())
 
     return layout {
       if keyword.isEmpty {
         Button {
-          // Leave row insertion and removal to List, without animating search or selection.
-          withAnimation(disclosureAnimation) {
-            expanded.formSymmetricDifference([group])
-          }
+          toggleGroup(group)
         } label: {
           label
         }
         .buttonStyle(.plain)
         .accessibilityLabel(group.name)
-        .accessibilityValue(summary)
+        .accessibilityValue(summary ?? "")
         .accessibilityHint(isExpanded ? "收起品牌" : "展开品牌")
         .accessibilityIdentifier("brandGroup_\(group.rawValue)")
       } else {
@@ -495,30 +499,20 @@ private struct BrandFilterSheet: View {
           else { selection.formUnion(entry.brands) }
         } label: {
           Text(allSelected ? "清空" : "全选")
-            .font(.subheadline.weight(.medium))
-            .padding(.horizontal, 12).padding(.vertical, 6)
-            .background(.tint.opacity(0.1), in: Capsule())
+            .font(.footnote.weight(.medium))
+            .foregroundStyle(allSelected ? Color.red : Color.secondary)
             .frame(minWidth: 44, minHeight: 44).contentShape(Rectangle())
         }
-        .buttonStyle(.borderless)
+        .buttonStyle(.plain)
         .accessibilityLabel((allSelected ? "清空" : "全选") + group.name)
         .accessibilityIdentifier("selectBrandGroup_\(group.rawValue)")
       }
     }
-  }
-
-  private func groupSummary(_ entry: HotelBrandGroup, selected: Int) -> String {
-    let count = entry.brands.count
-    let brands = selected == 0 ? "\(count) 个品牌" : "已选 \(selected)/\(count) 个品牌"
-    return "\(brands) · \(entry.count.formatted()) 家"
+    .padding(.leading, 14).padding(.trailing, 12)
   }
 
   private func brandRow(_ brand: HotelBrand) -> some View {
     let selected = selection.contains(brand)
-    let count = store.brandCounts[brand, default: 0]
-    let layout = dynamicTypeSize.isAccessibilitySize
-      ? AnyLayout(VStackLayout(alignment: .leading, spacing: 4))
-      : AnyLayout(HStackLayout(spacing: 10))
     return Button {
       if !selection.insert(brand).inserted { selection.remove(brand) }
     } label: {
@@ -526,23 +520,49 @@ private struct BrandFilterSheet: View {
         Image(systemName: selected ? "checkmark.circle.fill" : "circle")
           .font(.title3)
           .foregroundStyle(selected ? Color.accentColor : Color.secondary)
-        layout {
-          Text(brand.name).fixedSize(horizontal: false, vertical: true)
-          if !dynamicTypeSize.isAccessibilitySize { Spacer(minLength: 0) }
-          Text("\(count.formatted()) 家")
-            .font(.subheadline).foregroundStyle(.secondary).layoutPriority(1)
-        }
-        .frame(maxWidth: .infinity, alignment: .leading)
+        Text(brand.name).fixedSize(horizontal: false, vertical: true)
+          .frame(maxWidth: .infinity, alignment: .leading)
       }
       .multilineTextAlignment(.leading)
-      .padding(.leading, dynamicTypeSize.isAccessibilitySize ? 0 : 20)
-      .frame(minHeight: 44).contentShape(Rectangle())
+      .padding(.leading, dynamicTypeSize.isAccessibilitySize ? 14 : 40)
+      .padding(.trailing, 16).padding(.vertical, 6)
+      .frame(minHeight: 48).contentShape(Rectangle())
     }
     .buttonStyle(.plain)
     .accessibilityLabel(brand.name)
-    .accessibilityValue("\(count.formatted()) 家酒店")
     .accessibilityAddTraits(selected ? .isSelected : [])
     .accessibilityIdentifier("brandOption_\(brand.rawValue)")
+  }
+}
+
+// Keep the rows at their natural height and reveal a single clipped block.
+// A long group should take about as long to fill the screen as a short one.
+private struct BrandRevealLayout: Layout {
+  var progress: CGFloat
+  let viewport: CGFloat
+
+  var animatableData: CGFloat {
+    get { progress }
+    set { progress = newValue }
+  }
+
+  func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) -> CGSize {
+    // A zero width here would animate the clip horizontally as well.
+    guard let content = subviews.first else {
+      return CGSize(width: proposal.width ?? 0, height: 0)
+    }
+    let size = content.sizeThatFits(.init(width: proposal.width, height: nil))
+    let visible = min(viewport, size.height)
+    let t = min(1, max(0, progress))
+    // Defer most of the off-screen part until the end of the reveal.
+    let height = visible * t + (size.height - visible) * pow(t, 10)
+    return CGSize(width: size.width, height: height)
+  }
+
+  func placeSubviews(in bounds: CGRect, proposal: ProposedViewSize, subviews: Subviews,
+                     cache: inout ()) {
+    subviews.first?.place(at: bounds.origin, anchor: .topLeading,
+                          proposal: .init(width: bounds.width, height: nil))
   }
 }
 

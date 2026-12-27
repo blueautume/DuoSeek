@@ -74,12 +74,6 @@ struct MacExploreView: View {
     .onChange(of: session.browseMode) { _, mode in
       if mode == .saved { searchFocused = false }
     }
-    .onChange(of: session.hideApproximate) { _, hidden in
-      if hidden, case .hotel(let hotel) = session.selection, hotel.isApproximate {
-        showingInspector = false
-        session.clearSelection()
-      }
-    }
     .onExitCommand {
       showingInspector = false
       session.clearSelection()
@@ -294,48 +288,44 @@ struct MacExploreView: View {
   }
 
   private var brandFilter: some View {
-    let active = !session.brands.isEmpty || session.hideApproximate
-    let summary = session.brands.isEmpty ? "全部品牌" : "已选 \(session.brands.count) 个品牌"
-    let description = summary + (session.hideApproximate ? "，已隐藏约略位置" : "")
+    let active = !session.brands.isEmpty
+    let groups = session.store.brandGroups
+    let summary = active ? groups.compactMap(selectedGroupTitle).joined(separator: "，") : "全部品牌"
     return Menu {
-      Button {
-        session.brands = []
-      } label: {
-        Label("全部品牌", systemImage: session.brands.isEmpty ? "checkmark" : "circle")
+      Button(action: session.resetFilters) {
+        Label("全部品牌", systemImage: active ? "circle" : "checkmark")
       }
       Divider()
-      ForEach(session.store.brandGroups) { entry in
+      ForEach(groups) { entry in
         groupMenu(entry)
       }
-      Divider()
-      Toggle("隐藏约略位置", isOn: $session.hideApproximate)
-        .accessibilityIdentifier("macHideApproximate")
-      Button("重置筛选", action: session.resetFilters).disabled(!active)
     } label: {
       Image(systemName: active ? "line.3.horizontal.decrease.circle.fill" : "line.3.horizontal.decrease")
     }
     .menuStyle(.borderlessButton).fixedSize()
-    .disabled(session.store.brandGroups.isEmpty)
-    .help(active ? description : "筛选酒店品牌")
+    .disabled(groups.isEmpty)
+    .help(active ? summary : "筛选酒店品牌")
     .accessibilityLabel("筛选酒店品牌")
-    .accessibilityValue(description)
+    .accessibilityValue(summary)
     .accessibilityIdentifier("macBrandFilter")
   }
 
+  private func selectedGroupTitle(_ entry: HotelBrandGroup) -> String? {
+    guard let status = entry.selectionSummary(session.brands) else { return nil }
+    return "\(entry.group.name) · \(status)"
+  }
+
   private func groupMenu(_ entry: HotelBrandGroup) -> some View {
-    let count = entry.brands.filter(session.brands.contains).count
-    let allSelected = count == entry.brands.count
-    let status = count == 0 ? "\(entry.count.formatted()) 家" : "已选 \(count)/\(entry.brands.count)"
-    return Menu("\(entry.group.name) · \(status)") {
+    let allSelected = entry.brands.allSatisfy(session.brands.contains)
+    return Menu(selectedGroupTitle(entry) ?? entry.group.name) {
       Button(allSelected ? "取消全选" : "全选本集团") {
         if allSelected { session.brands.subtract(entry.brands) }
         else { session.brands.formUnion(entry.brands) }
       }
       Divider()
       ForEach(entry.brands) { brand in
-        let total = session.store.brandCounts[brand, default: 0]
         Toggle(
-          "\(brand.name) · \(total.formatted()) 家",
+          brand.name,
           isOn: Binding(
             get: { session.brands.contains(brand) },
             set: { enabled in

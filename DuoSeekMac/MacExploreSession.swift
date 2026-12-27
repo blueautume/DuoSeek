@@ -34,10 +34,6 @@ final class MacExploreSession {
     get { mapFilter.brands }
     set { mapFilter.brands = newValue }
   }
-  var hideApproximate: Bool {
-    get { mapFilter.hideApproximate }
-    set { mapFilter.hideApproximate = newValue }
-  }
   var browseMode = MacBrowseMode.explore
   var selectedPlace: PlaceResult?
   var selection: MacSelection?

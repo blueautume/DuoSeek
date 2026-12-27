@@ -215,20 +215,18 @@ struct HotelFilter: Equatable {
   var city: String?
   var brand: HotelBrand?
   var favoritesOnly = false
-  var hideApproximate: Bool = false
   /// An empty set includes every brand. The legacy single-brand filter is
   /// retained for compatibility and is intersected when both are supplied.
   var brands: Set<HotelBrand> = []
 
   init(query: String = "", city: String? = nil, brand: HotelBrand? = nil,
-       favoritesOnly: Bool = false, brands: Set<HotelBrand> = [], hideApproximate: Bool = false) {
+       favoritesOnly: Bool = false, brands: Set<HotelBrand> = []) {
     self.query = query
     self.terms = Self.searchTerms(query)
     self.city = city
     self.brand = brand
     self.favoritesOnly = favoritesOnly
     self.brands = brands
-    self.hideApproximate = hideApproximate
   }
 
   private static func searchTerms(_ query: String) -> [String] {
@@ -245,7 +243,6 @@ struct HotelFilter: Equatable {
   }
 
   func matches(_ hotel: Hotel, favorites: Set<String>, indexedText: String? = nil) -> Bool {
-    if hideApproximate && hotel.isApproximate { return false }
     if let city, hotel.city != city { return false }
     // Selecting two distributors of a property must still produce one pin.
     if !includes(hotel.brand),

@@ -376,7 +376,7 @@ final class MacHotelMarkerView: MKMarkerAnnotationView {
     displayPriority = selected ? .required : .defaultLow
     markerTintColor = NSColor(hotel.brand.color)
     glyphTintColor = .white
-    glyphText = hotel.isApproximate ? "约" : hotel.brand.shortName
+    glyphText = hotel.brand.shortName
     titleVisibility = .adaptive
     subtitleVisibility = .hidden
     canShowCallout = false
