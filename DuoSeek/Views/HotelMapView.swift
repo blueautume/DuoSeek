@@ -434,13 +434,46 @@ final class HotelMarkerView: MKMarkerAnnotationView {
   func configure(_ hotel: Hotel) {
     markerTintColor = UIColor(hotel.brand.color)
     glyphTintColor = .white
-    glyphText = hotel.brand.shortName
+    // MapKit scales glyphText down uniformly, making three Chinese characters
+    // very small. Give the two marker sizes their own high-resolution masks.
+    let label = hotel.brand.shortName
+    glyphImage = Self.glyph(label, selected: false)
+    selectedGlyphImage = Self.glyph(label, selected: true)
     titleVisibility = .adaptive
     subtitleVisibility = .hidden
     canShowCallout = false
     animatesWhenAdded = false
     accessibilityLabel = hotel.name
     accessibilityHint = "查看酒店详情"
+  }
+
+  private static let glyphs: NSCache<NSString, UIImage> = {
+    let cache = NSCache<NSString, UIImage>()
+    cache.totalCostLimit = 8 * 1024 * 1024
+    return cache
+  }()
+
+  private static func glyph(_ text: String, selected: Bool) -> UIImage {
+    let key = (selected ? "selected-\(text)" : text) as NSString
+    if let cached = glyphs.object(forKey: key) { return cached }
+    let scale: CGFloat = selected ? 2 : 1
+    let canvas = CGSize(width: 22 * scale, height: 20 * scale)
+    let size: CGFloat = text.count == 1 ? 15 : (text.count == 2 ? 11.5 : 9.5)
+    let attributes: [NSAttributedString.Key: Any] = [
+      .font: UIFont.systemFont(ofSize: size * scale, weight: .semibold),
+      .foregroundColor: UIColor.white,
+    ]
+    let label = text as NSString
+    let measured = label.size(withAttributes: attributes)
+    let mask = UIGraphicsImageRenderer(size: canvas).image { context in
+      let cg = context.cgContext
+      cg.translateBy(x: canvas.width / 2, y: canvas.height / 2)
+      cg.scaleBy(x: min(1, canvas.width / max(measured.width, 1)), y: 1)
+      label.draw(at: CGPoint(x: -measured.width / 2, y: -measured.height / 2), withAttributes: attributes)
+    }.withRenderingMode(.alwaysTemplate)
+    let cost = mask.cgImage.map { $0.bytesPerRow * $0.height } ?? 0
+    glyphs.setObject(mask, forKey: key, cost: cost)
+    return mask
   }
 }
 

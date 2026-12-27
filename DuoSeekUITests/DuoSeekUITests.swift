@@ -86,6 +86,38 @@ final class DuoSeekUITests: XCTestCase {
     XCTAssertTrue(waitUntil(map) { Self.hotelCount(on: $0) == total })
   }
 
+  func testAtHouseBrandAliasesAndSelectionSurviveGroupCollapse() {
+    openBrandFilter()
+    let search = app.textFields["brandSearch"]
+    let option = app.buttons["brandOption_other"]
+    let group = app.buttons["brandGroup_atour"]
+    for term in ["嘉邸", "Athouse", "A.T.HOUSE"] {
+      tapWhenHittable(search)
+      search.typeText(term + "\n")
+      XCTAssertTrue(waitUntil(option) { $0.exists && $0.isHittable && $0.label == "A.T.HOUSE" })
+      if term == "嘉邸" { tapWhenHittable(option) }
+      XCTAssertTrue(waitUntil(option) { $0.isSelected })
+      tapWhenHittable(app.buttons["clearBrandSearch"])
+      XCTAssertTrue(waitUntil(group) { $0.exists && $0.isHittable })
+    }
+
+    // Use the first row to observe the disclosure even on screens where A.T.HOUSE is offscreen.
+    let firstBrand = app.buttons["brandOption_atour"]
+    tapWhenHittable(group)
+    XCTAssertTrue(waitUntil(firstBrand) { $0.exists && $0.isHittable })
+    tapWhenHittable(group)
+    XCTAssertTrue(waitUntil(firstBrand) { !$0.exists })
+    XCTAssertEqual(element("brandSelectionSummary").label, "已选 1 个品牌")
+    tapWhenHittable(group)
+    XCTAssertTrue(waitUntil(firstBrand) { $0.exists && $0.isHittable })
+    scrollTo(option, in: element("brandFilterList"))
+    XCTAssertTrue(waitUntil(option) { $0.exists && $0.isHittable && $0.isSelected })
+    applyBrandFilter(expecting: "已选 1 个品牌")
+
+    let hotel = searchHotel(id: "3100075", name: "嘉邸")
+    XCTAssertTrue(hotel.waitForExistence(timeout: 8))
+  }
+
   func testWholeGroupAndApproximateFilterPreserveNearbyRadiusAndRespectCancel() {
     openSearchShortcut("mapAreaAtour")
     let radius = element("nearbyRadius").buttons["20公里"]

@@ -30,7 +30,7 @@ final class HotelCatalogTests: XCTestCase {
       XCTAssertTrue(CLLocationCoordinate2DIsValid(hotel.coordinate), hotel.name)
       XCTAssertTrue((18...54).contains(hotel.latitude), hotel.name)
       XCTAssertTrue((73...136).contains(hotel.longitude), hotel.name)
-      if hotel.brand == .other {
+      if hotel.brand == .atHouse {
         XCTAssertTrue(
           hotel.name.localizedCaseInsensitiveContains("A.T.HOUSE"),
           "Unrecognized brand for \(hotel.name)")

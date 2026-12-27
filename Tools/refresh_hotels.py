@@ -59,6 +59,9 @@ def clean(value) -> str | None:
 
 
 def brand_for(name: str) -> str:
+    # Legacy catalogue key for A.T.HOUSE. Do not assign unrelated new brands to it.
+    if "嘉邸" in name or re.search(r"A\.?T\.?HOUSE", name, re.IGNORECASE):
+        return "other"
     if "见野" in name:
         return "nature"
     if "萨和" in name:
@@ -69,7 +72,9 @@ def brand_for(name: str) -> str:
         return "atourS"
     if re.search(r"亚朵\s*[xＸ]", name, flags=re.IGNORECASE):
         return "atourX"
-    return "atour" if "亚朵" in name else "other"
+    if "亚朵" in name:
+        return "atour"
+    raise ValueError(f"Unrecognized Atour brand: {name}")
 
 
 def _latitude_delta(x: float, y: float) -> float:

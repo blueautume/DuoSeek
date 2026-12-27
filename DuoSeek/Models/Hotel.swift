@@ -271,6 +271,7 @@ extension Hotel {
     func append(_ brand: HotelBrand) {
       let group = brand.group
       text += " \(brand.name) \(group.name) \(group.rawValue) \(group.miniProgramName)"
+      for alias in brand.searchAliases { text += " " + alias }
     }
     append(brand)
     if let channels {

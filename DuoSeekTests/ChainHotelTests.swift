@@ -4,6 +4,42 @@ import XCTest
 
 @MainActor
 final class ChainHotelTests: XCTestCase {
+  func testAllMarkerLabelsAreWholeWordsOrShortMonograms() throws {
+    let store = HotelStore()
+    XCTAssertFalse(store.availableBrands.isEmpty)
+    for brand in store.availableBrands {
+      let label = brand.shortName
+      XCTAssertFalse(label.isEmpty, brand.name)
+      XCTAssertTrue(label.allSatisfy { $0.isNumber || $0.isLetter }, brand.name)
+      let limit = label.allSatisfy(\.isASCII) ? 4 : 3
+      XCTAssertLessThanOrEqual(label.count, limit, brand.name)
+      XCTAssertFalse(label.contains("酒店"), brand.name)
+    }
+    for (key, label) in [
+      "bth:睿柏·云酒店": "睿柏", "bth:如家·neo": "如家", "bth:逸扉酒店": "逸扉",
+      "jinjiang:锦江之星": "锦江", "jinjiang:维也纳国际酒店": "维也纳",
+      "hilton:希尔顿欢朋": "欢朋", "hilton:希尔顿花园": "花园", "ihg:智选假日": "智选",
+      "marriott:JW万豪": "JW", "hworld:桔子水晶": "水晶", "bth:未来·新品牌": "首旅",
+    ] {
+      XCTAssertEqual(HotelBrand(rawValue: key)?.shortName, label, key)
+    }
+  }
+
+  func testAtHouseUsesTheExistingIDAndIsSearchableByEitherName() throws {
+    let store = HotelStore()
+    let atour = try XCTUnwrap(store.brandGroups.first { $0.group == .atour })
+    XCTAssertFalse(atour.brands.contains { $0.name == "其他品牌" })
+    XCTAssertEqual(HotelBrand(rawValue: "other"), .atHouse)
+    XCTAssertEqual(HotelBrand.atHouse.name, "A.T.HOUSE")
+    XCTAssertEqual(HotelBrand.atHouse.shortName, "嘉邸")
+    XCTAssertEqual(store.brandCounts[.atHouse], 1)
+    for query in ["A.T.HOUSE", "Athouse", "嘉邸", "上海athouse"] {
+      XCTAssertTrue(store.isHotelQuery(query))
+      let hits = store.searchHotels(query: query, filter: HotelFilter(brands: [.atHouse]), limit: 2)
+      XCTAssertEqual(hits.map(\.id), ["3100075"], query)
+    }
+  }
+
   func testDeferredDirectoryKeepsSavedIDsAndAllGroupCounts() async throws {
     let suite = "ChainHotelTests.\(UUID().uuidString)"
     let defaults = try XCTUnwrap(UserDefaults(suiteName: suite))

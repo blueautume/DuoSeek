@@ -32,7 +32,7 @@ iOS 和 Mac 共享 `DuoSeek/Resources/hotels.json`。本次共打包 6,346 家�
 
 ### 亚朵品牌与电话
 
-品牌按官方名称关键词识别，JSON 中存储 `atour`、`atourS`、`atourX`、`light`、`nature`（见野）、`savhe`（萨和）或 `other`。唯一的 `other` 是上海徐家汇 A.T.HOUSE 嘉邸酒店，保留为其他品牌，不将它错误归类为亚朵主品牌。
+品牌按官方名称关键词识别，JSON 中存储 `atour`、`atourS`、`atourX`、`light`、`nature`（见野）、`savhe`（萨和）或 `other`（嘉邸的历史编码）。上海徐家汇 A.T.HOUSE 嘉邸酒店沿用编号 `3100075`。应用内品牌显示为 A.T.HOUSE，地图标注“嘉邸”，两种名称以及 Athouse 均可搜索。遇到无法识别的新品牌时，更新工具会报告门店名称以便核对。
 
 本次官方目录未提供电话号码。1,670 个号码来自项目原有的历史高德数据，只有已确认与官方门店一对一匹配、且当前官方 ID 与名称一致时才回填；它们标记为 `phoneSource=confirmed_local_match`，未由本次官网重新验证。其余 621 家酒店电话为 `null`。应用展示/拨号时可依此标注来源。
 

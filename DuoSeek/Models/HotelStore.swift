@@ -72,7 +72,7 @@ private struct HotelSnapshot {
       coverage: "中国大陆 10 个集团。合作门店分别计入各集团，在地图和总数中只计一次。部分门店仅有约略位置，请在预订前核对地址。",
       coordinateSystem: "WGS-84 + approximate", hotels: hotels)
     let groupWords = HotelGroup.allCases.flatMap { [$0.name, $0.rawValue, $0.miniProgramName] }
-    let brandWords = counts.keys.map { $0.name.lowercased() }
+    let brandWords = counts.keys.flatMap { [$0.name] + $0.searchAliases }
     let aliases = ["汉庭", "全季", "亚朵", "锦江", "东呈", "华住", "首旅", "如家", "假日", "速8", "丽枫", "维也纳"]
     self.keywords = Set((brandWords + groupWords + aliases).map(\.normalizedHotelText))
       .filter { $0.count > 1 }

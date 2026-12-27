@@ -295,6 +295,7 @@ private struct BrandFilterSheet: View {
   let store: HotelStore
   @Environment(\.dismiss) private var dismiss
   @Environment(\.dynamicTypeSize) private var dynamicTypeSize
+  @Environment(\.accessibilityReduceMotion) private var reduceMotion
   @State private var selection: Set<HotelBrand>
   @State private var hideApproximate: Bool
   @State private var expanded: Set<HotelGroup> = []
@@ -311,6 +312,10 @@ private struct BrandFilterSheet: View {
     search.filter { !$0.isWhitespace }.normalizedHotelText
   }
 
+  private var disclosureAnimation: Animation? {
+    reduceMotion ? nil : .smooth(duration: 0.24)
+  }
+
   private var results: [(entry: HotelBrandGroup, brands: [HotelBrand])] {
     let term = keyword
     func matches(_ name: String) -> Bool {
@@ -319,7 +324,9 @@ private struct BrandFilterSheet: View {
     return store.brandGroups.compactMap { entry in
       let all = term.isEmpty || matches(entry.group.name) || matches(entry.group.rawValue)
         || matches(entry.group.miniProgramName)
-      let brands = all ? entry.brands : entry.brands.filter { matches($0.name) }
+      let brands = all ? entry.brands : entry.brands.filter { brand in
+        matches(brand.name) || brand.searchAliases.contains(where: matches)
+      }
       return brands.isEmpty ? nil : (entry, brands)
     }
   }
@@ -447,8 +454,10 @@ private struct BrandFilterSheet: View {
       : AnyLayout(HStackLayout(spacing: 8))
     let label = HStack(spacing: 10) {
       if keyword.isEmpty {
-        Image(systemName: isExpanded ? "chevron.down" : "chevron.right")
+        Image(systemName: "chevron.right")
           .font(.footnote.bold()).foregroundStyle(.secondary).frame(width: 16)
+          .rotationEffect(.degrees(isExpanded ? 90 : 0))
+          .animation(disclosureAnimation, value: isExpanded)
       }
       RoundedRectangle(cornerRadius: 3).fill(group.color).frame(width: 11, height: 11)
       VStack(alignment: .leading, spacing: 3) {
@@ -464,7 +473,10 @@ private struct BrandFilterSheet: View {
     return layout {
       if keyword.isEmpty {
         Button {
-          if !expanded.insert(group).inserted { expanded.remove(group) }
+          // Leave row insertion and removal to List, without animating search or selection.
+          withAnimation(disclosureAnimation) {
+            expanded.formSymmetricDifference([group])
+          }
         } label: {
           label
         }
