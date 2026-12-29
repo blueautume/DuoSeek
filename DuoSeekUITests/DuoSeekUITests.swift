@@ -49,6 +49,26 @@ final class DuoSeekUITests: XCTestCase {
     assertSearchControlsAreReachable()
   }
 
+  func testDraggingSearchDownRestoresCompactMap() {
+    let panel = element("mapPanelContent")
+    waitForStableFrame(panel)
+    let compactTop = panel.frame.minY
+    tapWhenHittable(app.textFields["placeSearch"])
+    tapWhenHittable(app.buttons["dismissSearchKeyboard"])
+    waitForStableFrame(app.buttons["collapseSearch"])
+    XCTAssertLessThan(panel.frame.minY, compactTop - 40)
+
+    // Drag the grabber, keeping clear of the text field.
+    let grabber = panel.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0))
+      .withOffset(CGVector(dx: 0, dy: 10))
+    grabber.press(forDuration: 0.1, thenDragTo: app.coordinate(
+      withNormalizedOffset: CGVector(dx: 0.5, dy: 0.96)))
+    XCTAssertTrue(waitUntil(panel) { abs($0.frame.minY - compactTop) < 2 })
+    assertSearchControlsAreReachable()
+    XCTAssertTrue(app.buttons["我的位置"].isHittable)
+    attachScreenshot(named: "搜索下拉后地图署名与定位按钮")
+  }
+
   func testBrandMenuAcceptsMoreThanOneBrandAndCanReset() {
     let map = element("hotelMap")
     XCTAssertTrue(waitUntil(map) { Self.hotelCount(on: $0) > 0 })

@@ -70,9 +70,11 @@ final class HotelMapLayerTests: XCTestCase {
     let first = try XCTUnwrap(hotels.first)
     let map = nationalMap()
     map.insetsLayoutMarginsFromSafeArea = false
-    map.layoutMargins = UIEdgeInsets(top: 64, left: 24, bottom: 380, right: 84)
+    map.layoutMargins = UIEdgeInsets(top: 64, left: 8, bottom: 112, right: 12)
+    let framing = UIEdgeInsets(top: 64, left: 24, bottom: 380, right: 84)
     let coordinator = HotelMapView(
       hotels: hotels, selectedHotelID: nil, command: nil,
+      attributionMargins: map.layoutMargins, contentInsets: framing,
       onSelect: { _ in }, onRegionChange: { _ in }).makeCoordinator()
     coordinator.updateAnnotations(in: map)
     let bounds = coordinator.hotelLayer.hotelBounds
@@ -88,11 +90,34 @@ final class HotelMapLayerTests: XCTestCase {
     coordinator.hotelLayer.refresh(in: map)
     XCTAssertLessThan(pins(in: map).reduce(0) { $0 + $1.count }, hotels.count)
     coordinator.perform(.fit, in: map)
-    let usable = map.bounds.inset(by: map.layoutMargins)
+    let usable = map.bounds.inset(by: framing)
     let outside = hotels.filter { !usable.contains(map.convert($0.coordinate, toPointTo: map)) }
     XCTAssertTrue(outside.isEmpty, "\(outside.count) hotels outside the usable map area")
     coordinator.hotelLayer.refresh(in: map)
     try await waitForTotal(hotels.count, in: map)
+  }
+
+  func testChangingSheetHeightFramesHotelWithoutMovingMapAttribution() throws {
+    let hotel = try XCTUnwrap(HotelStore().hotels.first)
+    let map = nationalMap()
+    let margins = UIEdgeInsets(top: 64, left: 8, bottom: 112, right: 12)
+    map.insetsLayoutMarginsFromSafeArea = false
+    map.layoutMargins = margins
+    let coordinator = HotelMapView(
+      hotels: [hotel], selectedHotelID: nil, command: nil, attributionMargins: margins,
+      onSelect: { _ in }, onRegionChange: { _ in }).makeCoordinator()
+    coordinator.updateAnnotations(in: map)
+
+    for bottom: CGFloat in [150, 450, 380, 150] {
+      coordinator.parent.contentInsets.bottom = bottom
+      coordinator.perform(.fit, in: map)
+
+      let usable = map.bounds.inset(by: coordinator.parent.contentInsets)
+      let point = map.convert(hotel.coordinate, toPointTo: map)
+      XCTAssertEqual(point.x, usable.midX, accuracy: 2)
+      XCTAssertEqual(point.y, usable.midY, accuracy: 2)
+      XCTAssertEqual(map.layoutMargins, margins)
+    }
   }
 
   func testOverviewUsesUpdatedSingleHotelAndIgnoresAnEmptyResult() throws {

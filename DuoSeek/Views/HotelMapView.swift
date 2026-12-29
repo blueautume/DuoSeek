@@ -19,6 +19,7 @@ struct HotelMapView: UIViewRepresentable {
   let selectedHotelID: String?
   let command: MapCommand?
   var showsUserLocation = false
+  var attributionMargins = UIEdgeInsets.zero
   var contentInsets = UIEdgeInsets(top: 64, left: 24, bottom: 160, right: 84)
   let onSelect: (Hotel) -> Void
   let onRegionChange: (MKCoordinateRegion) -> Void
@@ -50,7 +51,7 @@ struct HotelMapView: UIViewRepresentable {
       return true
     }
     map.insetsLayoutMarginsFromSafeArea = false
-    map.preferredContentInsets = contentInsets
+    map.preferredMargins = attributionMargins
     map.register(
       HotelMarkerView.self, forAnnotationViewWithReuseIdentifier: HotelMarkerView.reuseID)
     map.register(
@@ -77,7 +78,7 @@ struct HotelMapView: UIViewRepresentable {
     let coordinator = context.coordinator
     coordinator.parent = self
     if let map = map as? ContentInsetMapView {
-      map.preferredContentInsets = contentInsets
+      map.preferredMargins = attributionMargins
       map.updateAccessibilitySummary(hotelCount: hotels.count) { [weak coordinator] in
         guard let action = coordinator?.parent.onOpenList else { return false }
         action()
@@ -159,22 +160,33 @@ struct HotelMapView: UIViewRepresentable {
       }
     }
 
+    // MapKit adds edgePadding to layoutMargins. Reserve the moving sheet and
+    // controls only when framing a target, without moving the map attribution.
+    private func cameraPadding(in map: MKMapView) -> UIEdgeInsets {
+      let margins = map.layoutMargins
+      let insets = parent.contentInsets
+      return UIEdgeInsets(
+        top: max(0, insets.top - margins.top), left: max(0, insets.left - margins.left),
+        bottom: max(0, insets.bottom - margins.bottom), right: max(0, insets.right - margins.right)
+      ).constrained(to: map.bounds.inset(by: margins).size)
+    }
+
     func perform(_ action: MapCommand.Action, in map: MKMapView) {
       cancelOverview()
-      (map as? ContentInsetMapView)?.applyContentInsets()
-      // MapKit already accounts for the bottom sheet and controls via layoutMargins.
       switch action {
       case .fit:
         var rect = hotelLayer.hotelBounds
         guard !rect.isNull else { return }
-        var padding = UIEdgeInsets.zero
+        var padding = cameraPadding(in: map)
         if rect.width <= 1 && rect.height <= 1 {
           // A single property or several sharing the same coordinates.
           rect = focusRect(on: rect.origin.coordinate, span: 0.025)
         } else {
           // Leave just the extra room needed for badges around the outermost points.
-          let top = max(12, map.safeAreaInsets.top + 44 - map.layoutMargins.top)
-          padding = UIEdgeInsets(top: top, left: 12, bottom: 12, right: 16)
+          padding.top += max(12, map.safeAreaInsets.top + 44 - map.layoutMargins.top - padding.top)
+          padding.left += 12
+          padding.bottom += 12
+          padding.right += 16
         }
         guard map.window != nil, !UIAccessibility.isReduceMotionEnabled else {
           map.setVisibleMapRect(rect, edgePadding: padding, animated: false)
@@ -191,7 +203,8 @@ struct HotelMapView: UIViewRepresentable {
         link.add(to: .main, forMode: .common)
       case .center(let coordinate, let span):
         let delta = min(max(span, 0.002), 100)
-        map.setVisibleMapRect(focusRect(on: coordinate, span: delta), edgePadding: .zero, animated: true)
+        map.setVisibleMapRect(
+          focusRect(on: coordinate, span: delta), edgePadding: cameraPadding(in: map), animated: true)
       case .zoomIn:
         zoom(map, factor: 0.5)
       case .zoomOut:
@@ -302,16 +315,16 @@ struct HotelMapView: UIViewRepresentable {
 
     private func showGroup(_ pin: MKAnnotation, bounds: MKMapRect, in map: MKMapView) {
       map.deselectAnnotation(pin, animated: false)
-      (map as? ContentInsetMapView)?.applyContentInsets()
+      let padding = cameraPadding(in: map)
       if bounds.width < 500 && bounds.height < 500 {
         // Co-located properties should zoom in even from a street-level view.
         let point = MKMapPoint(pin.coordinate)
         let side = min(6_000, map.visibleMapRect.width / 2, map.visibleMapRect.height / 2)
         let rect = MKMapRect(
           x: point.x - side / 2, y: point.y - side / 2, width: side, height: side)
-        map.setVisibleMapRect(rect, edgePadding: .zero, animated: true)
+        map.setVisibleMapRect(rect, edgePadding: padding, animated: true)
       } else {
-        map.setVisibleMapRect(bounds, edgePadding: .zero, animated: true)
+        map.setVisibleMapRect(bounds, edgePadding: padding, animated: true)
       }
     }
 
@@ -434,8 +447,8 @@ private final class ContentInsetMapView: MKMapView {
     summaryElement.onActivate = onActivate
   }
 
-  var preferredContentInsets: UIEdgeInsets = .zero {
-    didSet { applyContentInsets() }
+  var preferredMargins: UIEdgeInsets = .zero {
+    didSet { applyMargins() }
   }
 
   var onSizeChange: (() -> Void)?
@@ -447,20 +460,27 @@ private final class ContentInsetMapView: MKMapView {
       lastSize = bounds.size
       onSizeChange?()
     }
-    applyContentInsets()
+    applyMargins()
     summaryElement.accessibilityFrameInContainerSpace = bounds
   }
 
-  func applyContentInsets() {
+  private func applyMargins() {
+    let adjusted = preferredMargins.constrained(to: bounds.size)
+    if layoutMargins != adjusted { layoutMargins = adjusted }
+  }
+}
+
+private extension UIEdgeInsets {
+  func constrained(to size: CGSize) -> UIEdgeInsets {
     func finitePositive(_ value: CGFloat) -> CGFloat {
       value.isFinite ? max(0, value) : 0
     }
-    var top = finitePositive(preferredContentInsets.top)
-    var bottom = finitePositive(preferredContentInsets.bottom)
-    var left = finitePositive(preferredContentInsets.left)
-    var right = finitePositive(preferredContentInsets.right)
-    let verticalLimit = max(0, bounds.height * 0.78)
-    let horizontalLimit = max(0, bounds.width * 0.78)
+    var top = finitePositive(self.top)
+    var bottom = finitePositive(self.bottom)
+    var left = finitePositive(self.left)
+    var right = finitePositive(self.right)
+    let verticalLimit = max(0, size.height * 0.78)
+    let horizontalLimit = max(0, size.width * 0.78)
     if top + bottom > verticalLimit, top + bottom > 0 {
       let ratio = verticalLimit / (top + bottom)
       top *= ratio
@@ -471,8 +491,7 @@ private final class ContentInsetMapView: MKMapView {
       left *= ratio
       right *= ratio
     }
-    let adjusted = UIEdgeInsets(top: top, left: left, bottom: bottom, right: right)
-    if layoutMargins != adjusted { layoutMargins = adjusted }
+    return UIEdgeInsets(top: top, left: left, bottom: bottom, right: right)
   }
 }
 

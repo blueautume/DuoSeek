@@ -39,7 +39,9 @@ iOS 搜索、地点、酒店、附近和收藏共用一个系统 sheet。切换�
 
 ## 地图几何与聚合
 
-面板实际高度测量绑定当前路线、选中档位和视口高度。地图边距只复用匹配的测量值，状态切换时先采用目标高度估算，避免将上一面板的高度用于新详情定位。浮动地图按钮使用同一遮挡高度，全高状态隐藏。
+地图上的法律链接和地图提供商标识由 MapKit 绘制。按 [Apple 地图界面指南](https://developer.apple.com/design/human-interface-guidelines/maps/#Best-practices)，用搜索面板最低停靠位置确定地图的 `layoutMargins`。上拉时面板可以暂时盖住标识，下拉后标识在原位露出。切换页面、拖动面板和收起键盘都不改变标识的位置。
+
+酒店、地点、聚合点和全局取景通过 `edgePadding` 补足面板和右侧按钮占用的空间，计算时扣除已有的地图边距。面板实际高度只复用与当前路线、选中档位和视口高度匹配的测量值，切换时先采用目标高度估算。浮动地图按钮使用同一遮挡高度，全高状态隐藏。
 
 本轮同时处理了 MapKit 聚合崩溃路径：普通酒店与选中酒店采用固定聚合角色和独立复用池，角色变化时替换注释，避免在相机动画中修改已挂载 marker 的 `clusteringIdentifier`。实现见 [HotelMapView.swift](../DuoSeek/Views/HotelMapView.swift)。
 
@@ -52,6 +54,8 @@ iOS 搜索、地点、酒店、附近和收藏共用一个系统 sheet。切换�
 Mac 实现：[MacExploreView.swift](../DuoSeekMac/MacExploreView.swift)、[MacInspectorView.swift](../DuoSeekMac/MacInspectorView.swift)、[DuoSeekMacApp.swift](../DuoSeekMac/DuoSeekMacApp.swift)。
 
 ## 验证结果
+
+2026-12-29，在 iPhone 15 Plus 模拟器上检查从全高搜索面板手势下拉的录屏。两个标识同时可见的 48 帧中，法律链接与高德标识的中心距屏幕顶部始终分别为 804 和 810 点。关闭酒店详情、关闭附近列表和点按收起搜索后也回到相同位置。7 项地图测试和 5 项面板与取景界面测试通过。真机“穷奇”已覆盖安装 1.2（16），录屏及界面测试均在模拟器完成。
 
 2026-12-27 在 iPhone 15 Plus 模拟器上复测商丘夏邑长寿阁汉唐文化街亚朵酒店。用临时测试副本随屏幕刷新记录面板顶边位置。旧版两次点叉都从约 531 点直接到 824 点。修复后两次都能采到连续的中间位置。从酒店返回附近列表时，面板从约 502 点直接过渡到 439 点，消除了先下跳到约 680 点的现象。测量代码不随应用安装。
 

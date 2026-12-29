@@ -154,14 +154,18 @@ struct ExploreView: View {
 
   var body: some View {
     GeometryReader { geometry in
-      let bottom = mapBottomInset(
-        height: geometry.size.height, safeAreaBottom: geometry.safeAreaInsets.bottom)
+      let safeBottom = geometry.safeAreaInsets.bottom
+      let margins = mapAttributionMargins(safeAreaBottom: safeBottom)
+      let bottom = max(
+        margins.bottom + 32,
+        mapBottomInset(height: geometry.size.height, safeAreaBottom: safeBottom))
       let hotels = store.filteredHotels
       ZStack(alignment: .bottomTrailing) {
         HotelMapView(
           hotels: hotels, selectedHotelID: store.selectedHotelID,
           command: command, showsUserLocation: location.isAuthorized,
-          contentInsets: UIEdgeInsets(top: 64, left: 24, bottom: bottom, right: 84),
+          attributionMargins: margins,
+          contentInsets: UIEdgeInsets(top: margins.top, left: 24, bottom: bottom, right: 84),
           onSelect: selectHotel, onRegionChange: { store.region = $0 },
           onOpenList: showMapAreaHotels,
           selectedPlace: selectedPlace, onSelectPlace: reopenPlace
@@ -170,7 +174,7 @@ struct ExploreView: View {
 
         if visibleDetent != .large {
           // Only the map extends under the bottom safe area.
-          let offset = bottom - geometry.safeAreaInsets.bottom
+          let offset = bottom - safeBottom
           mapControls(hasHotels: !hotels.isEmpty, horizontal: geometry.size.height - offset < 204)
             .padding(.trailing, 18)
             .padding(.bottom, max(0, min(offset, geometry.size.height - 54)))
@@ -178,6 +182,7 @@ struct ExploreView: View {
       }
       .onChange(of: geometry.size.height, initial: true) { _, height in viewportHeight = height }
     }
+    .ignoresSafeArea(.keyboard, edges: .bottom)
     .task { await store.loadIfNeeded() }
     .onAppear {
       panelPresented = true
@@ -314,6 +319,18 @@ struct ExploreView: View {
     }
     .buttonStyle(.plain)
     .accessibilityLabel(label)
+  }
+
+  // Keep MapKit's logo and legal link just above the lowest resting position.
+  // The sheet floats above the bottom edge on iOS 26 and later.
+  private func mapAttributionMargins(safeAreaBottom: CGFloat) -> UIEdgeInsets {
+    let base: CGFloat
+    if #available(iOS 26.0, *) {
+      base = 20
+    } else {
+      base = safeAreaBottom + 4
+    }
+    return UIEdgeInsets(top: 64, left: 8, bottom: searchCompactHeight + base, right: 12)
   }
 
   private func mapBottomInset(height: CGFloat, safeAreaBottom: CGFloat) -> CGFloat {
