@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="left" gradientUnits="userSpaceOnUse" x1="21" y1="79" x2="60" y2="38">
+      <stop stop-color="#19564C"/>
+      <stop offset="0.72" stop-color="#205E53"/>
+      <stop offset="1" stop-color="#0F3D36"/>
+    </linearGradient>
+    <linearGradient id="fold" gradientUnits="userSpaceOnUse" x1="36" y1="78" x2="36" y2="95">
+      <stop stop-color="#0D3932"/>
+      <stop offset="1" stop-color="#1D5A50"/>
+    </linearGradient>
+    <linearGradient id="bridge" gradientUnits="userSpaceOnUse" x1="44" y1="78" x2="74" y2="65">
+      <stop stop-color="#70957B"/>
+      <stop offset="0.7" stop-color="#82A488"/>
+      <stop offset="1" stop-color="#45684F"/>
+    </linearGradient>
+    <linearGradient id="right" gradientUnits="userSpaceOnUse" x1="55" y1="22" x2="96" y2="101">
+      <stop stop-color="#84A588"/>
+      <stop offset="0.72" stop-color="#7C9F82"/>
+      <stop offset="1" stop-color="#6E9377"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#left)" d="M13 98 L51 19 H68 L48.2 64.7 L35.5 101 H13 Z"/>
+  <path fill="url(#fold)" d="M13 98 L48.2 64.7 L35.5 101 H13 Z"/>
+  <path fill="url(#bridge)" d="M48.2 64.7 H79 L85 78.3 H33.8 Z"/>
+  <path fill="url(#right)" d="M51 19 H69 L107 98 V101 H84 L75.8 78.3 Z"/>
+</svg>

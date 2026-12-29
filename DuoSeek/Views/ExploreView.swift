@@ -64,6 +64,7 @@ struct ExploreView: View {
   @State private var viewportHeight: CGFloat = 0
   @State private var hotelHeight: CGFloat = 350
   @State private var panelMeasurement: MapPanelMeasurement?
+  @State private var panelPosition = MapPanelPosition()
   @State private var query = ""
   @State private var selectedPlace: PlaceResult?
   @State private var recentPlaces: [PlaceResult] = []
@@ -168,24 +169,40 @@ struct ExploreView: View {
           contentInsets: UIEdgeInsets(top: margins.top, left: 24, bottom: bottom, right: 84),
           onSelect: selectHotel, onRegionChange: { store.region = $0 },
           onOpenList: showMapAreaHotels,
-          selectedPlace: selectedPlace, onSelectPlace: reopenPlace
+          selectedPlace: selectedPlace, onSelectPlace: reopenPlace,
+          onFirstRender: revealMap
         )
         .ignoresSafeArea()
 
-        if visibleDetent != .large {
-          // Only the map extends under the bottom safe area.
-          let offset = bottom - safeBottom
-          mapControls(hasHotels: !hotels.isEmpty, horizontal: geometry.size.height - offset < 204)
-            .padding(.trailing, 18)
-            .padding(.bottom, max(0, min(offset, geometry.size.height - 54)))
+        if !requiresFullHeight {
+          // Use a stable orientation during a drag, even when the sheet passes
+          // through the height at which a vertical toolbar would no longer fit.
+          let horizontal = needsHorizontalControls(height: geometry.size.height)
+          mapControls(hasHotels: !hotels.isEmpty, horizontal: horizontal)
+            .modifier(MapControlsPosition(
+              panel: panelPosition, availableHeight: geometry.size.height,
+              safeBottom: safeBottom, minimumBottom: margins.bottom + 32,
+              horizontal: horizontal))
+        }
+
+        if !panelPresented {
+          Color("LaunchBackground")
+            .overlay { Image("LaunchMark").resizable().frame(width: 120, height: 120) }
+            .ignoresSafeArea()
+            .accessibilityHidden(true)
+            .transition(.opacity)
         }
       }
       .onChange(of: geometry.size.height, initial: true) { _, height in viewportHeight = height }
     }
     .ignoresSafeArea(.keyboard, edges: .bottom)
     .task { await store.loadIfNeeded() }
+    .task {
+      // Offline maps may never finish rendering. Search must still be usable.
+      try? await Task.sleep(for: .milliseconds(650))
+      if !Task.isCancelled { revealMap() }
+    }
     .onAppear {
-      panelPresented = true
       location.onLocate = { coordinate in
         command = MapCommand(action: .center(coordinate, span: 0.045))
       }
@@ -202,6 +219,7 @@ struct ExploreView: View {
       }
       .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
       .background {
+        MapPanelPositionReader(position: panelPosition)
         GeometryReader { geometry in
           Color.clear.onChange(of: geometry.size.height, initial: true) { _, height in
             panelMeasurement = MapPanelMeasurement(
@@ -231,6 +249,25 @@ struct ExploreView: View {
         Text(location.message ?? "")
       }
     }
+  }
+
+  private func revealMap() {
+    guard !panelPresented else { return }
+    withAnimation(.easeOut(duration: reduceMotion ? 0.12 : 0.24)) {
+      panelPresented = true
+    }
+  }
+
+  private func needsHorizontalControls(height: CGFloat) -> Bool {
+    let restingHeight: CGFloat
+    if case .hotel = route {
+      restingHeight = hotelHeight
+    } else {
+      restingHeight = max(height / 2, MapPanelDetent.minimumHeight(for: route))
+    }
+    let required = MapControlsPosition.columnHeight + MapControlsPosition.panelGap
+      + MapControlsPosition.fadeDistance
+    return height - restingHeight < required
   }
 
   @ViewBuilder private var panelContent: some View {

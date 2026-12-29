@@ -53,10 +53,13 @@ final class DuoSeekUITests: XCTestCase {
     let panel = element("mapPanelContent")
     waitForStableFrame(panel)
     let compactTop = panel.frame.minY
+    let location = app.buttons["我的位置"]
+    let initialPosition = location.frame
     tapWhenHittable(app.textFields["placeSearch"])
     tapWhenHittable(app.buttons["dismissSearchKeyboard"])
     waitForStableFrame(app.buttons["collapseSearch"])
     XCTAssertLessThan(panel.frame.minY, compactTop - 40)
+    XCTAssertFalse(location.exists && location.isHittable)
 
     // Drag the grabber, keeping clear of the text field.
     let grabber = panel.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0))
@@ -65,7 +68,8 @@ final class DuoSeekUITests: XCTestCase {
       withNormalizedOffset: CGVector(dx: 0.5, dy: 0.96)))
     XCTAssertTrue(waitUntil(panel) { abs($0.frame.minY - compactTop) < 2 })
     assertSearchControlsAreReachable()
-    XCTAssertTrue(app.buttons["我的位置"].isHittable)
+    XCTAssertTrue(location.isHittable)
+    XCTAssertEqual(location.frame.midY, initialPosition.midY, accuracy: 1)
     attachScreenshot(named: "搜索下拉后地图署名与定位按钮")
   }
 
@@ -539,12 +543,19 @@ final class DuoSeekUITests: XCTestCase {
     let panel = element("mapPanelContent")
     let header = element("nearbyPanelHeader")
     XCTAssertTrue(waitUntil(header) { $0.exists && $0.frame.height > 0 })
+    waitForStableFrame(panel)
     let expandedTop = panel.frame.minY
+    let location = app.buttons["我的位置"]
+    let gap = expandedTop - location.frame.maxY
+    XCTAssertTrue(location.isHittable)
+    XCTAssertGreaterThan(gap, 0)
 
     dragSheetToLowestDetent(from: header)
     XCTAssertTrue(
       waitUntil(panel) { $0.exists && $0.frame.minY > expandedTop + 12 },
       "The gesture must actually lower the nearby panel")
+    XCTAssertTrue(location.isHittable)
+    XCTAssertEqual(panel.frame.minY - location.frame.maxY, gap, accuracy: 2)
 
     for control in [
       header, element("nearbyPanelTitle"), app.buttons["backToPlaceDetails"],
@@ -939,8 +950,9 @@ final class DuoSeekUITests: XCTestCase {
     var unchangedSince = Date()
     XCTAssertTrue(
       waitUntil(element) {
-        guard $0.exists && $0.frame.width > 0 && $0.frame.height > 0 else { return false }
+        guard $0.exists else { return false }
         let frame = $0.frame
+        guard frame.width > 0 && frame.height > 0 else { return false }
         if frame != previousFrame {
           previousFrame = frame
           unchangedSince = Date()

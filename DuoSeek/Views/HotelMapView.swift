@@ -26,6 +26,7 @@ struct HotelMapView: UIViewRepresentable {
   var onOpenList: (() -> Void)? = nil
   var selectedPlace: PlaceResult? = nil
   var onSelectPlace: (() -> Void)? = nil
+  var onFirstRender: (() -> Void)? = nil
 
   func makeCoordinator() -> Coordinator {
     Coordinator(self)
@@ -122,6 +123,7 @@ struct HotelMapView: UIViewRepresentable {
     private var isSynchronizingSelection = false
     private var overview: OverviewZoom?
     private var displayLink: CADisplayLink?
+    private var renderedFirstFrame = false
 
     init(_ parent: HotelMapView) {
       self.parent = parent
@@ -326,6 +328,12 @@ struct HotelMapView: UIViewRepresentable {
       } else {
         map.setVisibleMapRect(bounds, edgePadding: padding, animated: true)
       }
+    }
+
+    func mapViewDidFinishRenderingMap(_ mapView: MKMapView, fullyRendered: Bool) {
+      guard fullyRendered, !renderedFirstFrame, let onFirstRender = parent.onFirstRender else { return }
+      renderedFirstFrame = true
+      DispatchQueue.main.async { onFirstRender() }
     }
 
     func mapViewDidChangeVisibleRegion(_ mapView: MKMapView) {
