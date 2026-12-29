@@ -47,6 +47,48 @@ final class CameraTests: XCTestCase {
     assertRegion(map.region, contains: hotel)
   }
 
+  func testVisibleZoomAccumulatesAndOverviewCanBeInterrupted() async throws {
+    let (map, coordinator) = makeMap()
+    let window = NSWindow(contentRect: map.frame, styleMask: [.titled, .closable],
+                          backing: .buffered, defer: false)
+    window.isReleasedWhenClosed = false
+    window.ignoresMouseEvents = true
+    window.collectionBehavior = [.moveToActiveSpace, .fullScreenAuxiliary]
+    window.contentView = map
+    map.setRegion(.init(center: .init(latitude: 31.2, longitude: 121.4),
+                        span: .init(latitudeDelta: 0.1, longitudeDelta: 0.1)), animated: false)
+    coordinator.attach(to: map)
+    window.orderFront(nil)
+    defer {
+      coordinator.detach()
+      window.close()
+    }
+    let initial = map.visibleMapRect.width
+    coordinator.perform(.zoomIn, in: map)
+    coordinator.perform(.zoomIn, in: map)
+    try await Task.sleep(for: .seconds(0.9))
+    XCTAssertEqual(map.visibleMapRect.width, initial / 4, accuracy: initial * 0.02)
+
+    let hotels = HotelStore().hotels
+    coordinator.perform(.fit(hotels), in: map)
+    if window.occlusionState.contains(.visible), !NSWorkspace.shared.accessibilityDisplayShouldReduceMotion {
+      let before = map.visibleMapRect.width
+      for _ in 0..<50 {
+        try await Task.sleep(for: .milliseconds(10))
+        if map.visibleMapRect.width > before * 1.01 { break }
+      }
+      let intermediate = map.visibleMapRect
+      XCTAssertGreaterThan(intermediate.width, before * 1.01)
+      XCTAssertFalse(hotels.allSatisfy { intermediate.contains(MKMapPoint($0.coordinate)) })
+      // Changing the filter supersedes an in-progress national framing command.
+      coordinator.parent = MacHotelMapView(
+        hotels: Array(hotels.prefix(1)), selectedHotelID: nil, selectedPlace: nil, command: nil,
+        onSelect: { _ in }, onSelectPlace: {}, onRegionChange: { _ in })
+      try await Task.sleep(for: .milliseconds(200))
+      XCTAssertEqual(map.visibleMapRect.width, intermediate.width, accuracy: intermediate.width * 0.001)
+    }
+  }
+
   private func makeMap() -> (MKMapView, MacHotelMapView.Coordinator) {
     let map = MKMapView(frame: NSRect(x: 0, y: 0, width: 960, height: 640))
     let parent = MacHotelMapView(

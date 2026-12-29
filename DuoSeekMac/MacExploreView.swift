@@ -6,6 +6,7 @@ struct MacExploreView: View {
   @State private var session: MacExploreSession
   @State private var columnVisibility = NavigationSplitViewVisibility.all
   @State private var showingInspector = false
+  @State private var showingBrandFilter = false
   @FocusState private var searchFocused: Bool
 
   init(store: HotelStore) {
@@ -290,51 +291,24 @@ struct MacExploreView: View {
   private var brandFilter: some View {
     let active = !session.brands.isEmpty
     let groups = session.store.brandGroups
-    let summary = active ? groups.compactMap(selectedGroupTitle).joined(separator: "，") : "全部品牌"
-    return Menu {
-      Button(action: session.resetFilters) {
-        Label("全部品牌", systemImage: active ? "circle" : "checkmark")
-      }
-      Divider()
-      ForEach(groups) { entry in
-        groupMenu(entry)
-      }
+    let summary = groups.compactMap { entry in
+      entry.selectionSummary(session.brands).map { "\(entry.group.name) · \($0)" }
+    }.joined(separator: "，")
+    return Button {
+      showingBrandFilter.toggle()
     } label: {
       Image(systemName: active ? "line.3.horizontal.decrease.circle.fill" : "line.3.horizontal.decrease")
+        .frame(width: 24, height: 24)
     }
-    .menuStyle(.borderlessButton).fixedSize()
+    .buttonStyle(.borderless)
     .disabled(groups.isEmpty)
     .help(active ? summary : "筛选酒店品牌")
     .accessibilityLabel("筛选酒店品牌")
-    .accessibilityValue(summary)
+    .accessibilityValue(active ? summary : "全部品牌")
     .accessibilityIdentifier("macBrandFilter")
-  }
-
-  private func selectedGroupTitle(_ entry: HotelBrandGroup) -> String? {
-    guard let status = entry.selectionSummary(session.brands) else { return nil }
-    return "\(entry.group.name) · \(status)"
-  }
-
-  private func groupMenu(_ entry: HotelBrandGroup) -> some View {
-    let allSelected = entry.brands.allSatisfy(session.brands.contains)
-    return Menu(selectedGroupTitle(entry) ?? entry.group.name) {
-      Button(allSelected ? "取消全选" : "全选本集团") {
-        if allSelected { session.brands.subtract(entry.brands) }
-        else { session.brands.formUnion(entry.brands) }
-      }
-      Divider()
-      ForEach(entry.brands) { brand in
-        Toggle(
-          brand.name,
-          isOn: Binding(
-            get: { session.brands.contains(brand) },
-            set: { enabled in
-              if enabled { session.brands.insert(brand) } else { session.brands.remove(brand) }
-            }))
-          .accessibilityIdentifier("macBrand_\(brand.rawValue)")
-      }
+    .popover(isPresented: $showingBrandFilter) {
+      MacBrandFilterPopover(groups: groups, selection: $session.brands)
     }
-    .accessibilityIdentifier("macBrandGroup_\(entry.group.rawValue)")
   }
 
   @ToolbarContentBuilder private var mapToolbar: some ToolbarContent {

@@ -55,6 +55,7 @@ struct MacHotelMapView: NSViewRepresentable {
       MacPlaceMarkerView.self, forAnnotationViewWithReuseIdentifier: MacPlaceMarkerView.reuseID)
     context.coordinator.attach(to: map)
     map.setRegion(Self.nationalRegion, animated: false)
+    container.onRemoval = { [weak coordinator = context.coordinator] in coordinator?.stopCamera() }
     container.onReady = { [weak coordinator = context.coordinator, weak map] in
       guard let map else { return }
       coordinator?.mapReady(map)
@@ -78,6 +79,7 @@ struct MacHotelMapView: NSViewRepresentable {
   static func dismantleNSView(_ nativeView: NSView, coordinator: Coordinator) {
     guard let container = nativeView as? MacMapContainer else { return }
     container.onReady = nil
+    container.onRemoval = nil
     container.map.delegate = nil
     coordinator.detach()
   }
@@ -89,7 +91,16 @@ struct MacHotelMapView: NSViewRepresentable {
 
   @MainActor
   final class Coordinator: NSObject, MKMapViewDelegate {
-    var parent: MacHotelMapView
+    var parent: MacHotelMapView {
+      didSet {
+        if cameraFlight?.isOverview == true, parent.hotels != oldValue.hotels {
+          stopCamera()
+        }
+      }
+    }
+    private var cameraFlight: MacCameraFlight?
+    private var displayLink: CADisplayLink?
+    private var inputMonitor: Any?
     private var lastCommandID: UUID?
     private weak var attachedMap: MKMapView?
     private let hotelLayer = HotelMapLayer()
@@ -107,6 +118,7 @@ struct MacHotelMapView: NSViewRepresentable {
     }
 
     func detach() {
+      stopCamera()
       attachedMap = nil
       lastCommandID = nil
       lastMapSize = .zero
@@ -160,15 +172,18 @@ struct MacHotelMapView: NSViewRepresentable {
     func perform(_ action: MacMapCommand.Action, in map: MKMapView) {
       switch action {
       case .fit(let hotels):
-        guard !hotels.isEmpty else { return }
-        if hotels.count == 1, let hotel = hotels.first {
-          center(hotel.coordinate, span: 0.025, in: map)
+        guard !hotels.isEmpty else {
+          stopCamera()
+          return
+        }
+        let bounds = hotels.reduce(MKMapRect.null) { rectangle, hotel in
+          let point = MKMapPoint(hotel.coordinate)
+          return rectangle.union(MKMapRect(x: point.x, y: point.y, width: 1, height: 1))
+        }
+        if bounds.width <= 1, bounds.height <= 1, let hotel = hotels.first {
+          center(hotel.coordinate, span: 0.025, in: map, isOverview: true)
         } else {
-          let rect = hotels.reduce(MKMapRect.null) { rectangle, hotel in
-            let point = MKMapPoint(hotel.coordinate)
-            return rectangle.union(MKMapRect(x: point.x, y: point.y, width: 1, height: 1))
-          }
-          map.setVisibleMapRect(rect, edgePadding: framingInsets, animated: false)
+          moveCamera(in: map, to: bounds, padding: framingInsets, isOverview: true)
         }
       case .center(let coordinate, let span):
         center(coordinate, span: span, in: map)
@@ -180,7 +195,7 @@ struct MacHotelMapView: NSViewRepresentable {
     }
 
     private func center(
-      _ coordinate: CLLocationCoordinate2D, span: Double, in map: MKMapView
+      _ coordinate: CLLocationCoordinate2D, span: Double, in map: MKMapView, isOverview: Bool = false
     ) {
       guard CLLocationCoordinate2DIsValid(coordinate), span.isFinite else { return }
       let delta = min(max(span, 0.002), 100)
@@ -195,19 +210,97 @@ struct MacHotelMapView: NSViewRepresentable {
       let rect = MKMapRect(
         x: northWest.x, y: northWest.y,
         width: southEast.x - northWest.x, height: southEast.y - northWest.y)
-      // Center immediately instead of tying navigation to a tile-loading camera
-      // animation. Padding belongs only to the usable native map column.
-      map.setVisibleMapRect(rect, edgePadding: framingInsets, animated: false)
+      moveCamera(in: map, to: rect, padding: framingInsets, isOverview: isOverview)
     }
 
     private func zoom(_ map: MKMapView, scale: Double) {
-      let rect = map.visibleMapRect
+      // Successive toolbar or keyboard presses accumulate from the requested scale.
+      let rect = cameraFlight.flatMap { $0.isZoom ? $0.destination : nil } ?? map.visibleMapRect
       guard !rect.isNull, !rect.isEmpty else { return }
       let width = min(max(rect.width * scale, 200), MKMapRect.world.width)
       let height = min(max(rect.height * scale, 200), MKMapRect.world.height)
       let target = MKMapRect(
         x: rect.midX - width / 2, y: rect.midY - height / 2, width: width, height: height)
-      map.setVisibleMapRect(target, animated: false)
+      moveCamera(in: map, to: target, isZoom: true)
+    }
+
+    private func moveCamera(
+      in map: MKMapView, to target: MKMapRect, padding: NSEdgeInsets = .init(),
+      isZoom: Bool = false, isOverview: Bool = false
+    ) {
+      stopCamera()
+      let source = map.visibleMapRect
+      let destination = map.mapRectThatFits(target, edgePadding: padding)
+      guard attachedMap === map, let window = map.window, window.occlusionState.contains(.visible),
+        !NSWorkspace.shared.accessibilityDisplayShouldReduceMotion,
+        !source.isEmpty, !destination.isEmpty, !destination.isNull,
+        source.width.isFinite, destination.width.isFinite,
+        !MKMapRectEqualToRect(source, destination)
+      else {
+        map.setVisibleMapRect(target, edgePadding: padding, animated: false)
+        return
+      }
+      // The bounding rectangle of a rotated view includes space outside the
+      // viewport. MapKit handles framing and gesture interruption in this case.
+      guard abs(map.camera.heading) < 0.001 else {
+        map.setVisibleMapRect(target, edgePadding: padding, animated: true)
+        return
+      }
+      cameraFlight = MacCameraFlight(source: source, destination: destination,
+                                     target: target, padding: padding,
+                                     isZoom: isZoom, isOverview: isOverview)
+      let link = map.displayLink(target: self, selector: #selector(advanceCamera(_:)))
+      displayLink = link
+      link.add(to: .main, forMode: .common)
+      NotificationCenter.default.addObserver(
+        self, selector: #selector(windowVisibilityChanged(_:)),
+        name: NSWindow.didChangeOcclusionStateNotification, object: window)
+      inputMonitor = NSEvent.addLocalMonitorForEvents(
+        matching: [.leftMouseDown, .rightMouseDown, .otherMouseDown, .scrollWheel,
+                   .beginGesture, .magnify, .rotate, .smartMagnify, .swipe]
+      ) { [weak self, weak map] event in
+        if let map, event.window === map.window,
+          map.bounds.contains(map.convert(event.locationInWindow, from: nil)) {
+          self?.stopCamera()
+          self?.reportRegion(of: map)
+        }
+        return event
+      }
+    }
+
+    @objc private func advanceCamera(_ link: CADisplayLink) {
+      guard let flight = cameraFlight, let map = attachedMap, map.window != nil else {
+        stopCamera()
+        return
+      }
+      let t = min(1, max(0, (link.targetTimestamp - flight.start) / flight.duration))
+      if t >= 1 || NSWorkspace.shared.accessibilityDisplayShouldReduceMotion {
+        stopCamera()
+        // Refit the original bounds if opening the inspector resized the map mid-flight.
+        map.setVisibleMapRect(flight.target, edgePadding: flight.padding, animated: false)
+        reportRegion(of: map)
+      } else {
+        map.setVisibleMapRect(flight.rect(at: t), animated: false)
+      }
+    }
+
+    @objc private func windowVisibilityChanged(_ notification: Notification) {
+      guard let window = notification.object as? NSWindow, !window.occlusionState.contains(.visible),
+            let map = attachedMap, let flight = cameraFlight else { return }
+      stopCamera()
+      map.setVisibleMapRect(flight.target, edgePadding: flight.padding, animated: false)
+      reportRegion(of: map)
+    }
+
+    func stopCamera() {
+      guard cameraFlight != nil else { return }
+      NotificationCenter.default.removeObserver(
+        self, name: NSWindow.didChangeOcclusionStateNotification, object: nil)
+      displayLink?.invalidate()
+      displayLink = nil
+      if let inputMonitor { NSEvent.removeMonitor(inputMonitor) }
+      inputMonitor = nil
+      cameraFlight = nil
     }
 
     func mapView(_ mapView: MKMapView, viewFor annotation: MKAnnotation) -> MKAnnotationView? {
@@ -260,6 +353,7 @@ struct MacHotelMapView: NSViewRepresentable {
     }
 
     private func showCluster(_ annotation: MKAnnotation, bounds: MKMapRect, in map: MKMapView) {
+      stopCamera()
       map.deselectAnnotation(annotation, animated: false)
       if bounds.width < 500 && bounds.height < 500 {
         // Coincident hotels need a usable target even when the group has zero area.
@@ -267,9 +361,9 @@ struct MacHotelMapView: NSViewRepresentable {
         let side = min(6_000, map.visibleMapRect.width / 2, map.visibleMapRect.height / 2)
         let target = MKMapRect(x: point.x - side / 2, y: point.y - side / 2,
                                width: side, height: side)
-        map.setVisibleMapRect(target, animated: false)
+        moveCamera(in: map, to: target)
       } else {
-        map.setVisibleMapRect(bounds, edgePadding: framingInsets, animated: false)
+        moveCamera(in: map, to: bounds, padding: framingInsets)
       }
     }
 
@@ -279,7 +373,11 @@ struct MacHotelMapView: NSViewRepresentable {
     }
 
     func mapView(_ mapView: MKMapView, regionDidChangeAnimated animated: Bool) {
-      guard attachedMap === mapView else { return }
+      guard attachedMap === mapView, cameraFlight == nil else { return }
+      reportRegion(of: mapView)
+    }
+
+    private func reportRegion(of mapView: MKMapView) {
       hotelLayer.refresh(in: mapView)
       synchronizeSelection(in: mapView, retry: true)
       let region = mapView.region
@@ -301,6 +399,33 @@ struct MacHotelMapView: NSViewRepresentable {
   }
 }
 
+/// Interpolate map scale logarithmically and put most of the pan at wider scales.
+private struct MacCameraFlight {
+  let source: MKMapRect
+  let destination: MKMapRect
+  let target: MKMapRect
+  let padding: NSEdgeInsets
+  let isZoom: Bool
+  let isOverview: Bool
+  let start = CACurrentMediaTime()
+
+  private var ratio: Double { destination.width / source.width }
+  var duration: TimeInterval { min(1.35, 0.25 + abs(log2(ratio)) * 0.085) }
+
+  func rect(at progress: Double) -> MKMapRect {
+    let t = progress * progress * (3 - 2 * progress)
+    let scale = pow(ratio, t)
+    let pan = abs(ratio - 1) < 0.001 ? t : (scale - 1) / (ratio - 1)
+    // Choose the nearest copy of the destination across the date line.
+    let world = MKMapRect.world.width
+    let dx = destination.midX - source.midX
+    let x = source.midX + (dx - (dx / world).rounded() * world) * pan
+    let y = source.midY + (destination.midY - source.midY) * pan
+    let width = source.width * scale, height = source.height * scale
+    return MKMapRect(x: x - width / 2, y: y - height / 2, width: width, height: height)
+  }
+}
+
 /// Browsing individual hotels is available in the native sidebar. Supplying a
 /// constant-size public accessibility container avoids MapKit expanding every
 /// cluster member during VoiceOver and automation snapshots.
@@ -308,6 +433,7 @@ private final class MacMapContainer: NSView {
   let map: MKMapView
   var hotelCount = 0
   var onReady: (() -> Void)?
+  var onRemoval: (() -> Void)?
   private var readyCallbackScheduled = false
 
   override init(frame frameRect: NSRect) {
@@ -327,6 +453,11 @@ private final class MacMapContainer: NSView {
   }
 
   required init?(coder: NSCoder) { nil }
+
+  override func viewWillMove(toWindow newWindow: NSWindow?) {
+    if newWindow == nil { onRemoval?() }
+    super.viewWillMove(toWindow: newWindow)
+  }
 
   override func viewDidMoveToWindow() {
     super.viewDidMoveToWindow()
