@@ -66,8 +66,10 @@ final class MapClusteringTests: XCTestCase {
     XCTAssertEqual(merged.accessibilityLabel(), "\(group.count + neighbor.count) 家酒店")
     let width = map.visibleMapRect.width
     coordinator.mapView(map, didSelect: badge)
-    XCTAssertLessThan(map.visibleMapRect.width, width)
-    XCTAssertTrue(map.visibleMapRect.contains(group.bounds))
+    let focused = await waitForMap {
+      map.visibleMapRect.width < width && map.visibleMapRect.contains(group.bounds)
+    }
+    XCTAssertTrue(focused, "Selecting a group should zoom in and keep every member in view")
   }
 
   func testHotelSelectionAndClearingKeepNumericClustersAndSelectedMarker() async throws {

@@ -49,6 +49,30 @@ final class DuoSeekUITests: XCTestCase {
     assertSearchControlsAreReachable()
   }
 
+  func testDraggingSearchDownRestoresCompactMap() {
+    let panel = element("mapPanelContent")
+    waitForStableFrame(panel)
+    let compactTop = panel.frame.minY
+    let location = app.buttons["我的位置"]
+    let initialPosition = location.frame
+    tapWhenHittable(app.textFields["placeSearch"])
+    tapWhenHittable(app.buttons["dismissSearchKeyboard"])
+    waitForStableFrame(app.buttons["collapseSearch"])
+    XCTAssertLessThan(panel.frame.minY, compactTop - 40)
+    XCTAssertFalse(location.exists && location.isHittable)
+
+    // Drag the grabber, keeping clear of the text field.
+    let grabber = panel.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0))
+      .withOffset(CGVector(dx: 0, dy: 10))
+    grabber.press(forDuration: 0.1, thenDragTo: app.coordinate(
+      withNormalizedOffset: CGVector(dx: 0.5, dy: 0.96)))
+    XCTAssertTrue(waitUntil(panel) { abs($0.frame.minY - compactTop) < 2 })
+    assertSearchControlsAreReachable()
+    XCTAssertTrue(location.isHittable)
+    XCTAssertEqual(location.frame.midY, initialPosition.midY, accuracy: 1)
+    attachScreenshot(named: "搜索下拉后地图署名与定位按钮")
+  }
+
   func testBrandMenuAcceptsMoreThanOneBrandAndCanReset() {
     let map = element("hotelMap")
     XCTAssertTrue(waitUntil(map) { Self.hotelCount(on: $0) > 0 })
@@ -85,6 +109,35 @@ final class DuoSeekUITests: XCTestCase {
     tapWhenHittable(app.buttons["resetBrandFilter"])
     applyBrandFilter(expecting: "全部品牌")
     XCTAssertTrue(waitUntil(map) { Self.hotelCount(on: $0) == total })
+  }
+
+  func testFitFilteredHotelsPreservesAtourBrandSelection() {
+    let map = element("hotelMap")
+    XCTAssertTrue(waitUntil(map) { Self.hotelCount(on: $0) > 0 })
+    let total = Self.hotelCount(on: map)
+    let fit = app.buttons["fitFilteredHotels"]
+    let zoom = app.buttons["放大地图"]
+    XCTAssertTrue(waitUntil(fit) { $0.exists && $0.isHittable })
+    XCTAssertEqual(fit.label, "显示全部筛选酒店")
+    XCTAssertGreaterThan(fit.frame.midX, app.frame.midX)
+    XCTAssertEqual(fit.frame.midX, zoom.frame.midX, accuracy: 2)
+    XCTAssertLessThanOrEqual(fit.frame.maxY, zoom.frame.minY + 1)
+
+    openBrandFilter()
+    let group = app.buttons["brandGroup_atour"]
+    tapWhenHittable(group)
+    tapWhenHittable(app.buttons["brandOption_atour"])
+    tapWhenHittable(app.buttons["brandOption_atourS"])
+    XCTAssertTrue(waitUntil(group) { $0.value as? String == "已选2/7" })
+    attachScreenshot(named: "亚朵集团已选两个品牌")
+    applyBrandFilter(expecting: "已选 2 项")
+    XCTAssertTrue(waitUntil(map) { (1..<total).contains(Self.hotelCount(on: $0)) })
+    let filteredCount = Self.hotelCount(on: map)
+    tapWhenHittable(zoom)
+    tapWhenHittable(fit)
+    attachScreenshot(named: "全局显示筛选后的亚朵酒店")
+    XCTAssertEqual(app.buttons["brandFilter"].value as? String, "已选 2 项")
+    XCTAssertEqual(Self.hotelCount(on: map), filteredCount)
   }
 
   func testBTHGroupCollapseRestoresFollowingGroupsWithoutMovingHeader() {
@@ -158,7 +211,7 @@ final class DuoSeekUITests: XCTestCase {
     XCTAssertTrue(waitUntil(firstBrand) { $0.exists && $0.isHittable })
     tapWhenHittable(group)
     XCTAssertTrue(waitUntil(firstBrand) { !$0.exists || !$0.isHittable })
-    XCTAssertTrue(waitUntil(group) { $0.value as? String == "已选 A.T.HOUSE" })
+    XCTAssertTrue(waitUntil(group) { $0.value as? String == "已选1/7" })
     tapWhenHittable(group)
     XCTAssertTrue(waitUntil(firstBrand) { $0.exists && $0.isHittable })
     scrollTo(option, in: app.scrollViews["brandFilterList"])
@@ -184,7 +237,7 @@ final class DuoSeekUITests: XCTestCase {
     tapWhenHittable(app.buttons["clearBrandSearch"])
     let group = app.buttons["brandGroup_atour"]
     let reset = app.buttons["resetBrandFilter"]
-    XCTAssertTrue(waitUntil(group) { $0.exists && $0.value as? String == "已选全部" })
+    XCTAssertTrue(waitUntil(group) { $0.exists && $0.value as? String == "已选7/7" })
     XCTAssertTrue(waitUntil(reset) { $0.exists && $0.isHittable })
     XCTAssertGreaterThanOrEqual(reset.frame.minX, search.frame.maxX - 1)
     XCTAssertFalse(element("brandSelectionSummary").exists)
@@ -212,7 +265,7 @@ final class DuoSeekUITests: XCTestCase {
     XCTAssertTrue(radius.isSelected)
 
     openBrandFilter()
-    XCTAssertTrue(waitUntil(group) { $0.value as? String == "已选全部" })
+    XCTAssertTrue(waitUntil(group) { $0.value as? String == "已选7/7" })
     tapWhenHittable(allAtour)
     XCTAssertTrue(waitUntil(allAtour) { $0.label == "全选亚朵集团" })
     tapWhenHittable(allAtour)
@@ -420,6 +473,24 @@ final class DuoSeekUITests: XCTestCase {
     XCTAssertTrue(book.isHittable)
   }
 
+  func testOverviewFromHotelDetail() {
+    openHotel(id: hotelID, name: hotelName)
+    let fit = app.buttons["fitFilteredHotels"]
+    let close = app.buttons["closeHotelDetails"]
+    waitForStableFrame(element("mapPanelContent"))
+    XCTAssertTrue(close.isHittable)
+    attachScreenshot(named: "上海酒店详情与街区地图")
+
+    tapWhenHittable(fit)
+    // The map frame stays fixed while the camera moves. Allow the recording to capture the zoom.
+    let overviewTime = Date().addingTimeInterval(2.5)
+    XCTAssertTrue(waitUntil(fit) { Date() >= overviewTime && $0.exists && $0.isHittable })
+    XCTAssertEqual(element("hotelPanelTitle").label, hotelName)
+    XCTAssertTrue(close.isHittable)
+    XCTAssertTrue(app.buttons["放大地图"].isHittable)
+    attachScreenshot(named: "全局缩放后保留上海酒店详情")
+  }
+
   func testRepeatedZoomControlsRemainUsableAfterHotelSelection() {
     openFixtureHotel()
     tapWhenHittable(app.buttons["closeHotelDetails"])
@@ -472,12 +543,19 @@ final class DuoSeekUITests: XCTestCase {
     let panel = element("mapPanelContent")
     let header = element("nearbyPanelHeader")
     XCTAssertTrue(waitUntil(header) { $0.exists && $0.frame.height > 0 })
+    waitForStableFrame(panel)
     let expandedTop = panel.frame.minY
+    let location = app.buttons["我的位置"]
+    let gap = expandedTop - location.frame.maxY
+    XCTAssertTrue(location.isHittable)
+    XCTAssertGreaterThan(gap, 0)
 
     dragSheetToLowestDetent(from: header)
     XCTAssertTrue(
       waitUntil(panel) { $0.exists && $0.frame.minY > expandedTop + 12 },
       "The gesture must actually lower the nearby panel")
+    XCTAssertTrue(location.isHittable)
+    XCTAssertEqual(panel.frame.minY - location.frame.maxY, gap, accuracy: 2)
 
     for control in [
       header, element("nearbyPanelTitle"), app.buttons["backToPlaceDetails"],
@@ -872,8 +950,9 @@ final class DuoSeekUITests: XCTestCase {
     var unchangedSince = Date()
     XCTAssertTrue(
       waitUntil(element) {
-        guard $0.exists && $0.frame.width > 0 && $0.frame.height > 0 else { return false }
+        guard $0.exists else { return false }
         let frame = $0.frame
+        guard frame.width > 0 && frame.height > 0 else { return false }
         if frame != previousFrame {
           previousFrame = frame
           unchangedSince = Date()

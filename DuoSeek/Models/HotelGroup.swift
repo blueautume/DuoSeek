@@ -159,10 +159,8 @@ struct HotelBrandGroup: Identifiable {
   var id: HotelGroup { group }
 
   func selectionSummary(_ selection: Set<HotelBrand>) -> String? {
-    let chosen = brands.filter(selection.contains)
-    guard !chosen.isEmpty else { return nil }
-    if chosen.count == brands.count && chosen.count > 1 { return "已选全部" }
-    return "已选 " + chosen.map(\.name).joined(separator: "、")
+    let selected = brands.lazy.filter(selection.contains).count
+    return selected == 0 ? nil : "已选\(selected)/\(brands.count)"
   }
 }
 

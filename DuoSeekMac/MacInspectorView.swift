@@ -6,7 +6,6 @@ import SwiftUI
 /// Desktop details stay in a resizable inspector rather than an iPhone sheet.
 struct MacInspectorView: View {
   let session: MacExploreSession
-  @Environment(\.openURL) private var openURL
   @State private var copiedAddress = false
 
   var body: some View {
@@ -150,7 +149,8 @@ struct MacInspectorView: View {
         }
       }
 
-      bookingLinks(hotel)
+      MacHotelBookingView(hotel: hotel)
+        .id(hotel.id)
       if hotel.listingSource == "detail_only" {
         Text("采集时仅官网详情页可查，出发前请确认营业状态。")
           .font(.caption).foregroundStyle(.secondary)
@@ -158,26 +158,6 @@ struct MacInspectorView: View {
 
       Text("门店目录更新于 \(session.store.snapshotDate(for: hotel))。营业和预订状态以官方渠道为准。")
         .font(.caption).foregroundStyle(.secondary)
-    }
-  }
-
-  private func bookingLinks(_ hotel: Hotel) -> some View {
-    let destinations = hotel.bookingDestinations
-    return VStack(alignment: .leading, spacing: 10) {
-      if destinations.count > 1 { Text("官方预订渠道").font(.headline) }
-      ForEach(destinations, id: \.group) { destination in
-        Button {
-          // Rebuild dated links if a window stayed open past midnight.
-          if let current = hotel.bookingDestinations.first(where: { $0.group == destination.group }) {
-            openURL(current.webURL)
-          }
-        } label: {
-          let label = destinations.count > 1 ? "\(destination.group.name)官网" : hotel.bookingLabel
-          Label(label, systemImage: "safari")
-        }
-        .buttonStyle(.link)
-        .accessibilityIdentifier("macBookHotel_\(destination.group.rawValue)")
-      }
     }
   }
 

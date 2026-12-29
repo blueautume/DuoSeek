@@ -7,7 +7,7 @@ struct MapCommand: Identifiable {
   let action: Action
 
   enum Action {
-    case fit([Hotel])
+    case fit
     case center(CLLocationCoordinate2D, span: Double)
     case zoomIn
     case zoomOut
@@ -19,12 +19,14 @@ struct HotelMapView: UIViewRepresentable {
   let selectedHotelID: String?
   let command: MapCommand?
   var showsUserLocation = false
+  var attributionMargins = UIEdgeInsets.zero
   var contentInsets = UIEdgeInsets(top: 64, left: 24, bottom: 160, right: 84)
   let onSelect: (Hotel) -> Void
   let onRegionChange: (MKCoordinateRegion) -> Void
   var onOpenList: (() -> Void)? = nil
   var selectedPlace: PlaceResult? = nil
   var onSelectPlace: (() -> Void)? = nil
+  var onFirstRender: (() -> Void)? = nil
 
   func makeCoordinator() -> Coordinator {
     Coordinator(self)
@@ -50,7 +52,7 @@ struct HotelMapView: UIViewRepresentable {
       return true
     }
     map.insetsLayoutMarginsFromSafeArea = false
-    map.preferredContentInsets = contentInsets
+    map.preferredMargins = attributionMargins
     map.register(
       HotelMarkerView.self, forAnnotationViewWithReuseIdentifier: HotelMarkerView.reuseID)
     map.register(
@@ -61,8 +63,12 @@ struct HotelMapView: UIViewRepresentable {
       HotelClusterView.self, forAnnotationViewWithReuseIdentifier: HotelClusterView.groupReuseID)
     map.register(
       PlaceMarkerView.self, forAnnotationViewWithReuseIdentifier: PlaceMarkerView.reuseID)
+    map.addGestureRecognizer(OverviewInterrupt { [weak coordinator = context.coordinator] in
+      coordinator?.cancelOverview()
+    })
     map.onSizeChange = { [weak coordinator = context.coordinator, weak map] in
       guard let map else { return }
+      coordinator?.cancelOverview()
       coordinator?.hotelLayer.cameraMoved(in: map)
     }
     map.setRegion(Self.nationalRegion, animated: false)
@@ -73,7 +79,7 @@ struct HotelMapView: UIViewRepresentable {
     let coordinator = context.coordinator
     coordinator.parent = self
     if let map = map as? ContentInsetMapView {
-      map.preferredContentInsets = contentInsets
+      map.preferredMargins = attributionMargins
       map.updateAccessibilitySummary(hotelCount: hotels.count) { [weak coordinator] in
         guard let action = coordinator?.parent.onOpenList else { return false }
         action()
@@ -94,6 +100,7 @@ struct HotelMapView: UIViewRepresentable {
   }
 
   static func dismantleUIView(_ map: MKMapView, coordinator: Coordinator) {
+    coordinator.cancelOverview()
     map.delegate = nil
     (map as? ContentInsetMapView)?.onSizeChange = nil
     coordinator.hotelLayer.reset()
@@ -105,11 +112,18 @@ struct HotelMapView: UIViewRepresentable {
   )
 
   final class Coordinator: NSObject, MKMapViewDelegate {
-    var parent: HotelMapView
+    var parent: HotelMapView {
+      didSet {
+        if overview != nil, parent.hotels != oldValue.hotels { cancelOverview() }
+      }
+    }
     var lastCommandID: UUID?
     let hotelLayer = HotelMapLayer()
     private var placeAnnotation: PlaceAnnotation?
     private var isSynchronizingSelection = false
+    private var overview: OverviewZoom?
+    private var displayLink: CADisplayLink?
+    private var renderedFirstFrame = false
 
     init(_ parent: HotelMapView) {
       self.parent = parent
@@ -148,25 +162,51 @@ struct HotelMapView: UIViewRepresentable {
       }
     }
 
+    // MapKit adds edgePadding to layoutMargins. Reserve the moving sheet and
+    // controls only when framing a target, without moving the map attribution.
+    private func cameraPadding(in map: MKMapView) -> UIEdgeInsets {
+      let margins = map.layoutMargins
+      let insets = parent.contentInsets
+      return UIEdgeInsets(
+        top: max(0, insets.top - margins.top), left: max(0, insets.left - margins.left),
+        bottom: max(0, insets.bottom - margins.bottom), right: max(0, insets.right - margins.right)
+      ).constrained(to: map.bounds.inset(by: margins).size)
+    }
+
     func perform(_ action: MapCommand.Action, in map: MKMapView) {
-      (map as? ContentInsetMapView)?.applyContentInsets()
-      // MapKit already uses layoutMargins for camera framing. Additional edge
-      // padding would shift the selected place twice, up toward the status bar.
+      cancelOverview()
       switch action {
-      case .fit(let hotels):
-        guard !hotels.isEmpty else { return }
-        if hotels.count == 1, let hotel = hotels.first {
-          focus(on: hotel.coordinate, span: 0.025, in: map, animated: false)
+      case .fit:
+        var rect = hotelLayer.hotelBounds
+        guard !rect.isNull else { return }
+        var padding = cameraPadding(in: map)
+        if rect.width <= 1 && rect.height <= 1 {
+          // A single property or several sharing the same coordinates.
+          rect = focusRect(on: rect.origin.coordinate, span: 0.025)
         } else {
-          let rect = hotels.reduce(MKMapRect.null) { rect, hotel in
-            let point = MKMapPoint(hotel.coordinate)
-            return rect.union(MKMapRect(x: point.x, y: point.y, width: 1, height: 1))
-          }
-          map.setVisibleMapRect(rect, edgePadding: .zero, animated: false)
+          // Leave just the extra room needed for badges around the outermost points.
+          padding.top += max(12, map.safeAreaInsets.top + 44 - map.layoutMargins.top - padding.top)
+          padding.left += 12
+          padding.bottom += 12
+          padding.right += 16
         }
+        guard map.window != nil, !UIAccessibility.isReduceMotionEnabled else {
+          map.setVisibleMapRect(rect, edgePadding: padding, animated: false)
+          return
+        }
+        guard let zoom = OverviewZoom(map: map, target: rect, padding: padding) else {
+          map.setVisibleMapRect(rect, edgePadding: padding, animated: true)
+          return
+        }
+        overview = zoom
+        let link = CADisplayLink(target: self, selector: #selector(stepOverview))
+        link.preferredFrameRateRange = CAFrameRateRange(minimum: 30, maximum: 60, preferred: 60)
+        displayLink = link
+        link.add(to: .main, forMode: .common)
       case .center(let coordinate, let span):
         let delta = min(max(span, 0.002), 100)
-        focus(on: coordinate, span: delta, in: map)
+        map.setVisibleMapRect(
+          focusRect(on: coordinate, span: delta), edgePadding: cameraPadding(in: map), animated: true)
       case .zoomIn:
         zoom(map, factor: 0.5)
       case .zoomOut:
@@ -174,9 +214,27 @@ struct HotelMapView: UIViewRepresentable {
       }
     }
 
-    private func focus(
-      on coordinate: CLLocationCoordinate2D, span: Double, in map: MKMapView, animated: Bool = true
-    ) {
+    func cancelOverview() {
+      displayLink?.invalidate()
+      displayLink = nil
+      overview = nil
+    }
+
+    @objc private func stepOverview(_ link: CADisplayLink) {
+      guard let zoom = overview, zoom.map.window != nil else {
+        cancelOverview()
+        return
+      }
+      let progress = zoom.advance(to: link.targetTimestamp)
+      if progress >= 1 || UIAccessibility.isReduceMotionEnabled {
+        cancelOverview()
+        zoom.map.setVisibleMapRect(zoom.target, edgePadding: zoom.padding, animated: false)
+      } else {
+        zoom.map.setVisibleMapRect(zoom.rect(at: progress), edgePadding: zoom.padding, animated: false)
+      }
+    }
+
+    private func focusRect(on coordinate: CLLocationCoordinate2D, span: Double) -> MKMapRect {
       let northWest = MKMapPoint(
         CLLocationCoordinate2D(
           latitude: min(85, coordinate.latitude + span / 2),
@@ -187,12 +245,11 @@ struct HotelMapView: UIViewRepresentable {
           latitude: max(-85, coordinate.latitude - span / 2),
           longitude: coordinate.longitude + span / 2
         ))
-      let rect = MKMapRect(
+      return MKMapRect(
         x: min(northWest.x, southEast.x), y: min(northWest.y, southEast.y),
         width: max(abs(southEast.x - northWest.x), 1),
         height: max(abs(southEast.y - northWest.y), 1)
       )
-      map.setVisibleMapRect(rect, edgePadding: .zero, animated: animated)
     }
 
     private func zoom(_ map: MKMapView, factor: Double) {
@@ -260,17 +317,23 @@ struct HotelMapView: UIViewRepresentable {
 
     private func showGroup(_ pin: MKAnnotation, bounds: MKMapRect, in map: MKMapView) {
       map.deselectAnnotation(pin, animated: false)
-      (map as? ContentInsetMapView)?.applyContentInsets()
+      let padding = cameraPadding(in: map)
       if bounds.width < 500 && bounds.height < 500 {
         // Co-located properties should zoom in even from a street-level view.
         let point = MKMapPoint(pin.coordinate)
         let side = min(6_000, map.visibleMapRect.width / 2, map.visibleMapRect.height / 2)
         let rect = MKMapRect(
           x: point.x - side / 2, y: point.y - side / 2, width: side, height: side)
-        map.setVisibleMapRect(rect, edgePadding: .zero, animated: true)
+        map.setVisibleMapRect(rect, edgePadding: padding, animated: true)
       } else {
-        map.setVisibleMapRect(bounds, edgePadding: .zero, animated: true)
+        map.setVisibleMapRect(bounds, edgePadding: padding, animated: true)
       }
+    }
+
+    func mapViewDidFinishRenderingMap(_ mapView: MKMapView, fullyRendered: Bool) {
+      guard fullyRendered, !renderedFirstFrame, let onFirstRender = parent.onFirstRender else { return }
+      renderedFirstFrame = true
+      DispatchQueue.main.async { onFirstRender() }
     }
 
     func mapViewDidChangeVisibleRegion(_ mapView: MKMapView) {
@@ -278,11 +341,83 @@ struct HotelMapView: UIViewRepresentable {
     }
 
     func mapView(_ mapView: MKMapView, regionDidChangeAnimated animated: Bool) {
+      // During the zoom, mapViewDidChangeVisibleRegion already schedules cluster updates.
+      guard overview == nil else { return }
       hotelLayer.refresh(in: mapView)
       updateSelection(in: mapView)
       let region = mapView.region
       DispatchQueue.main.async { [weak self] in self?.parent.onRegionChange(region) }
     }
+  }
+}
+
+/// For long zooms, advance through map levels at a steady rate instead of
+/// interpolating distances in metres. Keep the hotel in view as the centre moves.
+@MainActor
+private final class OverviewZoom {
+  let map: MKMapView
+  let target: MKMapRect
+  let padding: UIEdgeInsets
+  private var lastFrame = CACurrentMediaTime()
+  private var elapsed: TimeInterval = 0
+  private let duration: TimeInterval
+  private let origin: MKMapPoint
+  private let viewport: CGSize
+  private let scale: Double
+  private let ratio: Double
+
+  init?(map: MKMapView, target: MKMapRect, padding: UIEdgeInsets) {
+    let area = map.bounds.inset(by: map.layoutMargins).inset(by: padding)
+    guard area.width > 0, area.height > 0, map.camera.heading == 0 else { return nil }
+    let initial = map.visibleMapRect.width / map.bounds.width
+    let final = max(target.width / area.width, target.height / area.height)
+    let levels = abs(log2(final / initial))
+    // MapKit handles short adjustments well, including pans of similar scale.
+    guard levels.isFinite, levels > 1 else { return nil }
+    self.map = map
+    self.target = target
+    self.padding = padding
+    origin = MKMapPoint(map.convert(CGPoint(x: area.midX, y: area.midY), toCoordinateFrom: map))
+    viewport = area.size
+    scale = initial
+    ratio = final / initial
+    duration = min(1.35, 0.35 + levels * 0.085)
+  }
+
+  func advance(to timestamp: CFTimeInterval) -> Double {
+    // A slow tile or cluster update should not skip several zoom levels.
+    elapsed += min(0.05, max(0, timestamp - lastFrame))
+    lastFrame = timestamp
+    return elapsed / duration
+  }
+
+  func rect(at progress: Double) -> MKMapRect {
+    let t = progress * progress * (3 - 2 * progress)
+    let factor = pow(ratio, t)
+    // Move proportionally to the visible distance, so most panning happens
+    // while zoomed out rather than sweeping rapidly past streets.
+    let pan = (factor - 1) / (ratio - 1)
+    let width = viewport.width * scale * factor
+    let height = viewport.height * scale * factor
+    return MKMapRect(
+      x: origin.x + (target.midX - origin.x) * pan - width / 2,
+      y: origin.y + (target.midY - origin.y) * pan - height / 2,
+      width: width, height: height)
+  }
+}
+
+/// Yield to MapKit's own gesture recognizers as soon as a finger touches the map.
+private final class OverviewInterrupt: UIGestureRecognizer {
+  private let interrupt: () -> Void
+
+  init(_ interrupt: @escaping () -> Void) {
+    self.interrupt = interrupt
+    super.init(target: nil, action: nil)
+  }
+
+  override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+    interrupt()
+    state = .failed
   }
 }
 
@@ -320,8 +455,8 @@ private final class ContentInsetMapView: MKMapView {
     summaryElement.onActivate = onActivate
   }
 
-  var preferredContentInsets: UIEdgeInsets = .zero {
-    didSet { applyContentInsets() }
+  var preferredMargins: UIEdgeInsets = .zero {
+    didSet { applyMargins() }
   }
 
   var onSizeChange: (() -> Void)?
@@ -333,20 +468,27 @@ private final class ContentInsetMapView: MKMapView {
       lastSize = bounds.size
       onSizeChange?()
     }
-    applyContentInsets()
+    applyMargins()
     summaryElement.accessibilityFrameInContainerSpace = bounds
   }
 
-  func applyContentInsets() {
+  private func applyMargins() {
+    let adjusted = preferredMargins.constrained(to: bounds.size)
+    if layoutMargins != adjusted { layoutMargins = adjusted }
+  }
+}
+
+private extension UIEdgeInsets {
+  func constrained(to size: CGSize) -> UIEdgeInsets {
     func finitePositive(_ value: CGFloat) -> CGFloat {
       value.isFinite ? max(0, value) : 0
     }
-    var top = finitePositive(preferredContentInsets.top)
-    var bottom = finitePositive(preferredContentInsets.bottom)
-    var left = finitePositive(preferredContentInsets.left)
-    var right = finitePositive(preferredContentInsets.right)
-    let verticalLimit = max(0, bounds.height * 0.78)
-    let horizontalLimit = max(0, bounds.width * 0.78)
+    var top = finitePositive(self.top)
+    var bottom = finitePositive(self.bottom)
+    var left = finitePositive(self.left)
+    var right = finitePositive(self.right)
+    let verticalLimit = max(0, size.height * 0.78)
+    let horizontalLimit = max(0, size.width * 0.78)
     if top + bottom > verticalLimit, top + bottom > 0 {
       let ratio = verticalLimit / (top + bottom)
       top *= ratio
@@ -357,8 +499,7 @@ private final class ContentInsetMapView: MKMapView {
       left *= ratio
       right *= ratio
     }
-    let adjusted = UIEdgeInsets(top: top, left: left, bottom: bottom, right: right)
-    if layoutMargins != adjusted { layoutMargins = adjusted }
+    return UIEdgeInsets(top: top, left: left, bottom: bottom, right: right)
   }
 }
 

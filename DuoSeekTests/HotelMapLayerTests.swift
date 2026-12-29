@@ -5,6 +5,143 @@ import XCTest
 
 @MainActor
 final class HotelMapLayerTests: XCTestCase {
+  func testVisibleOverviewTraversesIntermediateScalesInBothDirections() async throws {
+    let scene = try XCTUnwrap(UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }.first)
+    let previous = scene.windows.first(where: \.isKeyWindow)
+    let window = UIWindow(windowScene: scene)
+    let map = nationalMap()
+    let host = UIViewController()
+    host.view = map
+    window.rootViewController = host
+    window.makeKeyAndVisible()
+    defer {
+      window.isHidden = true
+      previous?.makeKey()
+    }
+    map.layoutIfNeeded()
+
+    let hotels = HotelStore().hotels
+    let hotel = try XCTUnwrap(hotels.first { $0.brand == .atHouse })
+    let coordinator = HotelMapView(
+      hotels: hotels, selectedHotelID: nil, command: nil,
+      onSelect: { _ in }, onRegionChange: { _ in }).makeCoordinator()
+    map.setRegion(MKCoordinateRegion(
+      center: hotel.coordinate, span: .init(latitudeDelta: 0.025, longitudeDelta: 0.025)),
+      animated: false)
+    for results in [hotels, [hotel]] {
+      coordinator.hotelLayer.update(hotels: results, selectedID: nil, in: map)
+      let start = map.visibleMapRect.width
+      coordinator.perform(.fit, in: map)
+      var widths = [Double]()
+      let deadline = ContinuousClock.now + .seconds(4)
+      while ContinuousClock.now < deadline {
+        try await Task.sleep(for: .milliseconds(20))
+        let width = map.visibleMapRect.width
+        widths.append(width)
+        if widths.count > 4, width != start, widths.suffix(4).allSatisfy({ $0 == width }) { break }
+      }
+      let end = map.visibleMapRect.width
+      let lower = min(start, end), upper = max(start, end)
+      XCTAssertGreaterThan(upper / lower, 100)
+      if !UIAccessibility.isReduceMotionEnabled {
+        let intermediate = Set(widths.filter { $0 > lower * 1.05 && $0 < upper / 1.05 })
+        XCTAssertGreaterThanOrEqual(intermediate.count, 3, "Overview should zoom continuously")
+      }
+      XCTAssertTrue(map.visibleMapRect.contains(coordinator.hotelLayer.hotelBounds))
+    }
+
+    // A new user interaction must leave the camera where the zoom was interrupted.
+    if !UIAccessibility.isReduceMotionEnabled {
+      coordinator.hotelLayer.update(hotels: hotels, selectedID: nil, in: map)
+      coordinator.perform(.fit, in: map)
+      try await Task.sleep(for: .milliseconds(250))
+      coordinator.cancelOverview()
+      let stopped = map.visibleMapRect
+      try await Task.sleep(for: .milliseconds(150))
+      XCTAssertTrue(MKMapRectEqualToRect(map.visibleMapRect, stopped))
+      XCTAssertFalse(stopped.contains(coordinator.hotelLayer.hotelBounds))
+    }
+  }
+
+  func testOverviewFitsTheWholeFilterBeforeAndAfterIndexing() async throws {
+    let store = HotelStore()
+    store.filter.brands = [.light, .atourS]
+    let hotels = store.filteredHotels
+    let first = try XCTUnwrap(hotels.first)
+    let map = nationalMap()
+    map.insetsLayoutMarginsFromSafeArea = false
+    map.layoutMargins = UIEdgeInsets(top: 64, left: 8, bottom: 112, right: 12)
+    let framing = UIEdgeInsets(top: 64, left: 24, bottom: 380, right: 84)
+    let coordinator = HotelMapView(
+      hotels: hotels, selectedHotelID: nil, command: nil,
+      attributionMargins: map.layoutMargins, contentInsets: framing,
+      onSelect: { _ in }, onRegionChange: { _ in }).makeCoordinator()
+    coordinator.updateAnnotations(in: map)
+    let bounds = coordinator.hotelLayer.hotelBounds
+    XCTAssertTrue(hotels.allSatisfy { bounds.contains(MKMapPoint($0.coordinate)) })
+    coordinator.perform(.fit, in: map)
+    try await waitForTotal(hotels.count, in: map)
+    XCTAssertTrue(MKMapRectEqualToRect(coordinator.hotelLayer.hotelBounds, bounds))
+
+    // Zoom in so that the active pins no longer include the whole filter.
+    map.setRegion(MKCoordinateRegion(
+      center: first.coordinate, span: .init(latitudeDelta: 0.02, longitudeDelta: 0.02)),
+      animated: false)
+    coordinator.hotelLayer.refresh(in: map)
+    XCTAssertLessThan(pins(in: map).reduce(0) { $0 + $1.count }, hotels.count)
+    coordinator.perform(.fit, in: map)
+    let usable = map.bounds.inset(by: framing)
+    let outside = hotels.filter { !usable.contains(map.convert($0.coordinate, toPointTo: map)) }
+    XCTAssertTrue(outside.isEmpty, "\(outside.count) hotels outside the usable map area")
+    coordinator.hotelLayer.refresh(in: map)
+    try await waitForTotal(hotels.count, in: map)
+  }
+
+  func testChangingSheetHeightFramesHotelWithoutMovingMapAttribution() throws {
+    let hotel = try XCTUnwrap(HotelStore().hotels.first)
+    let map = nationalMap()
+    let margins = UIEdgeInsets(top: 64, left: 8, bottom: 112, right: 12)
+    map.insetsLayoutMarginsFromSafeArea = false
+    map.layoutMargins = margins
+    let coordinator = HotelMapView(
+      hotels: [hotel], selectedHotelID: nil, command: nil, attributionMargins: margins,
+      onSelect: { _ in }, onRegionChange: { _ in }).makeCoordinator()
+    coordinator.updateAnnotations(in: map)
+
+    for bottom: CGFloat in [150, 450, 380, 150] {
+      coordinator.parent.contentInsets.bottom = bottom
+      coordinator.perform(.fit, in: map)
+
+      let usable = map.bounds.inset(by: coordinator.parent.contentInsets)
+      let point = map.convert(hotel.coordinate, toPointTo: map)
+      XCTAssertEqual(point.x, usable.midX, accuracy: 2)
+      XCTAssertEqual(point.y, usable.midY, accuracy: 2)
+      XCTAssertEqual(map.layoutMargins, margins)
+    }
+  }
+
+  func testOverviewUsesUpdatedSingleHotelAndIgnoresAnEmptyResult() throws {
+    let store = HotelStore()
+    let map = nationalMap()
+    let coordinator = HotelMapView(
+      hotels: store.hotels, selectedHotelID: nil, command: nil,
+      onSelect: { _ in }, onRegionChange: { _ in }).makeCoordinator()
+    coordinator.updateAnnotations(in: map)
+    coordinator.perform(.fit, in: map)
+    XCTAssertTrue(map.visibleMapRect.contains(coordinator.hotelLayer.hotelBounds))
+
+    store.filter.brands = [.atHouse]
+    let hotel = try XCTUnwrap(store.filteredHotels.first)
+    coordinator.hotelLayer.update(hotels: store.filteredHotels, selectedID: nil, in: map)
+    coordinator.perform(.fit, in: map)
+    XCTAssertTrue(map.visibleMapRect.contains(MKMapPoint(hotel.coordinate)))
+    XCTAssertLessThan(map.region.span.longitudeDelta, 0.1)
+    let previous = map.visibleMapRect
+    coordinator.hotelLayer.update(hotels: [], selectedID: nil, in: map)
+    coordinator.perform(.fit, in: map)
+    XCTAssertTrue(MKMapRectEqualToRect(map.visibleMapRect, previous))
+  }
+
   func testNationalPinsKeepCountsSelectionAndNativeClusterGeometry() async throws {
     let hotels = HotelStore().hotels
     let map = nationalMap()

@@ -147,6 +147,16 @@ final class HotelMapLayer {
   private weak var attached: MKMapView?
   private var applying = false
 
+  /// Bounds for this filter, including hotels outside the currently rendered tiles.
+  var hotelBounds: MKMapRect {
+    if let root { return root.group.bounds }
+    // Small sets have no tree. A tap can also arrive before a new tree is ready.
+    return hotels.reduce(.null) { bounds, hotel in
+      let point = MKMapPoint(hotel.coordinate)
+      return bounds.union(MKMapRect(x: point.x, y: point.y, width: 1, height: 1))
+    }
+  }
+
   func reset() {
     building?.cancel()
     pending?.cancel()

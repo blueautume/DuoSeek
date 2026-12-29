@@ -64,6 +64,7 @@ struct ExploreView: View {
   @State private var viewportHeight: CGFloat = 0
   @State private var hotelHeight: CGFloat = 350
   @State private var panelMeasurement: MapPanelMeasurement?
+  @State private var panelPosition = MapPanelPosition()
   @State private var query = ""
   @State private var selectedPlace: PlaceResult?
   @State private var recentPlaces: [PlaceResult] = []
@@ -154,38 +155,54 @@ struct ExploreView: View {
 
   var body: some View {
     GeometryReader { geometry in
-      let bottom = mapBottomInset(
-        height: geometry.size.height, safeAreaBottom: geometry.safeAreaInsets.bottom)
+      let safeBottom = geometry.safeAreaInsets.bottom
+      let margins = mapAttributionMargins(safeAreaBottom: safeBottom)
+      let bottom = max(
+        margins.bottom + 32,
+        mapBottomInset(height: geometry.size.height, safeAreaBottom: safeBottom))
+      let hotels = store.filteredHotels
       ZStack(alignment: .bottomTrailing) {
         HotelMapView(
-          hotels: store.filteredHotels, selectedHotelID: store.selectedHotelID,
+          hotels: hotels, selectedHotelID: store.selectedHotelID,
           command: command, showsUserLocation: location.isAuthorized,
-          contentInsets: UIEdgeInsets(top: 64, left: 24, bottom: bottom, right: 84),
+          attributionMargins: margins,
+          contentInsets: UIEdgeInsets(top: margins.top, left: 24, bottom: bottom, right: 84),
           onSelect: selectHotel, onRegionChange: { store.region = $0 },
           onOpenList: showMapAreaHotels,
-          selectedPlace: selectedPlace, onSelectPlace: reopenPlace
+          selectedPlace: selectedPlace, onSelectPlace: reopenPlace,
+          onFirstRender: revealMap
         )
         .ignoresSafeArea()
 
-        if visibleDetent != .large {
-          VStack(spacing: 1) {
-            mapButton("plus", label: "放大地图") { command = MapCommand(action: .zoomIn) }
-            Divider().frame(width: 24)
-            mapButton("minus", label: "缩小地图") { command = MapCommand(action: .zoomOut) }
-            Divider().frame(width: 24)
-            mapButton("location", label: "我的位置") { location.locate() }
-          }
-          .frame(width: 48)
-          .mapGlass(cornerRadius: 25)
-          .padding(.trailing, 18)
-          .padding(.bottom, min(bottom + 8, geometry.size.height - 200))
+        if !requiresFullHeight {
+          // Use a stable orientation during a drag, even when the sheet passes
+          // through the height at which a vertical toolbar would no longer fit.
+          let horizontal = needsHorizontalControls(height: geometry.size.height)
+          mapControls(hasHotels: !hotels.isEmpty, horizontal: horizontal)
+            .modifier(MapControlsPosition(
+              panel: panelPosition, availableHeight: geometry.size.height,
+              safeBottom: safeBottom, minimumBottom: margins.bottom + 32,
+              horizontal: horizontal))
+        }
+
+        if !panelPresented {
+          Color("LaunchBackground")
+            .overlay { Image("LaunchMark").resizable().frame(width: 120, height: 120) }
+            .ignoresSafeArea()
+            .accessibilityHidden(true)
+            .transition(.opacity)
         }
       }
       .onChange(of: geometry.size.height, initial: true) { _, height in viewportHeight = height }
     }
+    .ignoresSafeArea(.keyboard, edges: .bottom)
     .task { await store.loadIfNeeded() }
+    .task {
+      // Offline maps may never finish rendering. Search must still be usable.
+      try? await Task.sleep(for: .milliseconds(650))
+      if !Task.isCancelled { revealMap() }
+    }
     .onAppear {
-      panelPresented = true
       location.onLocate = { coordinate in
         command = MapCommand(action: .center(coordinate, span: 0.045))
       }
@@ -202,6 +219,7 @@ struct ExploreView: View {
       }
       .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
       .background {
+        MapPanelPositionReader(position: panelPosition)
         GeometryReader { geometry in
           Color.clear.onChange(of: geometry.size.height, initial: true) { _, height in
             panelMeasurement = MapPanelMeasurement(
@@ -231,6 +249,25 @@ struct ExploreView: View {
         Text(location.message ?? "")
       }
     }
+  }
+
+  private func revealMap() {
+    guard !panelPresented else { return }
+    withAnimation(.easeOut(duration: reduceMotion ? 0.12 : 0.24)) {
+      panelPresented = true
+    }
+  }
+
+  private func needsHorizontalControls(height: CGFloat) -> Bool {
+    let restingHeight: CGFloat
+    if case .hotel = route {
+      restingHeight = hotelHeight
+    } else {
+      restingHeight = max(height / 2, MapPanelDetent.minimumHeight(for: route))
+    }
+    let required = MapControlsPosition.columnHeight + MapControlsPosition.panelGap
+      + MapControlsPosition.fadeDistance
+    return height - restingHeight < required
   }
 
   @ViewBuilder private var panelContent: some View {
@@ -290,6 +327,26 @@ struct ExploreView: View {
     }
   }
 
+  private func mapControls(hasHotels: Bool, horizontal: Bool) -> some View {
+    // A tall detail sheet on a short screen can leave room for only one row.
+    let layout = horizontal ? AnyLayout(HStackLayout(spacing: 1)) : AnyLayout(VStackLayout(spacing: 1))
+    let divider = Divider().frame(width: horizontal ? nil : 24, height: horizontal ? 24 : nil)
+    return layout {
+      mapButton("arrow.up.left.and.arrow.down.right", label: "显示全部筛选酒店") {
+        command = MapCommand(action: .fit)
+      }
+      .accessibilityIdentifier("fitFilteredHotels")
+      .disabled(!hasHotels)
+      divider
+      mapButton("plus", label: "放大地图") { command = MapCommand(action: .zoomIn) }
+      divider
+      mapButton("minus", label: "缩小地图") { command = MapCommand(action: .zoomOut) }
+      divider
+      mapButton("location", label: "我的位置") { location.locate() }
+    }
+    .mapGlass(cornerRadius: 25)
+  }
+
   private func mapButton(_ image: String, label: String, action: @escaping () -> Void) -> some View
   {
     Button(action: action) {
@@ -299,6 +356,18 @@ struct ExploreView: View {
     }
     .buttonStyle(.plain)
     .accessibilityLabel(label)
+  }
+
+  // Keep MapKit's logo and legal link just above the lowest resting position.
+  // The sheet floats above the bottom edge on iOS 26 and later.
+  private func mapAttributionMargins(safeAreaBottom: CGFloat) -> UIEdgeInsets {
+    let base: CGFloat
+    if #available(iOS 26.0, *) {
+      base = 20
+    } else {
+      base = safeAreaBottom + 4
+    }
+    return UIEdgeInsets(top: 64, left: 8, bottom: searchCompactHeight + base, right: 12)
   }
 
   private func mapBottomInset(height: CGFloat, safeAreaBottom: CGFloat) -> CGFloat {

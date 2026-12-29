@@ -465,13 +465,13 @@ private struct BrandFilterSheet: View {
           .rotationEffect(.degrees(isExpanded ? 90 : 0))
       }
       RoundedRectangle(cornerRadius: 3).fill(group.color).frame(width: 11, height: 11)
-      VStack(alignment: .leading, spacing: 3) {
-        Text(group.name).font(.headline)
-        if let summary {
-          Text(summary).font(.subheadline).foregroundStyle(.secondary).lineLimit(1)
-        }
+      Text(group.name).font(.headline)
+        .fixedSize(horizontal: false, vertical: true)
+      if let summary {
+        Text(summary).font(.subheadline).monospacedDigit()
+          .foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.75)
+          .layoutPriority(1)
       }
-      .fixedSize(horizontal: false, vertical: true)
       Spacer(minLength: 0)
     }
     .multilineTextAlignment(.leading)
